@@ -102,6 +102,10 @@ def draft(job):
         print('Part to nearby surface (xyz mm). Check intended supports first.',compact(e['gaps'])[:15])
     if e.get('missedContacts'):
         print('Off-surface wear, relocate in local mm', list(e['missedContacts'])[:8])
+    wear=e.get('wearReview',{})
+    print('Wear paths',sum(w['path'] for w in wear.values()),'edge clusters',
+          sum(w['edges'] for w in wear.values()),'contact only',
+          [k for k,w in wear.items() if w['contacts'] and not w['edges'] and not w['path']][:6])
     print('Distance pattern review',{k:v['status'] for k,v in e.get('patterns',{}).items()})
     if e.get('heroOcclusion'):
         print('Check angled view',e['heroOcclusion'][:6])

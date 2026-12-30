@@ -52,6 +52,14 @@ sites=patina.auto(body,'coated')['sites']
 assert len(sites)>=2 and len(set(r for point,r in sites))>1
 result=patina.exposed(body,'coated',sites=[(.4,.4,5)])
 assert not result['missed'] and abs(result['sites'][0][0][1]-y)<.002
+track=patina.track(body,'coated',start=(.18,.38),end=(.63,.37),radius=4)
+assert track['trail'] and track['direction']=='X' and track['contacts']==4
+try:
+    patina.track(shell['frame'],start=(.1,.1),end=(.7,.7),radius=2)
+except ValueError:
+    pass
+else:
+    raise AssertionError('Check the actual path across an aperture')
 try:
     patina.exposed(shell['frame'],sites=[(.5,.5,2)])
 except ValueError:

@@ -1,5 +1,9 @@
 # Automatic surface treatment
 
+For a repeated hand motion, call `patina.track(grip, 'rubber', face='-Y', start=(.16,.63), end=(.72,.58), radius=4, seed=19)`. Choose the object the hand actually touches. Coordinates are normalized fractions in unsigned local axis order across the chosen face. The radius is in millimetres. Four samples locate the path on the mesh. A missed sample raises an error. A narrow hole between samples or a separate overlying part can still interfere. Use separate strokes on disconnected pieces. One call replaces the previous treatment on that object. A track omits floor dirt. Use `protected` to exclude a recess.
+
+The draft reports path counts, convex edge clusters and pieces that only received point contacts. These numbers diagnose placement. Inspect the actual hero image and a close view to decide whether the hand travel, support edges and original machining are visible after baking.
+
 Use `patina.exposed(obj, 'coated', face='-Y', sites=[(.22,.05,9),(.96,.4,7)], seed=5)` to place marks on the actual front skin of a shell. Each site gives two fractions of the minimum to maximum local bounds, then radius in millimetres. Use X and Z for Y faces, Y and Z for X faces, X and Y for Z faces. A ray through a hole misses. The helper considers only the selected mesh. Check if other components cover those sites. `auto` and `exposed` replace a previous patina pass on that mesh. Look for `missedContacts` in Evidence.json.
 
 Use `floor_wear=False` on elevated or protected parts. Set it to `True` on a support where the lower edge actually receives dirt and scuffs. By default only substantial coated, cast and rubber parts qualify.

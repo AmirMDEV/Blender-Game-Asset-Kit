@@ -2,6 +2,8 @@
 
 ## In progress · Instrument and prop benchmarks
 
+- Added hand travel along a sampled path on the real surface. Reported edge clusters and point-only contacts separately so reviewers can spot missing directional wear.
+
 - Recorded the artist, studio, preflight and final critic separately. Added matched-prefix trial totals and a verifier for the private benchmark archive. Frozen Luna results remain distinct from ongoing Sol Light trials.
 - Aligned brushed metal grain with the tool direction. Kept texture visible in contact polish. Added a driver clearance check, a test for inaccessible screw heads and a UV coverage check before baking.
 

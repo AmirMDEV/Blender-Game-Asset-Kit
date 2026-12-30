@@ -86,7 +86,24 @@ def exposed(obj, process='coated', *, face='-Y', sites=None, **kwargs):
     return auto(obj,process,contacts=contacts,**kwargs)
 
 
-def _contact_finish(mat, contacts, protected, process, intensity, direction):
+def track(obj, process='coated', *, face='-Y', start, end, radius, **kwargs):
+    """Follow one continuous hand path on a solid face. Radius is in mm."""
+    if len(start)!=2 or len(end)!=2 or start==end or not isfinite(radius) or radius<=0:
+        raise ValueError('Use distinct start and end pairs and a positive radius')
+    if face not in ('+X','-X','+Y','-Y','+Z','-Z'):
+        raise ValueError('Expected signed local axis')
+    axes=[c for c in 'XYZ' if c!=face[1]]
+    if isinstance(obj,str):
+        import bpy
+        obj=bpy.context.scene.objects[obj]
+    travel=[abs(a-b)*obj.dimensions['XYZ'.index(axis)] for a,b,axis in zip(start,end,axes)]
+    kwargs.setdefault('direction',axes[travel.index(max(travel))])
+    sites=[(*(a+(b-a)*t for a,b in zip(start,end)),radius*size)
+           for t,size in [(0.,.72),(.28,1.),(.68,.92),(1.,.62)]]
+    return exposed(obj,process,face=face,sites=sites,trail=True,floor_wear=False,**kwargs)
+
+
+def _contact_finish(mat, contacts, protected, process, intensity, direction, trail=False):
     f = Field(mat)
     op = f.op
     distance = None
@@ -98,6 +115,23 @@ def _contact_finish(mat, contacts, protected, process, intensity, direction):
         distance = d if distance is None else op('MINIMUM', distance, d)
     if distance is None:
         return
+    if trail:
+        # Project onto each short segment. A slight lateral wobble breaks up
+        # straight boundaries without moving the mark onto another component.
+        from mathutils import Vector
+        for (first,r1),(last,r2) in zip(contacts,contacts[1:]):
+            a=Vector(first)*craft.MM
+            v=Vector(last)*craft.MM-a
+            if v.length_squared<1e-15:
+                continue
+            rel=foundry._vector(f,'SUBTRACT',f.p,a)
+            t=foundry._vector(f,'DOT_PRODUCT',rel,v/v.length_squared)
+            t=foundry._clamp(op('ADD',t,0.))
+            target=foundry._vector(f,'MULTIPLY',t,v)
+            gap=foundry._vector(f,'DISTANCE',rel,target)
+            d=op('DIVIDE',gap,.5*(r1+r2)*craft.MM)
+            distance=op('MINIMUM',distance,d)
+    distance=op('ADD',distance,op('MULTIPLY',f.noise(.21),.96))
     allow = None
     for center, radius in protected:
         d = f.distance(center, (radius, radius, radius))
@@ -111,7 +145,9 @@ def _contact_finish(mat, contacts, protected, process, intensity, direction):
     trace.node.use_clamp=True
     if allow is not None:
         trace=op('MULTIPLY',trace,allow)
-    f.coat(op('MULTIPLY',trace,.37 if process in ('plastic','rubber') else .55),(.19,.128,.075),.62,.0)
+    # Dust in a crease and a finger-wiped track have different responses.
+    tint=.05 if trail else (.16 if process in ('plastic','rubber') else .22)
+    f.coat(op('MULTIPLY',trace,tint),(.135,.10,.072),.62,.0)
     f.height(trace,.023,.38)
     # Fractured broad halo, with the highest concentration near the contact centre.
     breakup = op('ADD', op('MULTIPLY', f.noise(.65), .13), op('MULTIPLY', f.noise(3.7), .065))
@@ -120,7 +156,7 @@ def _contact_finish(mat, contacts, protected, process, intensity, direction):
     halo.node.use_clamp = True
     if allow is not None:
         halo = op('MULTIPLY', halo, allow)
-    dirty = op('MULTIPLY',halo,.12)
+    dirty = op('MULTIPLY',halo,.02 if trail else .085)
     f.coat(dirty, _PROCESSES[process][1], .68, 0.)
 
     # Broad thumb/handling polish blends the existing substrate response.
@@ -223,7 +259,7 @@ def _sill(obj,process,amount,protected):
 
 
 def auto(obj, process='coated', *, contacts=None, protected=(), seed=7,
-         intensity=.72, direction='X', floor_wear=None):
+         intensity=.72, direction='X', floor_wear=None, trail=False):
     """Apply physically plausible finish and localized handling to a craft mesh.
 
     Process is coated, metal, rubber, plastic or cast. Contacts and protected
@@ -263,17 +299,19 @@ def auto(obj, process='coated', *, contacts=None, protected=(), seed=7,
             radius*=rng.uniform(.57,.94)
         resolved.append((tuple(hit) if hit is not None else point,radius))
     contacts=resolved
+    if trail and (len(contacts)!=4 or missed):
+        raise ValueError('Track crosses a void. Use four solid sites on one face.')
     protected = _sites(protected)
     core = _PROCESSES[process][0]
     report = foundry.finish(obj, process=core, seed=seed, contacts=contacts,
                             protected=protected, used=True, strength=intensity, refined=True, direction=direction)
     mat = obj.active_material
     if intensity and os.getenv('PROP_CLEAN') != '1':
-        _contact_finish(mat, contacts, protected, process, intensity, direction)
+        _contact_finish(mat, contacts, protected, process, intensity, direction,trail)
         if floor_wear is True or (floor_wear is None and process in ('coated','cast','rubber')
                                    and contacts):
             _sill(obj,process,intensity,protected)
     report.update(api='patina.auto', contacts=len(contacts), sites=contacts, missed=missed, direction=direction,
-                  intensity=float(intensity), nodes=len(mat.node_tree.nodes))
+                  intensity=float(intensity), trail=trail,nodes=len(mat.node_tree.nodes))
     obj['patina_report'] = json.dumps(report, sort_keys=True, separators=(',', ':'))
     return report

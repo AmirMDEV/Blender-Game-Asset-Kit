@@ -37,13 +37,16 @@ def main(job, dest):
                interfaces.gaps(body,groups,min(30,settings['size']*.15))]
     lo, hi = fit_probe.bounds(parts, parts)
     patterns=interfaces.preserve_patterns(body,contact_report,float(max(hi-lo)))
-    missed={ob.name:json.loads(ob['patina_report']).get('missed') for ob in physical
-            if 'patina_report' in ob}
+    finishes={ob.name:json.loads(ob['patina_report']) for ob in physical if 'patina_report' in ob}
+    missed={k:v.get('missed') for k,v in finishes.items()}
     hero=[]
     access=[]
     hidden=interfaces.hidden(parts,hero,access)
     record = dict(size=(hi-lo).tolist(), geometry=identity.geometry(parts), warnings=warnings,
                   missedContacts={k:v for k,v in missed.items() if v},
+                  wearReview={k:dict(contacts=v['contacts'],edges=len(v['clusters']),
+                                     path=v.get('trail',False),direction=v['direction'])
+                              for k,v in finishes.items()},
                   groups=sorted(groups,key=len,reverse=True), repaired=metrics['changed'],seats=seats,
                   labelReview=interfaces.labels(parts),hidden=hidden,heroOcclusion=hero,gaps=offsets,
                   inkSeats=ink_seats,patterns=patterns,driverAccess=access,
