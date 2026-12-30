@@ -2,6 +2,8 @@
 
 ## Sol Light
 
+Use `python portable/streak.py audit WORK` to check an active series before archiving. It reopens each closed delivery and checks the model identities, verdict and evidence chain. This does not award a pass. The separate `verify` command requires the completed streak for an active series. Use `python portable/compare_runs.py FIRST/Record/Trials.json SECOND/Record/Trials.json` to compare the same ordered targets and include every role in measured token totals.
+
 After finishing, an optional independent preflight may inspect and repair the **unsubmitted** master. Hand over one writer at a time. Use `quality01` for trial 01 and record the observed model and effort. Ask the reviewer to trace the operating path, inspect driver access at the full tool diameter, read the graphics from the hero view and compare the exposed grip with a protected recess. Correct visible faults and render again before submission. Only the final critic can award parity.
 
 Rebuild the evidence after each decision with `python portable/lineup.py WORK WORK/Record`. Preserve the model IDs and reasoning efforts for each session. A compact reviewer packet belongs with its editable source, three game exports, unsuccessful drafts, failed exports, measured costs and verdict. To check a downloaded benchmark branch, run `python portable/verify_library.py LIBRARY`. Keep third-party research photographs and raw conversations out of the snapshot.

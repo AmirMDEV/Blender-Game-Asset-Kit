@@ -2,6 +2,8 @@
 
 ## In progress · Instrument and prop benchmarks
 
+- Added an audit for closed deliveries during a live series. The archive verifier links each submitted source, verdict and game mesh to the recorded artist and independent critic.
+
 - Added hand travel along a sampled path on the real surface. Reported edge clusters and point-only contacts separately so reviewers can spot missing directional wear.
 
 - Recorded the artist, studio, preflight and final critic separately. Added matched-prefix trial totals and a verifier for the private benchmark archive. Frozen Luna results remain distinct from ongoing Sol Light trials.

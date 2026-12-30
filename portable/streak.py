@@ -177,7 +177,7 @@ def studio(observed,n,model=MODEL):
     return extra
 
 
-def verify(root):
+def verify(root,*,audit=False):
     goal,rows,count=load(root)
     for i,r in enumerate(rows,1):
         job=root/f'{i:02}'
@@ -196,13 +196,15 @@ def verify(root):
               f['head']==kit.sha(root/f'{len(rows):02}/Result.json' if rows else root/'Goal.json'),
               'Changed frozen series')
         print('Frozen series verified. No goal completion claimed.')
+    elif audit:
+        print('Closed trials verified. This audit does not certify the five-pass goal.')
     else:
         check(count>=NEEDED,'Goal in progress')
 
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('action',choices=('start','issue','review','close','verify','status','freeze'))
+    parser.add_argument('action',choices=('start','issue','review','close','verify','audit','status','freeze'))
     parser.add_argument('--model',choices=(MODEL,SOL),default=MODEL)
     parser.add_argument('--baseline',type=Path)
     parser.add_argument('folder',type=Path)
@@ -216,6 +218,7 @@ if __name__=='__main__':
     if args.action=='review':review(where,True)
     if args.action=='close':close(where,*args.args)
     if args.action=='verify':verify(where)
+    if args.action=='audit':verify(where,audit=True)
     if args.action=='status':
         goal,rows,count=load(where)
         print(len(rows),'attempts,',count,'consecutive')

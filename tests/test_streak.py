@@ -16,6 +16,14 @@ def example(i, accepted=True):
 
 
 class Consecutive(unittest.TestCase):
+    def test_audit_cannot_award_streak(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            streak.start(root,[f'Case {i}' for i in range(5)])
+            streak.verify(root,audit=True)
+            with self.assertRaisesRegex(ValueError,'Goal in progress'):
+                streak.verify(root)
+
     def test_never_average_or_cherry_pick(self):
         rows=[example(i,i!=3) for i in range(1,9)]
         self.assertEqual(streak.consecutive(rows[:7]),4)
