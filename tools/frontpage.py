@@ -66,7 +66,7 @@ def page():
            '[**90% fewer QA input tokens**](docs/relief/README.md#token-check) · 66,345 → 6,606 across 63 reports. [Sol repeat build](docs/MEASUREMENTS.md) · 27,769 → 629 generated tokens.','',
            '## Give your agent a prop','',
            '```text',f'Open {REPO}','Read START.md. Find references, build, review and export a portable radio.','```','',
-           '[Setup](GUIDE.md#install) · [Agent guide](START.md) · [Checks](docs/INSPECTION.md) · [Benchmarks](docs/BENCHMARKS.md)','',
+           '[**▶ Watch the 26s demo**](docs/media/demo.mp4) · [Setup](GUIDE.md#install) · [Agent guide](START.md) · [Checks](docs/INSPECTION.md) · [Benchmarks](docs/BENCHMARKS.md)','',
            '[MIT kit](LICENSE) · [Included artwork © Amir Mansaray, all rights reserved](NOTICE.md) · Attribution is appreciated.','',
            'Open **Gallery.html** for PBR, LODs, UVs, texel density and hard edges. [Bake tests](docs/relief/README.md) · [Curved surfaces](docs/relief/curved.md)','',
            'Wire pairs show the same triangles with the normal map off and on. Compare original and baked rows to see geometry savings.','',

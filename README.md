@@ -17,7 +17,7 @@ Open https://github.com/AmirMDEV/Blender-Game-Asset-Kit
 Read START.md. Find references, build, review and export a portable radio.
 ```
 
-[Setup](GUIDE.md#install) · [Agent guide](START.md) · [Checks](docs/INSPECTION.md) · [Benchmarks](docs/BENCHMARKS.md)
+[**▶ Watch the 26s demo**](docs/media/demo.mp4) · [Setup](GUIDE.md#install) · [Agent guide](START.md) · [Checks](docs/INSPECTION.md) · [Benchmarks](docs/BENCHMARKS.md)
 
 [MIT kit](LICENSE) · [Included artwork © Amir Mansaray, all rights reserved](NOTICE.md) · Attribution is appreciated.
 
