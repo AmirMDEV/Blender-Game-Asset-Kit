@@ -1,0 +1,33 @@
+{
+  "target": "Mechanical panel chronometer",
+  "references": [
+    {
+      "url": "https://www.oncealoft.com/product-page/aircraft-clock",
+      "observation": "Waltham image search photograph shows a dark square panel, large white quarter numbers, small minute marks and a low left winder."
+    },
+    {
+      "url": "https://www.ebay.com/itm/166207743132",
+      "observation": "AChS-1 photograph in image search shows pale luminous hands and numerals, two stacked registers and two knurled lower controls."
+    },
+    {
+      "url": "https://www.abbeyclock.com/photos/mig.html",
+      "observation": "Service notes describe pulling the winding stem to set time and using a separate push control for the stopwatch."
+    }
+  ],
+  "estimates": "108 mm mounting flange, 92 mm barrel, 80 mm clear dial and 30 mm elapsed register are original estimates.",
+  "history": "Eight-day navigation clock from an air survey aircraft. The left crown sees regular winding and the right pusher gets brief thumb pressure. Panel removal has scuffed the flange edges.",
+  "treatment": "Machined rings, pierced mounts, crown teeth, pointers and spindles retain genuine depth. Fine minute divisions and legends bake as flat ink. Grain and directional handling marks bake into material and normal maps. An open bezel suggests the crystal through a polished retaining lip.",
+  "size": 108,
+  "critical": [
+    "Panel flange",
+    "Chapter ring",
+    "Minute hand",
+    "Winding crown"
+  ],
+  "detail": [
+    -16,
+    -12,
+    -19,
+    64
+  ]
+}

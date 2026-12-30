@@ -1,0 +1,28 @@
+{
+  "target": "Rugged field audio recorder",
+  "references": [
+    {
+      "url": "https://zoomcorp.com/en/us/handheld-recorders/handheld-recorders/h4essential/",
+      "observation": "Maker specifies stereo X/Y and two combo inputs. Gear4music photo shows crossed silver capsules, red waveforms, blue channel buttons and a cinched grip."
+    },
+    {
+      "url": "https://www.gear4music.com/blog/best-field-recorders/",
+      "observation": "Tascam DR-05XP photo shows splayed microphone heads with red bands, a pale timer above the circular transport controls and a separate red record button."
+    }
+  ],
+  "estimates": "All dimensions estimated. 78 mm width, 36 mm case depth, 23 mm capsules and 25 mm input bezels.",
+  "history": "Wildlife recordist, carried on a belt through wet woodland. Thumb polishes the left grip, stone scrapes the lower bumper.",
+  "treatment": "Raised guards, hollow ports, microphone slots, fasteners and keys use geometry for silhouette and shadows. Grain, rub and scores bake into colour, roughness and normal maps. Screen lettering is flat ink.",
+  "size": 168,
+  "critical": [
+    "Chassis",
+    "Stereo window",
+    "Left capsule"
+  ],
+  "detail": [
+    0,
+    -22,
+    94,
+    81
+  ]
+}

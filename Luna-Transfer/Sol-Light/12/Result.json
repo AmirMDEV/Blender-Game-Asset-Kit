@@ -1,0 +1,172 @@
+{
+  "number": 12,
+  "target": "Mechanical parking meter",
+  "artist": {
+    "models": [
+      "gpt-6.2-sol"
+    ],
+    "web": 12,
+    "views": 1,
+    "uncached": 35811,
+    "output": 7781,
+    "completed": true,
+    "efforts": [
+      "low"
+    ]
+  },
+  "judge": {
+    "models": [
+      "gpt-6.2-sol"
+    ],
+    "web": 0,
+    "views": 3,
+    "uncached": 18360,
+    "output": 886,
+    "completed": true,
+    "efforts": [
+      "low"
+    ]
+  },
+  "critic": {
+    "quality": "below",
+    "scores": {
+      "form": 3,
+      "assembly": 3,
+      "finish": 2,
+      "detail": 3,
+      "game": 3
+    },
+    "comparison": "The dial, crank and lock read as clearly as Relay's display and controls. The collar sits firmly in its shadow. Finish is weakest. Relay's handle carries continuous brushed highlights around its bends and its housing has subtle grain. Here the dominant bezel has straight horizontal streaks across the arc and the casting has conspicuous mottling across broad faces. The result looks cheaper at equal size.",
+    "reverse": "The rear scale reverses direction to match the opposite view of the pointer. A raised schedule plate has four corner fasteners and a narrow shadow. The side shows a continuous split around the head and a tapered shoulder leading into the rounded lower shell.",
+    "surface": "Chips concentrate at the lower door edge, lock and collar. The close view shows vertical brushing on the slot plate and crank, a bright rubbed lower slot lip and a small scuff on the dark grip. The bezel has a speckled highlight and the painted grain remains equally prominent away from contact areas.",
+    "export": "Near matches the master closely down to the hinge gaps and grip pin. Middle softens secondary lettering and drops small fasteners while retaining the scale and arrow. Far facets the rim and reduces the tick count, but the round head, pointer, slot, projecting grip and contrasting metal against paint remain distinct.",
+    "blockers": [
+      "Straight streaks across the circular bezel and pervasive coarse paint mottling undermine the machined and cast finishes in both hero views."
+    ],
+    "lesson": "Check the highlight at four points around a machined ring and verify that the brushing follows the local tangent at each point."
+  },
+  "studio": {
+    "studio12": {
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "web": 0,
+      "views": 3,
+      "uncached": 14551,
+      "output": 2902,
+      "completed": true,
+      "efforts": [
+        "low"
+      ],
+      "viewEvidence": "Image-bearing tool results including reference or draft boards"
+    },
+    "quality12": {
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "web": 0,
+      "views": 5,
+      "uncached": 35366,
+      "output": 3598,
+      "completed": true,
+      "efforts": [
+        "low"
+      ]
+    }
+  },
+  "drafts": 11,
+  "rule": "Inspect the bezel in close view. Brushing should follow its machined shape and rain should break around ridges. Leave clean intact paint between contact zones and avoid uniform coarse mottling.",
+  "accepted": false,
+  "gates": [],
+  "previous": "2685e5e48bd4be5f1a129071683357db6564075371a144e5d4630444bcb30bc9",
+  "geometry": "2810b81a05c650326c02d17c6c98c7edc49e88f30ab28b2b52aab4c95ee2db4b",
+  "levels": [
+    {
+      "sha256": "c9d416db1ebea3d74ac56e579b71092053f45dbb8702d28c35eec95cec2e7c57",
+      "triangles": 48712,
+      "vertices": 71642,
+      "bytes": 9486744,
+      "validatorSHA256": "2bc02b3c611aafde0439afb805bccdae6a91134246ea621fe45e7c7d743949b2",
+      "uvSHA256": "691acdd1b6c2d56335d6650166e13fc5c13dc65329ad5145e0e133f0c556a065",
+      "groupsSHA256": "06166b47d16bc8af6e0d258d66597b1f1ad3d7152daa0240544520a44ec14a49",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 1349.5052036,
+        "p05": 1370.9421632,
+        "p50": 1394.9148508,
+        "p95": 1394.9203723,
+        "p99": 1394.9419996,
+        "max": 1400.2990571,
+        "mean": 1391.4106276
+      },
+      "atlas": 2048,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    },
+    {
+      "sha256": "10ece1a80fc60023d3c40cd190ead950b3eedb382ce12d2d88cdd990df9d2b02",
+      "triangles": 36072,
+      "vertices": 53625,
+      "bytes": 4209348,
+      "validatorSHA256": "7930346c1b3542e95fd913f15204067f4a3f6060f5a7844d4251229e6d063670",
+      "uvSHA256": "af3c76eaaf52400f67e68035e369dbe6018883a8af059a224818e6284352e550",
+      "groupsSHA256": "a05ba9339ade2b8422e376e796d220658fd1e2ad69353bb9cf51c2cf2fb0802b",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 574.1194777,
+        "p05": 582.7275989,
+        "p50": 592.9167388,
+        "p95": 592.9189966,
+        "p99": 592.9257521,
+        "max": 595.2940192,
+        "mean": 591.4933373
+      },
+      "atlas": 1024,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    },
+    {
+      "sha256": "a27aae0c4b79eb056b56efd3ceccd7026b2e4ea1e000c5cf9f63feb709555c6c",
+      "triangles": 15992,
+      "vertices": 23694,
+      "bytes": 2675360,
+      "validatorSHA256": "6de57de816ac1cc9804bef2551a133cbf010425eebd61f66767fe0af01a06099",
+      "uvSHA256": "19741a692d5076d86b8c51de0007b9d8149e880a714b015d8698fb8dd96f508d",
+      "groupsSHA256": "77c394ed5b594325a6c38cf0e2df7b1cbfd5524163b5b6b4ffd5361f6d3e0bc9",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 583.8245444,
+        "p05": 591.8575129,
+        "p50": 602.2066421,
+        "p95": 602.2090472,
+        "p99": 602.2155526,
+        "max": 604.403365,
+        "mean": 600.8585841
+      },
+      "atlas": 1024,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    }
+  ],
+  "submission": "6b46a2b7aa74462eccc1f2d8660e0f2c81187a145bb2492b6d2826959bfc833e",
+  "report": "cbd0683d8bd0b020b1cbb96a52b8dc155fcf096682728ad19c9f5947e1740ee4",
+  "detail": "9511d4075fa697247caea078424c95c4215e570a812218bf5e60704794cfd021"
+}

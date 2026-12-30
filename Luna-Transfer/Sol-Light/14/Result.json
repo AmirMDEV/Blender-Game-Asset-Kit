@@ -1,0 +1,159 @@
+{
+  "number": 14,
+  "target": "Bench soldering station",
+  "artist": {
+    "models": [
+      "gpt-6.2-sol"
+    ],
+    "web": 17,
+    "views": 1,
+    "uncached": 39684,
+    "output": 8770,
+    "completed": true,
+    "efforts": [
+      "low"
+    ]
+  },
+  "judge": {
+    "models": [
+      "gpt-6.2-sol"
+    ],
+    "web": 0,
+    "views": 2,
+    "uncached": 18254,
+    "output": 805,
+    "completed": true,
+    "efforts": [
+      "low"
+    ]
+  },
+  "critic": {
+    "quality": "below",
+    "scores": {
+      "form": 3,
+      "assembly": 3,
+      "finish": 2,
+      "detail": 2,
+      "game": 3
+    },
+    "comparison": "The clear display, seated cable connector and grounded base hold up beside Relay. Finish is weakest. Relay's fine paint grain, brushed handle and worn grip distinguish materials at the same scale where the station's cloudy shell and smooth grip look toy-like. The blank domes on the front panel lack the recessed drives visible on Relay.",
+    "reverse": "The rear plate carries a framed three-pin inlet and horizontal louvers. Two bolted uprights support the hollow metal sleeve. The side has raised ribs between narrow seams.",
+    "surface": "The close view shows horizontal scrapes on the base corner and faint mottling on the faceplate. The dial rim, switch and ribbed handpiece look uniformly clean. The brass cleaner reads as a cluster of angular chunks.",
+    "export": "Near matches the master closely, including the cable loop and dial ticks. At 320 pixels the small legends soften and the collars become faceted. At 150 pixels the secondary lettering drops away while the display, dial, switch, metal sleeve and cable silhouette remain distinct.",
+    "blockers": [
+      "Coarse mottling across the shell and pristine touch surfaces weaken the material distinction.",
+      "Featureless front fasteners and chunky cleaner fill lack convincing small-scale construction."
+    ],
+    "lesson": "Check a close crop for visible drive recesses and localized wear where fingers contact the controls."
+  },
+  "studio": {
+    "studio14": {
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "web": 7,
+      "views": 2,
+      "uncached": 28140,
+      "output": 2698,
+      "completed": true,
+      "efforts": [
+        "low"
+      ]
+    }
+  },
+  "drafts": 6,
+  "rule": "Inspect a close crop of fastener drives, woven or fibrous inserts and the keys. Limit coarse paint variation and leave localized abrasion where fingers touch the controls.",
+  "accepted": false,
+  "gates": [],
+  "previous": "6005caf959c9ed36296d676d104e6e9c5c22f21c474f51cd21f5fb8e4c90ae71",
+  "geometry": "93c9564dc04b9d67dce299595eff3fef6101f843f173ba2f4f8bd168f16bc37a",
+  "levels": [
+    {
+      "sha256": "aa9cc86129d113044126b8f045f1e72b3ef90e3f954cf92389e9bf606f65cb01",
+      "triangles": 28668,
+      "vertices": 41639,
+      "bytes": 6915328,
+      "validatorSHA256": "ea37e4cca5161a9a48d220224e6aef8ed42e1c24911e3dfbca22413372d3dd9d",
+      "uvSHA256": "a572194ca3cc2111628d87b97dc6604ee5f4609e778047d86f46e98929eeb02f",
+      "groupsSHA256": "f39d498672db88c74c073e988ca5824cd30cf70b3127ac2749578ce57e51052f",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 2011.0059282,
+        "p05": 2040.8668054,
+        "p50": 2076.5460313,
+        "p95": 2076.5560589,
+        "p99": 2076.5990511,
+        "max": 2084.8328192,
+        "mean": 2072.517857
+      },
+      "atlas": 2048,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    },
+    {
+      "sha256": "6a9a399cb7722e183f33a3b2cac946d4c598d63905ec1fddfa218e8aef818947",
+      "triangles": 23328,
+      "vertices": 34983,
+      "bytes": 3099452,
+      "validatorSHA256": "55e70ea57f6eab84106636472a4246c64c86addeb3412e2f32f2a9c9d017dda5",
+      "uvSHA256": "fd623460f6efaa9ca96b2b2630aca8186fab0a2f50977566ad1f8550251f1b24",
+      "groupsSHA256": "f71060eb4239bdf68fe08e6e14863784aeaeba51a1b5d7e421100bddd3ca3cde",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 848.4322602,
+        "p05": 867.5681802,
+        "p50": 876.0271132,
+        "p95": 876.0319356,
+        "p99": 876.0473772,
+        "max": 878.6634149,
+        "mean": 874.937271
+      },
+      "atlas": 1024,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    },
+    {
+      "sha256": "2226bc5f4e3639b7551ce3c2b448e8f0da7f8357695c1e3680bc2f52430b7b10",
+      "triangles": 20056,
+      "vertices": 32047,
+      "bytes": 2004732,
+      "validatorSHA256": "00174de7308e578ffe5f5712d49ddbb5a47a480971d5b77c606198d17ffc5982",
+      "uvSHA256": "712a72df2501cf152cd04455d60b8c1244a8a74f0853217ed6c11b1db3ee3dfe",
+      "groupsSHA256": "022d3fb3cac1bf96c685c19d6b7d5b5247ab6b50e8f44bac8e8dee2b92b6278b",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 212.0882635,
+        "p05": 218.3367759,
+        "p50": 218.9705801,
+        "p95": 218.9725496,
+        "p99": 218.9805659,
+        "max": 220.6712247,
+        "mean": 218.7749913
+      },
+      "atlas": 512,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    }
+  ],
+  "submission": "2e17a983170eea9c47211fd6fe92760110d918fec2080afaef467e730904b1eb",
+  "report": "8d1ad169501c53d445c4df140961947f23a43750e1a81cfc8b53afd5ff7a62b1",
+  "detail": "9787a92db1dc14a5f595b849953a0b825deb8c798a0738546144b2f775ef1e15"
+}

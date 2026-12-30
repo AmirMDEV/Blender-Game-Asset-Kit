@@ -1,6 +1,6 @@
 # Production benchmarks
 
-2,371 images, 216 editable Blender files and 246 game meshes.
+2,600 images, 245 editable Blender files and 258 game meshes.
 
 The artist researches and builds each prop. The studio role revises it before submission. The final critic judges the submitted views. Each role lists the model identifier and reasoning effort. Unverified means the surviving evidence cannot identify a separate role. Series-level credit does not imply review of every draft.
 
@@ -65,6 +65,10 @@ The artist researches and builds each prop. The studio role revises it before su
 | [Sol-Light/09](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Sol-Light/09) | Portable two-way maritime radio | gpt-6.2-sol / low | gpt-6.2-sol / low | gpt-6.2-sol / low | gpt-6.2-sol / low | Below / Draft004 |
 | [Sol-Light/10](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Sol-Light/10) | Valve guitar amplifier head | gpt-6.2-sol / low | gpt-6.2-sol / low | gpt-6.2-sol / low | gpt-6.2-sol / low | Below / Draft011 |
 | [Sol-Light/11](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Sol-Light/11) | Portable light meter | gpt-6.2-sol / low | gpt-6.2-sol / low | gpt-6.2-sol / low | gpt-6.2-sol / low | Below / Draft007 |
+| [Sol-Light/12](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Sol-Light/12) | Mechanical parking meter | gpt-6.2-sol / low | gpt-6.2-sol / low | gpt-6.2-sol / low | gpt-6.2-sol / low | Below / Draft011 |
+| [Sol-Light/13](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Sol-Light/13) | Rugged field audio recorder | gpt-6.2-sol / low | gpt-6.2-sol / low | gpt-6.2-sol / low | gpt-6.2-sol / low | Below / Draft007 |
+| [Sol-Light/14](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Sol-Light/14) | Bench soldering station | gpt-6.2-sol / low | gpt-6.2-sol / low | None | gpt-6.2-sol / low | Below / Draft006 |
+| [Sol-Light/15](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Sol-Light/15) | Mechanical panel chronometer | gpt-6.2-sol / low | gpt-6.2-sol / low | None | gpt-6.2-sol / low | Below / Draft008 |
 
 ## Reading the files
 

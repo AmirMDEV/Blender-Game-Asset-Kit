@@ -1,0 +1,19 @@
+{
+  "quality": "below",
+  "scores": {
+    "form": 3,
+    "assembly": 3,
+    "finish": 2,
+    "detail": 2,
+    "game": 3
+  },
+  "comparison": "The clear display, seated cable connector and grounded base hold up beside Relay. Finish is weakest. Relay's fine paint grain, brushed handle and worn grip distinguish materials at the same scale where the station's cloudy shell and smooth grip look toy-like. The blank domes on the front panel lack the recessed drives visible on Relay.",
+  "reverse": "The rear plate carries a framed three-pin inlet and horizontal louvers. Two bolted uprights support the hollow metal sleeve. The side has raised ribs between narrow seams.",
+  "surface": "The close view shows horizontal scrapes on the base corner and faint mottling on the faceplate. The dial rim, switch and ribbed handpiece look uniformly clean. The brass cleaner reads as a cluster of angular chunks.",
+  "export": "Near matches the master closely, including the cable loop and dial ticks. At 320 pixels the small legends soften and the collars become faceted. At 150 pixels the secondary lettering drops away while the display, dial, switch, metal sleeve and cable silhouette remain distinct.",
+  "blockers": [
+    "Coarse mottling across the shell and pristine touch surfaces weaken the material distinction.",
+    "Featureless front fasteners and chunky cleaner fill lack convincing small-scale construction."
+  ],
+  "lesson": "Check a close crop for visible drive recesses and localized wear where fingers contact the controls."
+}

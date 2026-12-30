@@ -1,0 +1,37 @@
+{
+  "target": "Bench soldering station",
+  "references": [
+    {
+      "url": "https://www.weller-discount.nl/weller-soldeerstation-we-1010-education-kit.html",
+      "observation": "Web image description shows a turquoise grip in a spiral metal holder on a dark base with a yellow sponge beside it."
+    },
+    {
+      "url": "https://hakkousa.com/fx-888d-soldering-station-landingpg",
+      "observation": "Web image description shows a blue and yellow controller with a digital display and separate cleaning stand."
+    },
+    {
+      "url": "https://www.weller-tools.com/us/en/industrial-soldering/products/soldering-stations/we1010na-120v",
+      "observation": "One channel, pencil iron, silicone cable, dedicated stand, rated 70 W. Unit measures 150 by 120 by 98 mm."
+    },
+    {
+      "url": "https://www.hakko.com/english/products/detail.php?s_url=hakko_fx888d_feature",
+      "observation": "Compact 100 by 120 mm footprint, digital temperature display, separate iron holder and removable waste tray."
+    }
+  ],
+  "estimates": "Integrated base 218 x 160, envelope about 290 deep, grip diameter 22 mm. All dimensions estimated.",
+  "history": "Repeated board repairs polish the pencil grip and damage the paint near the bench edge.",
+  "treatment": "Physical shield, sockets, case, controls and handpiece retain silhouette. Bake printed legends, fine scores, grain and abrasion into base colour, roughness and normals.",
+  "size": 293,
+  "critical": [
+    "Heat shield",
+    "Pencil grip",
+    "Temperature window"
+  ],
+  "detail": [
+    -39,
+    -80,
+    60,
+    134
+  ],
+  "autoSeat": true
+}

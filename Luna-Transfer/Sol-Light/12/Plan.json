@@ -1,0 +1,29 @@
+{
+  "target": "Mechanical parking meter",
+  "references": [
+    {
+      "url": "https://www.thehenryford.org/collections/explore/artifact/171377",
+      "observation": "Photo THF101925 shows a red expiry flag under a curved dial, hinge over a tapered vault and a lower round lock. Museum gives 20.5 by 7.25 by 3.75 inches."
+    },
+    {
+      "url": "https://www.collectorsweekly.com/stories/303426-vintage-parking-meter",
+      "observation": "Restored Duncan photograph shows a rounded crown, arc of ticks, left coin selector beside a projecting handle and narrower lower case."
+    }
+  ],
+  "estimates": "All original dimensions estimated. 194 mm crown, 106 mm casting depth, 53 mm crank throw, 29 mm coin throat.",
+  "history": "Port district meter with rubbed handle, chipped vault edges and protected dial enamel.",
+  "treatment": "Machined rims, open slot, hands, crank and hinge built in geometry for silhouette. Printed lettering and directional grain, scratches and chips bake to colour, roughness and normals for fine relief.",
+  "size": 471,
+  "critical": [
+    "Bakelite handle",
+    "Street hand",
+    "Coin mouth",
+    "Collection hatch"
+  ],
+  "detail": [
+    0,
+    -60,
+    243,
+    185
+  ]
+}

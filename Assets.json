@@ -20280,10 +20280,10 @@
     "benchmark": "Luna-Transfer/Sol-Light",
     "kind": "png",
     "status": "evidence",
-    "original": "14856cc3d399265e9e04b4d2d6932afd1951beab15224f82df7da18c66fd52ed",
-    "sha256": "14856cc3d399265e9e04b4d2d6932afd1951beab15224f82df7da18c66fd52ed",
-    "size": 2391784,
-    "blob": "544e19fa326fd6b80baac297eece228428968a1b"
+    "original": "5e5639b9d7ae5e218d3248a7d3e47482aa7557d390ff5421217ecffa74b3a92d",
+    "sha256": "5e5639b9d7ae5e218d3248a7d3e47482aa7557d390ff5421217ecffa74b3a92d",
+    "size": 2419734,
+    "blob": "12b191c2db5b83e6791c2aa0a2299cf07f16b98e"
   },
   "Luna-Transfer/Sol-Light/06/Draft001/Master.blend": {
     "benchmark": "Luna-Transfer/Sol-Light/06",
@@ -25491,9 +25491,2439 @@
     "benchmark": "Luna-Transfer/Sol-Light",
     "kind": "png",
     "status": "evidence",
-    "original": "5b27d3d084c31c3e8c47c949f8f2dbe0c855c337dcf3423834bd7f96e0660a6d",
-    "sha256": "5b27d3d084c31c3e8c47c949f8f2dbe0c855c337dcf3423834bd7f96e0660a6d",
-    "size": 449064,
-    "blob": "dff00b2b7ee15611c4a146bc80f015514c3739a4"
+    "original": "5e5639b9d7ae5e218d3248a7d3e47482aa7557d390ff5421217ecffa74b3a92d",
+    "sha256": "5e5639b9d7ae5e218d3248a7d3e47482aa7557d390ff5421217ecffa74b3a92d",
+    "size": 2419734,
+    "blob": "12b191c2db5b83e6791c2aa0a2299cf07f16b98e"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft001/Master.blend": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "blend",
+    "status": "working",
+    "original": "f00cbab86d56382960e2750317bfa187b0fc74c82dc6b0106283fb31339485ad",
+    "sha256": "cbaa49b9a1cdb21c58a755dafcc0cde88184b3de3b3689c1eb06ffecddf8d8c6",
+    "size": 448922,
+    "blob": "1ef0de28f5ea0b953d2ac2a59227e44bb9131913"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft002/Master.blend": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "blend",
+    "status": "working",
+    "original": "9b417a4829c07dfab25af928ffcf4c43028b838b24ecfdb9f02560a0826c7dce",
+    "sha256": "3e7215d8c797b4dd934b590396dac3f3a5e2a5b3c15522d76f0004a2a8c887f2",
+    "size": 452685,
+    "blob": "ca285214ad9b939981d4a30ac27223486ce4f423"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft003/Master.blend": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "blend",
+    "status": "working",
+    "original": "1f0f2359688fdabc0d6560a7a583a9ba2d6944d3318a1459154e66aeaa37798f",
+    "sha256": "d73779e3aca0ab9c4810c336367835d8d1104b39015511cfcbd37fe0c9ae7fc3",
+    "size": 460302,
+    "blob": "738085fa83e89aa2516e908afcfbd4d928b52a1a"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft004/Master.blend": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "blend",
+    "status": "working",
+    "original": "a75d1a9abfbf4105d28919eee81d1e85aaffdfd25540f35428f0a15f434ad385",
+    "sha256": "451fec37e4c2699b3e950bcdf9d088a2776be93dfe3a5e1ff61a246f43baab40",
+    "size": 488943,
+    "blob": "c7d7f3b696c878e44e3bc6848ca813b6cb15b566"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft005/Master.blend": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "blend",
+    "status": "working",
+    "original": "9dc2720a18a974e576d1570623731315c7ca084543f37cc578a08f3e2f671ea6",
+    "sha256": "acae7876d4b72e4171a83046abb1e35cd518dd3b97bcd4893d5ee7209fb2c3dd",
+    "size": 490594,
+    "blob": "538baf8f00830a744fd1ea3f5a7167da251b7c1a"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft006/Master.blend": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "blend",
+    "status": "working",
+    "original": "fed9a362ba7bbfc713077e0e6ddd1d613b80ec499c5b774d326c5947b78f9294",
+    "sha256": "54bb8a083256d2bf81087759c48c1f6d46403d00b07accebe7cb9038ad5d8128",
+    "size": 622431,
+    "blob": "acd81c6bfe94c1c620afbd8b054bc675c817b610"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft007/Master.blend": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "blend",
+    "status": "working",
+    "original": "6c6a3e78c905fc1b7fff5435e2368f61c501a2eb98fc5d0f8b56972bac489566",
+    "sha256": "50fadcbd9252c665001fd0fc6bd44ca583cb696160eaf2b5cbd14a8a2f007c0c",
+    "size": 622578,
+    "blob": "c8f0d3babf673b0566d3cdc26f3220f156457e36"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft009/Master.blend": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "blend",
+    "status": "working",
+    "original": "120a27785af871c5ac84b29c4f788b961fc8c2f4bdc86f9989476792b9a32d26",
+    "sha256": "ef4dc3b4b37ad7952041cc30f71ddc3b17b0cd053add5dc01e95e1e67db68178",
+    "size": 629557,
+    "blob": "c3b6d3b3574f1be4346cbcf7f590a255f23da2d8"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft010/Master.blend": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "blend",
+    "status": "working",
+    "original": "1548e00bccbd7c8fb64731944206309f79068f3ca711cb0277dd29b37e5d1e80",
+    "sha256": "082eb567136c6ee1a74bc6e76128ceb788ba9f3a7d781ef7e56c00967f68d1f3",
+    "size": 639803,
+    "blob": "62a66096c46101d8654ac9d8ffab105571dcd590"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft011/Master.blend": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "blend",
+    "status": "submitted",
+    "original": "e62767bddb86c45a1709abc86d828553c9fd6beb13e67d186f4e4bfab8ff3647",
+    "sha256": "a124adc20dee2f89c8a1db23215cb07a5cf92b6840702c170c7a8f52c06dca9a",
+    "size": 639781,
+    "blob": "b4bfb303f277d3c7f61c78097d9950765fa667e2"
+  },
+  "Luna-Transfer/Sol-Light/12/Review/LOD0-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "evidence",
+    "original": "7db222f41f630003ea953430760916eb0d9bddc74d9b75425319836ef2a56bce",
+    "sha256": "7db222f41f630003ea953430760916eb0d9bddc74d9b75425319836ef2a56bce",
+    "size": 1411929,
+    "blob": "1f8d9cd0570eb301902512726d74e874892d48d3"
+  },
+  "Luna-Transfer/Sol-Light/12/Review/LOD1-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "evidence",
+    "original": "ffc47705cc68f6c7de90bd7f1f682429afd6fee23c1de4a25af21ba9d146785b",
+    "sha256": "ffc47705cc68f6c7de90bd7f1f682429afd6fee23c1de4a25af21ba9d146785b",
+    "size": 1385809,
+    "blob": "451f94f95389b45c1cf15f4c2f1f1ff77d1e1d3c"
+  },
+  "Luna-Transfer/Sol-Light/12/Review/LOD2-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "evidence",
+    "original": "c4c9eac8c2d3fcda6d9e5e73306a4a9fc9cd996d3d896c32703c6d4f23cb2614",
+    "sha256": "c4c9eac8c2d3fcda6d9e5e73306a4a9fc9cd996d3d896c32703c6d4f23cb2614",
+    "size": 1383967,
+    "blob": "83168d56f241ebf84b2cfadbd4aed6d59c7bc2db"
+  },
+  "Luna-Transfer/Sol-Light/12/Review/Master-Detail.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "evidence",
+    "original": "5b6a22a3d8f93d133adfc16bcc7107b5491d5800069bd31a58d78f7ba2a1fb41",
+    "sha256": "5b6a22a3d8f93d133adfc16bcc7107b5491d5800069bd31a58d78f7ba2a1fb41",
+    "size": 886433,
+    "blob": "19193932cb7be45209a6601d85afbd56d1cd1f08"
+  },
+  "Luna-Transfer/Sol-Light/12/Review/Master-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "evidence",
+    "original": "aa7f5780cb355d21c0de3ecd4e8f56db0b4f436aa3daffd9b65f91c8c815941d",
+    "sha256": "aa7f5780cb355d21c0de3ecd4e8f56db0b4f436aa3daffd9b65f91c8c815941d",
+    "size": 1346278,
+    "blob": "f542be27534c19bdeb5464af361df4f0b76a8801"
+  },
+  "Luna-Transfer/Sol-Light/12/Review/Master-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "evidence",
+    "original": "7e82f4854729c6918408950891bfea038cdc96ce85e561524e480141006a0728",
+    "sha256": "7e82f4854729c6918408950891bfea038cdc96ce85e561524e480141006a0728",
+    "size": 1426322,
+    "blob": "c66473c826865509f5100cb217e4db005ed09551"
+  },
+  "Luna-Transfer/Sol-Light/12/Review/Master-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "evidence",
+    "original": "67037b5dab8d2fa1c8c6806a1e1763194bdb0e4f7cc25951f42ccf1f76722392",
+    "sha256": "67037b5dab8d2fa1c8c6806a1e1763194bdb0e4f7cc25951f42ccf1f76722392",
+    "size": 1373097,
+    "blob": "d8b6c244481d77704e75ddbda4afa72da989f068"
+  },
+  "Luna-Transfer/Sol-Light/12/Review/Relay-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "evidence",
+    "original": "b813943e72a8598c418a098c8e7f1db8e8e6474c768e04f66bbac9108a8b7754",
+    "sha256": "b813943e72a8598c418a098c8e7f1db8e8e6474c768e04f66bbac9108a8b7754",
+    "size": 3123319,
+    "blob": "48b3998ea399c73c2ac8b53c0fbfba1aab500d84"
+  },
+  "Luna-Transfer/Sol-Light/12/Review/Relay-Rear.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "evidence",
+    "original": "1f467c3837702254d37082796d46f774aa0c88fa5203e80e0b2eaf97bae5012b",
+    "sha256": "1f467c3837702254d37082796d46f774aa0c88fa5203e80e0b2eaf97bae5012b",
+    "size": 3018975,
+    "blob": "971a1779bf7c0cad3a85edba5d9b8526fb09253c"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft011/Views/FarLayout.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "submitted",
+    "original": "5a2652b25272dd5d6afe6a371ba12a3564b708525d249e11d5788417f321491c",
+    "sha256": "fe852f32cd709fd569e56cfd9c0d069a2cbc9dfed030b875890cb19e09582e8d",
+    "size": 211952,
+    "blob": "502f9b7d73d3d2945360f7d1c778a3a8ba1817c9"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft011/Views/Master-Detail.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "submitted",
+    "original": "9511d4075fa697247caea078424c95c4215e570a812218bf5e60704794cfd021",
+    "sha256": "5b6a22a3d8f93d133adfc16bcc7107b5491d5800069bd31a58d78f7ba2a1fb41",
+    "size": 886433,
+    "blob": "19193932cb7be45209a6601d85afbd56d1cd1f08"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft011/Views/Master-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "submitted",
+    "original": "1d879c78f30a75da951334e98d71931d118d17af75447a38ac8543116d3c334a",
+    "sha256": "e5d8bf0e3cd5fb74a9f6a5599c6a1e0c0c72173fb23398a51279a5f38251d031",
+    "size": 686264,
+    "blob": "fb48f1eceb64dcb844fabb0f88e1a0b70239bfbf"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft011/Views/Master-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "submitted",
+    "original": "b1a61e43d00477391555d139c50f82be3f4285aeeb89042987e383409a9434be",
+    "sha256": "068bc070322ff407454d795ccb91edc8c2fa7d7b717df54c5e5aa3efb5229a61",
+    "size": 713662,
+    "blob": "e34bf22824c3e828662417b933d0d3b690534a21"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft011/Views/Master-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "submitted",
+    "original": "226cf3a34f3b152529515cb268f5c11c91533493e4ba6d937f08f790b067c03f",
+    "sha256": "5f0afceffb92f968e6595bd611200263d8ab640b4384080111a4bdfaf47e08ea",
+    "size": 694351,
+    "blob": "91bc44fcfe851c1308283550ce0c0a32404cad97"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft010/Views/FarLayout.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "working",
+    "original": "a0a46ea0f355d934fe6bb3745e2ea13334cde1f4a9e788a21f94981b2d87cff4",
+    "sha256": "fe99fa7a539a284fdacb1248288057e23f1147ac32146c845ddb9731c6087dde",
+    "size": 211266,
+    "blob": "b5a23503c6b865a0256873f6f9e5c8fe2394ec82"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft010/Views/Master-Detail.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "working",
+    "original": "02b6acee99052a807fb9750787f25ca7387706220ceb388398a661cd1c725af2",
+    "sha256": "5258e25a260be2c80b2ca29a4ebe85aa68e7f31d7ff9ef577e9db53bc5f6f0a8",
+    "size": 884463,
+    "blob": "3cdac7ce08a97b0fd1862af6a9ff88fb8946c26e"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft010/Views/Master-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "working",
+    "original": "6d6bb6a6e9ceaf279af062909309b0b39cd265c0915b57df2713e552585d06f5",
+    "sha256": "e5ba9e80116dfaa184bce88ef065b7f3ab875b2ebf1ba7f2971327cef7c219d2",
+    "size": 676312,
+    "blob": "71693fd23ee04614b88187e475e5811f682f5097"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft010/Views/Master-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "working",
+    "original": "57433940febb870872c175072eb26f87147d141a3d3c01823c72d375a5f5f0f4",
+    "sha256": "84007643d989a3eda88c069f83bc7ec549156c3466d591c3c9f1481b4b6d84a8",
+    "size": 711882,
+    "blob": "60fb30a7b2789fe7e06fb60faabfe50d49088e00"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft010/Views/Master-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "working",
+    "original": "2414b822381f45a9ada07940d8f07bed540e26b964c4536b09ac73f1d025463b",
+    "sha256": "a0756baa1b55285b6fe42b5be8930070727e0f86ca6d61836284497b7128d158",
+    "size": 694315,
+    "blob": "1e1e1331f5956d98cd027532018088314734f962"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft009/Views/FarLayout.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "working",
+    "original": "4a4b3c646b68fcfdadfaf23be6f28e25c266a7cd2ae5e483f9678d9bdbd2c73e",
+    "sha256": "dd9182ae480c957f46ba5a24103a4d1f36ebb000834587d3af80c2b5d7f8ab05",
+    "size": 211116,
+    "blob": "38d105479d4ddb1cd3ff5aeef71492297ab494bc"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft009/Views/Master-Detail.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "working",
+    "original": "134c32851f98e2ac985906153c299534830727d53d37e903dd7710095c7fed12",
+    "sha256": "6be05a457f3ee55c657a9b27610c050c06f44039d49830e5bcb1eea9cfc147c4",
+    "size": 883933,
+    "blob": "8f1891187959404a3df1ea095e81685106687ea2"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft009/Views/Master-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "working",
+    "original": "125d0f49c5d21dc8df484eab90b0c47a8b7d7ab4812e750b0623f913317c8dd8",
+    "sha256": "28b40bc75dac0bdadf21ef4093188e85d6a257756d50d9883a69504659214c31",
+    "size": 679283,
+    "blob": "3bd363877fc2f787e36c7d18baaed9d366dbd246"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft009/Views/Master-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "working",
+    "original": "05357c37b71e14e428060ff3437464764ec8d3b4eca7d7815def3c441af37a35",
+    "sha256": "9b08bf1152937c31fb92aa347323ef38e146cf84984521d5852152a165ff3694",
+    "size": 712185,
+    "blob": "9e6584885e05e9d81a2602e2b3296436ccd6eee2"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft009/Views/Master-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "working",
+    "original": "be1a7f3e3972f847b74d11da806438ce9a24b67ef02ac59db96eb3b00c1de963",
+    "sha256": "3ba9df1a4856e9c7220519cca7b8cda64a2034e7955aac66ba707b6a612aa380",
+    "size": 694495,
+    "blob": "2381b526be5e82afcaa9169aabb6d537f6d2ed02"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft007/Views/FarLayout.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "working",
+    "original": "a9007bce55d05d528aedc03df909b00aa4925e0ac37f0acee6cffb84f31d43ec",
+    "sha256": "5f1cec0944d855e4a36acb63de75e3ad811bb1d6e6e1c9635264123a611d60b1",
+    "size": 211260,
+    "blob": "8cb02af3295bd750d5898036115874dea35a0a29"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft007/Views/Master-Detail.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "working",
+    "original": "203d1f15839262f876357d0ff47cf1f432d400ba2f7620703514f4a531fc4e00",
+    "sha256": "2366068512abe05dffaa1d617f1c5f869bcb8ed80beab31362c248b0ed8e749f",
+    "size": 800771,
+    "blob": "2a86e032e963384b6f60785abcd0a5249bc9f5c7"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft007/Views/Master-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "working",
+    "original": "d350047790676f5b2bbfbb95741b6da0d4df81d35ac6d3d42cd9a0d055cbf974",
+    "sha256": "e3de4e6fde503fe082d949083ebe151b425284b70374a4727c55f0af48548a11",
+    "size": 670989,
+    "blob": "a9e543d7b5a786cd5d515550b595527a3714ab29"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft007/Views/Master-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "working",
+    "original": "92157bc34aec8dcec528142aca8bf1e2643d4b63874547665eab68457ebca278",
+    "sha256": "712ed7e9c3702040b3390cc768f4bbc79d3a00f7268ddb43381c989ec6538197",
+    "size": 706250,
+    "blob": "86a31013e60604d4b5697182be66c63b2b156129"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft007/Views/Master-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "working",
+    "original": "97bd229e85830ea6c692d673e7edc25fd2d149257d1b3d64fc24de9b0fd1dde0",
+    "sha256": "9a65e74b923c8984fcd14d9783e8c1e9d1c27da10098ce797d777116cbb5bd17",
+    "size": 682858,
+    "blob": "0a8655210b6fdc313ef52d91c8ca808bcad279af"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft006/Views/FarLayout.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "working",
+    "original": "e1d10470239dfa5978d367cd4e21138ce92678a8d34047ed4ae7509496406cc2",
+    "sha256": "56c42a05c453f879def6ef33dfaea66d85ff3c3c6bcd8ef76ce364d81eb46c09",
+    "size": 211267,
+    "blob": "e7fcedfddc69bd9f7a641a95266b036c2f2791f9"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft006/Views/Master-Detail.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "working",
+    "original": "52dc9b58b26be8b1ddabd946c2d68e10ffdd0d729e51fca1fec971ef1e19c145",
+    "sha256": "fed8e3df5427e3b7e1344b7b14791dc1fb5d3f4b24a4c66dfdaed09fa85613d8",
+    "size": 799656,
+    "blob": "ad67b4c05548dcdef789da0b07a768f91b7d1c75"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft006/Views/Master-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "working",
+    "original": "1cfef76589e07101efa554ca2da963ae71c0903ad67298257b595a3f33668af7",
+    "sha256": "fb47a281ea7bbb004958db67208da5b19937b60dd7bf2de0be01d924169e6cc9",
+    "size": 667872,
+    "blob": "e7467198ea2111ce3f9b5060876718a9c7a03404"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft006/Views/Master-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "working",
+    "original": "b49d3af0c56a62a53c1860dd976c47899b70200d1304e8a7df54c184057d8e3b",
+    "sha256": "b18f022fa39e71fe9e98c3a5a1770c3f4e0650ace6665d0ae49b8104edcab427",
+    "size": 705937,
+    "blob": "47f61c0bfbfe248615fd510f634e5ba52d4c2673"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft006/Views/Master-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "working",
+    "original": "8f8c7471a0ed8bafb9fdd0f6484b4d6b66e4cbd0a86a99373320aa0aa28cb14b",
+    "sha256": "47f7a31c62a9228b6b46205f4696ed0891bcdf606254329aed76d9d211964de6",
+    "size": 682238,
+    "blob": "ead41d2bae1a7aed64fadb37e030b372f95fefcd"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft005/Views/FarLayout.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "working",
+    "original": "346a352fce3ea2d681e675062b374de8330556d85b10bb91e7357852a7c1c7e6",
+    "sha256": "a93a9a96f21e4d60987c73d8c6b1ddba0e6125438ef1bffc38fa3b11bbe5f1f7",
+    "size": 207016,
+    "blob": "2bb0f53d05d4e7ceeac90f71c5e5ba4ab24f06e8"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft005/Views/Master-Detail.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "working",
+    "original": "34dbc8040715ed71e76de32a72a81f00d39ab6fad6bfd1f395ada9e1e2664a12",
+    "sha256": "b92bf9330b3af1d75ca5b9bf5391e8f49d484c3fd2bf2b34fb73ace5f5cc46ba",
+    "size": 792245,
+    "blob": "f29c068b09ab1897d93ad1fe424397dd2feab8af"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft005/Views/Master-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "working",
+    "original": "01acb6f2b2766444b0a1764ab8874409fd447329c71bfa0f51bbe0bfe27c6c8d",
+    "sha256": "0850a8799367a52b63f6d67da2df2d281085ff59819bb6aea8e67e8ee48c797b",
+    "size": 659085,
+    "blob": "5f0327c3d12f5210b5be2f1e4e136907b10b5ab4"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft005/Views/Master-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "working",
+    "original": "20ecdae59b6a2ddd717b1277890d7b7e8bbce52e7765ce6a1880fee619b5afaf",
+    "sha256": "bcbf8ba69628a2f3119c6b36907ba3dc6faf9e555e983c020497eaf78264b373",
+    "size": 692277,
+    "blob": "310085786ee0b0f4d665d47a43afb3df3e997efd"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft005/Views/Master-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "working",
+    "original": "b7d3b4d85657924ff71f568801ef8fb752c45fdb55f5556951424cc19cd8cdb3",
+    "sha256": "57c453fc0afe6feaa3a8e4811d752213bca50e19b60a55f48c8e86c5e9c9c12a",
+    "size": 671261,
+    "blob": "6133c36feb2a19564aaefe18687bde1805f675fa"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft004/Views/FarLayout.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "working",
+    "original": "71614bd99e37ba8a5e89f5724c349ab0f6194cb73aa1bb55ee0908dfc944275b",
+    "sha256": "77e4e022d1a409a490d747d50cf6d9d2a3bf646ab2fd67b816de59ccec0405cd",
+    "size": 205925,
+    "blob": "964a2fbb9be4d397f88447ced6441fd23884b2b1"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft004/Views/Master-Detail.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "working",
+    "original": "84ea8a33ae84cf2ca7c563bec12bc72999bfaf733798029926f5cc61ec48f5d8",
+    "sha256": "b05a22154a99be52ddbc4d9b9b1ca48485409794f98299bbf841812576211b04",
+    "size": 791844,
+    "blob": "1cebf1ce19c02e03fbdd1dadb29ffb27a3fd24e7"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft004/Views/Master-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "working",
+    "original": "4848890cefe649e54847d301d5977ab8884f74d88a2272a29ff5a995d01539f0",
+    "sha256": "40648ecff060d957a440c8a7c8ac8b83589d1dd23515136b8132770f0be97602",
+    "size": 658538,
+    "blob": "8c6a3d550394e25f9b6b03576cfb889cab847f0d"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft004/Views/Master-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "working",
+    "original": "44c510ff5ae8bd185cadd8bc16a8d9e1293ea7bc3f6aafab6e22c6bb93f438d7",
+    "sha256": "37980158c1cd06c7d44433465e412a07e1c34c9b4537eb31413dfc9fdc6331ce",
+    "size": 691828,
+    "blob": "82d570b159981b43e3535c818799dafc7fe9b488"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft004/Views/Master-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "working",
+    "original": "5d24e1702e3a8ee72474c58f360afcf127e8188797cd07f605c7ea0df0f15173",
+    "sha256": "8728369fede14f6b01470bcd681e0a7ee1d54a788c9878481f1a102f2525b6e7",
+    "size": 671224,
+    "blob": "54d570c1e6a7eecc4be81da393b70a1ef607b13e"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft003/Views/FarLayout.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "working",
+    "original": "18034e3eb6d52d2d543f2d5998b602f04064f823ee41fddc41a3731baa09dd84",
+    "sha256": "6ad483ad6da9680856f465317aad02f584854739dddd63f95097fe478ced48c1",
+    "size": 202347,
+    "blob": "34de3da5051429b6c3bd22b80b291d0b7254423a"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft003/Views/Master-Detail.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "working",
+    "original": "b623a5c2a6301a183bf2f3f5383a448c219916982a4af8a4f6cca7b8d6fbc215",
+    "sha256": "19310e386d45b9b7b4697eace52ebabb5d68619be451410a5ff6d7fa9c782eef",
+    "size": 787315,
+    "blob": "8ad447721a05e2093298845a567a5dd901fcbe42"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft003/Views/Master-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "working",
+    "original": "595cb10779848295307f48b389ea0347cfd14710ccfe907af2d9b88a6fa0e8cd",
+    "sha256": "89b266b32e407a9504204b316a88ddf1a122cfc9f16cd13a548cbbb7f3690b0c",
+    "size": 658646,
+    "blob": "4453be8807e17e0cc6e2d7734d7646bdefbf48ad"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft003/Views/Master-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "working",
+    "original": "573eda13c9930fb59bd97012711d513ec1023ed1177bc99a7a0d17d42ed0012b",
+    "sha256": "8c9526284c6051fcb6052e31bf5d2fa6c883c918a2abd024cb10696c7715ba62",
+    "size": 686551,
+    "blob": "9b19986a8d3f39f44eb099eab512a0386bcc23d0"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft003/Views/Master-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "working",
+    "original": "abfd23b8be71ccb25ca46d5a8962596b6e244396187d6e5af248bcf4ce56ca3c",
+    "sha256": "910d60e4d722711b368eb7b3f2dc8605e6a0ddeb5830bbe22d55e251f2ddda6d",
+    "size": 660059,
+    "blob": "5edf9ab135cf01ca31d195a7376124acb9b2ef74"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft002/Views/FarLayout.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "working",
+    "original": "538d18025f5ab4f3d0d1abd2cbb4cf1e31bc76105d923f3988381439fe5e710e",
+    "sha256": "95e7310317b30bb9275997bc1adc77ff423ae9b84bf4405f63d801f988c729e0",
+    "size": 181326,
+    "blob": "bf232f8805431da469209a804763c5f2d7162111"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft002/Views/Master-Detail.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "working",
+    "original": "3bc4782504d94fb16802fa4c6efd1bc488deba185d188ee6f9aac1d372535bac",
+    "sha256": "e8ba85515c30c9621285602a271b344cca7d1455efaa4b633edf02ae198cc1f9",
+    "size": 781681,
+    "blob": "2acd0c6a5dd8e069625c02e0bc64fb8ceddae591"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft002/Views/Master-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "working",
+    "original": "e7cdf688ef2f3098bcc689ace519b6a20219a52841dac2bd18423c40a7871beb",
+    "sha256": "62df2d205333159ce1ff9a10c7a82d40002de88ba8002b1632f073fb51d72f62",
+    "size": 561520,
+    "blob": "89298c5cc9f54c8829b0da60149df75aa3768aee"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft002/Views/Master-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "working",
+    "original": "1bc28eaf61748b92ea4fe500ffe6fb3adb703973d017266019623bbc19be1056",
+    "sha256": "54e591dc9c8a6b1bbbc079e7741a3c3be736cf59d3890066e7be01c2dbaa8fc4",
+    "size": 616849,
+    "blob": "82ed6eba96e72439f61ba8fd96824be1ee6102e0"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft002/Views/Master-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "working",
+    "original": "84b3a9ff2071982d8fe52a8eb49b0e1463868a68f42de44e5dba1d54fad193ad",
+    "sha256": "b5320d9354af7d1ab1e52cd4076ddf3fd3931e510e12f717b05bed9957526646",
+    "size": 607614,
+    "blob": "f054b4601621851a9e68f94637d394586517ef2f"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft001/Views/FarLayout.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "working",
+    "original": "21e1ca100afd296083dffaa7262c3f069d44200c0fe094ef65cebaf7ea8fa745",
+    "sha256": "a850c5e39c6c9e5935abc7cc8949a57bbc7e15a4911996d8df4def4de838b758",
+    "size": 164272,
+    "blob": "62b30d9b64f8e4ee30570eab130328d69b477987"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft001/Views/Master-Detail.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "working",
+    "original": "cb84c54872c1332ee912f4cd9e1c7b657ea3c809b64fa55000b3e08a46f0ccd8",
+    "sha256": "709dd6d9a72f95fc1d45499f9db034c557edf8d8a08d2a76de6d13fc3359dcf2",
+    "size": 772950,
+    "blob": "5ace0b9757e270d90914a3ec1453f7e231c03bf5"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft001/Views/Master-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "working",
+    "original": "9939e43b81734e54930c7310101a4b98032e4f7ab28e10ed3c90311af91e214a",
+    "sha256": "4bb8fcfc0234a2e6f43a07089bdc8d014694f35edff81efd13c37bc790218e77",
+    "size": 492731,
+    "blob": "5ee2376c1dd8b855286ca946038993d72fc538f1"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft001/Views/Master-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "working",
+    "original": "82a24efa10f9029afb27c469f6d2dd0f8cfe8e6c6a83e7a8c578fc0c5cf9d6b3",
+    "sha256": "267668c76ba607a9268e1ffa82a8f408874b83c5c5dd16d9e28e4e98400500db",
+    "size": 567612,
+    "blob": "1a41d17056898c483ab14a61ef850ef535214e74"
+  },
+  "Luna-Transfer/Sol-Light/12/Draft001/Views/Master-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "working",
+    "original": "75c0d3266ba6afb5abd489828edfaf987281a9c5d2aeef11bb39dde34a2681f8",
+    "sha256": "c9b49a6e0b24b05661c6b4e35c120ff6332762038901411050884175954abfdc",
+    "size": 570299,
+    "blob": "c30342d710499db3b3118709f71481e3cbb879f3"
+  },
+  "Luna-Transfer/Sol-Light/12/Delivery/Game/LOD0.glb": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "glb",
+    "status": "scored export",
+    "original": "c9d416db1ebea3d74ac56e579b71092053f45dbb8702d28c35eec95cec2e7c57",
+    "sha256": "c9d416db1ebea3d74ac56e579b71092053f45dbb8702d28c35eec95cec2e7c57",
+    "size": 9486744,
+    "blob": "e444e8b968c26f623bc1fdb0eb45dc7f53b4381a"
+  },
+  "Luna-Transfer/Sol-Light/12/Delivery/Game/LOD1.glb": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "glb",
+    "status": "scored export",
+    "original": "10ece1a80fc60023d3c40cd190ead950b3eedb382ce12d2d88cdd990df9d2b02",
+    "sha256": "10ece1a80fc60023d3c40cd190ead950b3eedb382ce12d2d88cdd990df9d2b02",
+    "size": 4209348,
+    "blob": "35fcd175bd25f3e08406b7e3dd313baca4af7eab"
+  },
+  "Luna-Transfer/Sol-Light/12/Delivery/Game/LOD2.glb": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "glb",
+    "status": "scored export",
+    "original": "a27aae0c4b79eb056b56efd3ceccd7026b2e4ea1e000c5cf9f63feb709555c6c",
+    "sha256": "a27aae0c4b79eb056b56efd3ceccd7026b2e4ea1e000c5cf9f63feb709555c6c",
+    "size": 2675360,
+    "blob": "b922d408b16ffec907ca7b40c1f521be2e11a380"
+  },
+  "Luna-Transfer/Sol-Light/12/Delivery/Review/LOD0-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "evidence",
+    "original": "ef646d43beec21349424c894f63291b5034c96a8006133f1aa0606e458c3fb13",
+    "sha256": "95ba83f29c5462dcc21b011cc61a559d8afa1bd59e9a8b521715a9842c2e4c7e",
+    "size": 1336487,
+    "blob": "432ae8afc4ad4f52533f23f56d731cb9305aa47a"
+  },
+  "Luna-Transfer/Sol-Light/12/Delivery/Review/LOD0-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "evidence",
+    "original": "c58dca6cc0880cdc3787f8d22591ea750b3c4b6a58814eb6e1c9fd45978555d6",
+    "sha256": "7db222f41f630003ea953430760916eb0d9bddc74d9b75425319836ef2a56bce",
+    "size": 1411929,
+    "blob": "1f8d9cd0570eb301902512726d74e874892d48d3"
+  },
+  "Luna-Transfer/Sol-Light/12/Delivery/Review/LOD0-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "evidence",
+    "original": "f7385e669413b37546ba403582b889a2e86ac33e7ee8734263507d55bbb2113b",
+    "sha256": "b07ea2aa4496a53a6c48569c91c88952e440d004cb0edbb988d12996fb11f6db",
+    "size": 1359284,
+    "blob": "f4839f5c545381598f66b00e566e9dc49a5d5f57"
+  },
+  "Luna-Transfer/Sol-Light/12/Delivery/Review/LOD1-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "evidence",
+    "original": "482b099116886402c1d443a3063cf0c654f119e2e3e92b40602e947e68761701",
+    "sha256": "9ed26411694172b2161139312f14fe92f4ffe72d553accd212477f87b201da4a",
+    "size": 1299292,
+    "blob": "c58d47e4dbf8e52b51b7c5c6622aec7950e5d2fa"
+  },
+  "Luna-Transfer/Sol-Light/12/Delivery/Review/LOD1-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "evidence",
+    "original": "5f31ce78ff4acd164bfd1da0b22d2118c19bf06afa354a8b7a670927a306c91a",
+    "sha256": "ffc47705cc68f6c7de90bd7f1f682429afd6fee23c1de4a25af21ba9d146785b",
+    "size": 1385809,
+    "blob": "451f94f95389b45c1cf15f4c2f1f1ff77d1e1d3c"
+  },
+  "Luna-Transfer/Sol-Light/12/Delivery/Review/LOD1-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "evidence",
+    "original": "0ca903eefe8860700dbccc2eaaf04c76ebb534f763b04488a2ef5f147b00b781",
+    "sha256": "f5015c52f6c8aa3f5fb8302c5928c054afadfd9e509b7edb57860d4334b00ad7",
+    "size": 1334865,
+    "blob": "a7d6fa2c3ae82b705b29550cb7044db2b8f0b60b"
+  },
+  "Luna-Transfer/Sol-Light/12/Delivery/Review/LOD2-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "evidence",
+    "original": "15b0fc50b93d8352d6e688a09c11e3e18de7e6df11ebece4ed3d13b7931b1959",
+    "sha256": "e998581f69b42c8ec77ce44cd7f813d203fdd7617fcfda3688ce9ccc688e7af2",
+    "size": 1295883,
+    "blob": "d36bb3d5b07ab2f1d4204952970e637ce11ee742"
+  },
+  "Luna-Transfer/Sol-Light/12/Delivery/Review/LOD2-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "evidence",
+    "original": "79a0f204870dff4fe407558d27dede7745527fa90f4f727627133c9f23c13d6b",
+    "sha256": "c4c9eac8c2d3fcda6d9e5e73306a4a9fc9cd996d3d896c32703c6d4f23cb2614",
+    "size": 1383967,
+    "blob": "83168d56f241ebf84b2cfadbd4aed6d59c7bc2db"
+  },
+  "Luna-Transfer/Sol-Light/12/Delivery/Review/LOD2-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "evidence",
+    "original": "42318ccc4d063d39779db4a3981529ba9ae22af7f40af23840d5ba6f125109f3",
+    "sha256": "64e9858b33b11b2a092bd19635e4eb5214de974e5e5bf8de22cce8468b62700f",
+    "size": 1329164,
+    "blob": "b4e35e09d50052ec889248cf5cda0713c6c96faf"
+  },
+  "Luna-Transfer/Sol-Light/12/Delivery/Review/Master-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "evidence",
+    "original": "6ca6dcd4debe466dcc05f6648db63e3493a3160981fdbfaca026921fcc4f830e",
+    "sha256": "aa7f5780cb355d21c0de3ecd4e8f56db0b4f436aa3daffd9b65f91c8c815941d",
+    "size": 1346278,
+    "blob": "f542be27534c19bdeb5464af361df4f0b76a8801"
+  },
+  "Luna-Transfer/Sol-Light/12/Delivery/Review/Master-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "evidence",
+    "original": "9cebcb8a6ca5c8f7f0ff3dafe72153a06c6ed8b803963e3b8efb5d7f22426d8e",
+    "sha256": "7e82f4854729c6918408950891bfea038cdc96ce85e561524e480141006a0728",
+    "size": 1426322,
+    "blob": "c66473c826865509f5100cb217e4db005ed09551"
+  },
+  "Luna-Transfer/Sol-Light/12/Delivery/Review/Master-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/12",
+    "kind": "png",
+    "status": "evidence",
+    "original": "1b508a8e5cc7613ce9007af2617e695ba885f25c9f64db9b4fe63fd2b132ba18",
+    "sha256": "67037b5dab8d2fa1c8c6806a1e1763194bdb0e4f7cc25951f42ccf1f76722392",
+    "size": 1373097,
+    "blob": "d8b6c244481d77704e75ddbda4afa72da989f068"
+  },
+  "Luna-Transfer/Sol-Light/13/Draft001/Master.blend": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "blend",
+    "status": "working",
+    "original": "721d5c2b78ff66416f5c32085679b00cbf28aecb8933bd864cd2c9bd07b03428",
+    "sha256": "bd27dde8f678320b08970fba3253f655bda645762583145ba5e27a07feba01db",
+    "size": 403255,
+    "blob": "28d00f66b8806faf08428bd30742eb763f7d4e8c"
+  },
+  "Luna-Transfer/Sol-Light/13/Draft002/Master.blend": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "blend",
+    "status": "working",
+    "original": "ecc17384af1d8938410542afda4f3a361147b1a588555d3a923e0ebbb0890ec8",
+    "sha256": "a24497bbe0fe42e8ccc40dada491ec6f59faca3f877af204600f6e21cd8bb648",
+    "size": 716143,
+    "blob": "e6e53399b64e82adb44846c250068992a51349f5"
+  },
+  "Luna-Transfer/Sol-Light/13/Draft003/Master.blend": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "blend",
+    "status": "working",
+    "original": "b9c72bd4b1c1520e7f2a8cf4901705f9e8427e7888515f703e63495b2d5c8e7b",
+    "sha256": "e1efd87ac936455b7cf735c3689cc694a45415ba978a2f864f31a529a8bc59b7",
+    "size": 979026,
+    "blob": "98f5703159d400d687727a0c3d97848995740248"
+  },
+  "Luna-Transfer/Sol-Light/13/Draft004/Master.blend": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "blend",
+    "status": "working",
+    "original": "e8474826884ba422c42d282046743801b5e1125dc2263a0872c592790b8b7644",
+    "sha256": "01c29f2d3b212f7f629d6e42ef4ef0cb902b9697ab29cf85c08c31849851dfa5",
+    "size": 998327,
+    "blob": "29b51586a73ec59c4628f311b35314c1aee57082"
+  },
+  "Luna-Transfer/Sol-Light/13/Draft005/Master.blend": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "blend",
+    "status": "working",
+    "original": "56fe3b13520f20263e9af45a15bd06df31b93662e87392d15ae70bd01e5227f2",
+    "sha256": "d171caa527b1eb2356e445c7f6d466c083a08a7b300b19292fab1e83e8a9a140",
+    "size": 996874,
+    "blob": "32198e4de6d41bd22d76ac1d348037b45eb1356d"
+  },
+  "Luna-Transfer/Sol-Light/13/Draft006/Master.blend": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "blend",
+    "status": "working",
+    "original": "5a0948f5a5dc54e9d580cf8a924698c461997f44bdebf575a27c7d24b4be3f26",
+    "sha256": "87f069e8811b1a3800d772f7acb5b079c802efcdb7f7bf416ef805f5f6819b44",
+    "size": 1030399,
+    "blob": "2979177b3f34db133eb5c278dce489d0557b482a"
+  },
+  "Luna-Transfer/Sol-Light/13/Draft007/Master.blend": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "blend",
+    "status": "submitted",
+    "original": "ad9bd3a938d3da892c510f75f9b1c961e4a4dee0e19812585c9873f3a713dd80",
+    "sha256": "a5dfa5e74ec49073927da7bd74560665a545ef4b2aafc1607d3aef8291165a92",
+    "size": 1036293,
+    "blob": "57651521c866e7b562ca7243be6c2438d896e097"
+  },
+  "Luna-Transfer/Sol-Light/13/Review/LOD0-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "evidence",
+    "original": "91063f9df6770f5f6280e30827b54f73ce79c579f8cbd1dd83540b7126286ba0",
+    "sha256": "91063f9df6770f5f6280e30827b54f73ce79c579f8cbd1dd83540b7126286ba0",
+    "size": 1416297,
+    "blob": "6b2faf2b8e9033660e6cea5eacfedf00bfd7e0f4"
+  },
+  "Luna-Transfer/Sol-Light/13/Review/LOD1-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "evidence",
+    "original": "f9d1d9932427ef98aa723cdcd78088afaf433f39c32a0cc6daf2dceca3c8c5ed",
+    "sha256": "f9d1d9932427ef98aa723cdcd78088afaf433f39c32a0cc6daf2dceca3c8c5ed",
+    "size": 1401032,
+    "blob": "e46ee50e336d3ce028047f5c3a2f81f21d88de4d"
+  },
+  "Luna-Transfer/Sol-Light/13/Review/LOD2-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "evidence",
+    "original": "8112f6955b455f5297b63ebdea0311058ae01ce56937d841e7ff635dca6641a8",
+    "sha256": "8112f6955b455f5297b63ebdea0311058ae01ce56937d841e7ff635dca6641a8",
+    "size": 1396838,
+    "blob": "79d332f8413bf3e6521e737fd59f62bec21665a6"
+  },
+  "Luna-Transfer/Sol-Light/13/Review/Master-Detail.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "evidence",
+    "original": "74603bcc896b4c493b63219a0ec17765b6a6ae772d79c9aa0ffe6e878f294894",
+    "sha256": "74603bcc896b4c493b63219a0ec17765b6a6ae772d79c9aa0ffe6e878f294894",
+    "size": 760848,
+    "blob": "70994fae30eb48a68d0a1d0324b905230afe9507"
+  },
+  "Luna-Transfer/Sol-Light/13/Review/Master-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "evidence",
+    "original": "13d6c055b3d767a01c9a1e627160c047d3160f1856e3a529f72ff9ac85f243ad",
+    "sha256": "13d6c055b3d767a01c9a1e627160c047d3160f1856e3a529f72ff9ac85f243ad",
+    "size": 1334091,
+    "blob": "c46ffdc2740567d20af61369beed2c7adc93aa9a"
+  },
+  "Luna-Transfer/Sol-Light/13/Review/Master-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "evidence",
+    "original": "c19bedafb7ce45d1129397a824fbaae17badd130082d3b4ce8cc55fa7ac86224",
+    "sha256": "c19bedafb7ce45d1129397a824fbaae17badd130082d3b4ce8cc55fa7ac86224",
+    "size": 1418594,
+    "blob": "4bb9560baebf7a93366537cd2a153a49984c9443"
+  },
+  "Luna-Transfer/Sol-Light/13/Review/Master-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "evidence",
+    "original": "adcde7b554e63c653cec02d4eb4a2d8b9a2c32045ce1b99d6d8dd01eae8d9201",
+    "sha256": "adcde7b554e63c653cec02d4eb4a2d8b9a2c32045ce1b99d6d8dd01eae8d9201",
+    "size": 1370515,
+    "blob": "ebdbe308f8dd4b0bb5474a268120f2c4131b1eeb"
+  },
+  "Luna-Transfer/Sol-Light/13/Review/Relay-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "evidence",
+    "original": "b813943e72a8598c418a098c8e7f1db8e8e6474c768e04f66bbac9108a8b7754",
+    "sha256": "b813943e72a8598c418a098c8e7f1db8e8e6474c768e04f66bbac9108a8b7754",
+    "size": 3123319,
+    "blob": "48b3998ea399c73c2ac8b53c0fbfba1aab500d84"
+  },
+  "Luna-Transfer/Sol-Light/13/Review/Relay-Rear.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "evidence",
+    "original": "1f467c3837702254d37082796d46f774aa0c88fa5203e80e0b2eaf97bae5012b",
+    "sha256": "1f467c3837702254d37082796d46f774aa0c88fa5203e80e0b2eaf97bae5012b",
+    "size": 3018975,
+    "blob": "971a1779bf7c0cad3a85edba5d9b8526fb09253c"
+  },
+  "Luna-Transfer/Sol-Light/13/Draft007/Views/FarLayout.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "submitted",
+    "original": "2538f0dc11a42068aa9325529bad83e0bab3396909041019383c44bcaee5bb78",
+    "sha256": "5a97c31efe9e3f32b1c90031e983040a2849d7dcbd808326ed4ba80593207e36",
+    "size": 219652,
+    "blob": "a48686c35d15268db5cb50bb123090957f2254a6"
+  },
+  "Luna-Transfer/Sol-Light/13/Draft007/Views/Master-Detail.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "submitted",
+    "original": "4a67b32fcf920a8ad63049d4d8d74bb5f833f159ef37752354241edddf6befef",
+    "sha256": "74603bcc896b4c493b63219a0ec17765b6a6ae772d79c9aa0ffe6e878f294894",
+    "size": 760848,
+    "blob": "70994fae30eb48a68d0a1d0324b905230afe9507"
+  },
+  "Luna-Transfer/Sol-Light/13/Draft007/Views/Master-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "submitted",
+    "original": "c57387e4abfb7fbe1516879991bd7cab50fa59841a429efe367d3684ee068d58",
+    "sha256": "07a111cc19c98ae97f6c0497b50fdc3deece3a96dcd0080dc31cdae49f8570a1",
+    "size": 694774,
+    "blob": "17c04bfdcd25155fa48cfaf5a0e4db1926760029"
+  },
+  "Luna-Transfer/Sol-Light/13/Draft007/Views/Master-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "submitted",
+    "original": "0610810e23c10b6bef0bb8701276a9fd389d24fdbb1c18fe8c4ab58f48fa9140",
+    "sha256": "96d6aedef3897b1a3d26f95894bf227cccf155d214edf3014ec2af08f2e603c2",
+    "size": 734113,
+    "blob": "a837024ed9b27219ea5e7b2ad63ddeb1c7970a06"
+  },
+  "Luna-Transfer/Sol-Light/13/Draft007/Views/Master-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "submitted",
+    "original": "6a8f27be2219874e154a89f67fda670eaa2ea08c662f74730e020bbe2701dd54",
+    "sha256": "8495c65e8246e1e3a37fd86b97b359ef622444fff4f8329058eb556e1b5f053c",
+    "size": 703212,
+    "blob": "3b751e12ca39a4dd60c190d1aef7219413217aec"
+  },
+  "Luna-Transfer/Sol-Light/13/Draft006/Views/FarLayout.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "working",
+    "original": "27996fd67209ec5a25ba81b2b402a99302830a0790d5c26a6488b5c6c25e5c2d",
+    "sha256": "1d8603cc22c0d3ad8b6a24efeaff0e031a80057739f0275b666be39569f468bc",
+    "size": 219857,
+    "blob": "34c7801e9e27a2331e78df291fa1837e09f36280"
+  },
+  "Luna-Transfer/Sol-Light/13/Draft006/Views/Master-Detail.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "working",
+    "original": "0c4b0ab492fe15b603145ac2f0b7a48efb1e1fc75d266fe16a8d1fd57b216ed9",
+    "sha256": "10ad481eba466ea118486f6232aae5dfeb624294d19732b67430c12374711dac",
+    "size": 758058,
+    "blob": "f2439edba57a6aec1dda94be6268b7d85e789d05"
+  },
+  "Luna-Transfer/Sol-Light/13/Draft006/Views/Master-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "working",
+    "original": "2dbad23ee338d17092b8fa77d368ca79965423f22b0b9e20afe868a95b63c94e",
+    "sha256": "9811c6f989a1332b5cb91b27010c67d4a99af57b17faf0bda352022fa234cb3d",
+    "size": 696769,
+    "blob": "f1d695f985fd67ebb13dc0eff35632871c672808"
+  },
+  "Luna-Transfer/Sol-Light/13/Draft006/Views/Master-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "working",
+    "original": "7a50170a07b5a99067bbb12379f9104231b1f1717970c5a5277ac662f27bde60",
+    "sha256": "f106e5ebd12b90e8025d26fdf01846660f5b145ea3aab2bd5d34ffc15c9475b3",
+    "size": 735623,
+    "blob": "b70265a6a24684986767f8e3fd1935b62f163b4e"
+  },
+  "Luna-Transfer/Sol-Light/13/Draft006/Views/Master-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "working",
+    "original": "4fb94c3f0ae354a44420c4e8f31f950afc69f38bd36c8fc741a6e8b4eb4fc5ac",
+    "sha256": "e4f64ac46b7a2829847371b080c3a11e72c54d5f8f27f7ce6f299a029ff6ec4f",
+    "size": 704220,
+    "blob": "5b2228c1df5b57eaba476e5aaac9aa8a34c53dcc"
+  },
+  "Luna-Transfer/Sol-Light/13/Draft005/Views/FarLayout.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "working",
+    "original": "1d0b94456cf3752e04b95107a008664ba2b1feb1624bde150d543e398790160e",
+    "sha256": "77c3d0283b2b089e3fc10fa99650d8c201da4a389f94680b2e7d2be5a25061b6",
+    "size": 218958,
+    "blob": "c1b7f99a88a532e3b6518d290256e4df2df29857"
+  },
+  "Luna-Transfer/Sol-Light/13/Draft005/Views/Master-Detail.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "working",
+    "original": "35aae19c99feb7d41d5ef363b64b275fc48054b8357eb504333f1506cf371d45",
+    "sha256": "0a6903c98a4698909675ec7fb8a3abef953191f6ab74a07fc2711640120803cf",
+    "size": 747997,
+    "blob": "18c1f8eba2bf602179831fcc1e0be3145e1516b4"
+  },
+  "Luna-Transfer/Sol-Light/13/Draft005/Views/Master-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "working",
+    "original": "562de108a2d17b6efea098ea9ab7179bcfb60edf1bdacba03125b8dc75f6e014",
+    "sha256": "77a7abd0552caf4244427f8d7fd72356ba5d9a72bebf0f790e1194a5ea3b9ed3",
+    "size": 692023,
+    "blob": "ff0f8f76c87d778a3fa90db6b7fda4e449500329"
+  },
+  "Luna-Transfer/Sol-Light/13/Draft005/Views/Master-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "working",
+    "original": "f0c43cfa80447b9f05c91383f42d749597c9a5d7f85b4704481cb3aaebbcb522",
+    "sha256": "deb9bd0e6c9816638ed287c7e9b6d7de9748fa9edb1a185e3c001a1e0a556746",
+    "size": 731869,
+    "blob": "f632a3c621b03a420f5751a78b737e126ac5ae3a"
+  },
+  "Luna-Transfer/Sol-Light/13/Draft005/Views/Master-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "working",
+    "original": "6f9b7de7b3df98ed32516636da989ffbdf2896e03a713bd0ae53f56476f01f8d",
+    "sha256": "22b199a9610bc69aee1c32bf8f8addbbfa078ce39478ee3806613cb85ee4f25c",
+    "size": 701554,
+    "blob": "9cd3526054b2768fbe09db873d42364169d7ef1c"
+  },
+  "Luna-Transfer/Sol-Light/13/Draft004/Views/FarLayout.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "working",
+    "original": "0fcb79ced34682300efa224c1a5591ddf413d1ad32094d58230e40ba61df3200",
+    "sha256": "428f7a072fb7c35f2885d17f8e39679815d139ee6e4d1b74389c4028847da46a",
+    "size": 218941,
+    "blob": "efbaf16c6012c7d1c375357e18fe033c55d0aef3"
+  },
+  "Luna-Transfer/Sol-Light/13/Draft004/Views/Master-Detail.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "working",
+    "original": "ad52d129382039eb740517366fd027a0577134f716d4d195122b13e421b380cc",
+    "sha256": "5e5875e5b576341176d9ae76330a9b480ea0e4461d874d450dc5cabda39a5601",
+    "size": 747896,
+    "blob": "9a4a08cdff8472c2fb8bcf100901b50192ccab66"
+  },
+  "Luna-Transfer/Sol-Light/13/Draft004/Views/Master-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "working",
+    "original": "59b492b0670ff2e579de9f625c21d21c6fe465942fac6a2d4e5c004b2b513922",
+    "sha256": "f5881fa167eb8339e192a8e7135dd8b94c06cacd09b588ae15e7c8297b7d9777",
+    "size": 691675,
+    "blob": "569adafcec92ee7166768cf5beca909f3689483e"
+  },
+  "Luna-Transfer/Sol-Light/13/Draft004/Views/Master-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "working",
+    "original": "108e58ff007fbef365897f5753b2031449ee6e1dd9a0f2ab978f0104c33709a2",
+    "sha256": "5785fa9b434f2c27cda8bfa2bb0033f9b6e63e7ed8ce1964bc4e7763f4f2e2a5",
+    "size": 731927,
+    "blob": "6d6d4fb726b788d5089a3960270a69a5326b7859"
+  },
+  "Luna-Transfer/Sol-Light/13/Draft004/Views/Master-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "working",
+    "original": "31619b69b406e43923ce42301b426e22c61d83cb085713584382d9cd75a1efdb",
+    "sha256": "8b27f49b8474921c0fdc1653e07afa4299a0eb8c9a58ed069aa3bafa78f62356",
+    "size": 701441,
+    "blob": "3ec6509a4b40d32f5b75994fac1c050379c0a6bd"
+  },
+  "Luna-Transfer/Sol-Light/13/Draft003/Views/FarLayout.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "working",
+    "original": "d106f876fd5751430add1434ea6333badd066f9ee219023f3666eae846d559e4",
+    "sha256": "498122a0ef74fd04c56b42ba491a2ac8a85c2da6cc5badc17d00ae1ef1824f59",
+    "size": 219158,
+    "blob": "511c7c349081074d215bb07bde1f680c42b373c5"
+  },
+  "Luna-Transfer/Sol-Light/13/Draft003/Views/Master-Detail.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "working",
+    "original": "679cdfd1f3c19cad2c51c7f50d0d6421d6d9a9fb0fc955de5f78f3a031baafea",
+    "sha256": "b174e7bc0afd6fbb0eb7a99feb3e92935c107040532bcbce073aee7378387dcb",
+    "size": 747791,
+    "blob": "6b804d7373e5f734541c8680859d5c6a3a09cfba"
+  },
+  "Luna-Transfer/Sol-Light/13/Draft003/Views/Master-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "working",
+    "original": "fb24e9bbd2f4bea80d9af1d29e133a088ed2abb8b18e06b09adbb5793599531c",
+    "sha256": "adce993d4b2522fb88cfe91787507589a4bd8e834d88274927a58f34458cfa39",
+    "size": 688272,
+    "blob": "dcecbc29bea11e2a0048a52a4710d563c9af8dbb"
+  },
+  "Luna-Transfer/Sol-Light/13/Draft003/Views/Master-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "working",
+    "original": "01063e0ad69ed4e079c49caf4da3d957b65672bf8eed5255fc3c36a78ae50268",
+    "sha256": "5f8d56d25c0f233223233e72c75b63eb8ab33f6f7b79c00712f5d4f18d86eb90",
+    "size": 730846,
+    "blob": "7563b803ceb44d67621792791d9f1bb9a7339123"
+  },
+  "Luna-Transfer/Sol-Light/13/Draft003/Views/Master-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "working",
+    "original": "b7d6f8bb511d72d2a814d51e81ab5ee28ce647451384c880685964abde216800",
+    "sha256": "4443383c4fe7b28217e4a8d03593e075906ff20aa76e40d7d960a0800674c86a",
+    "size": 700655,
+    "blob": "57f0893140641e17c034266dbd48de6ac8d5e939"
+  },
+  "Luna-Transfer/Sol-Light/13/Draft002/Views/FarLayout.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "working",
+    "original": "a49608bccae22abbfb0f8e28f62d70ec0fd17cfc93918c511c4d371bad463e41",
+    "sha256": "1767b402e2cc83d57c327ab8c281be70b8c608fd1721199056be4475e0c9fe78",
+    "size": 215254,
+    "blob": "ab74b772ff279260bf3be33eb07b2791d02c1839"
+  },
+  "Luna-Transfer/Sol-Light/13/Draft002/Views/Master-Detail.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "working",
+    "original": "f092440cdc69bef147f17dc47a7be367185a5e5f67b1eb4fc72f8a54fbc0a0b4",
+    "sha256": "fff6d92be49d48cdada82764b08e20c2ffb983862ba713bb6ccc602d28918f12",
+    "size": 723868,
+    "blob": "b7c82dcd0c2514740294257f2997c5cc62f5b3a4"
+  },
+  "Luna-Transfer/Sol-Light/13/Draft002/Views/Master-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "working",
+    "original": "db56c04dd718034c91e25291d45962257fe40a861177c2d0812ae35ab15afb91",
+    "sha256": "896e5fcabdfa310b800d3177ca9f576f08742d3f3466c3af9242a3671339d129",
+    "size": 680198,
+    "blob": "493c8b407f907724831f993635b68e328a3f1f45"
+  },
+  "Luna-Transfer/Sol-Light/13/Draft002/Views/Master-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "working",
+    "original": "892706954b9dfbf27199ef3b62798dd745b6fbf0c1b73bce362fbab1803016fb",
+    "sha256": "cacda7b5b68c4279f643835f222e014763b14166fff9340eb3d3812278b90835",
+    "size": 724738,
+    "blob": "3582ec0e339b697ce7ab0c7af1a96db1139c153e"
+  },
+  "Luna-Transfer/Sol-Light/13/Draft002/Views/Master-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "working",
+    "original": "0449759b17a068622df814d408705e8ebb04d4cb2d32e035290dccebe95adab5",
+    "sha256": "9e7210afb0a40c7c9454370bba3b5752afe2a6b734cea3fcccf8b49609116115",
+    "size": 691949,
+    "blob": "7fae9be3219eeb36af8778330bac3604ea5583ec"
+  },
+  "Luna-Transfer/Sol-Light/13/Draft001/Views/FarLayout.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "working",
+    "original": "6ac6488726d15606b8427bb9610c7b8c23d3e7b7453efdb549643826ef2af09d",
+    "sha256": "a78d0b2bc9835244d604f0e896a1638191f8f1f6e7f9ad6895fe97dd820aca88",
+    "size": 214337,
+    "blob": "3230061cc09f2077d4cb1325e4278a4c428cb518"
+  },
+  "Luna-Transfer/Sol-Light/13/Draft001/Views/Master-Detail.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "working",
+    "original": "fdb9cc7b6d5aedf85cd9a00dbf87f6e3b5a44652f1fc55e9803ebaa3fc4afebb",
+    "sha256": "92b05e68f7629d74ae7a7653f200d8baee7a97bc780c96a24b1a8d10628ddf89",
+    "size": 728120,
+    "blob": "8c5f4f1ba91d0fd49c3148fd478ef07f360bc917"
+  },
+  "Luna-Transfer/Sol-Light/13/Draft001/Views/Master-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "working",
+    "original": "273444bda826b128ed5d3a5d9f283c34da4343fe5b5e5eb93f3e583f05fbf080",
+    "sha256": "b2a113dd6809ee30149791410498e8a1a6bf48d3225a6a269000c773ca51515e",
+    "size": 676911,
+    "blob": "7b64e748fcd4953c596c0cb838bbcc6fb5b18a81"
+  },
+  "Luna-Transfer/Sol-Light/13/Draft001/Views/Master-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "working",
+    "original": "926d1771e42989212511625a8b76a8e9c327d15f88a3f41c8da599196b6b77d8",
+    "sha256": "f98b76a11c647dbf8c1d013425bd655323410e57adadc7dfd74f0c422ab06ad6",
+    "size": 721432,
+    "blob": "f680efde1566e9e0d84e269a3da4c97ed83760fd"
+  },
+  "Luna-Transfer/Sol-Light/13/Draft001/Views/Master-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "working",
+    "original": "cc74459e0662d66118af68824c8ba513e2c1fc24e900fd14ef64d0248fe396f4",
+    "sha256": "b72f9c6cdbeb07b97b70ab0cfd4e7eae98a5458de77a4d0bf0c9c81795459c5e",
+    "size": 684141,
+    "blob": "c8643c49a5151d2f80544d160e4f2cef484f838c"
+  },
+  "Luna-Transfer/Sol-Light/13/Delivery/Game/LOD0.glb": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "glb",
+    "status": "scored export",
+    "original": "3850a7606dee80fbaf4794333bd2a7d50026c2f3a3739ea045620875e1b6828e",
+    "sha256": "3850a7606dee80fbaf4794333bd2a7d50026c2f3a3739ea045620875e1b6828e",
+    "size": 10436092,
+    "blob": "6c7e26bdda00e46f8f6fc180f1721bfd1915c066"
+  },
+  "Luna-Transfer/Sol-Light/13/Delivery/Game/LOD1.glb": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "glb",
+    "status": "scored export",
+    "original": "aaf1de1cd54b0aeaa4c865b0f50ccad4e1a3cb6dceeb067cec6239e205efa581",
+    "sha256": "aaf1de1cd54b0aeaa4c865b0f50ccad4e1a3cb6dceeb067cec6239e205efa581",
+    "size": 4413152,
+    "blob": "0de5ffaabe6036b3c9f72f49cf02da198e3248d1"
+  },
+  "Luna-Transfer/Sol-Light/13/Delivery/Game/LOD2.glb": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "glb",
+    "status": "scored export",
+    "original": "aefe150a59fa5c7b73e943d93a5c052ad813dd668e44b42c4f3a6c391b101313",
+    "sha256": "aefe150a59fa5c7b73e943d93a5c052ad813dd668e44b42c4f3a6c391b101313",
+    "size": 4058388,
+    "blob": "c459eb55958892ee7c54f0a0c2ee6c509eaedc33"
+  },
+  "Luna-Transfer/Sol-Light/13/Delivery/Review/LOD0-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "evidence",
+    "original": "3fd50649f79e8ab376297f8f7cacababc5eb618765908540a5f4043cba38f5cd",
+    "sha256": "36388d376a643d8255f28b08d135f283f92eb491a2f67b92920e4d8d1f5f699f",
+    "size": 1330118,
+    "blob": "32564c7acded147ef25b01b4a6b7aee49cc9d502"
+  },
+  "Luna-Transfer/Sol-Light/13/Delivery/Review/LOD0-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "evidence",
+    "original": "06fa05f1009e5a70589d302839cd94f1b3ec2bd97efec7dc4e2874786e133910",
+    "sha256": "91063f9df6770f5f6280e30827b54f73ce79c579f8cbd1dd83540b7126286ba0",
+    "size": 1416297,
+    "blob": "6b2faf2b8e9033660e6cea5eacfedf00bfd7e0f4"
+  },
+  "Luna-Transfer/Sol-Light/13/Delivery/Review/LOD0-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "evidence",
+    "original": "a9d66b954df2f144de177d0df7b3a0fe7cef9b366f6ce6e504a6d1a9cb734e7c",
+    "sha256": "4ade4a09ab8a1ea766b76ddc945a0b46e423e50929e7f2723438e28a9dbf22ca",
+    "size": 1366614,
+    "blob": "f7fa5f19caed6948a90c0f7193e254cc207c4f12"
+  },
+  "Luna-Transfer/Sol-Light/13/Delivery/Review/LOD1-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "evidence",
+    "original": "7d36a06563a7607d7c40c7d6aacd8d83ed25bb3fa3edd43a9396ce52780459fa",
+    "sha256": "cff396935e3ace59ac1f0b34c3b92cb07837ff4a9a05a93880d6372dbd35bb1c",
+    "size": 1317455,
+    "blob": "9fcf4002143abfb89423a442676a868a68a796f2"
+  },
+  "Luna-Transfer/Sol-Light/13/Delivery/Review/LOD1-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "evidence",
+    "original": "4fa39a4e49f7e7f69dc04893762f1a1dd4ce891434c736af3cf51cd70000e1f2",
+    "sha256": "f9d1d9932427ef98aa723cdcd78088afaf433f39c32a0cc6daf2dceca3c8c5ed",
+    "size": 1401032,
+    "blob": "e46ee50e336d3ce028047f5c3a2f81f21d88de4d"
+  },
+  "Luna-Transfer/Sol-Light/13/Delivery/Review/LOD1-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "evidence",
+    "original": "51622372ba258942d48f3cb1061e9d9c18d16d99b6b5691d39cacfeb92c496e3",
+    "sha256": "5cca742f0f96f366e8961d521cf2b2cf6b98ab24b9d1cf232186e54880ede4d8",
+    "size": 1349562,
+    "blob": "544d59cb03cb5afa31c93013ef202b90a01ef6c5"
+  },
+  "Luna-Transfer/Sol-Light/13/Delivery/Review/LOD2-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "evidence",
+    "original": "41332595f97769928d365ac8e8d36de1915fdf20604fb4d3ac9ff2d401b70377",
+    "sha256": "d863fce7aa4820a7f27786554cba675bc29e9632a949bd5c73de9d3b7f69a964",
+    "size": 1320335,
+    "blob": "46ae110b5c0e8f89a029bf4d561f4936bf94ed0a"
+  },
+  "Luna-Transfer/Sol-Light/13/Delivery/Review/LOD2-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "evidence",
+    "original": "fd4bf5ab81b582128327eba44a919a483e3afe545cae97e831626f8bbb4cfc9b",
+    "sha256": "8112f6955b455f5297b63ebdea0311058ae01ce56937d841e7ff635dca6641a8",
+    "size": 1396838,
+    "blob": "79d332f8413bf3e6521e737fd59f62bec21665a6"
+  },
+  "Luna-Transfer/Sol-Light/13/Delivery/Review/LOD2-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "evidence",
+    "original": "ea03179eab4aba2671b029a430d76712025221594a7f16f66684065ef0ec1061",
+    "sha256": "bcc7ae3f627786f0c3124aa1ebf30868691fa24e035d095cbc20278958790605",
+    "size": 1345471,
+    "blob": "a6164058290b0954ce545abd99ea2d350b4117ba"
+  },
+  "Luna-Transfer/Sol-Light/13/Delivery/Review/Master-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "evidence",
+    "original": "1b4a11801b5a71952d9c6ac56e5733d382f93a96c92d6592e919d6c218970122",
+    "sha256": "13d6c055b3d767a01c9a1e627160c047d3160f1856e3a529f72ff9ac85f243ad",
+    "size": 1334091,
+    "blob": "c46ffdc2740567d20af61369beed2c7adc93aa9a"
+  },
+  "Luna-Transfer/Sol-Light/13/Delivery/Review/Master-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "evidence",
+    "original": "eff3ce8d306df34ac1cc9dd878d2b2f7f78fe6e2541026c9b8166abda6b135be",
+    "sha256": "c19bedafb7ce45d1129397a824fbaae17badd130082d3b4ce8cc55fa7ac86224",
+    "size": 1418594,
+    "blob": "4bb9560baebf7a93366537cd2a153a49984c9443"
+  },
+  "Luna-Transfer/Sol-Light/13/Delivery/Review/Master-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/13",
+    "kind": "png",
+    "status": "evidence",
+    "original": "9346776061f133fa7e6a6badd0089c593b8180723760421f3a0432727e50d685",
+    "sha256": "adcde7b554e63c653cec02d4eb4a2d8b9a2c32045ce1b99d6d8dd01eae8d9201",
+    "size": 1370515,
+    "blob": "ebdbe308f8dd4b0bb5474a268120f2c4131b1eeb"
+  },
+  "Luna-Transfer/Sol-Light/14/Draft001/Master.blend": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "blend",
+    "status": "working",
+    "original": "6ca575d1de588a7f2f237e6f890004b076ecc57e8892a2506d581535c20833ed",
+    "sha256": "e2931c00c1a1b6d32c0d98c369ad8d53ce68926c10764afc8052a1c391c00c47",
+    "size": 395070,
+    "blob": "20099800a594e4c0be0956df8158e71e889fea98"
+  },
+  "Luna-Transfer/Sol-Light/14/Draft002/Master.blend": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "blend",
+    "status": "working",
+    "original": "8304d166235ebfa23a2026e8c6f32e409b41772595d79e74e50a727fa685cd79",
+    "sha256": "435e15cc6d2908ed7686a1cdb9f758b98c13bdb778b6c7a9d496c090f0b17751",
+    "size": 416447,
+    "blob": "d4bcfe1156efdaf8969e519c4ffab1cad085a712"
+  },
+  "Luna-Transfer/Sol-Light/14/Draft003/Master.blend": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "blend",
+    "status": "working",
+    "original": "7da804360f810719f77c338999c41647b3c7d6ffa8a2782a5e56360fcce63c24",
+    "sha256": "9e4941b510ad37241288e5056f2f78b767c6d8e8e172d4eed2cb0028cd2b2dfe",
+    "size": 463784,
+    "blob": "932c1008e20ae421729a3035293eaef922f281b0"
+  },
+  "Luna-Transfer/Sol-Light/14/Draft004/Master.blend": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "blend",
+    "status": "working",
+    "original": "44135bd9acbff8940a6e4af504829ba916362b2b50db87a6973274e4679001de",
+    "sha256": "7c1a3316b1d4d2c701d5197e538d3b791d1499fa7145370b5ea20a5ea672b54a",
+    "size": 464296,
+    "blob": "67a63725bc3a0f6b531a2ce77398b5f27aa96726"
+  },
+  "Luna-Transfer/Sol-Light/14/Draft005/Master.blend": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "blend",
+    "status": "working",
+    "original": "e581dec25084d5a762cbfe46beed053fd0a9a1cd5c3e6580c5661303f9dc2891",
+    "sha256": "398aced3e334d2381351aff5cca48cc3f384669a10b940fc0382eefa25997254",
+    "size": 580151,
+    "blob": "b1657f401b3b9e34f359e27454d95ee8b8057c14"
+  },
+  "Luna-Transfer/Sol-Light/14/Draft006/Master.blend": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "blend",
+    "status": "submitted",
+    "original": "cb1238470f382faf1dc5aa80588f1a8fc273ae3997e5a9d0804058b604ed96fe",
+    "sha256": "134d9dc20ad02915fce3b3ab3ab42b76641b03f1d8b39ede2b28ac727463caa8",
+    "size": 595974,
+    "blob": "5de7225b13875d5f3a12867b5d72805909f09d2a"
+  },
+  "Luna-Transfer/Sol-Light/14/Review/LOD0-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "evidence",
+    "original": "102e93b9dd1ad5790e22d1814a5e9435211bf9463f5ec3ddcaa34791cf010589",
+    "sha256": "102e93b9dd1ad5790e22d1814a5e9435211bf9463f5ec3ddcaa34791cf010589",
+    "size": 1376183,
+    "blob": "14f4253e912da449ac91828824d322a2ca74cbdd"
+  },
+  "Luna-Transfer/Sol-Light/14/Review/LOD1-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "evidence",
+    "original": "4de0b456137ea075e5d6417e74b7bd7a1cb06edbcd9aaeb94dcc4020de13a619",
+    "sha256": "4de0b456137ea075e5d6417e74b7bd7a1cb06edbcd9aaeb94dcc4020de13a619",
+    "size": 1365119,
+    "blob": "2e0382b866bf70ce90f87aa5a4a5c764e5c2defd"
+  },
+  "Luna-Transfer/Sol-Light/14/Review/LOD2-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "evidence",
+    "original": "7cb5668ab907156d6bce78c239d0809d3bef582a5715386ea5eec3eb727869e0",
+    "sha256": "7cb5668ab907156d6bce78c239d0809d3bef582a5715386ea5eec3eb727869e0",
+    "size": 1345432,
+    "blob": "a09238d27913b5b68fbdf63c81846d0b6146eb3d"
+  },
+  "Luna-Transfer/Sol-Light/14/Review/Master-Detail.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "evidence",
+    "original": "77989056212df06bfdc214160c0bd79387d2b217060c8e3ee9b09ee87454ea86",
+    "sha256": "77989056212df06bfdc214160c0bd79387d2b217060c8e3ee9b09ee87454ea86",
+    "size": 787747,
+    "blob": "044ffb5496763e521183fb6cca3f9c3435e26c2b"
+  },
+  "Luna-Transfer/Sol-Light/14/Review/Master-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "evidence",
+    "original": "637237161735f6b539b5c7e27e723a3a1ca72b77586371e9aaeef8d3b8d15a92",
+    "sha256": "637237161735f6b539b5c7e27e723a3a1ca72b77586371e9aaeef8d3b8d15a92",
+    "size": 1253483,
+    "blob": "eec84be905bd988e242e5a6fd330bf7e9c50650e"
+  },
+  "Luna-Transfer/Sol-Light/14/Review/Master-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "evidence",
+    "original": "6eae05598e2ed3d2c7ad7612daf53beb3bb7851f7d4185d7673c605e3a6ba527",
+    "sha256": "6eae05598e2ed3d2c7ad7612daf53beb3bb7851f7d4185d7673c605e3a6ba527",
+    "size": 1380544,
+    "blob": "59d4ff78a776cfce07d1fd776ce00f4e5bee7cdc"
+  },
+  "Luna-Transfer/Sol-Light/14/Review/Master-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "evidence",
+    "original": "e2aa9611ca3432e6ccb89db42add7969bbfc8423e270891ba6c78521586555c2",
+    "sha256": "e2aa9611ca3432e6ccb89db42add7969bbfc8423e270891ba6c78521586555c2",
+    "size": 1350366,
+    "blob": "0e5dea1684e9e47d0aa3615fd9241959e75fa763"
+  },
+  "Luna-Transfer/Sol-Light/14/Review/Relay-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "evidence",
+    "original": "b813943e72a8598c418a098c8e7f1db8e8e6474c768e04f66bbac9108a8b7754",
+    "sha256": "b813943e72a8598c418a098c8e7f1db8e8e6474c768e04f66bbac9108a8b7754",
+    "size": 3123319,
+    "blob": "48b3998ea399c73c2ac8b53c0fbfba1aab500d84"
+  },
+  "Luna-Transfer/Sol-Light/14/Review/Relay-Rear.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "evidence",
+    "original": "1f467c3837702254d37082796d46f774aa0c88fa5203e80e0b2eaf97bae5012b",
+    "sha256": "1f467c3837702254d37082796d46f774aa0c88fa5203e80e0b2eaf97bae5012b",
+    "size": 3018975,
+    "blob": "971a1779bf7c0cad3a85edba5d9b8526fb09253c"
+  },
+  "Luna-Transfer/Sol-Light/14/Draft006/Views/FarLayout.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "submitted",
+    "original": "d3b68f23c03e2fa32e65c44515f8625bdacb0a8f2e1c65416e7edbf0716df6c7",
+    "sha256": "bbc7b096bea69975d201a1050fa3205ed315031ba754a2aeda38aad85bec322c",
+    "size": 215288,
+    "blob": "fdc0592ff01b297a578c72a77c8328eebab57c46"
+  },
+  "Luna-Transfer/Sol-Light/14/Draft006/Views/Master-Detail.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "submitted",
+    "original": "9787a92db1dc14a5f595b849953a0b825deb8c798a0738546144b2f775ef1e15",
+    "sha256": "77989056212df06bfdc214160c0bd79387d2b217060c8e3ee9b09ee87454ea86",
+    "size": 787747,
+    "blob": "044ffb5496763e521183fb6cca3f9c3435e26c2b"
+  },
+  "Luna-Transfer/Sol-Light/14/Draft006/Views/Master-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "submitted",
+    "original": "1e02e1568add93effeebfc1fd583858270988e389b2d96ae58f19eacf48beb35",
+    "sha256": "fb193b68f3a620fbe24d5d7817f3afe60652829b461eae21fdd27460349843ed",
+    "size": 651733,
+    "blob": "04d6bc8765f678fe7bab55b80ac2a46242a3df59"
+  },
+  "Luna-Transfer/Sol-Light/14/Draft006/Views/Master-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "submitted",
+    "original": "931f9133696986844420c9acadb6be381ad635cd11992a7a7a8a61885a01164c",
+    "sha256": "29ac43b9c9d730aeba54d7790f34af467c49dcda09d5dc61cbcc9f349af52306",
+    "size": 709918,
+    "blob": "a5c3565c917f96aa8ec2e290ec2235f22d220ae1"
+  },
+  "Luna-Transfer/Sol-Light/14/Draft006/Views/Master-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "submitted",
+    "original": "ccc6f3143d253ccb5348c58df5c0944f52dd4fcca6e0242961f6361667d7450b",
+    "sha256": "5d3f0c1abdf92337dbef0d73fb8cc8aac4e15c39920ccc02d013eb6853e11b22",
+    "size": 691864,
+    "blob": "bf67c51b9f2cac41ab69c974bb0c47f73a98fbb2"
+  },
+  "Luna-Transfer/Sol-Light/14/Draft005/Views/FarLayout.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "working",
+    "original": "05479607dabbfd28f2479673806afa77ec9d7c7c5883e72020f09f0d200af295",
+    "sha256": "8cf59cf3fae630431383f0767548aa50bb663ca741a8303b76872a1b6fbd2c05",
+    "size": 215249,
+    "blob": "8fb299e86869524ee29280b2a94858b4867ec671"
+  },
+  "Luna-Transfer/Sol-Light/14/Draft005/Views/Master-Detail.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "working",
+    "original": "f558e9f93903a06a5ba2ce5cf55a4f8c9b3abd1f014640920838738d2e81d40a",
+    "sha256": "b9de4899e48c3068a48df3bd196e9e6a9a4423134100207a4110ebda713d08fb",
+    "size": 783400,
+    "blob": "0f706c58b13b725853af4ef9198dc54706482f92"
+  },
+  "Luna-Transfer/Sol-Light/14/Draft005/Views/Master-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "working",
+    "original": "7a1baba5255597fbbc8fab8ec814daf79806cc38af82508f0ee128b5a76d4275",
+    "sha256": "bfa9eed0df5bea16797a70adee9f8f92f280d024a87cfc5022f326a80e1ce4f6",
+    "size": 645518,
+    "blob": "add43edad73da7c42cf4f6b5afe4eeaf2849f3b0"
+  },
+  "Luna-Transfer/Sol-Light/14/Draft005/Views/Master-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "working",
+    "original": "843013cf99fc5cca6432e74c3d0723aa0f02f1a0fc808555b4d3ce5b1f94fe36",
+    "sha256": "903b8a2efb6fd82268dd0f36803074f1d13eb6f84dbfb3533a8f0fa8ff3c9fb7",
+    "size": 709494,
+    "blob": "e61a69664ef2fd0e0658e08a8b98f6c2486f0c47"
+  },
+  "Luna-Transfer/Sol-Light/14/Draft005/Views/Master-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "working",
+    "original": "2611f167b0d720a6d726e069eb745c6ca8d1cbe7d59cff85af3acdafd015a4b9",
+    "sha256": "0fe6c489456794e9abd893f335003867129bf0da6e6e691d57b740f294b24bd1",
+    "size": 691474,
+    "blob": "1a19c099401718779c48d4c4052c9d68bd1e1625"
+  },
+  "Luna-Transfer/Sol-Light/14/Draft004/Views/FarLayout.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "working",
+    "original": "905f559062d4ed8d3912520acb00d3462a1207aaf3c7703226d4ebcdd3bef999",
+    "sha256": "6b1f502b021be320a6681f110078ec1893da741fd342b613c3e90b871de2d768",
+    "size": 214340,
+    "blob": "d2e6a144e0a33ed0097f39744171e36d77705472"
+  },
+  "Luna-Transfer/Sol-Light/14/Draft004/Views/Master-Detail.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "working",
+    "original": "fdcb4c16d4db246bf087e31cda30bbdc69476d46052e765453ef5661c28cb225",
+    "sha256": "b4c5fa07119391895c4621eef2dec74759f24445d7c7703c6167675ffcfaf382",
+    "size": 781167,
+    "blob": "619b78c39b9cf26b179801f8a698e0c92af50ef0"
+  },
+  "Luna-Transfer/Sol-Light/14/Draft004/Views/Master-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "working",
+    "original": "d4d95628d13cce0744e77b17ddf1f00529a188e8107c1583b473aabe16e87f54",
+    "sha256": "b7a3f2fd56cfa5ec325a7c60035883c52185dde1113f944da7a95e37be41e62a",
+    "size": 645322,
+    "blob": "cd09e22cf0ce37cc877fcb2f2750ee9438d2ccbf"
+  },
+  "Luna-Transfer/Sol-Light/14/Draft004/Views/Master-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "working",
+    "original": "7313f95f2a29b6715d3605759519714e33fc4aecb804f99bc4f835eb1f1059a1",
+    "sha256": "8026e0d84524efcb079302a131bd24a62c15aa31b158617582f1ba77cd4b07fb",
+    "size": 708095,
+    "blob": "246046335490fde8038b7e86243a450060163d62"
+  },
+  "Luna-Transfer/Sol-Light/14/Draft004/Views/Master-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "working",
+    "original": "c63fd436fac6c4fa0a52811ce1da8d3f43cef7af2e996037237a4c1150619fb9",
+    "sha256": "55c3ebacd49420bd3233a8a84bf6ef30a53ceabde605cc8362a2999bf4cce84c",
+    "size": 690971,
+    "blob": "8b690ec66d92b7f086d115d6b78da301f5049a4e"
+  },
+  "Luna-Transfer/Sol-Light/14/Draft003/Views/FarLayout.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "working",
+    "original": "aaba423fd22cd49d7b2767d8300f7b77557745b96111b0b1d676b0b385430cd6",
+    "sha256": "fad329e25264e882a064d61a30ab4e820667fd99121f1c9e3b3d8d605d67efa0",
+    "size": 215897,
+    "blob": "daf9bd9369a8d59baa3b5cd581a27710d1ae533e"
+  },
+  "Luna-Transfer/Sol-Light/14/Draft003/Views/Master-Detail.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "working",
+    "original": "edd34ee8329987213fe4e6a4aff7386acc17fa60765c0ddbaf685373422ab65a",
+    "sha256": "05fe77b0b16fb14d005720b409206f27c2edbf5f39273ceee7e7021b21c47ccf",
+    "size": 780399,
+    "blob": "e73c20ffa83649336bdac929a316bd0fdde32a9a"
+  },
+  "Luna-Transfer/Sol-Light/14/Draft003/Views/Master-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "working",
+    "original": "ed11ef3b3010e5ae28bb5e59af819a1e17134e5df1de82f3546e78bb6d3f0eaa",
+    "sha256": "dab42f7326ea48ac98eac6cf533d72d1eb90030ffb2565985f89027c706fe5ef",
+    "size": 641174,
+    "blob": "1c3ee2425b2be41abab8f678d50ea1aa3bc3dee4"
+  },
+  "Luna-Transfer/Sol-Light/14/Draft003/Views/Master-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "working",
+    "original": "7b8a3fbbe3154b91e23ae1dfc7dc6bb1db4ef5c06de3129489aa54e2ae113b29",
+    "sha256": "5f8effc368854e8ae2751579a71ecb3d1bd027087b2746a08e1176a9465dc06e",
+    "size": 713588,
+    "blob": "50e59aaffd7b7626c4ceb509615b432b480616ca"
+  },
+  "Luna-Transfer/Sol-Light/14/Draft003/Views/Master-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "working",
+    "original": "be0f54404a2da9735b3b8ba25627bdfca68c3b317f816419f13143cebbd6526f",
+    "sha256": "c562090d6773785b65c5261306041ef87947e57d5924ae29603ec9b906b102f9",
+    "size": 695345,
+    "blob": "c0e163835720a2bfc32c6169245eb2ade6042e9a"
+  },
+  "Luna-Transfer/Sol-Light/14/Draft002/Views/FarLayout.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "working",
+    "original": "fc2a9b360ec5821126312722ffb4d909cfcc2b0002436fb4b41759e0f02c6aaf",
+    "sha256": "f65f67af577f1059b787d8e56921448582421726705cf4cc175b4291ca8a642f",
+    "size": 216326,
+    "blob": "522679145cbe08b3f9a4f46d2073f6a4b705c542"
+  },
+  "Luna-Transfer/Sol-Light/14/Draft002/Views/Master-Detail.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "working",
+    "original": "872e2f8f97f3395edd24a480681f08762cdac9aba04b4e37df293bc08a35b17b",
+    "sha256": "8bff9dae7915d579457ec061d556898034df575513a9a6e0f4bb0aaf4d86f29c",
+    "size": 781561,
+    "blob": "3dc0fde8650aa4a70af21b36fb85463f769b3fc7"
+  },
+  "Luna-Transfer/Sol-Light/14/Draft002/Views/Master-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "working",
+    "original": "0549a879c7bd3dce612186e197a97f3228825b0d5afbdbb69a8785180b89a889",
+    "sha256": "645b649e98347aba29fa755ce42b15b4748d9aaafd03fb59dd562d0e38dd79d2",
+    "size": 651429,
+    "blob": "b60417059764b2222bbba594b5d8a593df9b2226"
+  },
+  "Luna-Transfer/Sol-Light/14/Draft002/Views/Master-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "working",
+    "original": "0732a3479268e4f78f1f2f6cf427b9fd30223bce90e786d12d37137fd51a86e3",
+    "sha256": "156504982bbade9db23455d0e286d0dc4cfd85f2d89da19c6ed8f7f077c0ce82",
+    "size": 715033,
+    "blob": "88de4b9b5eb258589547e53fa14123dc2dc2f65f"
+  },
+  "Luna-Transfer/Sol-Light/14/Draft002/Views/Master-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "working",
+    "original": "ceb21743c5a5196daedbde7b35bdcb7bfd6fd6876a188317b058e9914504bdd0",
+    "sha256": "84da8e8ca58c01a69c3fbee110f68cbda467691c45dda2d92a6b2cc0a3b8d8d8",
+    "size": 696222,
+    "blob": "798de2928b1db2f3828306bb8133f794acb76df8"
+  },
+  "Luna-Transfer/Sol-Light/14/Draft001/Views/FarLayout.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "working",
+    "original": "5544d8a7204888ed10912bd6f38cd4f9b100e4563fe6c57475e698167438c82a",
+    "sha256": "2847e1bc99741897f779ab519f15c4c26d7a86222762530da48709a0bba8070a",
+    "size": 213648,
+    "blob": "2a9ef197d7ab35138761c2b32bb993fa8b6edf6f"
+  },
+  "Luna-Transfer/Sol-Light/14/Draft001/Views/Master-Detail.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "working",
+    "original": "9fb07ecbbe5a7f630e46619999361cb80c425758daf8adbfe40caebf680139e2",
+    "sha256": "b511d891863c2ad77a864cbf46ca0e644cc1af92e4de618ecbd2e8c1f4c27ff6",
+    "size": 777192,
+    "blob": "1fddad389f6ac493a0950ad8ae79aab97f7cbe2f"
+  },
+  "Luna-Transfer/Sol-Light/14/Draft001/Views/Master-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "working",
+    "original": "3519deb333d1aa9eedf3e0951df576178b492fca74f2f0821ad70ec1200f3c01",
+    "sha256": "b8ce5a61341e54ce7b23beaaa73d4e47f2e6c3cf4378c6264fae76700149b329",
+    "size": 638703,
+    "blob": "7090948542149e9571abe964fe33dfa95c66beec"
+  },
+  "Luna-Transfer/Sol-Light/14/Draft001/Views/Master-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "working",
+    "original": "a6ab0c4b9f06dcd147425fe42d0e504ee2513a5a50158394d1faa15a88bf0e36",
+    "sha256": "afb076087dc9d622d95e3b4f9bfb709609b8f98cb5f012325ca7f11ce5fa376c",
+    "size": 704509,
+    "blob": "a1339dbf2a4b49805648bcf95465e4a301e9c43e"
+  },
+  "Luna-Transfer/Sol-Light/14/Draft001/Views/Master-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "working",
+    "original": "b7a10ccad5a4edc835507994b4ad322c7fc06aa4f76bc986146af5aef700971c",
+    "sha256": "65619f5fdd1b1bb82bc7a2cc5b1a20df17c97f469d8eb2b0fb676c04a28bd038",
+    "size": 692182,
+    "blob": "25545740324f6ae3cf0ef1fc620b7ebdac73658c"
+  },
+  "Luna-Transfer/Sol-Light/14/Delivery/Game/LOD0.glb": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "glb",
+    "status": "scored export",
+    "original": "aa9cc86129d113044126b8f045f1e72b3ef90e3f954cf92389e9bf606f65cb01",
+    "sha256": "aa9cc86129d113044126b8f045f1e72b3ef90e3f954cf92389e9bf606f65cb01",
+    "size": 6915328,
+    "blob": "7cc232f7540a1abd2af55d41d586d3099b900057"
+  },
+  "Luna-Transfer/Sol-Light/14/Delivery/Game/LOD1.glb": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "glb",
+    "status": "scored export",
+    "original": "6a9a399cb7722e183f33a3b2cac946d4c598d63905ec1fddfa218e8aef818947",
+    "sha256": "6a9a399cb7722e183f33a3b2cac946d4c598d63905ec1fddfa218e8aef818947",
+    "size": 3099452,
+    "blob": "058a155676138251df9c07b87fb7865628d8c0cf"
+  },
+  "Luna-Transfer/Sol-Light/14/Delivery/Game/LOD2.glb": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "glb",
+    "status": "scored export",
+    "original": "2226bc5f4e3639b7551ce3c2b448e8f0da7f8357695c1e3680bc2f52430b7b10",
+    "sha256": "2226bc5f4e3639b7551ce3c2b448e8f0da7f8357695c1e3680bc2f52430b7b10",
+    "size": 2004732,
+    "blob": "15f729639c5dc94908e4d85667229b92e4ee2eda"
+  },
+  "Luna-Transfer/Sol-Light/14/Delivery/Review/LOD0-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "evidence",
+    "original": "77da51caf159e035633da46d21e5194458940572fd814393f929c51166bfba11",
+    "sha256": "eba9d2eb5e51fe16c0edf232f094b6dc205e6a8d97f56d8bc495999119a9b04d",
+    "size": 1249169,
+    "blob": "6fee0cc06779a29d07add4d25b6876ee31b07de1"
+  },
+  "Luna-Transfer/Sol-Light/14/Delivery/Review/LOD0-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "evidence",
+    "original": "2b89dbf29cd190104571e4eefd466ab061eeaee82b87eecf80997ba36471a223",
+    "sha256": "102e93b9dd1ad5790e22d1814a5e9435211bf9463f5ec3ddcaa34791cf010589",
+    "size": 1376183,
+    "blob": "14f4253e912da449ac91828824d322a2ca74cbdd"
+  },
+  "Luna-Transfer/Sol-Light/14/Delivery/Review/LOD0-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "evidence",
+    "original": "63cfe1a1b8edeca164771537e06c07800dc23279b690958f76d8f9080fb3eca3",
+    "sha256": "eea709e29080d2f7890f4a4b021683ace7ffc1ed025780aa44cb735e5dabb274",
+    "size": 1343827,
+    "blob": "10e730785d99a9f880d945f08025f9f8b8a59861"
+  },
+  "Luna-Transfer/Sol-Light/14/Delivery/Review/LOD1-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "evidence",
+    "original": "2a40f330310e224b85e1de31057a1426519e3e5ce05a44df960067384c95bbb0",
+    "sha256": "7a11d154fa6376d458f8787bdc4dfc83efdf5cea7f41d3700689f64f77ac777f",
+    "size": 1245547,
+    "blob": "b15b87b613e4c275560886ab3fc52e0bff9b6496"
+  },
+  "Luna-Transfer/Sol-Light/14/Delivery/Review/LOD1-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "evidence",
+    "original": "6db825f7c406d2f444fdf4a1a2cf3396f7ba97e817f78004d24ac9155b3307c7",
+    "sha256": "4de0b456137ea075e5d6417e74b7bd7a1cb06edbcd9aaeb94dcc4020de13a619",
+    "size": 1365119,
+    "blob": "2e0382b866bf70ce90f87aa5a4a5c764e5c2defd"
+  },
+  "Luna-Transfer/Sol-Light/14/Delivery/Review/LOD1-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "evidence",
+    "original": "e1059016ba01c397a247d42bcba7e925bf408fff20b9b7d0f03c69c2e756f15a",
+    "sha256": "0339fae8f87b3ec569a4eea1051bec0154cfcfd1b65839a9c71b1c8bdba1802b",
+    "size": 1337491,
+    "blob": "cb19b2c526d377ae668d6c5bb493226a928f63f3"
+  },
+  "Luna-Transfer/Sol-Light/14/Delivery/Review/LOD2-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "evidence",
+    "original": "e5e07ef00c1a9c08145877ed04c07f056d754a707114953df31cfb4f70db58f3",
+    "sha256": "f5929b2ad62b03ff85c234dd48ce80e076bf60cf1773c65bf63e7818dad0b2f7",
+    "size": 1226985,
+    "blob": "70387f91cd5785d47e6a509aefec06decde0f0b0"
+  },
+  "Luna-Transfer/Sol-Light/14/Delivery/Review/LOD2-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "evidence",
+    "original": "c1798aefde5479d5d5da04046c5ab5ac120d3d6731898467b2ff7a7aff8b83fb",
+    "sha256": "7cb5668ab907156d6bce78c239d0809d3bef582a5715386ea5eec3eb727869e0",
+    "size": 1345432,
+    "blob": "a09238d27913b5b68fbdf63c81846d0b6146eb3d"
+  },
+  "Luna-Transfer/Sol-Light/14/Delivery/Review/LOD2-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "evidence",
+    "original": "b009674af9081e298f6deede940ff74bddbdccff81404ef11ec3f2f49da6ce6a",
+    "sha256": "1b2b192bc4170ddbb7b19182d41ef36278e4260c7d5aca780c6c1bb9f533ee50",
+    "size": 1321128,
+    "blob": "279c02a4725709601c27744b987c29045e8e4791"
+  },
+  "Luna-Transfer/Sol-Light/14/Delivery/Review/Master-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "evidence",
+    "original": "02665203b21f2fc9d5a690561f9de7d55a598b6ba3d022c19e356a4f3136a8ba",
+    "sha256": "637237161735f6b539b5c7e27e723a3a1ca72b77586371e9aaeef8d3b8d15a92",
+    "size": 1253483,
+    "blob": "eec84be905bd988e242e5a6fd330bf7e9c50650e"
+  },
+  "Luna-Transfer/Sol-Light/14/Delivery/Review/Master-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "evidence",
+    "original": "e0f0bfb527ab42d5ab7d2c60dcfec9eca765c965ddb343dc54e97577d1cb2384",
+    "sha256": "6eae05598e2ed3d2c7ad7612daf53beb3bb7851f7d4185d7673c605e3a6ba527",
+    "size": 1380544,
+    "blob": "59d4ff78a776cfce07d1fd776ce00f4e5bee7cdc"
+  },
+  "Luna-Transfer/Sol-Light/14/Delivery/Review/Master-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/14",
+    "kind": "png",
+    "status": "evidence",
+    "original": "f0cdb531c4e0b7467250bbb800472e71990f9fd1183a648ad9e745f3eb65d3b6",
+    "sha256": "e2aa9611ca3432e6ccb89db42add7969bbfc8423e270891ba6c78521586555c2",
+    "size": 1350366,
+    "blob": "0e5dea1684e9e47d0aa3615fd9241959e75fa763"
+  },
+  "Luna-Transfer/Sol-Light/15/Draft003/Master.blend": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "blend",
+    "status": "working",
+    "original": "21756e99e7ff5cb8df13e26851addca756f36734aaa785c27a744113215256d0",
+    "sha256": "31c8a94d9653f297e6040e176792effb11be5ac3e1421dc27bfe2997911b2cac",
+    "size": 504630,
+    "blob": "8225cee381033e806c2caccdc8148bdbeebb7a66"
+  },
+  "Luna-Transfer/Sol-Light/15/Draft004/Master.blend": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "blend",
+    "status": "working",
+    "original": "cefae00eec69a43035c327c787935abf3aea0a7f42e429df615594a23875f564",
+    "sha256": "7d5db7fd212581d208d911007a5af15648b87ccb0fb948bd22ff5b9720ca2a61",
+    "size": 527109,
+    "blob": "5bcdc44eb7a703b1fe0fa71e302bbf7b353fc3ba"
+  },
+  "Luna-Transfer/Sol-Light/15/Draft005/Master.blend": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "blend",
+    "status": "working",
+    "original": "f31f4b96becf4d9f2323042a7a89c06dd65959f34a672e28510144458ac86fc6",
+    "sha256": "a731a1ad0486d2e225906f15874f45d00bed0ef1e7fc71110ef104f983cca467",
+    "size": 528149,
+    "blob": "3fdf9f43cce85eb25e77c174997df01dc3f15bf5"
+  },
+  "Luna-Transfer/Sol-Light/15/Draft006/Master.blend": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "blend",
+    "status": "working",
+    "original": "f8ab7833ff39d35eceb4d39925590b698ecc75e7cbca7703efbffe6b74f6d636",
+    "sha256": "1c1cab2ede1da2da9baddf2a4bcc50f8c1624e1a1df0d66794c59bf0d1e9ddbe",
+    "size": 528101,
+    "blob": "b290f6985c7878d397a9bae74da089cbb72ab7fa"
+  },
+  "Luna-Transfer/Sol-Light/15/Draft007/Master.blend": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "blend",
+    "status": "working",
+    "original": "3798eea8fc3c5c07ba677d92d01feef4930989fa5133e3b07e5f604378e2a869",
+    "sha256": "db70a4cb0a5bf6f668bfcf746211d8aa7fd4b3edb20814991f188e289db757a3",
+    "size": 598115,
+    "blob": "ec0b92de5cdfb2e3dc5de2f44c83785967639a35"
+  },
+  "Luna-Transfer/Sol-Light/15/Draft008/Master.blend": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "blend",
+    "status": "submitted",
+    "original": "1325bf5d2adf5dad09daa8b290199f1bc13e23ac971e04738897acdb5f093cc3",
+    "sha256": "42fdba43496fcdff9bad734d25d520710ff20a4981a194f4fe97871427a1091e",
+    "size": 599175,
+    "blob": "64a57b72031d0299a8e63c154c6a046c832ab850"
+  },
+  "Luna-Transfer/Sol-Light/15/Review/LOD0-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "evidence",
+    "original": "c963db1be2b51cf1dac16308819911dbba4e2db6e6540e2cb5af7621d7ee2891",
+    "sha256": "c963db1be2b51cf1dac16308819911dbba4e2db6e6540e2cb5af7621d7ee2891",
+    "size": 1486875,
+    "blob": "a7a9e1d4613a6c8b61fcb86cb9e564053a8d4953"
+  },
+  "Luna-Transfer/Sol-Light/15/Review/LOD1-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "evidence",
+    "original": "80de88c57a3c4c80ff7feb7e576c66356b84cd71991c168753045db560ee606b",
+    "sha256": "80de88c57a3c4c80ff7feb7e576c66356b84cd71991c168753045db560ee606b",
+    "size": 1444840,
+    "blob": "425914e32eed5ff662f04cf4ea83cfaf4459145c"
+  },
+  "Luna-Transfer/Sol-Light/15/Review/LOD2-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "evidence",
+    "original": "b4ff9135f53af8d0e75ca75e1c5078d4de1a913612d88a28e237dc2a073e318d",
+    "sha256": "b4ff9135f53af8d0e75ca75e1c5078d4de1a913612d88a28e237dc2a073e318d",
+    "size": 1434944,
+    "blob": "0f9675ced33e1a9a1a5fa5bd7c09bec33fef6811"
+  },
+  "Luna-Transfer/Sol-Light/15/Review/Master-Detail.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "evidence",
+    "original": "e66e6e2048fffa15cff9696af4f694451d8d845da5ec22561c2f4167040c5db1",
+    "sha256": "e66e6e2048fffa15cff9696af4f694451d8d845da5ec22561c2f4167040c5db1",
+    "size": 818879,
+    "blob": "6b28c86c6b259339eb0e993e9474907753ca78a8"
+  },
+  "Luna-Transfer/Sol-Light/15/Review/Master-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "evidence",
+    "original": "70723498b3c72fe74ceb1222a0e6cbcf885c1972166f92bc349922f5b66cbb9d",
+    "sha256": "70723498b3c72fe74ceb1222a0e6cbcf885c1972166f92bc349922f5b66cbb9d",
+    "size": 1487577,
+    "blob": "f5ba26874b4041522a21e916e8e3d13d5ec08815"
+  },
+  "Luna-Transfer/Sol-Light/15/Review/Master-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "evidence",
+    "original": "8f9e881968c6fcd4f55019346a4d3f420de8eec1b98f2177ca57c349f29568b6",
+    "sha256": "8f9e881968c6fcd4f55019346a4d3f420de8eec1b98f2177ca57c349f29568b6",
+    "size": 1492639,
+    "blob": "f4f0627bb98b264f99fe83e1efb9f74cde945dac"
+  },
+  "Luna-Transfer/Sol-Light/15/Review/Master-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "evidence",
+    "original": "2c36d8fe6a92a839bbff327a6f7b26d5e55731af01bc5660da1e3f313aecdea1",
+    "sha256": "2c36d8fe6a92a839bbff327a6f7b26d5e55731af01bc5660da1e3f313aecdea1",
+    "size": 1419275,
+    "blob": "9c230d8c70597f666c951cb9c3298466a2d54fef"
+  },
+  "Luna-Transfer/Sol-Light/15/Review/Relay-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "evidence",
+    "original": "b813943e72a8598c418a098c8e7f1db8e8e6474c768e04f66bbac9108a8b7754",
+    "sha256": "b813943e72a8598c418a098c8e7f1db8e8e6474c768e04f66bbac9108a8b7754",
+    "size": 3123319,
+    "blob": "48b3998ea399c73c2ac8b53c0fbfba1aab500d84"
+  },
+  "Luna-Transfer/Sol-Light/15/Review/Relay-Rear.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "evidence",
+    "original": "1f467c3837702254d37082796d46f774aa0c88fa5203e80e0b2eaf97bae5012b",
+    "sha256": "1f467c3837702254d37082796d46f774aa0c88fa5203e80e0b2eaf97bae5012b",
+    "size": 3018975,
+    "blob": "971a1779bf7c0cad3a85edba5d9b8526fb09253c"
+  },
+  "Luna-Transfer/Sol-Light/15/Draft008/Views/FarLayout.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "submitted",
+    "original": "fedd4b60936c33844f9b9177d6c020ae6f6cc9b77e249cb7e172ef510427462c",
+    "sha256": "e42f71877457c0f157d2b66e3edbd3a136a6ff85f2cb21e0a54aa978254d8f8f",
+    "size": 221086,
+    "blob": "bc1c4ad1bba5f94504de5f8885509ce0aaba4594"
+  },
+  "Luna-Transfer/Sol-Light/15/Draft008/Views/Master-Detail.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "submitted",
+    "original": "1a17f1c531a9259cc729c66dc36214b680256a7555aa0935d61a93af0acf1f3f",
+    "sha256": "e66e6e2048fffa15cff9696af4f694451d8d845da5ec22561c2f4167040c5db1",
+    "size": 818879,
+    "blob": "6b28c86c6b259339eb0e993e9474907753ca78a8"
+  },
+  "Luna-Transfer/Sol-Light/15/Draft008/Views/Master-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "submitted",
+    "original": "43553983edfcc10ed599ae36bd3b2a38426de7d6beebc8fa678e2a99f0110eb2",
+    "sha256": "66ae18ece35f46b45f53948afcb5c2932ff7426dad5b09bcb710a92b1459a62a",
+    "size": 769949,
+    "blob": "cface95c3be01bd65f1fd86f4716586f178c1a6c"
+  },
+  "Luna-Transfer/Sol-Light/15/Draft008/Views/Master-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "submitted",
+    "original": "2d10c1c8603fb58ce565e82c11d6d5b7fcc66bfc598fa3e8dde541bcb5a54357",
+    "sha256": "07812f408e3c3c1fa4002cedc4b1dc533411f9563e6a368dab2fcc011b161626",
+    "size": 776673,
+    "blob": "6d146fb61632ddbd0d47b7a8aac630eb512b1632"
+  },
+  "Luna-Transfer/Sol-Light/15/Draft008/Views/Master-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "submitted",
+    "original": "1f0daa38c61edbfd3707ba72bd3af3f537507f2325a491504d99b19952cc3017",
+    "sha256": "87715fab490c5fc84acad0997251f9a1a382cacb0d258719904350ed074973c1",
+    "size": 738816,
+    "blob": "17e5660645f3747c124f62cfa1d6988f97f91615"
+  },
+  "Luna-Transfer/Sol-Light/15/Draft007/Views/FarLayout.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "working",
+    "original": "8231ec5fbc7dc30159b87e922f5d79cdd9dd2e8679b51a1e206ef9589373b811",
+    "sha256": "58c5ef2ced05ba32a9438f80c5cce1d5442563cff5e5c9dc1ef0ea2370fbf685",
+    "size": 221182,
+    "blob": "7c8d3fdbc767eb8f8e377453b7def4549813849a"
+  },
+  "Luna-Transfer/Sol-Light/15/Draft007/Views/Master-Detail.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "working",
+    "original": "fa171e9d6d3ac9cb1a0952e39317deba688dd634c4c8e7f71eb38385c0e6d98a",
+    "sha256": "21d13c103b25ef1a79814cf4d252612219a5cf7da74909b73fb7d5a40eec32ea",
+    "size": 817521,
+    "blob": "bd868b47d8c5b06bfadd2f5dbc58394f7fc42201"
+  },
+  "Luna-Transfer/Sol-Light/15/Draft007/Views/Master-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "working",
+    "original": "a5f898eb0c2afd1dc75748279940fbc7e3f0e6b4ce31af52f4a38c1c5876733e",
+    "sha256": "f39a503284d1db33f3468f00ff4936faafee031396c8e6eb593352a2ba947eb7",
+    "size": 769584,
+    "blob": "b38a9c4a1be19d31736db3a4b45f663ccbb4f83a"
+  },
+  "Luna-Transfer/Sol-Light/15/Draft007/Views/Master-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "working",
+    "original": "4bd6f1cd842e022998e9591677f8253953eb8246bbec02bedb21c0b838e9f1b2",
+    "sha256": "22af0487e725335a3ade1871e2e9eaf0700edaecebf4e3557ccf79bd416a5bc9",
+    "size": 776444,
+    "blob": "c1155220b03a85ba40ea30999a40f54fa74d2577"
+  },
+  "Luna-Transfer/Sol-Light/15/Draft007/Views/Master-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "working",
+    "original": "b5584d36e4df86da305bc31421c34eb40f583d39211cdeecef451cbdc7116a62",
+    "sha256": "2d0e3935cc333c1b27a555b59f9712869de7a129f2b95d00e13c00f34a53d75d",
+    "size": 738850,
+    "blob": "530c3e556eefbb26c83d7a59fe15a001467747d7"
+  },
+  "Luna-Transfer/Sol-Light/15/Draft006/Views/FarLayout.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "working",
+    "original": "3397d88152f9f33881d1a9e31305fdf5b1bcb32e22e02998f7748bdc7c75a26b",
+    "sha256": "d7909b64d18ab15467900a0c8fdb4029d2f5e8473fe55030b41f5bd38a584216",
+    "size": 221769,
+    "blob": "9e3e6fa567c5768c0269fdef212baec09ee76435"
+  },
+  "Luna-Transfer/Sol-Light/15/Draft006/Views/Master-Detail.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "working",
+    "original": "fc931ae6389931169eeef7752900bbdfe3a4ff59291af69b7dbd6e3fe44fc98c",
+    "sha256": "44e8ae26b131b8bdff50a00f758e1f4d1b4d0a9da2ff9c4a0e2bd7010e2aec4f",
+    "size": 803713,
+    "blob": "a88995590f8356dd6d82d3abb422d8acfaf47346"
+  },
+  "Luna-Transfer/Sol-Light/15/Draft006/Views/Master-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "working",
+    "original": "3d2c01ef2c556e37917e36e2e3970b003f169ec23183fa29baf1312f52c03fdb",
+    "sha256": "776d836a49bf22295af34fe2fbf5d58811480f97f55980514580da82d892666e",
+    "size": 758769,
+    "blob": "00dddc9249ea31788b517ce867c4af70e81aa6ef"
+  },
+  "Luna-Transfer/Sol-Light/15/Draft006/Views/Master-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "working",
+    "original": "b6fa328b52baa390a7b399ca13ad4f0bc0e56e3bb62dfba113a9c7d560e44e79",
+    "sha256": "e127c6115e7e07385f4a17e7717161894490db480bdc2b23c0c79f7df546b828",
+    "size": 772544,
+    "blob": "3ab37d455d3ffe6c4a667c2695b71c6879ae35a0"
+  },
+  "Luna-Transfer/Sol-Light/15/Draft006/Views/Master-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "working",
+    "original": "58e31b2b0cd41a3ecda2a2c3d73074564fd91c6ef1a9aceb75c81f80589c042a",
+    "sha256": "95e8425ee72f10b5fba310c174f24536110145f6ba7ad2c4fc9bd4710c936c7b",
+    "size": 736862,
+    "blob": "206ebb82c2eab587300d0b11ceda21ccaecdfba6"
+  },
+  "Luna-Transfer/Sol-Light/15/Draft005/Views/FarLayout.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "working",
+    "original": "599c2828cdfb3f160106fdbabaeb8fcf557706d907f565eef8c5475dff77eaf7",
+    "sha256": "33805c2d91ed21d9a73d2f7e43f6bad58ff63867597ee3f3b473227c44807df7",
+    "size": 224633,
+    "blob": "eafc4ff157b7f8f6c6b54e3f064f6774bb432a49"
+  },
+  "Luna-Transfer/Sol-Light/15/Draft005/Views/Master-Detail.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "working",
+    "original": "324305f045e8daeac5396f5a980c2894245cf8709e615987f3c95903f97f29f6",
+    "sha256": "de9460998c44851bd7946c39263923ceb58c9affc110563b94be4e5e731c5941",
+    "size": 808024,
+    "blob": "7ab5280df7b44dd9283840716b9a680c80cceff7"
+  },
+  "Luna-Transfer/Sol-Light/15/Draft005/Views/Master-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "working",
+    "original": "dedcc35a959fb3ef51cc3f828184721b3f6a7237cafda80102c85131e0176c4d",
+    "sha256": "c4efb7c31d796701541e315941ffb9b4fefd922ca08c3330b7e7c0dd1f726d69",
+    "size": 759861,
+    "blob": "fefda3d4260a293bcaef2172a97ed32a26e37522"
+  },
+  "Luna-Transfer/Sol-Light/15/Draft005/Views/Master-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "working",
+    "original": "7ad76b2bd53fa1afac7b774a9bee02be4cc6840c19acab2c235442d65b28b669",
+    "sha256": "182e0243460704102264386249551b769a7c8f2db2d0ebcbc507ee1ef55dc0f7",
+    "size": 777415,
+    "blob": "7f43fbf8fd73f6a9d50a8e0ddd150ec657237598"
+  },
+  "Luna-Transfer/Sol-Light/15/Draft005/Views/Master-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "working",
+    "original": "f22e9d9abaefc23422d359fac7d3bda1781becc621a4add86e8e009e84a9c79a",
+    "sha256": "6b2ca8d2006568eddff7b17b021319616a72b3ad48e6b94fdc3d9dd2fc7887eb",
+    "size": 737228,
+    "blob": "ee0e77ef8873fea6d04ed850bf8c227ecc04d498"
+  },
+  "Luna-Transfer/Sol-Light/15/Draft004/Views/FarLayout.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "working",
+    "original": "e9e1414c5484a9769467e8c6908013ac18ac75190f9da5984cd8672e78216dc4",
+    "sha256": "96b20ba3d1f54370bbafacb4459685b13996e76d3c22bfbf56594dbc632bf8d0",
+    "size": 224777,
+    "blob": "e9394b1f708ca51dd380c7460f2f8ef4ce867001"
+  },
+  "Luna-Transfer/Sol-Light/15/Draft004/Views/Master-Detail.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "working",
+    "original": "0686e2136ee11ca67fef6e44d9855fdd0d328ecfd927bebd03cde2f640c725f0",
+    "sha256": "5e64295cbb5732bb7de32c2e0a9ddd760513f24fc7bc93116c8e814618b19614",
+    "size": 802454,
+    "blob": "3eb316170efcb0c122ad0c1c0836ecb27b7b6add"
+  },
+  "Luna-Transfer/Sol-Light/15/Draft004/Views/Master-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "working",
+    "original": "cd52b903ade6afb661b4881c2beaa49fc038e4bce4e63e5c19b62d6798245049",
+    "sha256": "f8d470f389bf058b2f3f950bb20a192852e5698f2abcdc03f817eb76bd42dcd2",
+    "size": 765531,
+    "blob": "d3a349f700618af364d8b63404d3a61ddd80321f"
+  },
+  "Luna-Transfer/Sol-Light/15/Draft004/Views/Master-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "working",
+    "original": "960fa500002136101bc76e3dd5067f1ab21e9cd55a80bde3275f56bea2262e85",
+    "sha256": "5933f61370a11c9c501af3d91794d030ba0750168b672bea90933ac66b2c0460",
+    "size": 777804,
+    "blob": "371295df2e28bf7d71299d8faa61084188f23427"
+  },
+  "Luna-Transfer/Sol-Light/15/Draft004/Views/Master-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "working",
+    "original": "3efaa664e6de9a3ee58e108e124b43891e4c3b898535c10ed58aead83035ee92",
+    "sha256": "2596b9b485e6f04a87e4cadc50c4128aee849ad35e5d224adaf296f904a18890",
+    "size": 737793,
+    "blob": "cf63de7ba8df646a9b74c2951af6be3833d3cf6c"
+  },
+  "Luna-Transfer/Sol-Light/15/Draft003/Views/FarLayout.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "working",
+    "original": "88dd21e644c3d63761a5140d7a98c6633ca2d460879ba86b78641c182f5efca9",
+    "sha256": "65eca9c03f77b58109c0100864eae74f2b58ccc721526bf16bb129c8baabf991",
+    "size": 225962,
+    "blob": "b14976590d1a1413c957b2244ea05eb41316fe00"
+  },
+  "Luna-Transfer/Sol-Light/15/Draft003/Views/Master-Detail.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "working",
+    "original": "f2a4e8a6eec79bb50d4889dbcc08eab5f226c11fc365596e1e522886d10e7a7d",
+    "sha256": "69d47759584d8df46e0a1863a5e5b670f70466aeed82ecda13c8c7da826a25ae",
+    "size": 813901,
+    "blob": "40862dc4d498eb166a78a69c86993db9abce63b0"
+  },
+  "Luna-Transfer/Sol-Light/15/Draft003/Views/Master-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "working",
+    "original": "ea95ae4938f4c7d03013ec95dcfdeff170010b636ad8cdb9297812b5bc5107b5",
+    "sha256": "ec39c16f859486fdcfb5d661c3d73acfeac87556f543e6ff3a5a95912c7a8039",
+    "size": 765676,
+    "blob": "b5f3829dbf00935870a37f628ab25dc383f78c1b"
+  },
+  "Luna-Transfer/Sol-Light/15/Draft003/Views/Master-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "working",
+    "original": "3266e2aafd6e87b988d7a1f7e44f07588d6b93f839ae934ef3f795a642d526a9",
+    "sha256": "537afd29b06beef550842bcbeeaf2de6e1df802a193ae11d91e942260c6370d3",
+    "size": 777158,
+    "blob": "52ffd571049677570924ec952a4178e0f59df186"
+  },
+  "Luna-Transfer/Sol-Light/15/Draft003/Views/Master-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "working",
+    "original": "7bac6ea2ede0b9a6a46e11c35535c82e213a21d3fbe07f04bddfa5a5bae6b3a7",
+    "sha256": "d8138e430e4e6082b70f401b5777e2e9c757e97f68675eefa67d63d7c060f32d",
+    "size": 737264,
+    "blob": "3a6c8d4d47c24f17563d3a35cdbc3966d1184179"
+  },
+  "Luna-Transfer/Sol-Light/15/Delivery/Game/LOD0.glb": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "glb",
+    "status": "scored export",
+    "original": "58ddc9bc100dec16064559fb083ffeaac0e49aedb09050a7f16042cb49b526fa",
+    "sha256": "58ddc9bc100dec16064559fb083ffeaac0e49aedb09050a7f16042cb49b526fa",
+    "size": 6657280,
+    "blob": "a627afe084baabf2320b90b61cb7e90cbc77bf6b"
+  },
+  "Luna-Transfer/Sol-Light/15/Delivery/Game/LOD1.glb": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "glb",
+    "status": "scored export",
+    "original": "f0ce58ffc6125b58684fac54ad38e695189b223c295e470a13f631a594afa6cf",
+    "sha256": "f0ce58ffc6125b58684fac54ad38e695189b223c295e470a13f631a594afa6cf",
+    "size": 3107740,
+    "blob": "ed82da7e35a07d7721d33c1f442d8e245de5d8b3"
+  },
+  "Luna-Transfer/Sol-Light/15/Delivery/Game/LOD2.glb": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "glb",
+    "status": "scored export",
+    "original": "4ebe43d4841dd66a14c59bd2b37295ec1bc7c3a6ca7f970c3e7f41421d39bf8c",
+    "sha256": "4ebe43d4841dd66a14c59bd2b37295ec1bc7c3a6ca7f970c3e7f41421d39bf8c",
+    "size": 2013852,
+    "blob": "34dba16936fc6fe06af1d42ed9df8882904ea4e6"
+  },
+  "Luna-Transfer/Sol-Light/15/Delivery/Review/LOD0-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "evidence",
+    "original": "5ba52e68088edc7267c8e9ce4c238a2d348b6bd1e15448f472265a2445a79a62",
+    "sha256": "5ac3bdbc30e75b4c85f376f5c2a0b10685064450d1dc5fa9000bdd4edacc56dc",
+    "size": 1475819,
+    "blob": "5c9c72b7a552cc97fc134c4ef5e7cc6b5d8f5711"
+  },
+  "Luna-Transfer/Sol-Light/15/Delivery/Review/LOD0-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "evidence",
+    "original": "9e616d0a680a3ea3954e7390daf68b95ca58adb73e0532ffff4a5ea9d9def701",
+    "sha256": "c963db1be2b51cf1dac16308819911dbba4e2db6e6540e2cb5af7621d7ee2891",
+    "size": 1486875,
+    "blob": "a7a9e1d4613a6c8b61fcb86cb9e564053a8d4953"
+  },
+  "Luna-Transfer/Sol-Light/15/Delivery/Review/LOD0-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "evidence",
+    "original": "b36b4219dccacf3047697fb10c0a9aa3afdf2157ebdf7eff9b98faf3ebd63de3",
+    "sha256": "8d0cc07326e858201a8bc456bda8554812029472747398ec631e3160c311685c",
+    "size": 1416083,
+    "blob": "689b6162f31526a2354836a6efcf9bbcf480a2eb"
+  },
+  "Luna-Transfer/Sol-Light/15/Delivery/Review/LOD1-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "evidence",
+    "original": "8c49bf8845ea4681b689c818155d12406eeb4cbcabf6308640e99f07187b36c4",
+    "sha256": "51560314f74c7897d4963905360ba61030aebf6b0b6ced8e8ba863bc5b499c13",
+    "size": 1432358,
+    "blob": "10c42fe3a0679265a2b8aeaf16ba14b84ae96473"
+  },
+  "Luna-Transfer/Sol-Light/15/Delivery/Review/LOD1-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "evidence",
+    "original": "08765373bba43539fd36410937c4db5cdaa182257cc7b0f39a681502294b3585",
+    "sha256": "80de88c57a3c4c80ff7feb7e576c66356b84cd71991c168753045db560ee606b",
+    "size": 1444840,
+    "blob": "425914e32eed5ff662f04cf4ea83cfaf4459145c"
+  },
+  "Luna-Transfer/Sol-Light/15/Delivery/Review/LOD1-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "evidence",
+    "original": "09f3b961b28edbaddd2fd2e9c66b07e02278f05d43b6346a892228e44d65cac6",
+    "sha256": "e7c6c2785a9d73fe78aac09457e8422fc830fd4c33407d85b9dd9a405da98724",
+    "size": 1395072,
+    "blob": "8ef61d91339d565a6c69f221e28d76942be6bcd0"
+  },
+  "Luna-Transfer/Sol-Light/15/Delivery/Review/LOD2-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "evidence",
+    "original": "ac2bc96ded354dcb10d499dea48c999ed3986ec685e8cdec4c2621549e4b66d1",
+    "sha256": "b7740f3a51257b53aed360c1c165c1ddeddd8deea38730754ed1b208d3787b3e",
+    "size": 1407566,
+    "blob": "eace8465d9bd40dbe66b880ddc441683602eb0ca"
+  },
+  "Luna-Transfer/Sol-Light/15/Delivery/Review/LOD2-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "evidence",
+    "original": "88eb09042a8eda2c80a947e7922b5821846ec8e301e74d5a29f81a689cfca72d",
+    "sha256": "b4ff9135f53af8d0e75ca75e1c5078d4de1a913612d88a28e237dc2a073e318d",
+    "size": 1434944,
+    "blob": "0f9675ced33e1a9a1a5fa5bd7c09bec33fef6811"
+  },
+  "Luna-Transfer/Sol-Light/15/Delivery/Review/LOD2-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "evidence",
+    "original": "58d8bb169bf56ad394f412a94a16d860fd77960ee500773b05d862cf4f9c8e6a",
+    "sha256": "0e633a69cec5886401ecf6f7f7b2abbd564048854b6bd82a9032eaf775fb3aba",
+    "size": 1354005,
+    "blob": "30c65099ad50ea1ad13eecbb78691a2b9f8fd220"
+  },
+  "Luna-Transfer/Sol-Light/15/Delivery/Review/Master-Front.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "evidence",
+    "original": "68daab3526e2576ebdaaed4fe606b30fb14347b1e53aa23ce5f9d2d0d16d4e63",
+    "sha256": "70723498b3c72fe74ceb1222a0e6cbcf885c1972166f92bc349922f5b66cbb9d",
+    "size": 1487577,
+    "blob": "f5ba26874b4041522a21e916e8e3d13d5ec08815"
+  },
+  "Luna-Transfer/Sol-Light/15/Delivery/Review/Master-Hero.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "evidence",
+    "original": "010500bf35d3b5e2971bc52e35e335629594c16cea8ca702fa1b1c56c91fab9d",
+    "sha256": "8f9e881968c6fcd4f55019346a4d3f420de8eec1b98f2177ca57c349f29568b6",
+    "size": 1492639,
+    "blob": "f4f0627bb98b264f99fe83e1efb9f74cde945dac"
+  },
+  "Luna-Transfer/Sol-Light/15/Delivery/Review/Master-Reverse.png": {
+    "benchmark": "Luna-Transfer/Sol-Light/15",
+    "kind": "png",
+    "status": "evidence",
+    "original": "53a729152b8ca5c1bca2fbd4d0b100fb15f4fd69156ecc911b9e36a047c602c7",
+    "sha256": "2c36d8fe6a92a839bbff327a6f7b26d5e55731af01bc5660da1e3f313aecdea1",
+    "size": 1419275,
+    "blob": "9c230d8c70597f666c951cb9c3298466a2d54fef"
   }
 }

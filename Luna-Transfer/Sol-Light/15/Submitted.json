@@ -1,0 +1,11 @@
+{
+  "source": {
+    "model.py": "fa50ea71a9f5150a17129c8315c4c1e184ed0a6a1de651ddaf32d12fd4e83fea",
+    "Plan.json": "7a63d1d1ae91c54eb4787ec4345688da7684fc3c51361dd4ea89acf0d930e058",
+    "Target.txt": "a96e6de9f1c025473bb7927aaf67cd77db960371b595ce72201d10d60092c427",
+    "Guide.md": "3945807c7ac998284e786b1bff2d7466bae230dfa3923f5d79a00cc2f10b8abe"
+  },
+  "master": "1325bf5d2adf5dad09daa8b290199f1bc13e23ac971e04738897acdb5f093cc3",
+  "evidence": "761f605192bd1c6960de4509df30ca62daad74fb457e4aee5f4a1255282198c1",
+  "draft": "Draft008"
+}

@@ -1802,5 +1802,353 @@
       1024,
       512
     ]
+  },
+  "Luna-Transfer/Sol-Light/12": {
+    "folder": "Luna-Transfer/Sol-Light/12",
+    "subject": "Mechanical parking meter",
+    "artist": "gpt-6.2-sol / low",
+    "studio": "gpt-6.2-sol / low",
+    "critic": "gpt-6.2-sol / low",
+    "notes": "Below / Draft011",
+    "evidence": "Independent host role records. The verdict applies only to the submitted draft. The analyst and kit maintenance are excluded.",
+    "preflight": "gpt-6.2-sol / low",
+    "usage": {
+      "series12": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 12,
+        "views": 1,
+        "uncached": 35811,
+        "output": 7781,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "studio12": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 3,
+        "uncached": 14551,
+        "output": 2902,
+        "completed": true,
+        "efforts": [
+          "low"
+        ],
+        "viewEvidence": "Image-bearing tool results including reference or draft boards"
+      },
+      "quality12": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 5,
+        "uncached": 35366,
+        "output": 3598,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "judge12": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 3,
+        "uncached": 18360,
+        "output": 886,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      }
+    },
+    "sessions": {
+      "artist": "series12",
+      "studio": "studio12",
+      "preflight": "quality12",
+      "final critic": "judge12"
+    },
+    "drafts": 11,
+    "submitted": "Draft011",
+    "scores": {
+      "form": 3,
+      "assembly": 3,
+      "finish": 2,
+      "detail": 3,
+      "game": 3
+    },
+    "blockers": [
+      "Straight streaks across the circular bezel and pervasive coarse paint mottling undermine the machined and cast finishes in both hero views."
+    ],
+    "lesson": "Inspect the bezel in close view. Brushing should follow its machined shape and rain should break around ridges. Leave clean intact paint between contact zones and avoid uniform coarse mottling.",
+    "triangles": [
+      48712,
+      36072,
+      15992
+    ],
+    "atlases": [
+      2048,
+      1024,
+      1024
+    ]
+  },
+  "Luna-Transfer/Sol-Light/13": {
+    "folder": "Luna-Transfer/Sol-Light/13",
+    "subject": "Rugged field audio recorder",
+    "artist": "gpt-6.2-sol / low",
+    "studio": "gpt-6.2-sol / low",
+    "critic": "gpt-6.2-sol / low",
+    "notes": "Below / Draft007",
+    "evidence": "Independent host role records. The verdict applies only to the submitted draft. The analyst and kit maintenance are excluded.",
+    "preflight": "gpt-6.2-sol / low",
+    "usage": {
+      "series13": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 8,
+        "views": 1,
+        "uncached": 22706,
+        "output": 4860,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "studio13": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 2,
+        "uncached": 29370,
+        "output": 3793,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "quality13": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 2,
+        "uncached": 28932,
+        "output": 2933,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "judge13": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 2,
+        "uncached": 18457,
+        "output": 936,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      }
+    },
+    "sessions": {
+      "artist": "series13",
+      "studio": "studio13",
+      "preflight": "quality13",
+      "final critic": "judge13"
+    },
+    "drafts": 7,
+    "submitted": "Draft007",
+    "scores": {
+      "form": 3,
+      "assembly": 2,
+      "finish": 2,
+      "detail": 3,
+      "game": 3
+    },
+    "blockers": [
+      "The rear clip ends flat against the cover with no visible entry flare or clearance for a belt.",
+      "The exposed grip and base edges lack the localized wear that makes the reference finish convincing."
+    ],
+    "lesson": "Show the usable gap under each clip, the flared entry for a strap and a believable mounting point. A clip that ends flat on the cover needs a visible spring path or opening.",
+    "triangles": [
+      55448,
+      36472,
+      30868
+    ],
+    "atlases": [
+      2048,
+      1024,
+      1024
+    ]
+  },
+  "Luna-Transfer/Sol-Light/14": {
+    "folder": "Luna-Transfer/Sol-Light/14",
+    "subject": "Bench soldering station",
+    "artist": "gpt-6.2-sol / low",
+    "studio": "gpt-6.2-sol / low",
+    "critic": "gpt-6.2-sol / low",
+    "notes": "Below / Draft006",
+    "evidence": "Independent host role records. The verdict applies only to the submitted draft. The analyst and kit maintenance are excluded.",
+    "referenceLimit": "The artist and finisher could retrieve product descriptions. Direct inspection of the manufacturer photographs was unavailable.",
+    "preflight": "None",
+    "usage": {
+      "series14": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 17,
+        "views": 1,
+        "uncached": 39684,
+        "output": 8770,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "studio14": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 7,
+        "views": 2,
+        "uncached": 28140,
+        "output": 2698,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "judge14": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 2,
+        "uncached": 18254,
+        "output": 805,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      }
+    },
+    "sessions": {
+      "artist": "series14",
+      "studio": "studio14",
+      "final critic": "judge14"
+    },
+    "drafts": 6,
+    "submitted": "Draft006",
+    "scores": {
+      "form": 3,
+      "assembly": 3,
+      "finish": 2,
+      "detail": 2,
+      "game": 3
+    },
+    "blockers": [
+      "Coarse mottling across the shell and pristine touch surfaces weaken the material distinction.",
+      "Featureless front fasteners and chunky cleaner fill lack convincing small-scale construction."
+    ],
+    "lesson": "Inspect a close crop of fastener drives, woven or fibrous inserts and the keys. Limit coarse paint variation and leave localized abrasion where fingers touch the controls.",
+    "triangles": [
+      28668,
+      23328,
+      20056
+    ],
+    "atlases": [
+      2048,
+      1024,
+      512
+    ]
+  },
+  "Luna-Transfer/Sol-Light/15": {
+    "folder": "Luna-Transfer/Sol-Light/15",
+    "subject": "Mechanical panel chronometer",
+    "artist": "gpt-6.2-sol / low",
+    "studio": "gpt-6.2-sol / low",
+    "critic": "gpt-6.2-sol / low",
+    "notes": "Below / Draft008",
+    "evidence": "Independent host role records. The verdict applies only to the submitted draft. The analyst and kit maintenance are excluded.",
+    "preflight": "None",
+    "usage": {
+      "series15": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 3,
+        "views": 1,
+        "uncached": 35265,
+        "output": 9230,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "studio15": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 2,
+        "uncached": 28079,
+        "output": 2645,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "judge15": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 3,
+        "uncached": 18204,
+        "output": 824,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      }
+    },
+    "sessions": {
+      "artist": "series15",
+      "studio": "studio15",
+      "final critic": "judge15"
+    },
+    "drafts": 8,
+    "submitted": "Draft008",
+    "scores": {
+      "form": 3,
+      "assembly": 3,
+      "finish": 2,
+      "detail": 3,
+      "game": 3
+    },
+    "blockers": [
+      "The smooth barrel, uniformly polished fasteners and abrupt boundary between bottom grime and clean exposed edge make the housing look materially cheaper than Relay."
+    ],
+    "lesson": "Follow the highlight from the broad face across the bevel. Vary the edge rub with exposure and inspect the overlap between grime and bare substrate. Avoid a clean strip between a worn base and the rim.",
+    "triangles": [
+      41508,
+      28368,
+      20368
+    ],
+    "atlases": [
+      2048,
+      1024,
+      512
+    ]
   }
 }

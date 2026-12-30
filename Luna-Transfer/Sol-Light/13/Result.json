@@ -1,0 +1,172 @@
+{
+  "number": 13,
+  "target": "Rugged field audio recorder",
+  "artist": {
+    "models": [
+      "gpt-6.2-sol"
+    ],
+    "web": 8,
+    "views": 1,
+    "uncached": 22706,
+    "output": 4860,
+    "completed": true,
+    "efforts": [
+      "low"
+    ]
+  },
+  "judge": {
+    "models": [
+      "gpt-6.2-sol"
+    ],
+    "web": 0,
+    "views": 2,
+    "uncached": 18457,
+    "output": 936,
+    "completed": true,
+    "efforts": [
+      "low"
+    ]
+  },
+  "critic": {
+    "quality": "below",
+    "scores": {
+      "form": 3,
+      "assembly": 2,
+      "finish": 2,
+      "detail": 3,
+      "game": 3
+    },
+    "comparison": "The twin grilles and clear stereo display give the recorder a strong silhouette and readable controls. Assembly is weakest. Relay's handle seats, pivot hardware and gasketed panels show how parts fit together. Here the microphone blocks and straight rear clip look stacked onto the housing.",
+    "reverse": "The brushed clip projects from a two-screw spacer and ends square over the ribbed battery cover. Four raised polarity tiles sit on the cover. Side grip ribs terminate abruptly against the smooth vertical rails. The feet cast convincing contact shadows.",
+    "surface": "The close view shows dark mottling around the bezel and patches on the key faces. The grip ribs and exposed feet retain uniformly clean highlights. Relay's worn lower bumper and brushed handle show more convincing differences between handling and abrasion.",
+    "export": "Near retains the master mesh pattern, screw slots and legends. At 320 pixels the grille tops flatten and secondary lettering softens, but the cages, display and red record button stay distinct. At 150 pixels the fasteners darken and the dial simplifies while the twin heads, screen, button row and metal collars remain clear.",
+    "blockers": [
+      "The rear clip ends flat against the cover with no visible entry flare or clearance for a belt.",
+      "The exposed grip and base edges lack the localized wear that makes the reference finish convincing."
+    ],
+    "lesson": "Check spring clips in profile and verify that a strip of fabric can enter beneath the tip."
+  },
+  "studio": {
+    "studio13": {
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "web": 0,
+      "views": 2,
+      "uncached": 29370,
+      "output": 3793,
+      "completed": true,
+      "efforts": [
+        "low"
+      ]
+    },
+    "quality13": {
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "web": 0,
+      "views": 2,
+      "uncached": 28932,
+      "output": 2933,
+      "completed": true,
+      "efforts": [
+        "low"
+      ]
+    }
+  },
+  "drafts": 7,
+  "rule": "Show the usable gap under each clip, the flared entry for a strap and a believable mounting point. A clip that ends flat on the cover needs a visible spring path or opening.",
+  "accepted": false,
+  "gates": [],
+  "previous": "8257baa7f9d294025b248a7c67f1c5f949a930ed434a557a308396c55c8e4b63",
+  "geometry": "4018f5f38800976f2549981d8700826e019977151825017291f9bd6fb72be054",
+  "levels": [
+    {
+      "sha256": "3850a7606dee80fbaf4794333bd2a7d50026c2f3a3739ea045620875e1b6828e",
+      "triangles": 55448,
+      "vertices": 80741,
+      "bytes": 10436092,
+      "validatorSHA256": "9ca2af0ea354cfaefa65b49c25cd8e37b267e00293b9d4ba0cbfa87987c94ac1",
+      "uvSHA256": "4cb64c1a91afcd72276c8c61b3b45a90c728109814fd4875834662df57683c06",
+      "groupsSHA256": "60db09ce02d00a08fc7417ddddcf5a663878c5f2cc5292822f4169cf767faaca",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 2592.6085557,
+        "p05": 2660.4810394,
+        "p50": 2676.9956754,
+        "p95": 2677.0201813,
+        "p99": 2677.0850995,
+        "max": 2692.3615567,
+        "mean": 2675.1658943
+      },
+      "atlas": 2048,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    },
+    {
+      "sha256": "aaf1de1cd54b0aeaa4c865b0f50ccad4e1a3cb6dceeb067cec6239e205efa581",
+      "triangles": 36472,
+      "vertices": 54658,
+      "bytes": 4413152,
+      "validatorSHA256": "dfea6e7ad22989b4d5eb9aaf7ca497270fcd19764608ed0f2fa9244b4bab913e",
+      "uvSHA256": "1d6f883326209dc0b96f606e3d74001bdf565794d63aa2210fd9bceef5a30a56",
+      "groupsSHA256": "eb2570d22983b14891dd13002bdfc19e315cdb621a683e9f7d91c16ff087761e",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 1017.23924,
+        "p05": 1049.7553618,
+        "p50": 1049.7827802,
+        "p95": 1049.7956898,
+        "p99": 1049.8182805,
+        "max": 1052.5640646,
+        "mean": 1049.2341004
+      },
+      "atlas": 1024,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    },
+    {
+      "sha256": "aefe150a59fa5c7b73e943d93a5c052ad813dd668e44b42c4f3a6c391b101313",
+      "triangles": 30868,
+      "vertices": 48026,
+      "bytes": 4058388,
+      "validatorSHA256": "2f50b247b02ac488bbb17c11add444e0681e78cce0afc706df73480906b5e107",
+      "uvSHA256": "91f0c1f29062ccb265c57547f889ae1ec3b77cb111a4f2f3e42194c208ba2ae9",
+      "groupsSHA256": "211fb3d6e364c032bffb638289679d2c250fcf490510af3c90f561fdca087af4",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 1020.2046246,
+        "p05": 1052.4511908,
+        "p50": 1052.4678735,
+        "p95": 1052.4782123,
+        "p99": 1052.5024064,
+        "max": 1055.9762449,
+        "mean": 1052.0983602
+      },
+      "atlas": 1024,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    }
+  ],
+  "submission": "24219adda936896e6b84d74c445d1836340e575a836c0b18a6fb8ef0757c4671",
+  "report": "20765a9765b9dbfad0584640cfddffb2fc13c7ab106c8e9aa6d97c2533710afa",
+  "detail": "4a67b32fcf920a8ad63049d4d8d74bb5f833f159ef37752354241edddf6befef"
+}
