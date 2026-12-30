@@ -50,7 +50,7 @@ def coordinates(mesh, local):
         mesh.uv_layers.new(name=SOURCE_UV).data.foreach_set("uv", values.ravel())
 
 
-def collect(warnings, sources=None, targets=(), transfers=None, adaptive=None):
+def collect(warnings, sources=None, targets=(), transfers=None, adaptive=None, marks=()):
     scene = bpy.context.scene
     scale = scene.unit_settings.scale_length if scene.unit_settings.system != 'NONE' else 1
     graph = bpy.context.evaluated_depsgraph_get()
@@ -98,7 +98,7 @@ def collect(warnings, sources=None, targets=(), transfers=None, adaptive=None):
             record['partIndex'] = len(parts)
             transfers.append(record)
             positions = array(mesh.vertices, "co", 3)
-        elif adaptive and ob.type == 'MESH' and lod >= adaptive['level']:
+        elif adaptive and ob.type == 'MESH' and lod >= adaptive['level'] and ob.name not in marks:
             import adaptive as reducer
             mesh = reducer.reduce_part(ob.name, mesh, positions, evaluated.matrix_world, adaptive)
             positions = array(mesh.vertices, "co", 3)
@@ -353,7 +353,7 @@ def distorted(mesh):
     return bool(np.any(trace/(area*det)>2.45))
 
 
-def simplify(result, parts, ratio, warnings):
+def simplify(result, parts, ratio, warnings, locked=()):
     """Limit collapse to selected interiors. Reject changes to part envelopes."""
     import bmesh
     original = result.data.copy()
@@ -363,7 +363,7 @@ def simplify(result, parts, ratio, warnings):
     bm = bmesh.from_edit_mesh(result.data)
     ids = bm.verts.layers.int[PART_ID]
     uv = bm.loops.layers.uv[UV]
-    eligible = [faces >= 128 for _, _, _, faces in parts]
+    eligible = [faces >= 128 and i not in locked for i, (_, _, _, faces) in enumerate(parts)]
     for v in bm.verts:
         if not eligible[v[ids]] or not v.is_manifold or v.is_boundary:
             continue
@@ -402,7 +402,7 @@ def simplify(result, parts, ratio, warnings):
         bpy.data.meshes.remove(original)
 
 
-def build_level(ob, parts, scale, material, level, ratio, warnings):
+def build_level(ob, parts, scale, material, level, ratio, warnings, removed=(), locked=()):
     import bmesh
     mesh = ob.data.copy()
     mesh.materials.clear()
@@ -416,7 +416,7 @@ def build_level(ob, parts, scale, material, level, ratio, warnings):
         bm = bmesh.new()
         bm.from_mesh(mesh)
         ids = bm.verts.layers.int[PART_ID]
-        remove = [vert for vert in bm.verts if parts[vert[ids]][2] < level]
+        remove = [vert for vert in bm.verts if parts[vert[ids]][2] < level or vert[ids] in removed]
         if remove:
             bmesh.ops.delete(bm, geom=remove, context='VERTS')
             bm.to_mesh(mesh)
@@ -426,7 +426,7 @@ def build_level(ob, parts, scale, material, level, ratio, warnings):
     bpy.context.scene.collection.objects.link(result)
     select([result])
     if ratio < 1:
-        simplify(result, parts, ratio, warnings)
+        simplify(result, parts, ratio, warnings, locked)
     return result
 
 
@@ -499,6 +499,7 @@ def main():
     parser.add_argument("output", type=Path)
     parser.add_argument("--size", type=int, choices=(256, 512, 1024, 2048, 4096), default=2048)
     parser.add_argument('--bake-parts', nargs='+', default=[], metavar='GRIP')
+    parser.add_argument('--decals', choices=['auto'], help='Bake tagged ink at LOD1/2 and tagged fasteners at LOD2')
     parser.add_argument('--adaptive', nargs=2, type=int, metavar=('MID_PX', 'FAR_PX'))
     parser.add_argument('--protect-parts', nargs='+', default=[], metavar='PART')
     parser.add_argument("--ratios", nargs=2, type=float, default=(1, 1), metavar=("MID", "FAR"))
@@ -519,6 +520,11 @@ def main():
     if bpy.context.mode != 'OBJECT':
         bpy.ops.object.mode_set(mode='OBJECT')
     warnings = []
+    marks = {}
+    decal_transfers, decal_skipped = [], []
+    if args.decals:
+        import decals
+        marks = decals.candidates(bpy.context.scene.objects, args.protect_parts)
     sources = list(bpy.context.scene.objects) if args.bake_parts or args.adaptive else None
     transfers = []
     adaptive = []
@@ -544,13 +550,14 @@ def main():
     output.mkdir(parents=True, exist_ok=True)
     levels = []
     previous = None
+    prior_removed = set()
     for level, ratio in enumerate([1, *args.ratios]):
         if level and args.adaptive:
             previous = None
             state = dict(level=level, pixels=args.adaptive[level-1], spanUnits=span,
                          limitPx=.4, protected=args.protect_parts, parts=[])
             records = []
-            parts,_ = collect(warnings, sources, args.bake_parts, records, state)
+            parts,_ = collect(warnings, sources, args.bake_parts, records, state, marks)
             ob = atlas(parts,args.size)
             images = bake(ob,args.size,warnings,records)
             material = runtime_material(images)
@@ -566,7 +573,23 @@ def main():
             ob = atlas(parts,args.size)
             images = bake(ob,args.size,warnings,transfers)
             material = runtime_material(images)
-        current = build_level(ob, parts, scale, material, level, ratio, warnings)
+        removed, locked = set(), set()
+        runtime = material
+        if level and args.decals:
+            # Preserve explicitly tagged hardware until its replacement is verified.
+            parts = [(obj,name,2 if name in marks and marks[name][2] is not None else last,faces)
+                     for obj,name,last,faces in parts]
+            painted, succeeded, skipped = decals.transfer(ob,parts,images,scale,level,marks,UV,PART_ID,array)
+            decal_transfers.extend(succeeded)
+            decal_skipped.extend(skipped)
+            if succeeded:
+                runtime = runtime_material(painted)
+                removed = {row['markIndex'] for row in succeeded}
+                locked = {row['hostIndex'] for row in succeeded}
+            if prior_removed-removed:
+                previous = None  # Never inherit a mesh missing an unverified mark.
+        keep_shape = locked | {i for i,(_,name,_,_) in enumerate(parts) if name in marks}
+        current = build_level(ob, parts, scale, runtime, level, ratio, warnings, removed, keep_shape)
         current.data.calc_loop_triangles()
         inherited = bool(previous and len(current.data.loop_triangles) >= levels[-1]['triangles'])
         if inherited:
@@ -574,14 +597,21 @@ def main():
             # preceding accepted level. Remove detail from that level instead.
             # Its positions are already in metres and its atlas is unchanged.
             bpy.data.objects.remove(current,do_unlink=True)
-            current = build_level(previous,parts,1.,material,level,1.,warnings)
+            current = build_level(previous,parts,1.,runtime,level,1.,warnings,removed)
             warnings.append(f"LOD{level}: inherited LOD{level-1} with distance tags applied")
+        if removed:
+            present = np.empty(len(current.data.vertices),dtype=np.int32)
+            current.data.attributes[PART_ID].data.foreach_get('value',present)
+            if removed.intersection(present) or not locked.issubset(present):
+                raise RuntimeError(f'LOD{level}: failed to replace ink geometry on its host')
         report = export(output / f"LOD{level}.glb")
         report['inherited'] = inherited
         if levels and report['triangles'] > levels[-1]['triangles']:
             raise ValueError('A farther mesh grew after the fallback')
         previous = current
-        report["parts"] = [name for _, name, last, _ in parts if last >= level]
+        prior_removed = removed
+        report["parts"] = [name for i, (_, name, last, _) in enumerate(parts)
+                           if last >= level and i not in removed]
         report["ratio_requested"] = ratio
         if levels and report['triangles'] >= levels[-1]['triangles']:
             warnings.append(f"LOD{level}: no triangle reduction")
@@ -598,6 +628,11 @@ def main():
     if adaptive:
         report['adaptive'] = adaptive
         report['limitations'][1] = 'Separate atlases per level. Chord tolerance applies to reduced rings only. No AO.'
+    if args.decals:
+        report.update(decalTransfers=decal_transfers, decalSkipped=decal_skipped)
+        if decal_transfers and not adaptive:
+            report['limitations'][1] = 'Separate base colour and metallic/roughness atlases for distant prints. No AO.'
+        report['limitations'].append('Opaque prints and tagged fastener footprints only. Inspect legibility at target size.')
     (output / "Export.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
     print("Exported triangles", [item["triangles"] for item in levels], "warnings", report["warnings"])
 

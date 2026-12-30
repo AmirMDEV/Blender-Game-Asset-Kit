@@ -121,6 +121,8 @@ def main():
     parser.add_argument('--game', type=Path, help='Folder with LOD0.glb to LOD2.glb')
     parser.add_argument('--samples', type=int, default=12)
     parser.add_argument('--width', type=int, default=1440)
+    parser.add_argument('--front', choices=['YNEG','XNEG'], default='YNEG')
+    parser.add_argument('--ev',type=float,default=.1,help='Fixed shared exposure in stops')
     parser.add_argument('--aspect', type=float, default=1.72, help='Width divided by height, 1 to 3')
     parser.add_argument('--views', nargs='+', choices=tuple(VIEWS), default=tuple(VIEWS))
     parser.add_argument('--detail-mm', type=float, nargs=4, metavar=('X','Y','Z','WIDTH'),
@@ -128,6 +130,8 @@ def main():
     parser.add_argument('--proof', action='store_true', help='Add a neutral clay master')
     args = parser.parse_args(sys.argv[sys.argv.index('--')+1:])
     out = args.out.resolve()
+    if args.front=='XNEG':
+        VIEWS.update(Hero=(-.87,-1,.46),Front=(-1,0,0),Reverse=(.66,1,.35),Detail=(-1,-.42,.27))
     out.mkdir(parents=True, exist_ok=False)
     paths = {'Master':args.master.resolve(strict=True)}
     if args.game:
@@ -145,6 +149,7 @@ def main():
             scale = float(max(high-low))
             floor_z = float(low[2])-scale*.0001
         camera,ground = setup(scene,center,scale,args.samples)
+        scene.view_settings.exposure=args.ev
         ground.location.z = floor_z
         records[name] = dict(min_m=low.tolist(),max_m=high.tolist(),vertices=len(points))
         views = list(args.views)

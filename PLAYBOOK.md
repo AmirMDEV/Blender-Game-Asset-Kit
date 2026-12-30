@@ -11,6 +11,12 @@ Start in the repository root. Pick the job before opening the detailed guides. A
 
 ## One assignment, one record
 
+For a sheet-metal housing start with the [assembly plan](portable/PLAN.md). The coordinator supplies measured section limits and identifies fixed centres. The artist chooses parts, pigment, local wear and treatment decisions. Compile the data once. Retain the original input hashes and every failed first submission. A replay with revised tools counts separately.
+
+Use the [production card and receipt](portable/RECEIPT.md) to keep setup, required parts, switch distances, print transfers, comparisons and timing consistent. Never score your own submission. Reject uniform wear stamps, unreadable type, implausible joints and visible bake damage even if every mechanical test passes.
+
+For a measured section use [form and manufacture](portable/FORM.md) to compile references into the actual boundary, compare three projected silhouettes to unrelated products and apply [process-specific finishes](portable/FOUNDRY.md). Use `portable/proof.py` with `--paired` for one submission with a clean replay. Use `portable/deliver.py` with `--adaptive MID FAR --decals auto` for distance-specific print transfer.
+
 Before reusing a recipe, compare the last unrelated product with this brief. Sketch the load path, operating gesture, openings and characteristic section in grey. Keep features supported by the new references. If the same frame, knob and plaque could switch products unchanged, redesign those interfaces first. A fixed drawing can force repetition. Record that constraint and preserve the drawing in benchmark runs.
 
 For handled equipment issue clean and worn renders from the same camera. Record the contact, damaged layer, exposed material and a nearby sheltered control. [Measure local changes](portable/WEAR.md) at viewing size. Let a separate reviewer judge both the master and reimport with the [independent scorecard](portable/GRADE.md). Send only the review subfolder. Any blocker or score below three reopens that stage. Preserve the failed pack and repeat with fresh files.

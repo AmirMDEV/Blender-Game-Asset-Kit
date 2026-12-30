@@ -14,6 +14,7 @@ out = Path(args[1]).resolve()
 out.mkdir(parents=True, exist_ok=False)
 c.reset()
 used = '--clean' not in args[2:]
+process = '--process' in args[2:]
 
 
 def wear(material, *sites, **kwargs):
@@ -55,8 +56,12 @@ def type_top(name, text, x, y, z, size, mat):
 def screw(name, x, y, z, rear=False, angle=.46):
     sign = 1 if rear else -1
     disc(name+' well', [(y-sign*.06,2.48),(y+sign*.05,2.48)], z, shadow, x,1,24)
-    disc(name+' dome', [(y,2.1),(y+sign*.28,2.1),(y+sign*.61,1.72)],
-         z, steel, x,1,24)
+    dome=disc(name+' dome', [(y,2.1),(y+sign*.28,2.1),(y+sign*.61,1.72)],
+              z, steel, x,1,24)
+    if process and rear:
+        import decals
+        host='Flute 00' if name=='Cage lock' else 'Bell'
+        decals.fastener(dome,host,'+Y',slot_angle=angle)
     rings = [[(x+u*cos(angle)-v*sin(angle),y+sign*d,z+v*cos(angle)+u*sin(angle))
               for u,v in outline(1.66,.35,.26,2)] for d in (.59,.65)]
     c._rings(name+' drive',rings,shadow,0,False)
@@ -73,8 +78,9 @@ stamp = c.finish('Printer black',(.023,.028,.024),0,.53)
 enamel = wear(c.finish('Oatmeal baked enamel',(.642,.511,.319),0,.35,'cast',.12,.012),
     ((-23,-25.8,101.2),(5.7,3.1,1.75)), ((-15,-27,101.4),(2,2,.8)),
     ((-29,-22.5,98.2),(1.25,1.8,1.55)), ((20,-26.6,107),(3.6,2.1,1.3)),
-    ((-32,-18.5,174),(3.5,3.2,6)), ((-23,-23.6,181),(2.4,2.2,1.1)),
-    ((19,-26.6,176.6),(3.1,1.1,.92)), ((-38,7,168),(1.7,2.5,5.5)),
+    ((-32,-18.5,174),(3.5,3.2,6)),
+    *([] if process else [((-23,-23.6,181),(2.4,2.2,1.1)),((19,-26.6,176.6),(3.1,1.1,.92))]),
+    ((-38,7,168),(1.7,2.5,5.5)),
     ((25,31,100),(3.8,2.5,2)), ((-9,32,179),(4,2,2.5)),
     ((-5,-27,121),(.85,1.2,6)), ((0,-27,171.5),(5,1.7,1.1)),
     core=(.38,.31,.21))
@@ -313,4 +319,15 @@ plug('Shield',[(-12,5.04),(-14,5.04),(-14.45,4.53),(-14.45,3.175),(-36,3.175)],s
 plug('Separator',[(-36,3.16),(-37.7,3.16)],shadow)
 plug('Tip',[(-37.7,3.17),(-38.7,3.17),(-41,2.23),(-43,3.17),
      (-44,3.17),(-45.5,2.6),(-46.8,.9)],steel)
+if process:
+    import bpy
+    import foundry
+    for name,kind,seed,sites in (
+        ('Crown','coated',13,[((-25,-25,176),9),((19,-27,175.5),11)]),
+        ('Bell','coated',7,[((-28,-22,100),7)]),
+        ('Sloping casting','coated',23,[((-42,-53,15),16),((17,-54,16),13)]),
+        ('Cast gooseneck','cast',12,[((-16,4,60),6)]),
+        ('Transmit paddle','moulded',53,[((-13,-38.9,28),12)]),
+        ('Switch bezel','metal',31,[((-21,-42,21),11)])):
+        foundry.finish(bpy.data.objects[name],kind,seed,contacts=sites,used=used)
 c.save(out/'Master.blend')

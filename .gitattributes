@@ -5,3 +5,6 @@
 *.jpg binary
 *.glb binary
 *.blend binary
+# Preserve original reviewer and production record bytes when comparing receipts.
+docs/route/*.json -text diff whitespace=cr-at-eol
+samples/route/*.json -text diff whitespace=cr-at-eol

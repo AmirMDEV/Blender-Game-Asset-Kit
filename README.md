@@ -1,5 +1,11 @@
 # Blender Game Asset Kit
 
+**[Route 38 · first-run benchmark and results](docs/ROUTE.md)** · [Design in JSON](portable/PLAN.md) · [Check an entire delivery](portable/RECEIPT.md) · [Private masters and game files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/releases/tag/v1.5.0)
+
+![Route 38 production study](docs/route/Hero.png)
+
+Run `python exercise.py route ../artist` to issue a fresh sheet-metal design assignment. The artist receives the reference section, design brief and tools without a solution. The coordinator keeps the [production card](docs/route/Production.json), historical results and independent visual review separate.
+
 **[Vesper 9D · clean, worn and game views](docs/STUDIO.md)** · [Rebuild the desk microphone](samples/studio/README.md) · [Adaptive LODs](portable/ADAPTIVE.md) · [Independent grading](portable/GRADE.md)
 
 ![Rebuilt Vesper desk microphone](docs/studio/Hero.png)

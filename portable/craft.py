@@ -255,6 +255,8 @@ def ink(name, text, x, y, z, height, mat, lod=0, radius=None, angle=0., rotate=0
     mesh.materials.append(mat)
     obj=bpy.data.objects.new(name,mesh)
     obj['game_lod']=lod
+    if radius is None:
+        obj['game_ink']=True
     bpy.context.collection.objects.link(obj)
     return obj
 

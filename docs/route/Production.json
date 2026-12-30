@@ -1,0 +1,20 @@
+{
+  "maxTriangles": 36000,
+  "front": "XNEG",
+  "switchPx": [420,190],
+  "atlas": 2048,
+  "aspect": 1.35,
+  "ev": -0.8,
+  "width": 1134,
+  "samples": 6,
+  "required": ["Shell", "Door", "Flag", "Address", "Route"],
+  "transfer": ["Address", "Route"],
+  "preserve": ["Door", "Flag"],
+  "wear": {
+    "frameWidth": 546,
+    "regions": {
+      "door and front return": [0.04,0.33,0.40,0.95],
+      "side or mechanism": [0.41,0.13,0.95,0.84]
+    }
+  }
+}

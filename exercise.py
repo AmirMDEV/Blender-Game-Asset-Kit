@@ -11,14 +11,14 @@ NEUTRAL = ("studio.py", "surface_audit.py", "prop_record.py", "runtime_probe.js"
 VIEWS = ("Hero", "Controls", "Handle", "Front", "Side", "Rear", "Grazing", "Clay")
 
 
-MODES = ("independent", "guided", "compact", "unfamiliar", "morrow", "vesper")
+MODES = ("independent", "guided", "compact", "unfamiliar", "morrow", "vesper", "route")
 
 
 def prepare(mode, dest):
     if mode not in MODES:
         raise ValueError("Unknown mode")
     original=mode
-    drawing = mode in ("morrow","vesper")
+    drawing = mode in ("morrow","vesper","route")
     if drawing:
         mode = "unfamiliar"
     if dest.exists():
@@ -73,6 +73,8 @@ def prepare(mode, dest):
             f = HOME / "docs/luna" / src
             if original=="vesper":
                 f=HOME / "docs/study" / target
+            if original=="route":
+                f=HOME / "docs/route" / target
             if f.is_symlink() or not f.is_file():
                 raise ValueError("Missing drawing input or linked file")
             copyfile(f,dest/target)

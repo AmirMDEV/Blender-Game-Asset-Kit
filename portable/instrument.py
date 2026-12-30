@@ -27,11 +27,11 @@ def rear_ink(name,text,x,y,z,height,mat,lod=0):
     return obj
 
 
-def end_ink(name,text,x,y,z,height,mat,lod=0,side=1):
+def end_ink(name,text,x,y,z,height,mat,lod=0,side=1,resolution=3):
     """Upright type on a flat end face along +X or -X."""
     if side not in (-1,1):
         raise ValueError('Choose +1 or -1 for the outward X normal')
-    obj=c.ink(name,text,0,0,0,height,mat,lod)
+    obj=c.ink(name,text,0,0,0,height,mat,lod,resolution=resolution)
     for v in obj.data.vertices:
         u,vdepth,w=v.co
         v.co=(x*c.MM-side*vdepth,y*c.MM+side*u,z*c.MM+w)

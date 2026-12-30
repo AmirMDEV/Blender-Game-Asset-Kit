@@ -1,0 +1,14 @@
+{
+  "Door": {
+    "action": "mesh",
+    "why": "The pressed door must retain its rolled perimeter and crisp seam in the close view."
+  },
+  "Flag": {
+    "action": "mesh",
+    "why": "The raised signal and its pivot establish the prop silhouette and must remain physical."
+  },
+  "Shell": {
+    "action": "mesh",
+    "why": "The folded curved shell defines the measured section and continuous highlight."
+  }
+}

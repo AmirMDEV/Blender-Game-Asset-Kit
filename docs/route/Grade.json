@@ -1,0 +1,36 @@
+{
+  "pack": "8fff500a0bc6e998f692ffbfdc8a34c898e168d8a538b2d5209880e43992b7e2",
+  "reviewer": "prop-review-elm-27",
+  "criteria": {
+    "identity": {
+      "score": 4,
+      "observation": "Hero keeps the long arch of Baseline. The raised lip around the flag blade, slotted pivot, rolled door rim and two steel hinge barrels identify a roadside mailbox even without the paint or numbers. The upright grille, pedestal and push button in Unrelated have no interchangeable parts here.",
+      "blocker": ""
+    },
+    "function": {
+      "score": 3,
+      "observation": "Front shows a flared tab over the door catch. Lift that tab and pull the low bar out to swing the door down on the two aligned bottom hinges. Hero shows finger space behind the bar, though its low position gives little leverage. The side pivot stands clear of the shell and the stop pin leaves room to lower the flag toward the rear.",
+      "blocker": ""
+    },
+    "assembly": {
+      "score": 3,
+      "observation": "Reverse shows a continuous raised joint around the rear cap and a separate base strip beneath the shell. The roof clip bridges the front rim on two visible fasteners. Clay preserves the door gap and the stacked washers on the flag plate. The hinge knuckles line up, though the body side of each hinge is largely hidden by the lower rim.",
+      "blocker": ""
+    },
+    "legibility": {
+      "score": 4,
+      "observation": "Detail shows a crisp cream 38 with both openings of the 8 clear and a gap between the digits. The vertical streaks end cleanly at the print and the silver trim follows the arch with a narrow dark seam beside it. In Hero, COUNTY 38 reads across the flat side despite a small chip between the last two digits.",
+      "blocker": ""
+    },
+    "wear": {
+      "score": 3,
+      "observation": "Compared with Clean, Hero shows a rubbed patch on the right half of the pull, residue behind the grip and rust gathered beside the lower right hinge. These read at normal size while the sheltered gap under the roof clip stays dark and intact. The isolated rust spot centered on the flag blade is less convincing than the wear around its pivot.",
+      "blocker": ""
+    },
+    "game": {
+      "score": 3,
+      "observation": "Against Master, LOD0 keeps both labels sharp but coarsens the lower right scratch in Front. LOD1 first softens 38 in Front and COUNTY 38 in Hero. LOD2 drops the small rivets and flag stop pin and facets the door arch. The pull, latch, hinges, flag pivot and wear remain distinct at reduced size. Reverse retains the rear seam and broad roof highlight through all three levels.",
+      "blocker": ""
+    }
+  }
+}

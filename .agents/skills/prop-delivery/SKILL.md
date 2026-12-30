@@ -5,6 +5,8 @@ description: Use when converting an approved Blender prop for games or checking 
 
 # Verify Prop Delivery
 
+When a production card is supplied, use the [three production commands](../../../portable/RECEIPT.md) from the coordinator checkout. For registered [decals and fasteners](../../../portable/DECALS.md), verify actual print transfers and inspect slots and ink in the reimported levels. Preserve unsupported geometry and report skipped details. Record mean frame rates separately from frame pacing.
+
 Choose the maximum projected spans at each switch. For supported rigid sweeps use [adaptive delivery](../../../portable/ADAPTIVE.md) with `--adaptive 420 190` when those are the measured targets. Use `--require-parts` for identity marks and functional parts and `--protect-parts` for exact fits. Compare each switch at its intended size. Send actual reimports for [independent grading](../../../portable/GRADE.md) and run `python portable/grade.py check PACK --require-game` before approval.
 
 Read [the artist’s treatment decisions](../../../portable/DETAIL.md). Use the frozen proposal, including `Choices.json`, for a new assignment. Delivery automatically reads an adjacent `Proposal.json` with a decision. Never direct the artist to a particular bake in the assignment prompt. Compare the actual GLB normals, surface checks, silhouette, visible highlights and triangle counts. Keep the closest view unchanged.

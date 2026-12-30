@@ -1,0 +1,102 @@
+{
+  "passed": true,
+  "mechanical": true,
+  "visual": true,
+  "profileRequired": true,
+  "timing": "met",
+  "captures": {
+    "hero": {
+      "sha256": "a457a34f4e18b1a15d8402793b16a8f618b210da8bfa78a38d507e59c66100b4",
+      "fps": 60.0
+    },
+    "near": {
+      "sha256": "392316e4a3d5a278a101263b523b769f5a755274b50913d3adc1a71b36f2606b",
+      "fps": 60.0
+    },
+    "mid": {
+      "sha256": "7348c5894255002e662f37f6b81ee830565ea6440a7ecc7e962346967c88b1f6",
+      "fps": 60.0
+    },
+    "far": {
+      "sha256": "661c6babae42f12ced9773053d6fe67749ee7354148e97c1fb93377483c80272",
+      "fps": 60.0
+    },
+    "mobile": {
+      "sha256": "f9799c5334b978c5a945cb4af69a0a665879bfb12dd18bb6ff36ed042995afcd",
+      "fps": 60.0
+    }
+  },
+  "scores": {
+    "identity": 4,
+    "function": 3,
+    "assembly": 3,
+    "legibility": 4,
+    "wear": 3,
+    "game": 3
+  },
+  "hasWarnings": true,
+  "warnings": {
+    "inspection": 0,
+    "clean": 0,
+    "export": 0,
+    "skippedDecals": 0,
+    "timingMissed": false,
+    "validation": 0,
+    "surface": 9
+  },
+  "levels": [
+    {
+      "sha256": "32be1e0c89c21d834aa5999cf3bf1bae3dd12a6fc332f76a87589a84bd9765c0",
+      "triangles": 14896,
+      "vertices": 20368,
+      "bytes": 7305924,
+      "validatorSHA256": "6b03a9a32db912465ecc9134bb8aeb17d57cbbd6249cbbf9ad5c241491f9032d",
+      "uvSHA256": "3b0e95d229ef067381b30e88b7a50b930e78534346dd8628202bbf88149c5e08",
+      "groupsSHA256": "a037cd809720295c4e98a05f4e7252ad57c3041816bd9390adc88ec31a8b8aa2",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3
+    },
+    {
+      "sha256": "79265088951224a3f888232e737a6ca0f9630a2e16a52138a872ce275d0bd7db",
+      "triangles": 7450,
+      "vertices": 10622,
+      "bytes": 6620640,
+      "validatorSHA256": "f3f620bde28b1e54de9dc1f826471fc7fce5f4718f20903a09c7d44c89102a9e",
+      "uvSHA256": "d029d505c3d6447a9b699e883ecdb58ea65ed2f6e99243cb7471e77285470ecf",
+      "groupsSHA256": "84356ffef576eacab37e1e222040ffa459b804d7e849acce4e51a067ee68c397",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3
+    },
+    {
+      "sha256": "277f4ce512c2b382dce486e030f10ee32fee4b345b5434f3f1ae3a136de62c85",
+      "triangles": 4456,
+      "vertices": 6588,
+      "bytes": 6399924,
+      "validatorSHA256": "f7fd5bf10842c7765bc584150bedd03bcd46f2c1ab7a312512987c6e6d53bc5d",
+      "uvSHA256": "f4d34bd57c2f731cdf621de926431c9a29a3fc3b83f0ba16b4a932b2f0d254e8",
+      "groupsSHA256": "b6d24d7037fcaef43f552c34cf40a82fc4ae7cdea879503a0e4d7f1d42ed7673",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3
+    }
+  ],
+  "requiredParts": 5,
+  "decalTransfers": 4,
+  "proposal": "6ea32145ebc5e2f66d1f4b907cbc34ae083e413560586e38efa6f1929a022b93",
+  "master": "551fd07d9f4eda4a2c064e4ca6fa7ecf0f01be2792ffb806fec7f3fa99ffa0d7",
+  "inspection": "3921b79464427695fcf1b5f94ebd8a0bdf0142b37961ea80f8fc92d846e73efe",
+  "cleanInspection": "2e261cd6b70ed232fdca1caa783cc842ffbb0a620f51dcd9882c49fa8383d434",
+  "paired": {
+    "geometry": "f5d432d72a26d3dbbf60c2bf633f038a38e429b938242f1189df3cbb3b803511",
+    "cleanMaster": "b107181418b65c37b7f971188d70f3160dde4fe35c430e768fa435297a2261aa",
+    "cleanHero": "824cd2b0517e92e9d2232ba5bb57885b381bc9d0bae29714e58d33cce677a3eb",
+    "markedParts": 5
+  },
+  "delivery": "59d57bf47ef95bc94c3b911f7e293acda8fb565cee1b9145eeadc2034547354f",
+  "export": "a5bdb5792eb89bdc381828cba1d383276af1b997c21dac0d2727db72438353d4",
+  "manifest": "8fff500a0bc6e998f692ffbfdc8a34c898e168d8a538b2d5209880e43992b7e2",
+  "card": "c5d545edb55ec243f6b2eaf4b4d269b7893b7690061dc1ee4659e90352cb842b",
+  "policySHA256": "517409019b20aaf0b9dd9c345bb67b2eebe0c21a16465e1bc767f6d814994ff3",
+  "wearSHA256": "df1544b8b43972eb8ba4c3826d1d6fb4f3276946ee4693a3ddffd88ed765e369",
+  "issuedSHA256": "4467f3e40b2232a7c0d0d44dbb0a844a87e989f442b0b94f8f59abe68747336a",
+  "planSHA256": "afc85fbd802ace81d1a93cec53c6fb767131fce9d1bb8b0f09a7ce2d348cc38e"
+}

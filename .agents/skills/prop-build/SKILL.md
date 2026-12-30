@@ -5,6 +5,10 @@ description: Use when building a new realistic rigid game prop from references i
 
 # Build a Game Prop
 
+For constant-section sheet assemblies, use the [data plan](../../../portable/PLAN.md). Write the design and treatment decisions, then compile the recipe. The drawing determines which centres may move. Preserve the original plan and issued input list. Inspect all reported movements against function and access.
+
+For reference-derived sections start with [form and manufacture](../../../portable/FORM.md). Use the supplied measurements, a different product's silhouettes, local contacts, a stable seed and a paired proof. Capture the reference deviations, coverage and clean control. Keep mark geometry for close inspection. Use the distance-specific transfer at delivery.
+
 Before modelling, compare the unpainted silhouette against the last unrelated prop. Describe how forces travel through the assembly and the gesture that operates it. A repeated frame, knob and badge require evidence in the reference. Respect locked drawings and report conflicts.
 
 For angled controls, add camera directions such as `"from": [-0.32,-1,0.37]` to the inspection card. Include a protected region and at least two different wear mechanisms. Capture [matched clean and worn views](../../../portable/WEAR.md). A separate reviewer receives the [visual review pack](../../../portable/GRADE.md). Preserve scores for rejected work.

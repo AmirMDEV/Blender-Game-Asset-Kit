@@ -1,5 +1,12 @@
 # Changes
 
+## 1.5.0
+
+- Added measured cross-sections, three-view silhouette checks and a data compiler for formed enclosures. The drawing controls fixed seats. The fitter records corrected placements.
+- Added seeded, process-specific finishes, signed convex edge wear, weathering and paired clean controls. Preserved Vesper geometry while converting five markings and four distant screw heads.
+- Added automatic print transfer, a production card, independent game review, receipt checks and a reproducible archive command. Recorded the Route 38 blind trials including unsuccessful submissions.
+- Recover the earlier studio workflow from v1.4.0.
+
 ## 1.4.0
 
 - Rebuilt Vesper as a desk microphone with an open vertical grille, captured tilt joint, push key and moulded cable. Added a clean control and repeatable wear measurements.

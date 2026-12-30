@@ -1,0 +1,33 @@
+{
+  "worn": "8f011db4206e6c526ac82a3e779389162724328e1959555f10f2b505923d076c",
+  "clean": "824cd2b0517e92e9d2232ba5bb57885b381bc9d0bae29714e58d33cce677a3eb",
+  "spec": {
+    "frameWidth": 546,
+    "regions": {
+      "door and front return": [
+        0.04,
+        0.33,
+        0.4,
+        0.95
+      ],
+      "side or mechanism": [
+        0.41,
+        0.13,
+        0.95,
+        0.84
+      ]
+    }
+  },
+  "channelDelta": 24,
+  "regions": {
+    "door and front return": {
+      "changed": 1111,
+      "pixels": 49196
+    },
+    "side or mechanism": {
+      "changed": 609,
+      "pixels": 84370
+    }
+  },
+  "visible": true
+}

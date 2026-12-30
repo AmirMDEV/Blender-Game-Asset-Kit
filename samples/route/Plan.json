@@ -1,0 +1,66 @@
+{
+  "length": 474,
+  "seed": 3817,
+  "trim": "Aged nickel",
+  "shadow": "Recess charcoal",
+  "materials": {
+    "Road teal": [[0.105, 0.205, 0.185], 0.28, 0.43, "brushed"],
+    "Door enamel": [[0.135, 0.255, 0.205], 0.22, 0.4, "plain"],
+    "Flag vermilion": [[0.52, 0.065, 0.025], 0.2, 0.39, "plain"],
+    "Aged nickel": [[0.37, 0.39, 0.34], 0.78, 0.3, "turned"],
+    "Recess charcoal": [[0.045, 0.055, 0.052], 0.38, 0.62, "plain"],
+    "Warm lettering": [[0.77, 0.69, 0.43], 0.12, 0.45, "plain"]
+  },
+  "parts": [
+    {"op": "sleeve", "name": "Shell", "mat": "Road teal", "gauge": 1.4},
+    {"op": "cover", "name": "Door", "mat": "Door enamel", "depth": 7, "rim": "Aged nickel"},
+    {"op": "print_face", "name": "Address", "mat": "Warm lettering", "text": "38", "u": 0, "z": 119, "size": 57},
+    {"op": "print_side", "name": "Route", "mat": "Warm lettering", "text": "COUNTY 38", "x": 95, "z": 115, "size": 25},
+    {"op": "feet", "name": "Post Rails", "mat": "Aged nickel", "span": 120, "width": 18},
+    {"op": "hinge", "name": "West Hinge", "mat": "Aged nickel", "y": -48, "length": 38, "z": 8},
+    {"op": "hinge", "name": "East Hinge", "mat": "Aged nickel", "y": 48, "length": 38, "z": 8},
+    {"op": "clip", "name": "Crown Catch", "mat": "Aged nickel", "width": 21, "drop": 20},
+    {"op": "pull", "name": "Finger Pull", "mat": "Aged nickel", "z": 55, "span": 58, "projection": 19},
+    {"op": "lever", "name": "Flag", "mat": "Flag vermilion", "x": -180, "z": 72, "rise": 230, "reach": 53, "height": 43, "direction": 1, "arm": 20}
+  ],
+  "weather": {
+    "Shell": {
+      "sites": [
+        [[-174, -87.5, 34], [22, 17, 18]],
+        [[-88, -87.5, 218], [28, 9, 10]],
+        [[100, -87.5, 55], [35, 8, 22]],
+        [[218, -70, 8], [18, 14, 8]]
+      ],
+      "strokes": [
+        [[-72, -87.5, 198], [-62, -87.5, 126], 2.2],
+        [[140, -87.5, 189], [151, -87.5, 119], 1.6]
+      ],
+      "dust": [
+        [[-5, 0, 5], [190, 75, 4]],
+        [[205, 0, 17], [12, 65, 9]]
+      ]
+    },
+    "Door": {
+      "sites": [
+        [[-244, -70, 17], [14, 16, 13]],
+        [[-244, 70, 212], [13, 13, 12]],
+        [[-244, 0, 52], [8, 25, 8]]
+      ],
+      "strokes": [
+        [[-244, -66, 28], [-244, -59, 73], 1.4]
+      ],
+      "dust": [
+        [[-244, 0, 4], [4, 57, 4]]
+      ]
+    },
+    "Flag": {
+      "sites": [
+        [[-154, -100.3, 283], [11, 5, 9]],
+        [[-177, -100.3, 95], [8, 4, 12]]
+      ],
+      "strokes": [
+        [[-170, -100.3, 111], [-160, -100.3, 260], 1.1]
+      ]
+    }
+  }
+}

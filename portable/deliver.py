@@ -46,15 +46,18 @@ def inspect_level(out, deps, level):
             out / (path.stem+'-uv.log'))
     check = kit.read(qa)
     summary.update(surfaceErrors=check['errors'],surfaceReview=check['review'],
+                   validatorSHA256=kit.sha(out/(path.stem+'-validator.json')),uvSHA256=kit.sha(qa),
                    density=check['density']['areaWeighted'],
                    overlaps=check['uv']['overlap']['positiveAreaPairs'],
                    hardWithoutUVSplit=check['topology']['hardWithoutUVSplit'])
     return summary
 
 
-def check_retained(levels, required):
-    for row in levels:
-        missing=sorted(set(required)-set(row['parts']))
+def check_retained(levels, required, decals=()):
+    for i,row in enumerate(levels):
+        stamps={d['mark'] for d in decals if d['level']==i and d['host'] in row['parts']
+                and d['changedTexels']>0 and d['removedTriangles']>0}
+        missing=sorted(set(required)-set(row['parts'])-stamps)
         if missing:
             raise ValueError(f"{row['file']} lost required parts: {missing}. Set their game_lod to 2.")
 
@@ -66,6 +69,9 @@ def main():
     parser.add_argument('--size',type=int,default=2048)
     parser.add_argument('--ratios',type=float,nargs=2,default=[1,1])
     parser.add_argument('--aspect',type=float,default=1.72)
+    parser.add_argument('--front',choices=['YNEG','XNEG'],default='YNEG')
+    parser.add_argument('--ev',type=float,default=.1)
+    parser.add_argument('--decals',choices=['auto'])
     parser.add_argument('--adaptive',type=int,nargs=2,metavar=('MID_PX','FAR_PX'))
     parser.add_argument('--protect-parts',nargs='+',default=[])
     parser.add_argument('--require-parts',nargs='+',default=[],help='Names required at every distance')
@@ -98,11 +104,13 @@ def main():
     out.mkdir(parents=True,exist_ok=False)
     game = out / 'Game'
     kit.run([*blender,ROOT/'portable/export_game.py','--',master,game,'--size',args.size,
+             *(['--decals',args.decals] if args.decals else []),
              '--ratios',*args.ratios,*(['--bake-parts',*names] if names else []),
              *(['--adaptive',*args.adaptive] if args.adaptive else []),
              *(['--protect-parts',*args.protect_parts] if args.protect_parts else [])],out/'Export.log')
     export = kit.read(game/'Export.json')
-    check_retained(export['levels'],args.require_parts)
+    decals=export.get('decalTransfers',[])
+    check_retained(export['levels'],args.require_parts,decals)
     transfers=export.get('normalTransfers',[])
     if sorted(t['part'] for t in transfers)!=sorted(names) or any(t['changedTexels']<=0 for t in transfers):
         raise ValueError('Missing or empty normal transfer')
@@ -118,8 +126,12 @@ def main():
     if export['source_sha256'] != kit.sha(master):
         raise ValueError('Source changed')
     kit.run([*blender,ROOT/'portable/studio.py','--',master,out/'Review','--game',game,
+             '--front',args.front,'--ev',args.ev,
              '--samples',args.samples,'--width',args.width,'--aspect',args.aspect],out/'Review.log')
     report = dict(master=kit.sha(master),warnings=export['warnings'],levels=[],desktop={})
+    report['gameViews']={p.stem:kit.sha(p) for p in sorted((out/'Review').glob('*.png'))}
+    if args.decals:
+        report.update(decalTransfers=decals,decalSkipped=export.get('decalSkipped',[]))
     if args.adaptive:
         report['adaptive']=export['adaptive']
     if args.require_parts:

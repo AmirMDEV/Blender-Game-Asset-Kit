@@ -1,0 +1,31 @@
+{
+  "pack": "35739327c64295c6ec58ae875db31397454af0d251ca7c71461bded335d5ed5f",
+  "reviewer": "route_grade",
+  "criteria": {
+    "identity": {
+      "score": 4,
+      "observation": "Hero turns the plain tunnel in Baseline into a roadside mailbox. The thin flag sits on a slotted pivot and spacer, and a folded steel clip bridges the arched door rim. Those fittings and the full-width opening distinguish it from the upright microphone with a mesh grille and rocker switch in Unrelated.",
+      "blocker": ""
+    },
+    "function": {
+      "score": 3,
+      "observation": "Front shows a turned-out lip on the spring catch above 1847. Lift the lip and pull the bar outwards to swing the front down on the lower hinge. The pull sits quite close to the hinge, reducing leverage, but the door has a clear path past the side bracket.",
+      "blocker": ""
+    },
+    "assembly": {
+      "score": 3,
+      "observation": "Reverse shows the inset rear panel and its raised seam continuing down to the base. Clay shows a distinct lip around the door and two rivets securing the roof clip. The flag plate sits flush and the pivot spaces the arm off the shell. The rear seam is faint along the top curve.",
+      "blocker": ""
+    },
+    "legibility": {
+      "score": 2,
+      "observation": "Detail reads 1847, but both loops of the 8 have obvious straight facets inside and out, visible even in Front. The 1 sits much farther from the 8 than the 8 does from the 4. Smooth the digit contours and adjust the spacing so the painted address holds up beside the rounded metal trim.",
+      "blocker": ""
+    },
+    "wear": {
+      "score": 2,
+      "observation": "Hero adds dark residue along the lower seam compared with Clean, but the grip edge is as pristine as the sheltered panel behind it. Rust ovals repeat under RTE 38, across the flag and at both lower door corners. Reverse shows the same two spots mirrored on the other face of the flag while the rear shell is spotless. Vary the damage by face, trace irregular corrosion along seams and add handling polish to the pull and latch.",
+      "blocker": "The repeated rust ovals on both faces of the flag and across the shell look stamped on at normal size. They undermine the impression of metal weathered outdoors."
+    }
+  }
+}

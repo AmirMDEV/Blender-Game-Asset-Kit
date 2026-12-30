@@ -57,6 +57,28 @@ def main():
     bpy.ops.wm.open_mainfile(filepath=str(master),load_ui=False,use_scripts=False)
     parts,scale,warnings=inventory()
     result=verify(parts,rules)
+    import identity
+    result['geometrySHA256']=identity.geometry(parts)
+    if 'reference' in rules:
+        import form
+        shape=form.measure(parts,rules['reference'])
+        result['reference']=shape
+        if not shape['passed']:
+            result['failures'].append(['reference',shape['part'],shape['maxErrorMM']])
+    if 'silhouettes' in rules:
+        match=identity.inspect(parts,rules['silhouettes'])
+        result['silhouettes']=match
+        if not match['passed']:
+            result['failures'].append(['repeated silhouette',match['scores']])
+    process={obj.name:json.loads(obj['finish_report']) for obj in bpy.context.scene.objects
+             if obj.name in parts and 'finish_report' in obj}
+    result['finishes']=process
+    result['seats']={obj.name:json.loads(obj['seat_report']) for obj in bpy.context.scene.objects
+                     if obj.name in parts and 'seat_report' in obj}
+    for name,kind in rules.get('finishes',{}).items():
+        if process.get(name,{}).get('process')!=kind:
+            result['failures'].append(['missing manufacturing finish',name,kind])
+    result['passed']=not result['failures']
     result['seatShifts']={ob.name:json.loads(ob['seatShifts']) for ob in bpy.context.scene.objects
                           if 'seatShifts' in ob}
     if rules.get('decide'):

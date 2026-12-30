@@ -1,5 +1,7 @@
 # Rebuild Vesper 9D
 
+For the v1.5 manufacturing study add `--process` to both build commands below. Use `--process --clean` for the control. Add `--decals auto` to adaptive delivery to project five labels at middle and far distance and the four registered rear screw heads at far distance. The original recipe and lower-detail omissions below remain available without these flags. See [the transfer limits](../../portable/DECALS.md).
+
 This is an authored revision after art review. The earlier blind drawing required the red yoke configuration. Keep it for the original benchmark. Use the revised mic as an open example.
 
 From the root of the kit, run these commands with the installed Blender executable on PATH and the kit Python environment active. Use new folders. Studio captures use the same scene units, square camera framing, sample count and lens. The clean switch removes the wear fields. `Contract.json` includes end seats, screen recess, intersections within selected parts and operator views. The lead is a short patch connection to a socket on the same desk.
