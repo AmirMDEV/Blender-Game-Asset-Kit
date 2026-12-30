@@ -1,5 +1,7 @@
 # Target-only production run
 
+Trace working paths through the assembly before detail work. At normal size look for missing contact with guides, handles without hinges, holes blocked from behind and symbols buried under hardware. Inspect `Views/FarLayout.png` for missing repeated forms. This is a preview of the distance tags. Real texture and geometry checks follow on the exported GLBs. Numbered or duplicated LOD1 parts on permanent hosts can survive automatically within the projected triangle allowance. Check `patterns` in Evidence.json. Name repeated parts consistently. Use `allow_pattern_drop` on decorative parts only when the remaining surface makes sense.
+
 Inspect the guide and only the API sheets needed. During a draft, fix all disconnected groups in one edit using measured gaps. Check physical support, view obstruction and ink on a single batch of front, detail, hero and rear renders. Review both types of seam. A visible shut line needs backing. A rolled protective rim needs a return into the body, plus an attachment. Two flat rails sandwiching a blank slab look unfinished.
 
 Set `stock.marked(...,essential=True)` on the primary readout. Use a clean, contrasting substrate and keep the shortest character at least 3 pixels tall at 150-pixel object width if physically credible. Use different contact paths and pressure on opposing sides. Mirrored circles of dirt reveal the procedural mask. Apply `patina.exposed` to actual visible faces. Resolve off-surface wear warnings. Background measurement and automatic seating do not detect all clipping.

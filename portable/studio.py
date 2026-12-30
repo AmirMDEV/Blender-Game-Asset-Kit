@@ -136,6 +136,7 @@ def main():
                         help='Centre and frame width for an oblique detail in millimetres')
     parser.add_argument('--proof', action='store_true', help='Add a neutral clay master')
     parser.add_argument('--product', action='store_true', help='Use a long product lens for hero and rear')
+    parser.add_argument('--far-layout',action='store_true',help='Preview distance tags before baking')
     args = parser.parse_args(sys.argv[sys.argv.index('--')+1:])
     out = args.out.resolve()
     if args.front=='XNEG':
@@ -203,6 +204,16 @@ def main():
             scene.render.resolution_y = round(args.width/aspect)
             scene.render.filepath = str(out / f'{name}-{view}.png')
             bpy.ops.render.render(write_still=True)
+            if args.far_layout and name=='Master' and view=='Hero':
+                # Remove short-range geometry without changing the beauty render.
+                # Final atlas coverage and actual LODs still require GLB review.
+                omitted=[ob for ob in scene.objects if ob.get('game_lod',2)<2 and not ob.hide_render]
+                for ob in omitted:ob.hide_render=True
+                scene.render.filepath=str(out/'FarLayout.png')
+                scene.render.resolution_x=480
+                scene.render.resolution_y=round(480/aspect)
+                bpy.ops.render.render(write_still=True)
+                for ob in omitted:ob.hide_render=False
     (out/'Studio.json').write_text(json.dumps(dict(frames=frames,models=records),indent=2),encoding='utf8')
 
 

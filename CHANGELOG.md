@@ -2,6 +2,8 @@
 
 ## In progress · Luna production trials
 
+- Added a separate GPT-6.2 Sol Light route and frozen baseline records. Enforced model and low reasoning on every Sol role, retained identical quality thresholds and added supported repeating patterns to the far preview.
+
 - Added deterministic print seating, contact placement on exposed surfaces, batched rigid seats and compact gap diagnostics. Added a generated trial record with contact sheets, role costs, failures and per-mesh audit results.
 
 - Added an ordered Luna-only production goal with sealed submissions, a fixed Relay comparison, independent rubric, delivery rechecks and bounded feedback.

@@ -9,6 +9,7 @@ from portable import grade,luna
 from portable.luna import check
 
 MODEL='gpt-6-luna'
+SOL='gpt-6.2-sol'
 NEEDED=5
 ROOT=Path(__file__).resolve().parents[1]
 RUBRIC=ROOT/'portable/PARITY.md'
@@ -24,10 +25,15 @@ def verdict(card):
     return card['quality']!='below' and not card['blockers'] and min(s.values())>=3
 
 
-def roles(observed,n):
+def eligible(r,model):
+    return (r['models']==[model] and r['completed'] and r['views']>0
+            and (model==MODEL or model==SOL and r.get('efforts')==['low']))
+
+
+def roles(observed,n,model=MODEL):
     pair=[observed[role+n] for role in ('series','judge')]
     for r in pair:
-        check(r['models']==[MODEL] and r['completed'] and r['views']>0,'Incomplete or wrong model')
+        check(eligible(r,model),'Incomplete, wrong model or effort')
     check(pair[0]['web']>0,'Missing independent research')
     return pair
 
@@ -51,18 +57,26 @@ def anchor():
     return {name:kit.sha(ROOT/'reference'/(name+'.png')) for name in ('Hero','Rear')}
 
 
-def start(root,targets):
+def start(root,targets,model=MODEL,baseline=None):
+    check(model in (MODEL,SOL),'Unsupported production model')
     check(len(targets)>=NEEDED and len(set(x.casefold().strip() for x in targets))==len(targets),
           'Queue five or more distinct targets')
     check(not (root/'Goal.json').exists(),'Goal already exists')
     root.mkdir(parents=True,exist_ok=True)
-    kit.save(root/'Goal.json',dict(model=MODEL,consecutive=NEEDED,targets=targets,benchmark=anchor(),
-                                 rubric=kit.sha(RUBRIC)))
+    goal=dict(model=model,consecutive=NEEDED,targets=targets,benchmark=anchor(),rubric=kit.sha(RUBRIC))
+    if model==SOL:
+        goal['effort']='low'
+    if baseline:
+        old,rows,_=load(baseline)
+        check(old['model']==MODEL and model==SOL and rows and targets==old['targets'],'Baseline mismatch')
+        goal.update(baseline=kit.sha(baseline/f'{len(rows):02}/Result.json'),lessons=[r['rule'] for r in rows[-6:]])
+    kit.save(root/'Goal.json',goal)
 
 
 def load(root):
     goal=kit.read(root/'Goal.json')
-    check(goal['model']==MODEL and goal['benchmark']==anchor() and goal['rubric']==kit.sha(RUBRIC)
+    check((goal['model']==MODEL or goal['model']==SOL and goal.get('effort')=='low')
+          and goal['benchmark']==anchor() and goal['rubric']==kit.sha(RUBRIC)
           and goal['consecutive']==NEEDED,'Changed standard')
     entries=sorted(root.glob('*/Result.json'))
     rows=[]
@@ -74,7 +88,16 @@ def load(root):
     return goal,rows,consecutive(rows)
 
 
+def freeze(root):
+    goal,rows,count=load(root)
+    pending=[p.parent.name for p in sorted(root.glob('*/Issued.json')) if not (p.parent/'Result.json').exists()]
+    check(not any((root/n/'Submitted.json').exists() for n in pending),'Review submitted work first')
+    kit.save(root/'Frozen.json',dict(model=goal['model'],closed=len(rows),streak=count,
+             unsubmitted=pending,head=kit.sha(root/f'{len(rows):02}/Result.json' if rows else root/'Goal.json')))
+
+
 def issue(root,pipeline=False):
+    check(not (root/'Frozen.json').exists(),'Series frozen')
     goal,rows,count=load(root)
     check(count<NEEDED,'Streak complete')
     i=len(rows)+1
@@ -86,7 +109,7 @@ def issue(root,pipeline=False):
         check(i-len(rows)<=NEEDED-count,'Open jobs could already finish the goal')
     job=root/f'{i:02}'
     check(i<=len(goal['targets']),'Queue exhausted')
-    luna.issue(job,goal['targets'][i-1],[r['rule'] for r in rows[-6:]])
+    luna.issue(job,goal['targets'][i-1],(goal.get('lessons',[])+[r['rule'] for r in rows])[-6:])
     print(job)
 
 
@@ -105,7 +128,10 @@ def review(job,create):
     proof=luna.inspect(job)
     if create:
         folder.mkdir()
-        (folder/'Readme.md').write_text(RUBRIC.read_text(encoding='utf8')+'\nTarget is '+
+        text=RUBRIC.read_text(encoding='utf8')
+        if kit.read(job.parent/'Goal.json')['model']==SOL:
+            text=text.replace('final Luna critic','final GPT-6.2 Sol Light critic')
+        (folder/'Readme.md').write_text(text+'\nTarget is '+
             (job/'Target.txt').read_text(encoding='utf8')+'\n',encoding='utf8')
     for name,path in images(job).items():
         dest=folder/(name+'.png')
@@ -120,6 +146,7 @@ def review(job,create):
 
 
 def close(root,rule):
+    check(not (root/'Frozen.json').exists(),'Series frozen')
     goal,rows,count=load(root)
     check(count<NEEDED,'Goal completed')
     n=f'{len(rows)+1:02}'
@@ -128,9 +155,11 @@ def close(root,rule):
     name=goal['targets'][len(rows)]
     check(name==(job/'Target.txt').read_text(encoding='utf8'),'Wrong target')
     check(20<=len(rule)<=460 and '\n' not in rule,'Review one transferable rule')
-    artist,critic=roles(kit.read(root/'Models.json'),n)
+    artist,critic=roles(kit.read(root/'Models.json'),n,goal['model'])
     card=kit.read(job/'Review/Verdict.json')
-    extra=studio(kit.read(root/'Models.json'),n)
+    extra=studio(kit.read(root/'Models.json'),n,goal['model'])
+    if goal['model']==SOL:
+        check('studio'+n in extra,'Missing separate Sol Light finishing pass')
     result=dict(number=int(n),target=name,artist=artist,judge=critic,critic=card,
                 studio=extra,drafts=len(list(job.glob('Draft*'))),
                 rule=rule,accepted=verdict(card),gates=[],previous=kit.sha(
@@ -141,36 +170,48 @@ def close(root,rule):
     print(n,name,'pass' if result['accepted'] else 'reject',count,'of',NEEDED)
 
 
-def studio(observed,n):
+def studio(observed,n,model=MODEL):
     extra={key:observed[key] for key in ('prescreen'+n,'studio'+n,'quality'+n) if key in observed}
     for r in extra.values():
-        check(r['models']==[MODEL] and r['views']>0 and r['completed'],'Incomplete or wrong studio role')
+        check(eligible(r,model),'Incomplete or wrong studio role')
     return extra
 
 
 def verify(root):
-    _,rows,count=load(root)
+    goal,rows,count=load(root)
     for i,r in enumerate(rows,1):
         job=root/f'{i:02}'
         check(all(r[k]==v for k,v in review(job,False).items()),'Changed evidence')
         check(r['critic']==kit.read(job/'Review/Verdict.json'),'Changed decision')
-        check([r['artist'],r['judge']]==roles(kit.read(root/'Models.json'),job.name),'Changed provenance')
-        extra=studio(kit.read(root/'Models.json'),job.name)
+        check([r['artist'],r['judge']]==roles(kit.read(root/'Models.json'),job.name,goal['model']),'Changed provenance')
+        extra=studio(kit.read(root/'Models.json'),job.name,goal['model'])
+        if goal['model']==SOL:
+            check('studio'+job.name in extra and 'studio' in r,'Missing Sol Light studio')
         if 'studio' in r:
             check(r['studio']==extra and r['drafts']==len(list(job.glob('Draft*'))),'Changed process')
     print(len(rows),'attempts,',count,'consecutive')
-    check(count>=NEEDED,'Goal in progress')
+    if (root/'Frozen.json').exists():
+        f=kit.read(root/'Frozen.json')
+        check(f['closed']==len(rows) and f['streak']==count and f['model']==goal['model'] and
+              f['head']==kit.sha(root/f'{len(rows):02}/Result.json' if rows else root/'Goal.json'),
+              'Changed frozen series')
+        print('Frozen series verified. No goal completion claimed.')
+    else:
+        check(count>=NEEDED,'Goal in progress')
 
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('action',choices=('start','issue','review','close','verify','status'))
+    parser.add_argument('action',choices=('start','issue','review','close','verify','status','freeze'))
+    parser.add_argument('--model',choices=(MODEL,SOL),default=MODEL)
+    parser.add_argument('--baseline',type=Path)
     parser.add_argument('folder',type=Path)
     parser.add_argument('args',nargs='*')
     parser.add_argument('--pipeline',action='store_true')
     args=parser.parse_args()
     where=args.folder.resolve()
-    if args.action=='start':start(where,args.args)
+    if args.action=='start':start(where,args.args,args.model,args.baseline)
+    if args.action=='freeze':freeze(where)
     if args.action=='issue':issue(where,args.pipeline)
     if args.action=='review':review(where,True)
     if args.action=='close':close(where,*args.args)

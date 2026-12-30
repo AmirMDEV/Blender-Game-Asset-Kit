@@ -75,3 +75,19 @@ offsets=list(interfaces.gaps(parts,groups,3.))
 assert offsets and .1<offsets[0][-1][1]<1.,offsets
 assert interfaces.seat(1.) and len(interfaces.inventory()[1])==1
 print('PASS press profiles, contact wear, assembly and labels')
+
+craft.reset()
+mat=stock.material('steel')
+press.loft('Panel',[(-6,180,60,6),(6,180,60,6)],mat,'Y')
+for i in range(5):
+    x=i*15-40
+    press.loft('Repeat',[(-8,10,10,2,x,0),(-6.4,10,10,2,x,0)],mat,'Y',1)
+bpy.context.view_layer.update()
+parts,_=interfaces.inventory()
+assert interfaces.preserve_patterns(parts,fit_probe.contacts(parts),180)['Repeat']['status']=='review host'
+assert len(interfaces.seat(.6))==5
+parts,groups=interfaces.inventory()
+assert len(groups)==1
+assert interfaces.preserve_patterns(parts,fit_probe.contacts(parts),180,10)['Repeat']['status']=='review budget'
+assert interfaces.preserve_patterns(parts,fit_probe.contacts(parts),180)['Repeat']['status']=='retained'
+print('PASS patterned structures, support, budget and batch seating')

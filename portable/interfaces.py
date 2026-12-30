@@ -1,5 +1,6 @@
 """Geometric checks on a trusted Blender recipe. Coordinates in world millimetres."""
 import numpy as np
+import re
 from mathutils import Vector
 import bpy
 import fit_probe
@@ -46,6 +47,59 @@ def hidden(parts):
         if not visible:
             missing.append(name)
     return missing
+
+
+def preserve_patterns(body,contacts,span,limit=8000):
+    """Protect visible-size repeated structures supported by persistent geometry."""
+    families={}
+    kept=set()
+    candidates={}
+    for name,p in body.items():
+        obj=bpy.data.objects[name]
+        if obj.get('game_lod',2)==2:
+            kept.add(name)
+        elif obj.get('game_lod')==1 and not obj.get('allow_pattern_drop'):
+            stem=re.sub(r'[.]\d{3}$','',name)
+            stem=re.sub(r'\d+','#',stem)
+            candidates.setdefault(stem,[]).append(name)
+    supports={n:set() for n in body}
+    for w in contacts['witnesses']:
+        supports[w['a']].add(w['b'])
+        supports[w['b']].add(w['a'])
+    for stem,names in candidates.items():
+        if len(names)<3:
+            continue
+        largest=[sorted((body[n].high-body[n].low)*150/span) for n in names]
+        area=sum(a[2]*a[1] for a in largest)
+        if area<14 or max(a[2] for a in largest)<1.2:
+            continue
+        # Budget the actual projected ring reduction. A repeated pattern
+        # may cost several times less at 150 pixels than in the master.
+        import adaptive
+        cost=0
+        state=dict(protected=[],spanUnits=span/1000.,pixels=150,limitPx=.4,parts=[])
+        for n in names:
+            obj=bpy.data.objects[n]
+            original=obj.data
+            coords=np.asarray([tuple(v.co) for v in original.vertices])
+            proxy=adaptive.reduce_part(n,original,coords,obj.matrix_world,state)
+            cost+=len(proxy.loop_triangles)
+            if proxy!=original:
+                bpy.data.meshes.remove(proxy)
+        families[stem]=dict(names=names,triangles=cost,boxAreaPx=round(float(area),1))
+    for key in sorted(families,key=lambda k:-families[k]['boxAreaPx']/max(1,families[k]['triangles'])):
+        row=families[key]
+        if row['triangles']>limit:
+            row['status']='review budget'
+        elif not all(supports[n]&kept for n in row['names']):
+            row['status']='review host'
+        else:
+            for name in row['names']:
+                bpy.data.objects[name]['game_lod']=2
+                kept.add(name)
+            limit-=row['triangles']
+            row['status']='retained'
+    return families
 
 
 def inventory():

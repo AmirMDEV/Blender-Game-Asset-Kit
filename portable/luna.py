@@ -102,10 +102,12 @@ def draft(job):
         print('Part to nearby surface (xyz mm). Check intended supports first.',compact(e['gaps'])[:15])
     if e.get('missedContacts'):
         print('Off-surface wear, relocate in local mm', list(e['missedContacts'])[:8])
+    print('Distance pattern review',{k:v['status'] for k,v in e.get('patterns',{}).items()})
     print('Seated',len(e['seats']),'print placements',len(e['inkSeats']),'check labels',e['labelReview'][:8],
           'inspect topology', list(e['topology'])[:8], 'possibly hidden', e['hidden'][:12],flush=True)
     target.blender('studio.py',dest/'Review.log',dest/'Master.blend',dest/'Views',
-                   '--width',900,'--aspect',1.15,'--ev',-.35,'--samples',6,'--product','--detail-mm',*d['detail'])
+                   '--width',900,'--aspect',1.15,'--ev',-.35,'--samples',6,'--product',
+                   '--far-layout','--detail-mm',*d['detail'])
     check(files==stamp(job),'Source edited while building')
     kit.save(dest/'Stamp.json',dict(source=files,master=kit.sha(dest/'Master.blend'),
              evidence=kit.sha(dest/'Evidence.json')))

@@ -92,3 +92,34 @@ class Consecutive(unittest.TestCase):
         for bad in (dict(size=[10,20,30]),dict(groups=[['body'],['handle']]),dict(zeroArea=2),
                     dict(retained=['body'])):
             self.assertTrue(luna.gates(plan,dict(mesh,**bad)))
+
+    def test_sol_light_route_and_frozen_baseline(self):
+        from portable import lineup
+        correct=dict(models=[streak.SOL],efforts=['low'],completed=True,web=1,views=1,uncached=240,output=32)
+        observed={k+'01':correct for k in ('series','judge','studio')}
+        for invalid in (dict(models=[streak.MODEL]),dict(efforts=['medium']),dict(efforts=[])):
+            with self.assertRaises(ValueError):
+                streak.roles(dict(observed,series01=dict(correct,**invalid)),'01',streak.SOL)
+            with self.assertRaises(ValueError):
+                streak.studio(dict(observed,studio01=dict(correct,**invalid)),'01',streak.SOL)
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            targets=[f'Prop {i}' for i in range(6)]
+            old=root/'base'
+            streak.start(old,targets)
+            streak.issue(old)
+            lesson='Inspect the rear supports under grazing light'
+            r=dict(example(1),target=targets[0],rule=lesson,previous=kit.sha(old/'Goal.json'))
+            kit.save(old/'01/Result.json',r)
+            streak.freeze(old)
+            with self.assertRaises(ValueError):streak.issue(old)
+            with self.assertRaises(ValueError):streak.close(old,lesson)
+            new=root/'trial'
+            streak.start(new,targets,streak.SOL,old)
+            g,rows,score=streak.load(new)
+            self.assertEqual((rows,score,g['effort']),([],0,'low'))
+            streak.issue(new)
+            self.assertIn(lesson,(new/'01/Guide.md').read_text())
+            usage=lineup.measured(new,dict(r,artist=correct,judge=correct),observed,streak.SOL)
+            self.assertEqual((usage['uncached'],usage['output']),(720,96))
+            self.assertTrue((new/'01/Target.txt').read_text()==targets[0])

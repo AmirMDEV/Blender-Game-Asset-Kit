@@ -1,4 +1,12 @@
-# Five consecutive Luna props
+# Five consecutive props
+
+## Sol Light
+
+Use `python portable/streak.py start WORK "Name A" "Name B" "Name C" "Name D" "Name E" --model gpt-6.2-sol` for a new GPT-6.2 Sol Light run. Select `low` effort for every role. Keep each artist, studio finisher and final critic in a fresh session. The studio receives the current working files and the Relay hero for craft comparison. It fixes visible problems and submits. The final critic gets only the review folder. The model name in the review instructions follows the selected route. The five assessment criteria, thresholds, evidence and anchor remain the same.
+
+For a matched run, freeze the earlier series with `python portable/streak.py freeze BASE` after reviewing all submitted jobs. Keep unfinished work unscored. Add `--baseline BASE` to the new start command with the same target list. Only reviewed general lessons carry over. The count restarts at zero. Store each role's observed `efforts` array alongside `models` in Models.json. The Sol route requires exactly `["low"]` for all three. The operator can assign local session names, mapping them to `series01`, `studio01` and `judge01`. Never combine results across models. Verification of a frozen run is an integrity check only.
+
+## Luna
 
 A pass means an independent GPT‑6 Luna critic would place the finished product alongside the approved Relay 04.2 power station, and the three exported game meshes pass the linked technical checks. This is a visual judgement backed by evidence. Keep rejection, timing, surface warnings, intervention and cost visible. The old ten-target results count for zero here.
 

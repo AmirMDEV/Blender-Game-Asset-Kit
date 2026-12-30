@@ -12,10 +12,10 @@ VIEWS=('Master-Hero','Master-Reverse','Master-Detail','LOD0-Hero','LOD2-Hero')
 LABELS=('Source','Back','Detail','Game / near','Game / far')
 
 
-def measured(root,row,observed):
+def measured(root,row,observed,model=streak.MODEL):
     n=f"{row['number']:02}"
-    artist,critic=streak.roles(observed,n)
-    extra=streak.studio(observed,n)
+    artist,critic=streak.roles(observed,n,model)
+    extra=streak.studio(observed,n,model)
     streak.check(artist==row['artist'] and critic==row['judge'],'Changed host record')
     streak.check(row.get('studio',extra)==extra,'Changed studio')
     roles=[artist,critic,*extra.values()]
@@ -50,7 +50,7 @@ def report(root,dest):
     streak.check(rows,'No closed trials')
     dest.mkdir(exist_ok=True,parents=True)
     observed=kit.read(root/'Models.json')
-    usage=[measured(root,r,observed) for r in rows]
+    usage=[measured(root,r,observed,goal['model']) for r in rows]
     proof=dict(benchmark=goal['benchmark'],rubric=goal['rubric'],consecutive=count,usage=usage,
                decisions=rows,head=kit.sha(root/f'{len(rows):02}/Result.json'))
     ledger=dest/'Trials.json'
@@ -66,8 +66,9 @@ def report(root,dest):
     for offset in range(0,len(rows),5):
         block=rows[offset:offset+5]
         sheet(root,block,dest/f'Group{offset//5+1}.png')
-    lines=['# Luna production record','',
-           f'**{count} consecutive passes** after {len(rows)} submissions. Each new target starts with the prop name alone. An independent GPT-6 Luna critic compares each submission with the approved Relay 04.2 power station. Any score below 3/4 or any blocking defect resets the count.','',
+    model='GPT-6 Luna' if goal['model']==streak.MODEL else 'GPT-6.2 Sol Light'
+    lines=[f'# {model} production record','',
+           f'**{count} consecutive passes** after {len(rows)} submissions. Each new target starts with the prop name alone. An independent {model} critic compares each submission with the approved Relay 04.2 power station. Any score below 3/4 or any blocking defect resets the count.','',
            '![Latest five submissions in order](Latest.png)','',
            '## Every submission','',
            'Scores run from 0 to 4 for form, assembly, finish, detail and game reproduction, in that order. Drafts include failed builds. One run can include more than one draft.','',
