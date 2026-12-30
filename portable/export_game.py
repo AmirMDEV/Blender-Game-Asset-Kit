@@ -613,7 +613,7 @@ def main():
             # as geometry until the last level so fallback never adds it back.
             defer = {name for _,name,last,_ in parts if last==2} if args.adaptive else ()
             painted, succeeded, skipped = decals.transfer(
-                ob,parts,images,scale,level,marks,UV,PART_ID,array,defer=defer)
+                ob,parts,images,scale,level,marks,UV,PART_ID,array,defer=defer,readouts=key_prints)
             for record in skipped:
                 if record['mark'] in key_prints:
                     # No unsupported label should be left floating at distance.

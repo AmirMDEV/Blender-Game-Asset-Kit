@@ -1,5 +1,6 @@
 """Target-only artist loop. Run only trusted, reviewed Blender Python recipes."""
 import argparse
+import re
 from pathlib import Path
 import os
 import shutil
@@ -73,6 +74,18 @@ def gates(d,e):
     return issues
 
 
+def compact(rows):
+    """Group repeated measurements for the draft console only."""
+    groups={}
+    def family(name):
+        return re.sub(r'\d+', '#',name)
+    for name,host,xyz in rows:
+        key=(family(name),family(host),tuple(round(float(x),2) for x in xyz))
+        groups.setdefault(key,[]).append(name)
+    return [f'{names[0]}'+(f' x{len(names)}' if len(names)>1 else '')+
+            f' -> {host} {vector}' for (_,host,vector),names in groups.items()]
+
+
 def draft(job):
     d=plan(job)
     files=stamp(job)
@@ -80,11 +93,16 @@ def draft(job):
     dest.mkdir()
     target.blender('atelier.py',dest/'Build.log',job,dest)
     e=kit.read(dest/'Evidence.json')
+    issues=gates(d,e)
+    if issues and len(e['groups'])>1:
+        issues[0]=f'{len(e["groups"])} groups, see Evidence.json'
     print(dest, e['triangles'], 'physical triangles, span mm', [round(x,2) for x in e['size']],
-          'issues',gates(d,e), flush=True)
+          'issues',issues, flush=True)
     if e.get('gaps'):
-        print('Measured offsets [part, nearby surface, xyz mm]. Check intended supports first.',e['gaps'][:15])
-    print('Seated',len(e['seats']),'check labels',e['labelReview'][:8],
+        print('Part to nearby surface (xyz mm). Check intended supports first.',compact(e['gaps'])[:15])
+    if e.get('missedContacts'):
+        print('Off-surface wear, relocate in local mm', list(e['missedContacts'])[:8])
+    print('Seated',len(e['seats']),'print placements',len(e['inkSeats']),'check labels',e['labelReview'][:8],
           'inspect topology', list(e['topology'])[:8], 'possibly hidden', e['hidden'][:12],flush=True)
     target.blender('studio.py',dest/'Review.log',dest/'Master.blend',dest/'Views',
                    '--width',900,'--aspect',1.15,'--ev',-.35,'--samples',6,'--product','--detail-mm',*d['detail'])

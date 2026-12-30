@@ -82,6 +82,10 @@ class Consecutive(unittest.TestCase):
                 streak.studio({'studio01':dict(r,**f)},'01')
 
     def test_preflight(self):
+        rows=[(f'Key {i}','Backing',[.00001,i*.00002,1.55]) for i in range(1,9)]
+        self.assertEqual(len(luna.compact(rows)),1)
+        self.assertIn('x8',luna.compact(rows)[0])
+        self.assertEqual(len(luna.compact(rows+[('Key 9','Backing',[0,0,-1.55])])),2)
         plan=dict(size=200,critical=['body','handle'])
         mesh=dict(size=[200,60,40],groups=[['body','handle']],zeroArea=0,retained=['body','handle'])
         self.assertFalse(luna.gates(plan,mesh))

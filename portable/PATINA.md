@@ -1,5 +1,7 @@
 # Automatic surface treatment
 
+Use `patina.exposed(obj, 'coated', face='-Y', sites=[(.22,.05,9),(.96,.4,7)], seed=5)` to place marks on the actual front skin of a shell. Each site gives two fractions of the minimum to maximum local bounds, then radius in millimetres. Use X and Z for Y faces, Y and Z for X faces, X and Y for Z faces. A ray through a hole misses. The helper considers only the selected mesh. Check if other components cover those sites. `auto` and `exposed` replace a previous patina pass on that mesh. Look for `missedContacts` in Evidence.json.
+
 Use `floor_wear=False` on elevated or protected parts. Set it to `True` on a support where the lower edge actually receives dirt and scuffs. By default only substantial coated, cast and rubber parts qualify.
 
 Run one finish pass after geometry and the base `craft.finish(...)` material are ready. Coordinates and radii are object-local millimetres. The pass keeps the mesh and its single Principled material intact for `export_game.py` baking.

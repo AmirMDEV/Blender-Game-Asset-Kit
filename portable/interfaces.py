@@ -94,23 +94,31 @@ def seat(tolerance):
         options=list(gaps(body,groups,tolerance,repair=True))
         if not options:
             break
-        # Only one cluster at a time. Another join can change the nearest seat.
-        gap,cluster,name,host,move=min(options,key=lambda item:(item[0],item[1]))
-        for n in cluster:
-            ob=bpy.data.objects[n]
-            if ob.parent or ob.constraints:
-                raise ValueError('Automatic seats require independent meshes')
-            ob.location+=Vector(move)*.001
+        # Batch separated clusters. Neighbouring sweeps wait for a fresh
+        # inventory so a new seat can serve as their closer support.
+        sweeps=[]
+        for gap,cluster,name,host,move in sorted(options,key=lambda item:(item[0],item[1])):
+            low,high=fit_probe.bounds(body,cluster)
+            low+=np.minimum(0,move)
+            high+=np.maximum(0,move)
+            if any(np.all(low<=b+tolerance) and np.all(a<=high+tolerance) for a,b in sweeps):
+                continue
+            for n in cluster:
+                ob=bpy.data.objects[n]
+                if ob.parent or ob.constraints:
+                    raise ValueError('Automatic seats require independent meshes')
+                ob.location+=Vector(move)*.001
+            sweeps.append((low,high))
+            log.append(dict(part=name,host=host,cluster=cluster,mm=move.tolist(),gap=gap))
         bpy.context.view_layer.update()
-        log.append(dict(part=name,host=host,cluster=cluster,mm=move.tolist(),gap=gap))
         body,updated=inventory()
-        if len(updated)>=len(groups):
+        if len(updated)>len(groups)-len(sweeps):
             raise ValueError('Failed to seat '+name)
         groups=updated
     return log
 
 
-def labels(parts):
+def labels(parts,adjustments=None):
     """Identify unsupported, hidden and reversed flat type by tracing its substrate."""
     physical=[p for n,p in parts.items() if not bpy.data.objects[n].get('game_ink')]
     low,high=fit_probe.bounds(parts,parts)
@@ -138,6 +146,14 @@ def labels(parts):
                 if hit is not None:
                     hits.append(float((center[axis]-hit[axis])*sign))
             gaps.append(min(hits,default=1e6))
+        # Rigidly re-seat floating print only over an unbroken coplanar face.
+        # Reject partial obstructions, deep offsets and curved substrates.
+        if (adjustments is not None and not ob.parent and not ob.constraints and
+                min(gaps)>.025 and max(gaps)<1.2 and max(gaps)-min(gaps)<.002):
+            move=normal*(.009-float(np.mean(gaps)))
+            ob.location+=Vector(move)*.001
+            adjustments.append(dict(part=name,mm=move.tolist()))
+            continue
         issues=[]
         if max(gaps)>.5:issues.append('unsupported')
         if min(gaps)<-.01:issues.append('buried or obstructed')

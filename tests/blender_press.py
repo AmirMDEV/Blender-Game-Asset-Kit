@@ -38,6 +38,14 @@ body=shell['body']
 y=stock.plane(body)
 sites=patina.auto(body,'coated')['sites']
 assert len(sites)>=2 and len(set(r for point,r in sites))>1
+result=patina.exposed(body,'coated',sites=[(.4,.4,5)])
+assert not result['missed'] and abs(result['sites'][0][0][1]-y)<.002
+try:
+    patina.exposed(shell['frame'],sites=[(.5,.5,2)])
+except ValueError:
+    pass
+else:
+    raise AssertionError('A ray through the opening must miss')
 controls.push_key('Button',(27,y,4),(30,18,4),(rubber,metal,rubber,ink),'OPEN',ink)
 stock.marked('Type','4A',body,-26,4,6,ink)
 bpy.context.view_layer.update()
@@ -46,6 +54,16 @@ physical={o.name:parts[o.name] for o in bpy.context.scene.objects if not o.get('
 groups=fit_probe.contacts(physical)['groups']
 assert len(groups)==1,groups
 assert not interfaces.labels(parts),interfaces.labels(parts)
+bpy.data.objects['Type'].location.y-=.0006
+bpy.context.view_layer.update()
+parts,_,_=fit_probe.inventory()
+assert any(r['name']=='Type' for r in interfaces.labels(parts))
+seated=[]
+interfaces.labels(parts,seated)
+assert len(seated)==1 and abs(seated[0]['mm'][1]-.60)<.002,seated
+bpy.context.view_layer.update()
+parts,_,_=fit_probe.inventory()
+assert not interfaces.labels(parts)
 
 for obj in bpy.context.scene.objects:
     if obj.name.startswith('Button'):

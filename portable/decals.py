@@ -246,7 +246,7 @@ def raster(patches, size, head=None):
     return pixels, group, counts, samples[first,1]
 
 
-def transfer(ob, parts, images, scale, level, marks, uv_name, part_id, array, defer=()):
+def transfer(ob, parts, images, scale, level, marks, uv_name, part_id, array, defer=(),readouts=()):
     """Return fresh atlas images and only the removals verified against the new pixels."""
     import bpy
     mesh = ob.data
@@ -288,6 +288,8 @@ def transfer(ob, parts, images, scale, level, marks, uv_name, part_id, array, de
                                                 ids,xyz,normals,area,uv,head)
             if parts[host][2]<level:
                 raise Unsupported('support absent at this distance')
+            if name in readouts:
+                raise Unsupported('landmark lettering kept sharp as geometry')
             pixels, group, counts, source = raster(patches, size, head)
             if claimed[pixels].any():
                 raise Unsupported('overlapping prints')

@@ -143,9 +143,10 @@ def _manufacture(f, process, rng, refined=False):
         grain = op('SUBTRACT', grain, pits)
     rough = f.bs.inputs['Roughness']
     base = rough.links[0].from_socket if rough.is_linked else rough.default_value
-    weight=.24 if refined else 1.
+    weight=(.028 if process=='metal' else .16) if refined else 1.
     broad = op('MULTIPLY',roll,weight) if refined else roll
-    delta = op('MULTIPLY', op('ADD', grain, broad), variation*(.5 if refined else 1.))
+    strength=(.32 if process=='metal' else .5) if refined else 1.
+    delta = op('MULTIPLY', op('ADD', grain, broad), variation*strength)
     f.link(_clamp(op('ADD', base, delta)), rough)
     f.height(roll, .085*weight, .38)
     f.height(grain, depth*(.46 if refined else 1.), .53)

@@ -46,6 +46,46 @@ def _automatic_contacts(obj):
     return sites
 
 
+def exposed(obj, process='coated', *, face='-Y', sites=None, **kwargs):
+    """Pick reachable points by casting from outside a local face.
+
+    Coordinates run from zero to one inside the bounding rectangle. A miss
+    through an aperture stays a miss. Never stamp its empty centre.
+    """
+    from mathutils import Vector
+    from mathutils.bvhtree import BVHTree
+    if isinstance(obj,str):
+        import bpy
+        obj=bpy.context.scene.objects[obj]
+    if face not in ('+X','-X','+Y','-Y','+Z','-Z'):
+        raise ValueError('Expected signed local axis')
+    axis='XYZ'.index(face[1])
+    a,b=[i for i in range(3) if i!=axis]
+    points=[v.co/craft.MM for v in obj.data.vertices]
+    low=Vector(tuple(min(p[i] for p in points) for i in range(3)))
+    high=Vector(tuple(max(p[i] for p in points) for i in range(3)))
+    span=high-low
+    tree=BVHTree.FromPolygons(points,[tuple(f.vertices) for f in obj.data.polygons])
+    normal=Vector((0.,0.,0.))
+    normal[axis]=1 if face[0]=='+' else -1
+    if sites is None:
+        r=min(18.,max(.6,min(span[a],span[b])*.092))
+        sites=[(.15,.055,r),(.94,.132,r*.91),(.021,.46,r*.69)]
+    contacts=[]
+    for x,y,radius in sites:
+        if not (0<=x<=1 and 0<=y<=1 and radius>0):
+            raise ValueError('Use normalized coordinates and positive radii in mm')
+        origin=(low+high)*.5+normal*(1.+span[axis])
+        origin[a]=low[a]+x*span[a]
+        origin[b]=low[b]+y*span[b]
+        hit=tree.ray_cast(origin,-normal)[0]
+        if hit is not None:
+            contacts.append((tuple(hit),radius))
+    if not contacts:
+        raise ValueError(f'{obj.name}: choose sites on a solid part of {face}')
+    return auto(obj,process,contacts=contacts,**kwargs)
+
+
 def _contact_finish(mat, contacts, protected, process, intensity, direction):
     f = Field(mat)
     op = f.op
@@ -134,7 +174,7 @@ def _sill(obj,process,amount,protected):
     xyz=f.make('ShaderNodeSeparateXYZ')
     f.link(f.p,xyz.inputs['Vector'])
     z=op('SUBTRACT',op('MULTIPLY',xyz.outputs['Z'],1000.),min(height))
-    height_mm=min(28.,span*.166)
+    height_mm=min(17.,span*.118)
     grad=op('DIVIDE',z,height_mm)
     def ramp(a,threshold,slope):
         node=op('MULTIPLY',op('SUBTRACT',a,threshold),slope)
@@ -143,7 +183,7 @@ def _sill(obj,process,amount,protected):
     # Three physical scales distinguish the irregular tide line, patches of
     # compacted dirt and a thin core of harder abrasion on the lowest edges.
     broad=op('ADD',op('MULTIPLY',f.noise(.064),2.42),op('MULTIPLY',f.noise(.37),1.46))
-    spot=op('SUBTRACT',op('ADD',broad,.72),grad)
+    spot=op('SUBTRACT',op('ADD',broad,.52),grad)
     fine=op('MULTIPLY',f.noise(2.25),2.9)
     mottled=op('ADD',spot,fine)
     keep=1.
@@ -151,7 +191,7 @@ def _sill(obj,process,amount,protected):
         keep=op('MULTIPLY',keep,ramp(f.distance(center,(radius,)*3),.82,6.))
     factor=op('MULTIPLY',keep,min(amount,1.1))
     stain=op('MULTIPLY',ramp(spot,-.24,1.38),factor)
-    dirt=op('MULTIPLY',ramp(mottled,.46,2.15),factor)
+    dirt=op('MULTIPLY',ramp(mottled,.51,3.65),factor)
     f.coat(op('MULTIPLY',stain,.54),(.026,.019,.011),.63,0.)
     f.coat(op('MULTIPLY',dirt,.92),(.245,.171,.108),.75,0.)
     f.height(dirt,.075,.55)
@@ -190,10 +230,13 @@ def auto(obj, process='coated', *, contacts=None, protected=(), seed=7,
     tree=BVHTree.FromPolygons([v.co/craft.MM for v in obj.data.vertices],
                               [tuple(p.vertices) for p in obj.data.polygons])
     resolved=[]
+    missed=[]
     from random import Random
     rng=Random(seed)
     for i,(point,radius) in enumerate(contacts):
         hit,_,_,_=tree.find_nearest(Vector(point),radius)
+        if hit is None:
+            missed.append(point)
         # Vary the size of repeated contacts, keeping the requested centre.
         # Do not invent a handprint away from the actual load-bearing surface.
         if i:
@@ -210,7 +253,7 @@ def auto(obj, process='coated', *, contacts=None, protected=(), seed=7,
         if floor_wear is True or (floor_wear is None and process in ('coated','cast','rubber')
                                    and contacts):
             _sill(obj,process,intensity,protected)
-    report.update(api='patina.auto', contacts=len(contacts), sites=contacts, direction=direction,
+    report.update(api='patina.auto', contacts=len(contacts), sites=contacts, missed=missed, direction=direction,
                   intensity=float(intensity), nodes=len(mat.node_tree.nodes))
     obj['patina_report'] = json.dumps(report, sort_keys=True, separators=(',', ':'))
     return report

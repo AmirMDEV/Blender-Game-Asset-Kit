@@ -23,14 +23,24 @@ def main(job, dest):
     settings=json.loads((job/'Plan.json').read_bytes())
     seats=interfaces.seat(min(1.2,settings['size']*.006)) if settings.get('autoSeat') else []
     parts, _, warnings = fit_probe.inventory()
+    ink_seats=[]
+    if settings.get('autoSeat'):
+        interfaces.labels(parts,ink_seats)
+        if ink_seats:
+            bpy.context.view_layer.update()
+            parts, _, warnings = fit_probe.inventory()
     body = {ob.name: parts[ob.name] for ob in physical}
     groups = fit_probe.contacts(body)['groups']
     offsets = [(name,host,move.round(3).tolist()) for _,_,name,host,move in
                interfaces.gaps(body,groups,min(30,settings['size']*.15))]
     lo, hi = fit_probe.bounds(parts, parts)
+    missed={ob.name:json.loads(ob['patina_report']).get('missed') for ob in physical
+            if 'patina_report' in ob}
     record = dict(size=(hi-lo).tolist(), geometry=identity.geometry(parts), warnings=warnings,
+                  missedContacts={k:v for k,v in missed.items() if v},
                   groups=sorted(groups,key=len,reverse=True), repaired=metrics['changed'],seats=seats,
                   labelReview=interfaces.labels(parts),hidden=interfaces.hidden(parts),gaps=offsets,
+                  inkSeats=ink_seats,
                   topology={ob.name:parts[ob.name].report for ob in physical
                             if any(parts[ob.name].report[k] for k in ('boundary_edges','overused_edges',
                                     'inconsistent_winding_edges','loose_edges','degenerate_triangles'))},

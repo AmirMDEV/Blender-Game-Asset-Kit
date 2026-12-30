@@ -2,6 +2,8 @@
 
 ## In progress · Luna production trials
 
+- Added deterministic print seating, contact placement on exposed surfaces, batched rigid seats and compact gap diagnostics. Added a generated trial record with contact sheets, role costs, failures and per-mesh audit results.
+
 - Added an ordered Luna-only production goal with sealed submissions, a fixed Relay comparison, independent rubric, delivery rechecks and bounded feedback.
 - Added reusable press forms, precision controls, housing, stock finishes and contact wear. Added checks for occluded functional parts, disjoint assemblies and obstructed print.
 - Kept persistent readouts as geometry until the last atlas can represent them. Added calibrated rolled edges, measured gap offsets and asymmetric contact sizes. Added matching product cameras, persistent rendering and faster GPU denoising. The prior baseline is v1.6.0.

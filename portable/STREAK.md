@@ -19,4 +19,8 @@ Run `blender -b -t 4 --factory-startup --python-exit-code 1 -P tests/blender_pre
 
 ## What is deterministic
 
+Run `python portable/lineup.py WORK WORK/Record` after closing a trial to refresh the contact sheets, per-stage counts and JSON evidence. A contact sheet shows the actual game mesh at the render size for inspection. The game-level selection thresholds are 320 and 150 pixels. For a distance check, inspect a copy at those object spans as well. Record replays separately, even if the same submitted source converts better with the latest exporter.
+
+The draft report groups repeated component offsets for readability. Inspect the exact signed values in `gaps` before moving a group. Automatic seating batches independent groups only when their possible movement stays separated. It also projects a floating flat print onto a common exposed plane when the sampled gaps agree within .002 mm and remain under 1.2 mm. Partial coverage stays flagged. Correct missed wear manually or use `patina.exposed`. Open the renders and check that the treated surface is visible.
+
 The kit handles geometric measurement, conservative repair, contact checks, short rigid seating, label orientation, visibility sampling, studio framing, calibrated finishes, UV packing, tangent normals for relief, texture and geometry export, decal fallback, GLB validation and streak accounting. The analyst still needs Luna to distinguish appropriate surface language, physical construction, reference fidelity, aesthetics and acceptable tradeoffs. A sampled visibility warning may be a deliberate internal part. An absent warning cannot certify a good design.
