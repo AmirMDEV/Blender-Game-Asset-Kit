@@ -1,5 +1,7 @@
 # From reference to a playable prop
 
+**Given only a prop name, start [target-only production](portable/AUTONOMY.md).** The artist finds the references, chooses the design, records its decisions and triggers local production. Use a fresh Luna critic to inspect actual game files. Preserve rejected work and add one checked rule before the next assignment.
+
 Start in the repository root. Pick the job before opening the detailed guides. Any agent can read the linked skills as Markdown. Codex can discover the same files in `.agents/skills` in this checkout. The kit runs locally without an AI service or Blender MCP.
 
 | Job | First action | Finish line |

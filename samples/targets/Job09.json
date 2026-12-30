@@ -1,0 +1,51 @@
+{
+  "target": "Enamel stovetop kettle",
+  "references": [
+    {
+      "url": "https://www.gardentrading.co.uk/products/stove-kettle-white.html",
+      "observation": "Product listing specifies 250 mm high, 220 x 180 mm footprint, 2.2 L capacity, vitreous enamel on Japanese carbon steel, and about 260 mm height with the handle raised."
+    },
+    {
+      "url": "https://www.tokyotools.cz/en/smaltovana-konvice-amu-kettle-2l-noda-horo/",
+      "observation": "Noda Horo AM-20 listing gives 230 x 182 x 195 mm and 2 L capacity; it describes an enamelled steel wide-base body, shaped spout, and heat-resistant Bakelite handle."
+    },
+    {
+      "url": "https://www.blackcountrymetalworks.co.uk/white-enamel-stove-kettle-with-wooden-handle.htm",
+      "observation": "Listing describes a rounded enamel body, long spout, integral hinged carry handle, and wooden lid grip; approximate dimensions are 260 x 220 x 180 mm and capacity is 2.2 L."
+    }
+  ],
+  "estimates": "The shell is a thin drawn steel vessel with a roughly 3 mm floor and rolled rim; the long spout is brazed or welded through the front wall. Handle, knob and badge sizes are inferred from the cited product proportions. Raised-handle height is modeled at 255 mm, within 2% of the cited 260 mm.",
+  "size": 255,
+  "treatment": "Keep the rounded vessel, open spout throat, lid, bail handle, pivots and knobs as physical geometry because they define the silhouette and working interfaces; leave enamel grain and tiny edge chips to the bake.",
+  "history": "A 1970s cottage-kitchen kettle used daily over a gas range: the underside has darkened from heat, the rolled rim has a few small enamel losses exposing steel, and repeated handling has polished the beech grip while the deep green enamel remains glossy.",
+  "materials": {
+    "green_enamel": [0.105, 0.17, 0.085, 0.0, 0.22, "plain"],
+    "dark_steel": [0.022, 0.028, 0.024, 0.68, 0.29, "brushed"],
+    "beech": [0.24, 0.125, 0.048, 0.0, 0.36, "turned"],
+    "aged_brass": [0.29, 0.145, 0.044, 0.72, 0.32, "brushed"]
+  },
+  "parts": [
+    ["KettleBody", "green_enamel", 2, "tube", "Z", [0, 0, 0], [[0, 0], [0, 65], [4, 70], [12, 77], [30, 82], [70, 84], [104, 82], [130, 76], [150, 69], [152, 66], [152, 63], [150, 62], [130, 69], [104, 76], [70, 78], [30, 76], [12, 68], [3, 0]], 48],
+    ["FootRing", "dark_steel", 1, "tube", "Z", [0, 0, 3], [[-3, 72], [-1, 76], [4, 78], [5, 77], [5, 73], [3, 72], [-1, 71]], 40],
+    ["MouthRim", "dark_steel", 1, "tube", "Z", [0, 0, 151], [[-3, 65], [-1, 68], [3, 69], [5, 68], [5, 64], [3, 63], [-1, 64]], 40],
+    ["Spout", "green_enamel", 2, "tube", "Y", [0, -88, 112], [[-40, 13], [-38, 15], [-33, 17], [30, 24], [40, 27], [42, 27], [42, 22], [40, 22], [30, 20], [-33, 12], [-38, 10], [-40, 10]], 40],
+    ["SpoutRootBead", "dark_steel", 1, "tube", "Y", [0, -64, 112], [[-5, 26], [5, 26], [5, 22], [-5, 22]], 40],
+    ["SpoutLip", "dark_steel", 1, "tube", "Y", [0, -127, 112], [[-2, 13], [2, 13], [2, 10], [-2, 10]], 40],
+    ["Lid", "green_enamel", 2, "turn", "Z", [0, 0, 149], [[0, 0], [0, 64], [2, 69], [4, 70], [6, 67], [10, 60], [15, 48], [18, 34], [20, 18], [21, 0]], 48],
+    ["KnobSeat", "dark_steel", 1, "turn", "Z", [0, 0, 168], [[0, 0], [0, 8], [2, 9], [4, 7], [5, 0]], 32],
+    ["WoodLidKnob", "beech", 2, "turn", "Z", [0, 0, 171], [[0, 0], [0, 5], [2, 8], [7, 9], [12, 7], [16, 4], [17, 0]], 32],
+    ["LeftHandlePivot", "dark_steel", 2, "turn", "X", [-74, -20, 140], [[0, 0], [0, 5], [1, 7], [5, 7], [6, 0]], 32],
+    ["RightHandlePivot", "dark_steel", 2, "turn", "X", [68, -20, 140], [[0, 0], [0, 5], [1, 7], [5, 7], [6, 0]], 32],
+    ["BailHandle", "dark_steel", 2, "bow", -20, [[-68, 140, 16, 14], [-65, 190, 14, 14], [0, 255, 15, 14], [65, 190, 14, 14], [68, 140, 16, 14]], 2],
+    ["BailGrip", "beech", 2, "bow", -20, [[-24, 240, 19, 18], [0, 253, 20, 18], [24, 240, 19, 18]], 4],
+    ["FrontBadge", "aged_brass", 1, "turn", "Y", [0, -84.5, 96], [[0, 0], [0, 7], [2, 7], [2, 0]], 32],
+    ["FrontStamp", "aged_brass", 0, "ink", "09", [0, -84.509, 96], 4]
+  ],
+  "contacts": {
+    "BailGrip": [[-18, -20, 249, 11], [0, -20, 253, 11], [18, -20, 249, 11]],
+    "WoodLidKnob": [[0, 0, 174, 7], [0, 0, 180, 8], [0, 0, 185, 6]],
+    "KettleBody": [[-12, -82, 85, 18], [0, -84, 96, 18], [12, -82, 108, 18]],
+    "SpoutLip": [[0, -127, 112, 9]]
+  },
+  "critical": ["KettleBody", "Spout", "Lid", "BailHandle", "LeftHandlePivot", "RightHandlePivot"]
+}

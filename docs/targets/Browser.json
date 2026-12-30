@@ -1,0 +1,95 @@
+[
+  {
+    "minActive": 40,
+    "triangles": 268080,
+    "engine": "9.40.0",
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3070 Laptop GPU (0x000024DD) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "width": 1280,
+    "height": 720,
+    "browser": "159.0.8154.113",
+    "level": 0,
+    "sha256": [
+      "8509c74924e8b5a9608f4e5d39784d64cc75873927916a7514fdaf5bb3be2463",
+      "02207048e376d4e9b5492b2467483a13952010a19eb1b223172a0fb00edd9759",
+      "af6910e0ff16b37f9256def0d7f6cfcf154ff3ed6290f6bfdd7c33234aeb37fe",
+      "f7f15e7e8f327d1f8794b00932ef0342dda0954ef6a3db22fa3d79a886e5d4b8",
+      "4484ff5215a27211d8cdb994b84439fba7b63bc4da1d216a5d041d357d2f3557",
+      "89ae44364833e32038a0a4694dd07fbe6b28ddbf77c578e770527630291afe94",
+      "570a6d262e485711eedd08ff47dd0b13bc87a22668df8c41bb67bbde7aa67c0d",
+      "fe147ff1c894193c8c7faf5fa87a450dbe3c2ebb6e83de6e01b81309e383116e",
+      "e9b42204f4dd1015343bd0cfdc1d80eeb96236331f0d23a8d813ff8a068db075",
+      "8617fc531faaa694e45451e23301186b5ab56d23f6d533a79d7cb2c9b6183701"
+    ],
+    "summary": {
+      "p50_ms": 16.7,
+      "p95_ms": 16.9,
+      "p99_ms": 17.1,
+      "mean_fps": 60.0,
+      "worst_ms": 18.2,
+      "over_1_5_periods": 0,
+      "samples": 1801
+    }
+  },
+  {
+    "minActive": 40,
+    "triangles": 185328,
+    "engine": "9.40.0",
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3070 Laptop GPU (0x000024DD) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "width": 1280,
+    "height": 720,
+    "browser": "159.0.8154.113",
+    "level": 1,
+    "sha256": [
+      "7ee830768b248bb02ba81ba29c2768b5ff130655263e852c26cb26ae43956fd4",
+      "4a9c42b9502d51564b09c66cf45a3916b27280e09556c0e7ae5e9c336167a245",
+      "edcf9ce2f55deedb9dc2b2cbf75e0b08c80f20c912fec798a9cc5fc37ada77f1",
+      "29e8db72ad2c75e55d402fdfdc1b569db802749de42fb93f72756828cc853de1",
+      "a41a147adc3f1ced12b9d36f97cdd538ea08dbaaeb764df2d0997d5ba8dda55b",
+      "77987883fc0d3d16445a79b569462a03be8dfc57540c2c09ecdafac820f484b1",
+      "4d80648af518898dc4fdac6507ca3a4de7477af5b156e8421e686a64bf115956",
+      "0353f699d4172532eee9349a7a5b7015cfa110f4cc7502ee0cc40bea8d040e25",
+      "274f3e0b765d65131a03fc51208a9603565f63f7297581238bb45a38b99924d0",
+      "c071a08e4633da4f6bc98482fc247093d66d27e17a7f58895afbe66a86df5397"
+    ],
+    "summary": {
+      "p50_ms": 16.7,
+      "p95_ms": 16.8,
+      "p99_ms": 17.1,
+      "mean_fps": 60.0,
+      "worst_ms": 17.8,
+      "over_1_5_periods": 0,
+      "samples": 1800
+    }
+  },
+  {
+    "minActive": 40,
+    "triangles": 113544,
+    "engine": "9.40.0",
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3070 Laptop GPU (0x000024DD) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "width": 1280,
+    "height": 720,
+    "browser": "159.0.8154.113",
+    "level": 2,
+    "sha256": [
+      "b075ebc1bc5e7f94a781c8ff6179b56a5bd86d9cfaabbfad1b8fd3e2cc7e4c34",
+      "1f9a3842aa744aa8d651807c67d8ec5cf1c8c5e3d17e3c280ed7a87730bd23d0",
+      "056d9ab4fd5da5d8ac55ecb9df4589e59a49fe4390226797b462be6ad5c7998f",
+      "362ff2c7c5de05960876c9d5d6f224b5a8449916b13cde51ffdb32e97e8a45e0",
+      "fbebe56736812791a3b58cb601328f37e73e09c5543c703b2575bddee17f3907",
+      "075289702b9ef8f9fb18d8b8d8d8ba59c2fe8d8c86c500d754801df60fa941d6",
+      "b50af1fa68ac849ad95d1b9bab125649dc562f7fad7864aeb094492e27608759",
+      "5704561bb5317265d4acce3877ae42805e8ba58b1b3f41167fa6763c46772d4e",
+      "350035be086741b25facde6c9828b7ae26076d31ee09571585475beaa701c8e4",
+      "d09653a4fa0fdde6218656f0d22cc1d4c4a8ccfc5fea7276f524a05acb8525ec"
+    ],
+    "summary": {
+      "p50_ms": 16.7,
+      "p95_ms": 16.9,
+      "p99_ms": 17.1,
+      "mean_fps": 60.0,
+      "worst_ms": 17.5,
+      "over_1_5_periods": 0,
+      "samples": 1800
+    }
+  }
+]

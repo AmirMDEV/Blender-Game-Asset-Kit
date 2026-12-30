@@ -1,5 +1,11 @@
 # Changes
 
+## 1.6.0
+
+- Added a target-only workflow with independent research, structured designs, fresh Luna art review and an append-only series of checked lessons.
+- Added rainfall and contact simulation, material-specific second passes, bounded seating, conservative mesh repair, safer bevels and UV seams, dynamic atlas budgets and pixel-preserving PNG compression.
+- Tested ten categories, retained rejected cases and measured the mixed 40-prop browser workload. See docs/TARGETS.md and the private Targets.zip release. Recover the previous kit from v1.5.0.
+
 ## 1.5.0
 
 - Added measured cross-sections, three-view silhouette checks and a data compiler for formed enclosures. The drawing controls fixed seats. The fitter records corrected placements.

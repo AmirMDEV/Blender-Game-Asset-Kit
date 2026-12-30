@@ -5,6 +5,8 @@ description: Use when building a new realistic rigid game prop from references i
 
 # Build a Game Prop
 
+If given a target alone, own the entire [target-only workflow](../../../portable/AUTONOMY.md). Start a fresh Luna artist with just the issued folder. It must find references itself. Run through export, use an independent Luna critic, record one reviewed improvement per job, and recheck corrections in new folders. Avoid providing a prepared drawing, answer, examples or source links on this route.
+
 For constant-section sheet assemblies, use the [data plan](../../../portable/PLAN.md). Write the design and treatment decisions, then compile the recipe. The drawing determines which centres may move. Preserve the original plan and issued input list. Inspect all reported movements against function and access.
 
 For reference-derived sections start with [form and manufacture](../../../portable/FORM.md). Use the supplied measurements, a different product's silhouettes, local contacts, a stable seed and a paired proof. Capture the reference deviations, coverage and clean control. Keep mark geometry for close inspection. Use the distance-specific transfer at delivery.

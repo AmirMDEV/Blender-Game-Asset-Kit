@@ -1,0 +1,758 @@
+[
+  {
+    "target": "Vintage brass fire hose nozzle",
+    "design": "67a163c2cb4734a06911b5ff4a91a0645c5d88af945430bd5c66e22bdd962c1b",
+    "master": "5c5867aaaaac53fe2df084cec5f937d46e5cb06d71124a441e6ada698ee041cf",
+    "geometry": "95749eb77ba2d969f443c78f2870960e38b25af6e736bcfc931d8f18dff6fd8a",
+    "levels": [
+      {
+        "triangles": 9308,
+        "atlas": 1024,
+        "bytes": 1995752,
+        "savedBytes": 336948,
+        "sha256": "8509c74924e8b5a9608f4e5d39784d64cc75873927916a7514fdaf5bb3be2463",
+        "review": [
+          "coplanarIndexSplit",
+          "noTexelCentre",
+          "poorTriangles"
+        ]
+      },
+      {
+        "triangles": 5100,
+        "atlas": 512,
+        "bytes": 811980,
+        "savedBytes": 95524,
+        "sha256": "7ee830768b248bb02ba81ba29c2768b5ff130655263e852c26cb26ae43956fd4",
+        "review": [
+          "noTexelCentre",
+          "poorTriangles"
+        ]
+      },
+      {
+        "triangles": 3276,
+        "atlas": 256,
+        "bytes": 400436,
+        "savedBytes": 31260,
+        "sha256": "b075ebc1bc5e7f94a781c8ff6179b56a5bd86d9cfaabbfad1b8fd3e2cc7e4c34",
+        "review": [
+          "coplanarIndexSplit",
+          "noTexelCentre",
+          "poorTriangles"
+        ]
+      }
+    ],
+    "delivery": "ad6b511e3773848ffdde0963f3816a0cd279b7bb080e537b7a995fa7f27c89fb",
+    "gates": [],
+    "timing": "unmeasured",
+    "seats": 2,
+    "span": 243.5,
+    "rain": 3735.7593696284493,
+    "repairs": 0,
+    "critic": {
+      "scores": {
+        "identity": 4,
+        "construction": 3,
+        "wear": 3,
+        "game": 4
+      },
+      "finding": "LOD2 retains the nozzle silhouette, but its small tip and lever fittings soften into indistinct shapes.",
+      "lesson": "Keep small functional fittings readable at the target camera distance, or simplify them into deliberate shapes."
+    },
+    "accepted": true,
+    "rule": "Trace the opening through every stacked ring and gasket. Keep the dark liner and the open bore visible at every switch.",
+    "job": "Job01",
+    "firstInput": "916cce509eb6655a63de6cef59b40ab7d1a6374777c78a84bc647a32d254f092",
+    "sources": 3,
+    "researchCalls": 4,
+    "artistUsage": [
+      364478,
+      340338,
+      7917,
+      32057
+    ],
+    "group": 3,
+    "sourceScale": 244,
+    "uniformFactor": 1.0
+  },
+  {
+    "target": "Cast iron bench vise",
+    "design": "4786556f654ab92da9eca4f03dda893cce81592658f3d64dc484d4865342acbe",
+    "master": "f1b64d14dad519127a5e23413d2725d48ef797502e0697c78e8bab6dcf0b0086",
+    "geometry": "ee4a67e75c8df79026b22a2a8445b161ae495d8592d7688eb40be5db9f8cafca",
+    "levels": [
+      {
+        "triangles": 4560,
+        "atlas": 1024,
+        "bytes": 1808248,
+        "savedBytes": 377960,
+        "sha256": "02207048e376d4e9b5492b2467483a13952010a19eb1b223172a0fb00edd9759",
+        "review": [
+          "coplanarIndexSplit",
+          "noTexelCentre",
+          "poorTriangles"
+        ]
+      },
+      {
+        "triangles": 4112,
+        "atlas": 512,
+        "bytes": 762108,
+        "savedBytes": 110108,
+        "sha256": "4a9c42b9502d51564b09c66cf45a3916b27280e09556c0e7ae5e9c336167a245",
+        "review": [
+          "coplanarIndexSplit",
+          "noTexelCentre",
+          "poorTriangles"
+        ]
+      },
+      {
+        "triangles": 2984,
+        "atlas": 256,
+        "bytes": 374904,
+        "savedBytes": 32876,
+        "sha256": "1f9a3842aa744aa8d651807c67d8ec5cf1c8c5e3d17e3c280ed7a87730bd23d0",
+        "review": [
+          "coplanarIndexSplit",
+          "noTexelCentre",
+          "poorTriangles"
+        ]
+      }
+    ],
+    "delivery": "da802f0bca864b084e7e0fc17cae0d2917e28462db9ae210ca2e89a05788b311",
+    "gates": [],
+    "timing": "unmeasured",
+    "seats": 1,
+    "span": 235.0,
+    "rain": 10587.852860828136,
+    "repairs": 0,
+    "critic": {
+      "scores": {
+        "identity": 4,
+        "construction": 3,
+        "wear": 3,
+        "game": 3
+      },
+      "finding": "LOD2 keeps the vise silhouette, but its handle hub and jaw edges read as overly softened compared with the crisp master; the lower jaw also loses visible fastener detail.",
+      "lesson": "Preserve silhouette-critical edges and a few functional fasteners in the lowest LOD; simplify hidden hardware first."
+    },
+    "accepted": true,
+    "rule": "Check handle travel and jaw span against the chosen reference configuration. Preserve end stops even when the slide is simplified.",
+    "job": "Job02",
+    "firstInput": "f8e53fea37f9ecc22c7d7e5704a126a1db2bdd87feff7bf95fa31815b02d1f7d",
+    "sources": 2,
+    "researchCalls": 4,
+    "artistUsage": [
+      250484,
+      234955,
+      3818,
+      19347
+    ],
+    "group": 4,
+    "sourceScale": 235,
+    "uniformFactor": 1.0
+  },
+  {
+    "target": "Railroad conductor's signal lantern",
+    "design": "fbd0e98283f019dae2793f6b3716ff84743d4a4e6c3612397991b92ce095ad20",
+    "master": "d04c8ed7baf6175e338056d0ae6185a5dd0743b4e5f376a25fe108060276f877",
+    "geometry": "106c0d993b7e35e80c01f47f03e4bdfc85a113c5aa21d078126761ba00953dc8",
+    "levels": [
+      {
+        "triangles": 14784,
+        "atlas": 1024,
+        "bytes": 1998128,
+        "savedBytes": 347804,
+        "sha256": "af6910e0ff16b37f9256def0d7f6cfcf154ff3ed6290f6bfdd7c33234aeb37fe",
+        "review": [
+          "coplanarIndexSplit",
+          "noTexelCentre",
+          "poorTriangles"
+        ]
+      },
+      {
+        "triangles": 9628,
+        "atlas": 512,
+        "bytes": 1000560,
+        "savedBytes": 112656,
+        "sha256": "edcf9ce2f55deedb9dc2b2cbf75e0b08c80f20c912fec798a9cc5fc37ada77f1",
+        "review": [
+          "coplanarIndexSplit",
+          "noTexelCentre",
+          "poorTriangles"
+        ]
+      },
+      {
+        "triangles": 3904,
+        "atlas": 256,
+        "bytes": 412008,
+        "savedBytes": 33780,
+        "sha256": "056d9ab4fd5da5d8ac55ecb9df4589e59a49fe4390226797b462be6ad5c7998f",
+        "review": [
+          "noTexelCentre",
+          "poorTriangles"
+        ]
+      }
+    ],
+    "delivery": "c2e9fbb88ebf52ff5e22e3defd4a5b1338b63726251c36d032788d9d47ccda61",
+    "gates": [],
+    "timing": "unmeasured",
+    "seats": 3,
+    "span": 419.0,
+    "rain": 5387.211666559427,
+    "repairs": 0,
+    "critic": {
+      "scores": {
+        "identity": 2,
+        "construction": 2,
+        "wear": 2,
+        "game": 2
+      },
+      "finding": "The lantern's red chamber reads as a solid opaque cylinder rather than a glazed signal lens; in LOD2 the carrying hoop also terminates in open floating ends above the cap.",
+      "lesson": "Give the signal lens a visibly transmissive or recessed glass treatment, and keep handle ends visibly seated in mounts at every LOD."
+    },
+    "accepted": false,
+    "rule": "Inspect the lens as a separate material. Require a real transmission-capable shader for visible glass and a seat for both ends of every hoop at far distance.",
+    "job": "Job03",
+    "firstInput": "4d22431fcd5f6de35b0e0fe485da7b1512caa678da7da731b5d3f79a041147a6",
+    "sources": 2,
+    "researchCalls": 4,
+    "artistUsage": [
+      237233,
+      223701,
+      4559,
+      18091
+    ],
+    "group": 5,
+    "sourceScale": 419,
+    "uniformFactor": 1.045560961637209
+  },
+  {
+    "target": "Vintage carpenter's wooden hand plane",
+    "design": "a0fc6a72d658033ad244c847fb7779c4887fe29f1f8723f9e7e4c12823e8047f",
+    "master": "9a715c2cf130fc600322ac9921f1741fa306a0137059a17e39502eab39939093",
+    "geometry": "41c89b3da769d4dda80a8a106e80ebd0324f195fd6d20616f450de793e2db7fb",
+    "levels": [
+      {
+        "triangles": 3312,
+        "atlas": 1024,
+        "bytes": 1140052,
+        "savedBytes": 261280,
+        "sha256": "f7f15e7e8f327d1f8794b00932ef0342dda0954ef6a3db22fa3d79a886e5d4b8",
+        "review": [
+          "coplanarIndexSplit",
+          "noTexelCentre",
+          "poorTriangles"
+        ]
+      },
+      {
+        "triangles": 3036,
+        "atlas": 512,
+        "bytes": 546028,
+        "savedBytes": 91436,
+        "sha256": "29e8db72ad2c75e55d402fdfdc1b569db802749de42fb93f72756828cc853de1",
+        "review": [
+          "coplanarIndexSplit",
+          "noTexelCentre",
+          "poorTriangles"
+        ]
+      },
+      {
+        "triangles": 2224,
+        "atlas": 256,
+        "bytes": 266456,
+        "savedBytes": 28608,
+        "sha256": "362ff2c7c5de05960876c9d5d6f224b5a8449916b13cde51ffdb32e97e8a45e0",
+        "review": [
+          "noTexelCentre",
+          "poorTriangles"
+        ]
+      }
+    ],
+    "delivery": "82420a468771b5d8e784e4d461f04e94de4e80d335002e1638a317603bacab87",
+    "gates": [],
+    "timing": "unmeasured",
+    "seats": 4,
+    "span": 445.98,
+    "rain": 9860.971847261511,
+    "repairs": 1,
+    "critic": {
+      "scores": {
+        "identity": 4,
+        "construction": 3,
+        "wear": 3,
+        "game": 4
+      },
+      "finding": "LOD2 omits the small dark nail marks visible near the plane's front end, while retaining the blade and rear handle silhouette.",
+      "lesson": "Keep the tool's defining silhouette intact and simplify tiny surface marks first."
+    },
+    "accepted": true,
+    "rule": "Use the shortest local edge to limit the bevel. Uncross the outline before extrusion and inspect the throat and blade gap in clay.",
+    "job": "Job04",
+    "firstInput": "a0fc6a72d658033ad244c847fb7779c4887fe29f1f8723f9e7e4c12823e8047f",
+    "sources": 3,
+    "researchCalls": 3,
+    "artistUsage": [
+      217957,
+      202505,
+      2834,
+      18286
+    ],
+    "group": 2,
+    "sourceScale": 430,
+    "uniformFactor": 1.0
+  },
+  {
+    "target": "Portable red dry powder fire extinguisher",
+    "design": "52acaff626a6c261a2956a8ddc9a451621f65ee082f77bcb94bf9800c9ffec6c",
+    "master": "8053e1751b0319c50714f3effcfdd3d22ba907a161bea2b174d33d01b7519770",
+    "geometry": "c167522a8c9282420d7e178b52c31c0217e1e708c1cf9b851934847a37568e14",
+    "levels": [
+      {
+        "triangles": 6076,
+        "atlas": 1024,
+        "bytes": 1344248,
+        "savedBytes": 220924,
+        "sha256": "4484ff5215a27211d8cdb994b84439fba7b63bc4da1d216a5d041d357d2f3557",
+        "review": [
+          "coplanarIndexSplit",
+          "noTexelCentre",
+          "poorTriangles"
+        ]
+      },
+      {
+        "triangles": 3580,
+        "atlas": 512,
+        "bytes": 606848,
+        "savedBytes": 74728,
+        "sha256": "a41a147adc3f1ced12b9d36f97cdd538ea08dbaaeb764df2d0997d5ba8dda55b",
+        "review": [
+          "coplanarIndexSplit",
+          "noTexelCentre",
+          "poorTriangles"
+        ]
+      },
+      {
+        "triangles": 2320,
+        "atlas": 256,
+        "bytes": 297300,
+        "savedBytes": 26640,
+        "sha256": "fbebe56736812791a3b58cb601328f37e73e09c5543c703b2575bddee17f3907",
+        "review": [
+          "coplanarIndexSplit",
+          "noTexelCentre",
+          "poorTriangles"
+        ]
+      }
+    ],
+    "delivery": "5e38933809a86dc3213f4ecafeaebf00dc774195ae9f183c4089284476486d67",
+    "gates": [],
+    "timing": "unmeasured",
+    "seats": 6,
+    "span": 535.26,
+    "rain": 6345.895547483581,
+    "repairs": 0,
+    "critic": {
+      "scores": {
+        "identity": 4,
+        "construction": 3,
+        "wear": 3,
+        "game": 4
+      },
+      "finding": "LOD2 shifts the front valve detail into a pale irregular patch on the upper tank; it reads less clearly than the small round fitting in LOD0/1.",
+      "lesson": "Represent small functional fittings with clean, simple shapes instead of noisy blobs."
+    },
+    "accepted": true,
+    "rule": "Limit each swept section by its bend radius. Preserve the valve connection, actuator clearance and distinct fitting silhouette at each switch.",
+    "job": "Job05",
+    "firstInput": "52acaff626a6c261a2956a8ddc9a451621f65ee082f77bcb94bf9800c9ffec6c",
+    "sources": 2,
+    "researchCalls": 5,
+    "artistUsage": [
+      518639,
+      483192,
+      9092,
+      44539
+    ],
+    "group": 2,
+    "sourceScale": 580,
+    "uniformFactor": 1.0
+  },
+  {
+    "target": "Vintage mechanical kitchen scale",
+    "design": "cf6a1c172e9434d8fad648b1cbf5022dc068ada8dec332f3a73a96140a29c611",
+    "master": "b21ab176a96f0bf744597cadcdd0ab64fa59cd80ffbecc9e5ffd69780544ed2f",
+    "geometry": "ac739afdc7f6d4b0db5528bb6c1a69c1c8c15e409320f3fb873f59c59bf28086",
+    "levels": [
+      {
+        "triangles": 6364,
+        "atlas": 1024,
+        "bytes": 1788356,
+        "savedBytes": 337520,
+        "sha256": "89ae44364833e32038a0a4694dd07fbe6b28ddbf77c578e770527630291afe94",
+        "review": [
+          "coplanarIndexSplit",
+          "noTexelCentre",
+          "poorTriangles"
+        ]
+      },
+      {
+        "triangles": 5048,
+        "atlas": 512,
+        "bytes": 770684,
+        "savedBytes": 100208,
+        "sha256": "77987883fc0d3d16445a79b569462a03be8dfc57540c2c09ecdafac820f484b1",
+        "review": [
+          "coplanarIndexSplit",
+          "noTexelCentre",
+          "poorTriangles"
+        ]
+      },
+      {
+        "triangles": 2236,
+        "atlas": 512,
+        "bytes": 565020,
+        "savedBytes": 101312,
+        "sha256": "075289702b9ef8f9fb18d8b8d8d8ba59c2fe8d8c86c500d754801df60fa941d6",
+        "review": [
+          "coplanarIndexSplit",
+          "noTexelCentre",
+          "poorTriangles"
+        ]
+      }
+    ],
+    "delivery": "4c9b2cfa757248fa7ecfb171bf8a5aa2132335bc327f04195795f0bf2f813308",
+    "gates": [],
+    "timing": "unmeasured",
+    "seats": 3,
+    "span": 280.0,
+    "rain": 6190.672159942564,
+    "repairs": 0,
+    "critic": {
+      "scores": {
+        "identity": 3,
+        "construction": 2,
+        "wear": 2,
+        "game": 2
+      },
+      "finding": "The reverse view shows only a small knob and narrow slot where the front dial sits, leaving the scale's measuring mechanism visually unexplained; the dial's tiny markings are also unreadable at the shown game view.",
+      "lesson": "Make both sides explain the object's mechanism, and preserve only readable dial marks at the intended gameplay distance."
+    },
+    "accepted": false,
+    "rule": "Trace a load path from pan to foot. Require a seated stem, readable graduations, protected dial contrast and a credible access cover.",
+    "job": "Job06",
+    "firstInput": "ae9ad7a2c79c250d5795190067bb70639bd2eba2f01ec057c91090f096ccdd58",
+    "sources": 2,
+    "researchCalls": 6,
+    "artistUsage": [
+      853032,
+      817489,
+      10125,
+      45668
+    ],
+    "group": 5,
+    "sourceScale": 280,
+    "uniformFactor": 1.0
+  },
+  {
+    "target": "Steel claw hammer",
+    "design": "f62dc9fed4c448f400fdce4fae8884bb06c85351ad4ddf22ea71c523ccaaa465",
+    "master": "810a73d6800e3ef6a364b41adcffdd7f972ec1a5b6a81a9fe6de1476e980e574",
+    "geometry": "2c531b8bcf0aa7a168bd701b0e790ed2929c6481bf9d767860b559fe975e91c4",
+    "levels": [
+      {
+        "triangles": 3400,
+        "atlas": 1024,
+        "bytes": 1587560,
+        "savedBytes": 312248,
+        "sha256": "570a6d262e485711eedd08ff47dd0b13bc87a22668df8c41bb67bbde7aa67c0d",
+        "review": [
+          "coplanarIndexSplit",
+          "noTexelCentre",
+          "poorTriangles"
+        ]
+      },
+      {
+        "triangles": 3264,
+        "atlas": 512,
+        "bytes": 663832,
+        "savedBytes": 96332,
+        "sha256": "4d80648af518898dc4fdac6507ca3a4de7477af5b156e8421e686a64bf115956",
+        "review": [
+          "coplanarIndexSplit",
+          "noTexelCentre",
+          "poorTriangles"
+        ]
+      },
+      {
+        "triangles": 2868,
+        "atlas": 256,
+        "bytes": 342828,
+        "savedBytes": 28512,
+        "sha256": "b50af1fa68ac849ad95d1b9bab125649dc562f7fad7864aeb094492e27608759",
+        "review": [
+          "coplanarIndexSplit",
+          "noTexelCentre",
+          "poorTriangles"
+        ]
+      }
+    ],
+    "delivery": "f58bc232f51038461f964345a2bb0ca814e4e3307f6700be1751aff43232d1c3",
+    "gates": [],
+    "timing": "unmeasured",
+    "seats": 0,
+    "span": 308.0,
+    "rain": 1204.6845309665182,
+    "repairs": 0,
+    "critic": {
+      "scores": {
+        "identity": 4,
+        "construction": 3,
+        "wear": 3,
+        "game": 3
+      },
+      "finding": "The hammer silhouette remains clear, but the master’s claw head appears as two small curved prongs whereas the reverse and LOD0 simplify them into blunt, nearly parallel tabs.",
+      "lesson": "Match distinctive functional geometry across views and LODs before reducing small surface detail."
+    },
+    "accepted": true,
+    "rule": "Use a triangle fan at a real axis apex. Keep rubber rub marks broad and directional. Check a split claw in profile and end-on.",
+    "job": "Job07",
+    "firstInput": "f62dc9fed4c448f400fdce4fae8884bb06c85351ad4ddf22ea71c523ccaaa465",
+    "sources": 2,
+    "researchCalls": 4,
+    "artistUsage": [
+      284165,
+      266467,
+      5840,
+      23538
+    ],
+    "group": 4,
+    "sourceScale": 330,
+    "uniformFactor": 1.0
+  },
+  {
+    "target": "Industrial pressure gauge",
+    "design": "de262b13c2e4a110d711b4acad146750f6ad911bc97dbc0caccd5331d4994064",
+    "master": "171f1336504b0c7a180bf2090e84733809c858b7230225852063d4e7585123b9",
+    "geometry": "93e1bc2202d5974d86d24db1919e7558ff3f8352421efc70c4add73fb5900a6b",
+    "levels": [
+      {
+        "triangles": 6812,
+        "atlas": 1024,
+        "bytes": 1612384,
+        "savedBytes": 280652,
+        "sha256": "fe147ff1c894193c8c7faf5fa87a450dbe3c2ebb6e83de6e01b81309e383116e",
+        "review": [
+          "coplanarIndexSplit",
+          "noTexelCentre",
+          "poorTriangles"
+        ]
+      },
+      {
+        "triangles": 3984,
+        "atlas": 512,
+        "bytes": 647548,
+        "savedBytes": 77508,
+        "sha256": "0353f699d4172532eee9349a7a5b7015cfa110f4cc7502ee0cc40bea8d040e25",
+        "review": [
+          "coplanarIndexSplit",
+          "noTexelCentre",
+          "poorTriangles"
+        ]
+      },
+      {
+        "triangles": 2688,
+        "atlas": 256,
+        "bytes": 314452,
+        "savedBytes": 25404,
+        "sha256": "5704561bb5317265d4acce3877ae42805e8ba58b1b3f41167fa6763c46772d4e",
+        "review": [
+          "coplanarIndexSplit",
+          "noTexelCentre",
+          "poorTriangles"
+        ]
+      }
+    ],
+    "delivery": "f41eb31e8326e6c5ce21368a14cd5816a529358c79e3e677be8d4f63e85a0aa7",
+    "gates": [],
+    "timing": "unmeasured",
+    "seats": 9,
+    "span": 141.49,
+    "rain": 1575.3753038306645,
+    "repairs": 0,
+    "critic": {
+      "scores": {
+        "identity": 4,
+        "construction": 3,
+        "wear": 3,
+        "game": 4
+      },
+      "finding": "LOD2 retains the pressure gauge pointer and perimeter graduations; the tiny center label is too soft to read at this view.",
+      "lesson": "Keep pointer and scale marks high contrast, and omit microtext once it cannot remain legible."
+    },
+    "accepted": true,
+    "rule": "Use a high-contrast pointer, major scale marks and a case return. Check at the intended viewing distance before approving the baked markings.",
+    "job": "Job08",
+    "firstInput": "de262b13c2e4a110d711b4acad146750f6ad911bc97dbc0caccd5331d4994064",
+    "sources": 2,
+    "researchCalls": 4,
+    "artistUsage": [
+      336791,
+      316212,
+      6648,
+      27227
+    ],
+    "group": 2,
+    "sourceScale": 139,
+    "uniformFactor": 1.0
+  },
+  {
+    "target": "Enamel stovetop kettle",
+    "design": "2a5d1e778f147d5ee101524bdf9b20a050046c7594a19553e0b84a6c5a5c59c0",
+    "master": "20eccf7dd6b9ae9e6a0c864a5c03d6da272154a62152cca1ed1bac7f80e8c296",
+    "geometry": "7a177598dce048b7b72c9eaa338e14266bbe7953a6bdd5f3a848e9167f393f1e",
+    "levels": [
+      {
+        "triangles": 7584,
+        "atlas": 1024,
+        "bytes": 1309768,
+        "savedBytes": 247336,
+        "sha256": "e9b42204f4dd1015343bd0cfdc1d80eeb96236331f0d23a8d813ff8a068db075",
+        "review": [
+          "coplanarIndexSplit",
+          "noTexelCentre",
+          "poorTriangles"
+        ]
+      },
+      {
+        "triangles": 6280,
+        "atlas": 512,
+        "bytes": 697372,
+        "savedBytes": 90128,
+        "sha256": "274f3e0b765d65131a03fc51208a9603565f63f7297581238bb45a38b99924d0",
+        "review": [
+          "coplanarIndexSplit",
+          "noTexelCentre",
+          "poorTriangles"
+        ]
+      },
+      {
+        "triangles": 3982,
+        "atlas": 512,
+        "bytes": 543992,
+        "savedBytes": 87880,
+        "sha256": "350035be086741b25facde6c9828b7ae26076d31ee09571585475beaa701c8e4",
+        "review": [
+          "coplanarIndexSplit",
+          "noTexelCentre",
+          "poorTriangles"
+        ]
+      }
+    ],
+    "delivery": "d02db48262fac2a409e7f80ea53d6f7a17b7336595ba84c3c1dc2220f4336095",
+    "gates": [],
+    "timing": "unmeasured",
+    "seats": 0,
+    "span": 259.54,
+    "rain": 7625.115851135112,
+    "repairs": 0,
+    "critic": {
+      "scores": {
+        "identity": 4,
+        "construction": 3,
+        "wear": 3,
+        "game": 3
+      },
+      "finding": "LOD2 loses the kettle's dark bottom rim, leaving the green body visually flush with the ground.",
+      "lesson": "Retain high-contrast silhouette and contact details such as a dark base ring in the lowest LOD."
+    },
+    "accepted": true,
+    "rule": "Preserve both sides of a vessel floor and use a hollow spout. Keep a contrasting foot ring if it separates the shell from the ground.",
+    "job": "Job09",
+    "firstInput": "2a5d1e778f147d5ee101524bdf9b20a050046c7594a19553e0b84a6c5a5c59c0",
+    "sources": 3,
+    "researchCalls": 8,
+    "artistUsage": [
+      954970,
+      895766,
+      21161,
+      80365
+    ],
+    "group": 3,
+    "sourceScale": 255,
+    "uniformFactor": 1.0
+  },
+  {
+    "target": "Bolt-action bicycle floor pump",
+    "design": "a0cbf5276b434ecb1d3ae149e9c2ad60ce805daa84c6ac94af46f693a9e7694e",
+    "master": "0086b10d8426d84bae68e68398a87060f7d3198201c3577b3b902fd5e398848e",
+    "geometry": "e5ae20b25c738609acd76d937b3e2a403a44e3957518439d9ce9d0055a777ccc",
+    "levels": [
+      {
+        "triangles": 4820,
+        "atlas": 1024,
+        "bytes": 1229760,
+        "savedBytes": 254568,
+        "sha256": "8617fc531faaa694e45451e23301186b5ab56d23f6d533a79d7cb2c9b6183701",
+        "review": [
+          "coplanarIndexSplit",
+          "noTexelCentre",
+          "poorTriangles"
+        ]
+      },
+      {
+        "triangles": 2300,
+        "atlas": 512,
+        "bytes": 485576,
+        "savedBytes": 82968,
+        "sha256": "c071a08e4633da4f6bc98482fc247093d66d27e17a7f58895afbe66a86df5397",
+        "review": [
+          "coplanarIndexSplit",
+          "noTexelCentre",
+          "poorTriangles"
+        ]
+      },
+      {
+        "triangles": 1904,
+        "atlas": 256,
+        "bytes": 265740,
+        "savedBytes": 27372,
+        "sha256": "d09653a4fa0fdde6218656f0d22cc1d4c4a8ccfc5fea7276f524a05acb8525ec",
+        "review": [
+          "noTexelCentre",
+          "poorTriangles"
+        ]
+      }
+    ],
+    "delivery": "c583d86df70b092a6dd5a1ad3d36499c0f5b73556ac735ca9214e370425deb1d",
+    "gates": [],
+    "timing": "unmeasured",
+    "seats": 6,
+    "span": 621.0,
+    "rain": 5862.190015622698,
+    "repairs": 0,
+    "critic": {
+      "scores": {
+        "identity": 4,
+        "construction": 3,
+        "wear": 3,
+        "game": 3
+      },
+      "finding": "LOD2 keeps the pump gauge and hose but its gauge face appears dark and blank compared with the marked face in LOD0/1.",
+      "lesson": "Preserve enough face contrast and markings for small gauges to read as instruments."
+    },
+    "accepted": true,
+    "rule": "Keep the valve head, gauge and hose distinguishable at distance. Preserve the dial face or replace the complete gauge with a verified bake.",
+    "job": "Job10",
+    "firstInput": "a0cbf5276b434ecb1d3ae149e9c2ad60ce805daa84c6ac94af46f693a9e7694e",
+    "sources": 2,
+    "researchCalls": 5,
+    "artistUsage": [
+      514481,
+      483511,
+      6731,
+      37701
+    ],
+    "group": 2,
+    "sourceScale": 650,
+    "uniformFactor": 1.0
+  }
+]

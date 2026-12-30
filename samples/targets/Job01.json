@@ -1,0 +1,56 @@
+{
+  "target": "Vintage brass fire hose nozzle",
+  "references": [
+    {
+      "url": "https://live.amoskeagauction.com/lot-details/index/catalog/49/lot/25621/Colt-Brass-Fire-Hose-Nozzle",
+      "observation": "The auction description specifies a 9 5/8 inch overall length, 2 1/2 inch base diameter, 0.50 inch nozzle diameter, ocher brass patina, an intact gasket, and an operating OPEN/CLOSED handle. These measurements guide scale and broad silhouette; no markings are copied."
+    },
+    {
+      "url": "https://www.waterloo.ca/museum/explore-the-collection/brass-fire-nozzle/",
+      "observation": "Waterloo Museum dates a solid-brass nozzle to around 1900 and describes a hose-threaded connection ring and a lever near the spout that controls flow. This supports a substantial inlet union and a physically connected top valve lever."
+    },
+    {
+      "url": "https://www.icollector.com/Colt-Brass-Fire-Nozzle-with-shutoff_i13892143",
+      "observation": "The collection listing describes a built-in upper shutoff lever and rubberized grips on a vintage Colt nozzle, supporting a dark gasket and distinct handled lever geometry."
+    }
+  ],
+  "estimates": "The 244 mm assembled length and approximately 64 mm hose union follow published auction dimensions. Exact valve internals, thread pitch, wall thickness and wear are inferred because the references provide no measured drawing.",
+  "size": 244,
+  "treatment": "Keep the barrel, continuous through-bore, hose union, outlet ferrule, valve, lever, pivot and stop hardware physical so openings and functional landmarks remain consistent at LOD2; bake fine machining marks and small surface wear.",
+  "history": "A municipal engine-company nozzle bought around the 1910s, coupled repeatedly to canvas hose during street and warehouse fires. Union edges took knocks against fittings, wet gloves polished the lever, and the hardened gasket was replaced before the nozzle was retired to a station display.",
+  "materials": {
+    "aged_brass": [0.43, 0.245, 0.078, 0.88, 0.36, "turned"],
+    "machined_brass": [0.53, 0.335, 0.13, 0.9, 0.27, "turned"],
+    "dark_brass": [0.235, 0.12, 0.038, 0.9, 0.48, "brushed"],
+    "rubber": [0.022, 0.025, 0.021, 0.0, 0.78, "rubber"],
+    "steel": [0.24, 0.25, 0.23, 0.92, 0.31, "turned"]
+  },
+  "parts": [
+    ["barrel_shell", "aged_brass", 2, "tube", "X", [0, 0, 0], [[-93, 25], [48, 25], [60, 23], [87, 16], [100, 12], [119, 10], [119, 7], [99, 9], [86, 13], [58, 20], [47, 22], [-93, 22]], 48],
+    ["hose_union", "dark_brass", 2, "tube", "X", [-105, 0, 0], [[-15, 31], [-12, 32], [12, 32], [15, 30], [15, 22], [-15, 22]], 48],
+    ["union_rear_lip", "machined_brass", 2, "tube", "X", [-120, 0, 0], [[-1.5, 28], [-1, 32], [1, 32], [1.5, 28], [1.5, 25.8], [-1.5, 25.8]], 48],
+    ["union_front_lip", "machined_brass", 2, "tube", "X", [-90, 0, 0], [[-1.5, 28], [-1, 31], [1, 31], [1.5, 28], [1.5, 25.8], [-1.5, 25.8]], 48],
+    ["union_grip_band", "dark_brass", 2, "tube", "X", [-105, 0, 0], [[-8, 30.5], [-5, 32.8], [5, 32.8], [8, 30.5], [8, 28.5], [-8, 28.5]], 48],
+    ["barrel_collar", "machined_brass", 2, "tube", "X", [-31, 0, 0], [[-7, 25.2], [-5, 27], [5, 27], [7, 25.2], [7, 23.2], [-7, 23.2]], 48],
+    ["valve_sleeve", "dark_brass", 2, "tube", "Z", [0, 0, 21], [[0, 9], [2, 10], [8, 10], [10, 8], [10, 5], [8, 5], [2, 7], [0, 7]], 40],
+    ["valve_cap", "machined_brass", 2, "tube", "Z", [0, 0, 35], [[0, 8], [2, 9], [7, 9], [9, 7], [9, 4], [7, 4], [2, 6], [0, 6]], 40],
+    ["lever_bridge", "machined_brass", 2, "plate", "Y", 0, 7, [[-9, 36], [-8, 42], [-4, 47], [9, 56], [16, 55], [17, 51], [11, 48], [1, 41], [0, 36]], 2],
+    ["lever_grip", "dark_brass", 2, "rod", [12, 0, 53], [38, 0, 63], 4.2, 12],
+    ["lever_end_button", "machined_brass", 2, "tube", "Y", [38, 0, 63], [[-4, 4.1], [0, 4.2], [4, 4.1], [4, 2.8], [-4, 2.8]], 32],
+    ["pivot_pin", "steel", 2, "turn", "Y", [-1, -5, 40], [[-6, 3.8], [-5, 4], [5, 4], [6, 3.8]], 32],
+    ["pivot_head_front", "machined_brass", 2, "tube", "Y", [-1, -9, 40], [[-1.5, 5], [-1, 5.4], [1, 5.4], [1.5, 5], [1.5, 2.5], [-1.5, 2.5]], 32],
+    ["pivot_head_back", "machined_brass", 2, "tube", "Y", [-1, 9, 40], [[-1.5, 5], [-1, 5.4], [1, 5.4], [1.5, 5], [1.5, 2.5], [-1.5, 2.5]], 32],
+    ["outlet_ferrule", "dark_brass", 2, "tube", "X", [111, 0, 0], [[-8, 14], [-6, 16], [7, 16], [9, 13], [9, 10], [7, 8.4], [-6, 8.4], [-8, 10]], 48],
+    ["outlet_bead", "machined_brass", 2, "tube", "X", [119, 0, 0], [[-2, 11], [-1, 13], [1, 13], [2, 10], [2, 8], [-2, 8]], 48],
+    ["outlet_bore_liner", "dark_brass", 2, "tube", "X", [0, 0, 0], [[93, 12], [121, 10], [121, 7], [93, 8]], 48],
+    ["gasket", "rubber", 2, "tube", "X", [-121, 0, 0], [[-1.5, 25], [1.5, 25], [1.5, 22.5], [-1.5, 22.5]], 48],
+    ["lower_stop_screw", "steel", 2, "turn", "Y", [4, -23, 28], [[-2.5, 1.8], [-2, 2.5], [1.4, 2.5], [2, 1.8]], 6],
+    ["upper_stop_screw", "steel", 2, "turn", "Y", [4, -23, 32], [[-2.5, 1.8], [-2, 2.5], [1.4, 2.5], [2, 1.8]], 6]
+  ],
+  "contacts": {
+    "hose_union": [[-115, -30, 0, 11], [-106, -30, 0, 10], [-96, -28, 0, 8]],
+    "lever_grip": [[18, -4, 55, 5], [27, -4, 59, 5], [36, -3, 62, 4]],
+    "barrel_shell": [[-12, -24, 0, 7], [8, -24, 0, 7], [28, -22, 0, 6]]
+  },
+  "critical": ["barrel_shell", "hose_union", "valve_sleeve", "lever_bridge", "lever_grip", "outlet_ferrule", "outlet_bore_liner", "gasket"]
+}

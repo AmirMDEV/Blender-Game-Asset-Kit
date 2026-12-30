@@ -1,5 +1,11 @@
 # Blender Game Asset Kit
 
+**[Start with a prop name alone](portable/AUTONOMY.md)** · [Ten Luna results](docs/TARGETS.md) · [Private release](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/releases/tag/v1.6.0)
+
+![Ten independent target-only designs](docs/targets/Lineup.png)
+
+Open this checkout with a research-capable agent and give the prop-build skill a name. The artist chooses its own sources, materials and construction. The host runs local production and assigns an independent Luna critic. The kit keeps a bounded list of reviewed improvements. See [the production commands](portable/AUTONOMY.md) for standalone use.
+
 **[Route 38 · first-run benchmark and results](docs/ROUTE.md)** · [Design in JSON](portable/PLAN.md) · [Check an entire delivery](portable/RECEIPT.md) · [Private masters and game files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/releases/tag/v1.5.0)
 
 ![Route 38 production study](docs/route/Hero.png)

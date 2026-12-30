@@ -145,6 +145,7 @@ def project_charts(mesh, uv):
         raise ValueError('Zero area source triangle. Check part geometry.')
     face /= area[:,None]
     neighbors = [[] for _ in tri]
+    cuts = [set() for _ in tri]
     edges = {}
     smooth = math.cos(math.radians(.75))
     for i, corners in enumerate(tri.tolist()):
@@ -159,6 +160,9 @@ def project_charts(mesh, uv):
                     normals[i,(j+1)%3] @ normals[k,l] > smooth):
                 neighbors[i].append(k)
                 neighbors[k].append(i)
+            else:
+                cuts[i].add(k)
+                cuts[k].add(i)
     chart = np.full(len(tri),-1,dtype=np.int32)
     axes = []
     for seed in np.argsort(-area,kind='stable'):
@@ -173,7 +177,9 @@ def project_charts(mesh, uv):
         stack = [seed]
         while stack:
             for other in neighbors[stack.pop()]:
-                if chart[other]<0 and normal @ face[other] > .94:
+                # A second path around a bevel must not reconnect a split normal.
+                if (chart[other]<0 and normal @ face[other] > .94
+                        and not any(chart[j]==key for j in cuts[other])):
                     chart[other] = key
                     stack.append(other)
     basis = np.array(axes)[chart]
@@ -470,13 +476,18 @@ def save_groups(path, raw, gltf, primitive, mesh, digest):
         json.dump(dict(sha256=digest,groups=mapped),stream,separators=(',',':'))
 
 
-def export(path):
+def export(path,pack=False):
     status = bpy.ops.export_scene.gltf(filepath=str(path), export_format='GLB',
                                         use_selection=True, export_animations=False,
                                         export_tangents=True, export_vertex_color='NONE')
     if 'FINISHED' not in status:
         raise RuntimeError(f"Export failed: {path}")
     raw = path.read_bytes()
+    original=len(raw)
+    if pack:
+        from texture_budget import pack_glb
+        raw=pack_glb(raw)
+        path.write_bytes(raw)
     length = struct.unpack_from("<I", raw, 12)[0]
     gltf = json.loads(raw[20:20 + length])
     mesh, = gltf['meshes']
@@ -487,7 +498,7 @@ def export(path):
     position = gltf['accessors'][primitive['attributes']['POSITION']]
     save_groups(path,raw,gltf,primitive,bpy.context.view_layer.objects.active.data,
                 hashlib.sha256(raw).hexdigest())
-    return dict(file=path.name, bytes=len(raw), sha256=hashlib.sha256(raw).hexdigest(),
+    return dict(file=path.name, bytes=len(raw), beforeCompression=original,sha256=hashlib.sha256(raw).hexdigest(),
                 vertices=position['count'], triangles=gltf['accessors'][primitive['indices']]['count'] // 3,
                 min_xyz_m=position['min'], max_xyz_m=position['max'])
 
@@ -501,9 +512,13 @@ def main():
     parser.add_argument('--bake-parts', nargs='+', default=[], metavar='GRIP')
     parser.add_argument('--decals', choices=['auto'], help='Bake tagged ink at LOD1/2 and tagged fasteners at LOD2')
     parser.add_argument('--adaptive', nargs=2, type=int, metavar=('MID_PX', 'FAR_PX'))
+    parser.add_argument('--atlas-sizes',type=int,nargs=3,choices=(256,512,1024,2048,4096))
     parser.add_argument('--protect-parts', nargs='+', default=[], metavar='PART')
     parser.add_argument("--ratios", nargs=2, type=float, default=(1, 1), metavar=("MID", "FAR"))
     args = parser.parse_args(sys.argv[sys.argv.index("--") + 1:])
+    if args.atlas_sizes and (not args.adaptive or args.atlas_sizes[0]!=args.size or args.atlas_sizes!=sorted(args.atlas_sizes,reverse=True)):
+        parser.error('Independent atlases need adaptive levels, in descending order from --size')
+    sizes=args.atlas_sizes or [args.size]*3
     if not 0 < args.ratios[1] <= args.ratios[0] <= 1:
         parser.error("Require 0 < FAR <= MID <= 1")
     if args.adaptive and not 0 < args.adaptive[1] < args.adaptive[0]:
@@ -558,8 +573,8 @@ def main():
                          limitPx=.4, protected=args.protect_parts, parts=[])
             records = []
             parts,_ = collect(warnings, sources, args.bake_parts, records, state, marks)
-            ob = atlas(parts,args.size)
-            images = bake(ob,args.size,warnings,records)
+            ob = atlas(parts,sizes[level])
+            images = bake(ob,sizes[level],warnings,records)
             material = runtime_material(images)
             if level == 1:
                 transfers = records
@@ -604,7 +619,8 @@ def main():
             current.data.attributes[PART_ID].data.foreach_get('value',present)
             if removed.intersection(present) or not locked.issubset(present):
                 raise RuntimeError(f'LOD{level}: failed to replace ink geometry on its host')
-        report = export(output / f"LOD{level}.glb")
+        report = export(output / f"LOD{level}.glb",bool(args.atlas_sizes))
+        report['atlasSize']=sizes[level]
         report['inherited'] = inherited
         if levels and report['triangles'] > levels[-1]['triangles']:
             raise ValueError('A farther mesh grew after the fallback')

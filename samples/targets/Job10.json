@@ -1,0 +1,63 @@
+{
+  "target": "Bolt-action bicycle floor pump",
+  "references": [
+    {
+      "url": "https://www.sks-germany.com/en/Products/Pumps/RENNKOMPRESSOR.htm?a=article&ProdNr=147&VariantenNr=49&p=1008",
+      "observation": "Manufacturer lists 650 mm height and 354 × 69 mm footprint; describes an orange metal barrel, cast-iron base, precision analogue gauge, wooden handle, and folding steel feet. These establish the classic upright workshop-pump proportions and material breaks."
+    },
+    {
+      "url": "https://www.topeak.com/us/en/product/398-joeblow%C2%AE-max-hp",
+      "observation": "Manufacturer specifies a painted-steel barrel, composite base, mid-mounted analogue gauge, oversized padded handle, double-sided valve head, and extra-long hose. These support a believable hose route, handle scale, and serviceable valve-head assembly."
+    }
+  ],
+  "estimates": "Barrel diameter, component thicknesses, hose route, gauge diameter, handle width, and all bolt-action lever details are inferred from the cited product descriptions and typical floor-pump construction; no exact drawing dimensions were published. The quick-lock valve lever is a functional design interpretation, not a copied product feature.",
+  "size": 650,
+  "treatment": "Keep the barrel, fold-out feet, gauge housing, wood grip, hose, valve head, and locking lever as physical geometry because they define the silhouette, openings, contacts, and working interfaces; let fine graduations, grain, and small surface wear bake.",
+  "history": "A long-serving home workshop pump, rebuilt after years of road-side and garage use: its orange enamel is rubbed thin around the lower barrel and foot edges, the dark steel feet carry scuffs, the walnut handle is polished where palms press, and a newer black hose and brass-ended locking head replaced the original assembly.",
+  "materials": {
+    "enamel": [0.48, 0.075, 0.018, 0.0, 0.32, "plain"],
+    "iron": [0.045, 0.052, 0.05, 0.78, 0.48, "brushed"],
+    "steel": [0.22, 0.25, 0.25, 0.88, 0.3, "brushed"],
+    "rubber": [0.018, 0.021, 0.02, 0.0, 0.72, "rubber"],
+    "wood": [0.19, 0.075, 0.027, 0.0, 0.38, "turned"],
+    "brass": [0.36, 0.2, 0.055, 0.82, 0.28, "brushed"],
+    "dial": [0.055, 0.065, 0.06, 0.08, 0.28, "plain"],
+    "glass": [0.13, 0.16, 0.15, 0.12, 0.18, "plain"]
+  },
+  "parts": [
+    ["cast foot base", "iron", 2, "box", [0, 0, 17], [112, 66, 24], 8],
+    ["left folding foot", "steel", 2, "box", [-118, 0, 9], [124, 38, 12], 4],
+    ["right folding foot", "steel", 2, "box", [118, 0, 9], [124, 38, 12], 4],
+    ["left foot hinge pin", "brass", 1, "turn", "X", [-60, 0, 14], [[0, 0], [0, 4], [120, 4], [120, 0]], 32],
+    ["right foot hinge pin", "brass", 1, "turn", "X", [60, 0, 14], [[0, 0], [0, 4], [120, 4], [120, 0]], 32],
+    ["pump barrel", "enamel", 2, "turn", "Z", [0, 0, 0], [[35, 0], [35, 27], [48, 27], [48, 24], [505, 24], [514, 25], [521, 20], [521, 0]], 48],
+    ["barrel lower collar", "steel", 2, "tube", "Z", [0, 0, 0], [[47, 31], [60, 31], [60, 25], [47, 25]], 48],
+    ["barrel top gland", "steel", 2, "tube", "Z", [0, 0, 0], [[505, 28], [520, 28], [520, 14], [505, 14]], 48],
+    ["sliding piston rod", "steel", 2, "turn", "Z", [0, 0, 0], [[516, 0], [516, 7], [593, 7], [597, 9], [603, 9], [603, 0]], 32],
+    ["walnut cross handle", "wood", 2, "box", [0, 0, 615], [270, 42, 30], 12],
+    ["left handle ferrule", "brass", 1, "turn", "X", [-119, 0, 615], [[0, 0], [0, 13], [5, 13], [5, 0]], 32],
+    ["right handle ferrule", "brass", 1, "turn", "X", [114, 0, 615], [[0, 0], [0, 13], [5, 13], [5, 0]], 32],
+    ["gauge mount neck", "steel", 2, "turn", "Y", [0, -24, 130], [[0, 0], [0, 8], [14, 8], [14, 0]], 32],
+    ["analogue gauge case", "iron", 2, "turn", "Y", [0, -34, 130], [[0, 0], [0, 36], [9, 36], [9, 0]], 48],
+    ["gauge dark face", "dial", 2, "turn", "Y", [0, -35.5, 130], [[0, 0], [0, 31], [1.5, 31], [1.5, 0]], 48],
+    ["gauge lens", "glass", 1, "turn", "Y", [0, -36.5, 130], [[0, 0], [0, 31], [1, 31], [1, 0]], 48],
+    ["gauge needle", "brass", 0, "rod", [0, -37.5, 130], [17, -37.5, 143], 1.2, 8],
+    ["lower hose outlet", "brass", 1, "turn", "Y", [25, -10, 77], [[0, 0], [0, 7], [12, 7], [12, 0]], 32],
+    ["hose lower run", "rubber", 2, "rod", [37, -12, 77], [97, -28, 62], 4, 12],
+    ["hose outer curve", "rubber", 2, "rod", [97, -28, 62], [132, -29, 109], 4, 12],
+    ["hose rising run", "rubber", 2, "rod", [132, -29, 109], [126, -29, 190], 4, 12],
+    ["hose head connector", "brass", 2, "turn", "Z", [126, -29, 0], [[187, 0], [187, 6], [199, 6], [199, 0]], 32],
+    ["valve head body", "rubber", 2, "box", [126, -29, 203], [24, 18, 30], 5],
+    ["valve nose", "brass", 2, "turn", "Z", [126, -29, 0], [[216, 0], [216, 5], [229, 5], [229, 0]], 32],
+    ["bolt-action locking lever", "steel", 2, "box", [126, -40, 212], [8, 5, 22], 2],
+    ["locking lever pivot", "brass", 1, "turn", "X", [122, -41, 212], [[0, 0], [0, 3], [8, 3], [8, 0]], 6],
+    ["barrel maker mark", "brass", 0, "box", [0, -25, 370], [31, 1.5, 8], 1]
+  ],
+  "contacts": {
+    "walnut cross handle": [[-90, -20, 615, 24], [90, -20, 615, 24]],
+    "left folding foot": [[-165, -18, 7, 16], [-90, -18, 7, 15]],
+    "right folding foot": [[90, -18, 7, 15], [165, -18, 7, 16]],
+    "bolt-action locking lever": [[126, -44, 213, 8], [126, -44, 205, 7]]
+  },
+  "critical": ["pump barrel", "cast foot base", "walnut cross handle", "analogue gauge case", "bolt-action locking lever"]
+}

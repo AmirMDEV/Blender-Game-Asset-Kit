@@ -1,0 +1,54 @@
+{
+  "target": "Portable red dry powder fire extinguisher",
+  "references": [
+    {
+      "url": "https://firechiefglobal.com/6-kg-powder-extinguisher",
+      "observation": "Firechief XTR FXP6 is 570 mm high and 176 mm wide, weighs 8.9 kg filled, uses squeeze-grip operation, and includes a J bracket. The listed 6 kg model informs the overall scale and functional layout."
+    },
+    {
+      "url": "https://amerex-fire.com/products/fire-extinguishers/portable-fire-extinguishers/abc",
+      "observation": "Amerex describes portable ABC models with a drawn-steel cylinder, all-metal valve, and stored-pressure construction; the page's gallery description identifies red cylinders, black hoses, pressure gauges, and front instruction labels."
+    }
+  ],
+  "estimates": "A generic 6 kg class unit is used: the body is about 154 mm across, while the assembled height includes a slightly taller carry handle. Valve stack, handle offsets, hose path, bracket thickness, and fitting proportions are inferred from common portable units; no brand marks are copied.",
+  "size": 580,
+  "treatment": "Keep the pressure vessel, bottom guard, valve, gauge, squeeze and carry handles, retaining pin, mounting bracket, hose, and nozzle as physical geometry because they define the silhouette or working interfaces; leave small warning copy, stamped marks, and paint wear to bakes because they are surface detail.",
+  "history": "A fleet-service van unit has spent several years clipped into its steel cab bracket: the red coating is still serviceable, with mild handling polish around the front grip and lever, dusty rubber, and small scuffs at the lower guard.",
+  "materials": {
+    "ext_red": [0.32, 0.018, 0.012, 0.0, 0.27, "plain"],
+    "guard_black": [0.018, 0.021, 0.024, 0.0, 0.68, "rubber"],
+    "hose_rubber": [0.012, 0.014, 0.016, 0.0, 0.82, "rubber"],
+    "steel": [0.38, 0.41, 0.43, 0.82, 0.30, "brushed"],
+    "brass": [0.42, 0.24, 0.065, 0.78, 0.25, "brushed"],
+    "dial": [0.68, 0.63, 0.51, 0.0, 0.42, "plain"],
+    "label": [0.70, 0.66, 0.53, 0.0, 0.56, "plain"]
+  },
+  "parts": [
+    ["PressureShell", "ext_red", 2, "turn", "Z", [0, 0, 38], [[0, 56], [6, 66], [16, 77], [410, 77], [435, 74], [454, 67], [471, 50], [478, 28]], 48],
+    ["LowerGuard", "guard_black", 2, "tube", "Z", [0, 0, 38], [[0, 59], [2, 68], [10, 78], [20, 78], [24, 73], [22, 70], [5, 65], [1, 61]], 48],
+    ["NeckCollar", "steel", 2, "turn", "Z", [0, 0, 514], [[0, 23], [4, 27], [13, 27], [17, 23], [19, 23]], 32],
+    ["ValveBody", "brass", 2, "turn", "Z", [0, 0, 528], [[0, 12], [4, 15], [13, 15], [18, 10], [26, 9]], 32],
+    ["CarryHandle", "steel", 2, "bow", -7, [[-38, 526, 12, 12], [-40, 548, 12, 12], [-34, 565, 12, 12], [0, 568, 12, 12], [34, 565, 12, 12], [40, 548, 12, 12], [38, 526, 12, 12]], 4],
+    ["SqueezeLever", "steel", 2, "bow", -24, [[-31, 531, 10, 9], [-30, 545, 10, 9], [-22, 552, 10, 9], [18, 552, 10, 9], [29, 545, 10, 9], [31, 531, 10, 9]], 4],
+    ["LeverPivotL", "steel", 1, "turn", "X", [-34, -22, 531], [[0, 5], [8, 5], [10, 4]], 24],
+    ["LeverPivotR", "steel", 1, "turn", "X", [34, -22, 531], [[0, 5], [8, 5], [10, 4]], 24],
+    ["SafetyPin", "steel", 1, "rod", [-4, -39, 531], [17, -39, 531], 2.2, 12],
+    ["PinPullRing", "steel", 1, "tube", "Y", [18, -40, 531], [[0, 9], [3, 9], [3, 7], [0, 7.5]], 24],
+    ["GaugeBezel", "steel", 2, "turn", "Y", [-25, -73, 455], [[0, 15], [2, 16], [7, 16], [8, 14], [9, 12]], 32],
+    ["GaugeFace", "dial", 1, "turn", "Y", [-25, -81, 455], [[0, 11], [1.5, 11], [2, 10]], 32],
+    ["GaugeNeedle", "ext_red", 1, "rod", [-25, -84, 455], [-17, -84, 461], 1.1, 8],
+    ["HoseUpper", "hose_rubber", 2, "rod", [48, -22, 520], [68, -27, 490], 7, 12],
+    ["HoseMid", "hose_rubber", 2, "rod", [68, -27, 490], [82, -31, 430], 7, 12],
+    ["HoseLower", "hose_rubber", 2, "rod", [82, -31, 430], [76, -37, 382], 7, 12],
+    ["NozzleStem", "guard_black", 2, "rod", [76, -37, 382], [57, -47, 357], 8, 12],
+    ["NozzleTip", "guard_black", 2, "turn", "X", [56, -48, 356], [[0, 8], [6, 8], [10, 5], [17, 4]], 24],
+    ["HoseClip", "steel", 1, "tube", "Y", [80, -29, 433], [[0, 11], [2, 11], [2, 8], [0, 8]], 24],
+    ["MountBracket", "steel", 2, "plate", "Y", 82, 5, [[-44, 70], [44, 70], [44, 112], [31, 112], [31, 89], [-31, 89], [-31, 112], [-44, 112]], 3]
+  ],
+  "contacts": {
+    "PressureShell": [[0, -77, 210, 24], [0, -77, 350, 22]],
+    "SqueezeLever": [[0, -29, 550, 18]],
+    "CarryHandle": [[0, -13, 564, 20]]
+  },
+  "critical": ["PressureShell", "LowerGuard", "CarryHandle", "SqueezeLever", "HoseLower", "NozzleTip"]
+}

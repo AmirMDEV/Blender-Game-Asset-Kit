@@ -1,0 +1,51 @@
+{
+  "target": "Industrial pressure gauge",
+  "references": [
+    {
+      "url": "https://www.afriso.com/products/industrial-technology/mechanical-pressure-measuring-instruments/rf100gly-d811",
+      "observation": "AFRISO RF100Gly D811 lists a 100 mm housing, bottom-back G½B connection, stainless 304 case and bayonet bezel, instrument-glass window, white aluminium dial and black pointer. The product images show a circular metal-bodied gauge with a lower fitting and a substantial rolled front rim."
+    },
+    {
+      "url": "https://thermosense.co.uk/public/pdfs/datasheets/thermosense_datasheet_099.pdf#page=1",
+      "observation": "Thermosense GXD sheet specifies a 100 mm dial, bottom or back 1/2 inch BSPP entry, stainless construction, laminated safety-glass window, bayonet bezel, top vent cap and rear blowout seal. Its product illustration distinguishes the bright front ring from the cylindrical case."
+    }
+  ],
+  "estimates": "Chosen nominal face diameter 100 mm from both references. Body depth, bezel projection, connection length and dial layout are inferred from typical DN100 industrial gauges; total assembled longest span is estimated at 139 mm including the lower connector and top vent. Dial graphics are sparse physical landmarks rather than a calibrated scale. A separate transparent window is omitted so the visible dial is not hidden by an opaque substitute.",
+  "size": 139,
+  "treatment": "Keep the circular case, bayonet rim, lower threaded process connector, hex shoulder, pointer and front dial landmarks physical for a readable silhouette and functional interfaces; use material response for fine brushed grain and minor surface wear.",
+  "history": "A glycerine-filled gauge on a vibration-prone pump skid, repeatedly handled during service; the polished bezel has dulled at its edge, the lower brass fitting has darkened, and the black pointer and scale remain legible.",
+  "materials": {
+    "steel": [0.32, 0.35, 0.36, 0.82, 0.28, "brushed"],
+    "rim": [0.52, 0.54, 0.53, 0.88, 0.2, "brushed"],
+    "dark": [0.055, 0.065, 0.064, 0.55, 0.3, "brushed"],
+    "dial": [0.72, 0.69, 0.61, 0.08, 0.39, "plain"],
+    "ink": [0.025, 0.03, 0.029, 0.12, 0.45, "plain"],
+    "brass": [0.34, 0.22, 0.095, 0.78, 0.32, "turned"],
+    "seal": [0.035, 0.04, 0.038, 0.02, 0.78, "rubber"]
+  },
+  "parts": [
+    ["rear_case", "steel", 2, "turn", "Y", [0, 0, 68], [[-4, 43], [-2, 48], [1, 50], [34, 50], [37, 48], [38, 43]], 48],
+    ["rear_relief_seal", "seal", 1, "turn", "Y", [0, 38, 68], [[0, 20], [1.2, 20], [1.2, 27], [0, 27]], 40],
+    ["bayonet_bezel", "rim", 2, "tube", "Y", [0, 0, 68], [[-14, 48], [-13.4, 51], [-11.8, 52], [-7.4, 52], [-6.4, 50], [-6.4, 47], [-7.2, 46.4], [-12.2, 46.4], [-13.1, 47]], 48],
+    ["dial_plate", "dial", 2, "turn", "Y", [0, -10.9, 68], [[0, 44.8], [0.6, 44.8]], 48],
+    ["dial_hub", "rim", 2, "turn", "Y", [0, -11.65, 68], [[0, 1.9], [0.55, 1.9]], 24],
+    ["pointer", "ink", 2, "plate", "Y", -10.92, 0.55, [[0, 68], [-1.1, 65], [-1.5, 41], [0, 33], [1.5, 41], [1.1, 65]], 0.35],
+    ["scale_major_top", "ink", 1, "box", [0, -11.62, 105], [1.0, 0.45, 5.0], 0.18],
+    ["scale_major_left", "ink", 1, "box", [-31, -11.62, 68], [1.0, 0.45, 5.0], 0.18, [0, 28, 0]],
+    ["scale_major_right", "ink", 1, "box", [31, -11.62, 68], [1.0, 0.45, 5.0], 0.18, [0, -28, 0]],
+    ["face_label", "ink", 1, "ink", "PRESSURE  bar", [0, -10.909, 48], 2.4],
+    ["fill_vent_cap", "steel", 1, "turn", "Y", [0, 32, 113], [[0, 2.6], [1.4, 2.6], [1.4, 3.5], [2.2, 3.5]], 24],
+    ["process_neck", "brass", 2, "turn", "Z", [0, 10, 0], [[0, 7], [3, 7], [3, 8], [17, 8], [18, 9]], 32],
+    ["process_hex", "brass", 2, "turn", "Z", [0, 10, 8], [[0, 10], [7, 10]], 6],
+    ["threaded_spigot", "brass", 2, "turn", "Z", [0, 10, -20], [[0, 6.7], [19, 6.7], [20, 6]], 32],
+    ["thread_band_1", "brass", 1, "turn", "Z", [0, 10, -18], [[0, 6.8], [0.7, 7.15], [1.4, 6.8]], 32],
+    ["thread_band_2", "brass", 1, "turn", "Z", [0, 10, -22], [[0, 6.8], [0.7, 7.15], [1.4, 6.8]], 32],
+    ["case_crimp_left", "steel", 1, "turn", "Y", [-43, 0, 68], [[0, 1.4], [1.2, 1.4]], 6],
+    ["case_crimp_right", "steel", 1, "turn", "Y", [43, 0, 68], [[0, 1.4], [1.2, 1.4]], 6]
+  ],
+  "contacts": {
+    "bayonet_bezel": [[-42, -13.2, 86, 3], [-45, -12.8, 70, 3], [-40, -12.8, 52, 3]],
+    "process_hex": [[-8, 10, 10, 4], [-8, 10, 3, 4], [0, 10, -4, 4]]
+  },
+  "critical": ["rear_case", "bayonet_bezel", "process_hex", "threaded_spigot"]
+}

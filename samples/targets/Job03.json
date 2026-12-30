@@ -1,0 +1,60 @@
+{
+  "target": "Railroad conductor's signal lantern",
+  "references": [
+    {
+      "url": "https://collections.griffinmsi.org/collections/22286",
+      "observation": "Griffin MSI catalog describes an Adams & Westlake oil lantern at 406 mm tall with a cylindrical metal base, bulbous glass chimney, wire cage and lattice-cut cylindrical topper with widened brim. Catalog lists metal and glass; reference image could not be inspected directly."
+    },
+    {
+      "url": "https://www.railroadiana.org/lanterns/pgLanterns_Conductor.php",
+      "observation": "The conductor-lantern reference describes polished brass or nickel-plated metal, ornamental frame contours, bell-bottom base, high-mounted bail and a globe smaller than the lantern's height. Page photos were not directly inspectable."
+    }
+  ],
+  "estimates": "Catalog dimensions anchor a roughly 190 mm footprint and 406 mm body. The raised bail brings this variant to about 441 mm overall. Wall thicknesses, cage clearances, burner details and joint overlaps are inferred for a hand-carried working lantern.",
+  "size": 419,
+  "treatment": "Keep the bell base, fuel shell, globe, cage, ventilator, brim, and carrying bail physical because their silhouettes, openings and joints define the lantern; bake fine wear and shallow surface grain.",
+  "history": "A passenger-train conductor carried this brass-finished signal lantern through wet platform checks and night transfers for years; repeated bail handling polished its grip while soot darkened the crown vents and knocks dulled the lower rim.",
+  "materials": {
+    "aged_brass": [0.24, 0.14, 0.055, 0.78, 0.31, "brushed"],
+    "dark_brass": [0.105, 0.075, 0.035, 0.72, 0.48, "plain"],
+    "signal_red_glass": [0.30, 0.035, 0.018, 0.08, 0.19, "plain"],
+    "sooted_steel": [0.045, 0.052, 0.047, 0.76, 0.58, "fine"],
+    "wick_ceramic": [0.13, 0.105, 0.065, 0.02, 0.82, "plain"]
+  },
+  "parts": [
+    ["BellFoot", "aged_brass", 2, "turn", "Z", [0, 0, 16], [[0, 73], [7, 69], [16, 58], [29, 47], [40, 42], [46, 41]], 48],
+    ["LowerRim", "dark_brass", 1, "tube", "Z", [0, 0, 58], [[0, 40], [2, 43], [7, 43], [10, 40], [10, 37], [7, 39], [2, 39], [0, 37]], 48],
+    ["FuelBody", "aged_brass", 2, "turn", "Z", [0, 0, 99], [[-40, 39], [-36, 43], [-28, 44], [48, 44], [55, 41], [57, 38]], 48],
+    ["FuelShoulder", "dark_brass", 1, "tube", "Z", [0, 0, 153], [[0, 37], [3, 40], [7, 40], [10, 36], [10, 32], [7, 35], [3, 35], [0, 33]], 48],
+    ["WickCollar", "dark_brass", 1, "tube", "Z", [0, 0, 157], [[0, 20], [5, 20], [9, 14], [19, 14], [19, 9], [12, 9], [7, 13], [0, 13]], 32],
+    ["WickKnob", "aged_brass", 0, "turn", "X", [-46, -3, 113], [[0, 5], [3, 5], [4, 8], [8, 8], [10, 5]], 24],
+    ["GlassGlobe", "signal_red_glass", 2, "tube", "Z", [0, 0, 211], [[-61, 31], [-54, 38], [-42, 42], [-5, 43], [31, 37], [53, 29], [57, 23], [57, 19], [53, 25], [31, 33], [-5, 39], [-42, 38], [-54, 34], [-61, 27]], 48],
+    ["CageFootRing", "aged_brass", 2, "tube", "Z", [0, 0, 153], [[0, 42], [3, 47], [8, 47], [11, 43], [11, 39], [8, 42], [3, 42], [0, 39]], 48],
+    ["CageTopRing", "aged_brass", 2, "tube", "Z", [0, 0, 270], [[0, 41], [3, 47], [8, 47], [11, 43], [11, 39], [8, 42], [3, 42], [0, 38]], 48],
+    ["CageFrontPostL", "aged_brass", 2, "rod", [-33, -33, 157], [-33, -33, 279], 3.2, 12],
+    ["CageFrontPostR", "aged_brass", 2, "rod", [33, -33, 157], [33, -33, 279], 3.2, 12],
+    ["CageBackPostL", "aged_brass", 2, "rod", [-33, 33, 157], [-33, 33, 279], 3.2, 12],
+    ["CageBackPostR", "aged_brass", 2, "rod", [33, 33, 157], [33, 33, 279], 3.2, 12],
+    ["CageMidHoop", "aged_brass", 2, "tube", "Z", [0, 0, 211], [[0, 40], [2, 44], [5, 44], [7, 40], [7, 37], [5, 40], [2, 40], [0, 37]], 48],
+    ["ChimneyNeck", "dark_brass", 2, "tube", "Z", [0, 0, 268], [[0, 39], [5, 40], [10, 35], [28, 35], [33, 39], [38, 39], [38, 34], [32, 31], [11, 31], [5, 35], [0, 35]], 48],
+    ["VentCrown", "aged_brass", 2, "turn", "Z", [0, 0, 305], [[0, 34], [4, 36], [10, 39], [22, 40], [27, 43], [32, 52], [38, 57], [42, 57]], 48],
+    ["VentTopCap", "dark_brass", 2, "tube", "Z", [0, 0, 347], [[0, 57], [3, 57], [6, 53], [8, 42], [11, 28], [14, 18], [15, 13], [15, 9], [12, 9], [11, 14], [8, 27], [5, 40], [3, 50], [0, 50]], 48],
+    ["BrimBand", "aged_brass", 2, "tube", "Z", [0, 0, 322], [[0, 50], [3, 57], [7, 59], [10, 56], [10, 51], [7, 54], [3, 53], [0, 47]], 48],
+    ["BailHandle", "aged_brass", 2, "bow", 0, [[-52, 306, 9, 9], [-76, 327, 8, 8], [-79, 356, 8, 8], [-65, 383, 8, 8], [-35, 406, 8, 8], [0, 415, 8, 8], [35, 406, 8, 8], [65, 383, 8, 8], [79, 356, 8, 8], [76, 327, 8, 8], [52, 306, 9, 9]], 2],
+    ["BailPivotL", "dark_brass", 1, "tube", "X", [-51, 0, 307], [[0, 5], [4, 5], [6, 8], [10, 8], [12, 5], [12, 3], [8, 3], [5, 4], [0, 3]], 24],
+    ["BailPivotR", "dark_brass", 1, "tube", "X", [51, 0, 307], [[0, 5], [4, 5], [6, 8], [10, 8], [12, 5], [12, 3], [8, 3], [5, 4], [0, 3]], 24],
+    ["SightTab", "dark_brass", 1, "plate", "Y", -44, 4, [[-10, 275], [10, 275], [10, 292], [4, 298], [-4, 298], [-10, 292]], 2],
+    ["InnerBurner", "sooted_steel", 1, "turn", "Z", [0, 0, 159], [[0, 14], [7, 14], [11, 11], [20, 11]], 32],
+    ["Wick", "wick_ceramic", 1, "turn", "Z", [0, 0, 173], [[0, 5], [31, 5], [35, 4]], 20],
+    ["VentSlotA", "sooted_steel", 1, "plate", "Y", -40.5, 1.2, [[-7, 312], [7, 312], [7, 322], [-7, 322]], 1],
+    ["VentSlotB", "sooted_steel", 1, "plate", "Y", -40.5, 1.2, [[-7, 327], [7, 327], [7, 337], [-7, 337]], 1],
+    ["PivotScrewL", "aged_brass", 0, "turn", "X", [-58, 0, 307], [[0, 3], [2, 3], [3, 4.5], [6, 4.5], [7, 2]], 6],
+    ["PivotScrewR", "aged_brass", 0, "turn", "X", [58, 0, 307], [[0, 3], [2, 3], [3, 4.5], [6, 4.5], [7, 2]], 6]
+  ],
+  "contacts": {
+    "BailHandle": [[-48, 0, 407, 8], [-24, 0, 413, 8], [0, 0, 415, 8], [24, 0, 413, 8], [48, 0, 407, 8]],
+    "BellFoot": [[-65, -10, 8, 7], [-53, -17, 10, 7], [-40, -22, 12, 7], [40, -22, 12, 7], [53, -17, 10, 7], [65, -10, 8, 7]],
+    "BrimBand": [[-30, -48, 324, 5], [0, -56, 324, 5], [30, -48, 324, 5]]
+  },
+  "critical": ["BellFoot", "FuelBody", "GlassGlobe", "CageFootRing", "CageTopRing", "CageFrontPostL", "CageFrontPostR", "ChimneyNeck", "VentCrown", "BailHandle"]
+}

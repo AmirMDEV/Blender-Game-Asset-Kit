@@ -67,6 +67,7 @@ def main():
     parser.add_argument('master',type=Path)
     parser.add_argument('out',type=Path)
     parser.add_argument('--size',type=int,default=2048)
+    parser.add_argument('--atlas-sizes',type=int,nargs=3)
     parser.add_argument('--ratios',type=float,nargs=2,default=[1,1])
     parser.add_argument('--aspect',type=float,default=1.72)
     parser.add_argument('--front',choices=['YNEG','XNEG'],default='YNEG')
@@ -104,6 +105,7 @@ def main():
     out.mkdir(parents=True,exist_ok=False)
     game = out / 'Game'
     kit.run([*blender,ROOT/'portable/export_game.py','--',master,game,'--size',args.size,
+             *(['--atlas-sizes',*args.atlas_sizes] if args.atlas_sizes else []),
              *(['--decals',args.decals] if args.decals else []),
              '--ratios',*args.ratios,*(['--bake-parts',*names] if names else []),
              *(['--adaptive',*args.adaptive] if args.adaptive else []),

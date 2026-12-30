@@ -1,0 +1,51 @@
+{
+  "target": "Vintage carpenter's wooden hand plane",
+  "references": [
+    {
+      "url": "https://museum.wa.gov.au/online-collections/content/H1994.97/",
+      "observation": "Museum record describes a 430 x 70 x 160 mm wooden jack plane, rear open handle, forward-leaning blade and wedge, and a slightly convex cutter; body wear tapers its thickness from 70 mm rear to 60 mm front."
+    },
+    {
+      "url": "https://collections.ingenium.ca/en/id/2017.0261.001/",
+      "observation": "Ingenium's Sargent example is a wooden plane with metal iron and wooden wedge; listed storage dimensions are 252 x 65 x 130 mm and its record identifies it as a smoothing plane. Its image links were inaccessible to this browser tool."
+    },
+    {
+      "url": "https://albuquerque.emuseum.com/objects/34102/woodworking-molding-plane-with-blade",
+      "observation": "Museum record describes a wooden body, wooden wedge and steel blade, with a wedge-shaped access opening for replacing or repositioning the iron and wedge."
+    }
+  ],
+  "estimates": "The target is interpreted as a full-size open-handled jack plane based on the WA Museum example. Exact handle sweep, throat angle, wall thickness, wear profile and fastener sizes are inferred; model dimensions follow the documented 430 mm length, 70 mm width and 160 mm height.",
+  "size": 430,
+  "treatment": "Keep the tapered body, open grip, iron, wedge, mouth and striking nut as physical geometry because they define silhouette and working interfaces; let fine grain, shallow scratches and small edge wear bake into PBR textures.",
+  "history": "A British workshop jack plane, likely early twentieth century, used for rough stock preparation for decades. Repeated forward strokes polished the sole and thumb side, the wedge was reset often, and the steel iron was honed until its edge became gently convex. It was later kept in a home workshop, leaving darkened hand oils and a few tool marks but remaining serviceable.",
+  "materials": {
+    "aged_beech": [0.20, 0.105, 0.045, 0.0, 0.38, "fine"],
+    "dark_boxwood": [0.30, 0.19, 0.075, 0.0, 0.31, "fine"],
+    "tempered_iron": [0.105, 0.12, 0.13, 0.78, 0.29, "brushed"],
+    "worn_steel": [0.20, 0.205, 0.19, 0.82, 0.25, "brushed"],
+    "aged_brass": [0.31, 0.205, 0.075, 0.72, 0.3, "turned"]
+  },
+  "parts": [
+    ["PlaneBody", "aged_beech", 2, "box", [0, 0, 34, 430, 70, 68], 5],
+    ["SoleWearInset", "dark_boxwood", 2, "box", [0, 0, 1.2, 425, 68, 2.2], 1],
+    ["OpenRearGrip", "aged_beech", 2, "bow", 0, [[145, 67, 50, 48], [150, 98, 43, 42], [165, 132, 35, 38], [184, 150, 40, 42], [204, 144, 42, 44], [207, 70, 48, 48]], 4],
+    ["GripBridge", "aged_beech", 2, "box", [177, 0, 71, 72, 48, 12], 5],
+    ["WedgeBedding", "dark_boxwood", 2, "plate", "Y", 0, 48, [[-37, 55], [24, 55], [95, 107], [80, 122], [31, 112], [-37, 75]], 2],
+    ["PlaneIron", "tempered_iron", 2, "plate", "Y", -0.2, 5, [[-33, 49], [22, 49], [57, 113], [51, 119], [-33, 67]], 1],
+    ["IronCap", "worn_steel", 1, "plate", "Y", -0.3, 2.5, [[-31, 79], [20, 79], [38, 105], [-30, 66]], 1],
+    ["MouthFrontCheek", "aged_beech", 2, "box", [-57, 0, 29, 52, 70, 58], 2],
+    ["MouthRearCheek", "aged_beech", 2, "box", [71, 0, 34, 70, 70, 68], 2],
+    ["StrikingNut", "dark_boxwood", 1, "turn", "Z", [177, 0, 143], [[0, 8], [3, 11], [10, 11], [13, 8]], 32],
+    ["NutFerrule", "aged_brass", 1, "tube", "Z", [177, 0, 138], [[0, 8], [1.5, 8.5], [1.5, 6.7], [0, 6.7]], 32],
+    ["LeftIronPin", "aged_brass", 1, "rod", [-22, -34, 75], [-22, -25, 75], 2, 12],
+    ["RightIronPin", "aged_brass", 1, "rod", [15, -34, 75], [15, -25, 75], 2, 12],
+    ["SideWedgeSeat", "dark_boxwood", 1, "box", [42, -35.3, 78, 35, 2, 22], 1],
+    ["SideWedgeSeatRivet", "aged_brass", 0, "turn", "Y", [42, -37, 78], [[0, 3], [1, 3], [1, 0]], 6]
+  ],
+  "contacts": {
+    "PlaneBody": [[-190, -35, 28, 9], [-160, -35, 32, 10], [-118, -35, 38, 8]],
+    "OpenRearGrip": [[170, -20, 100, 10], [190, -20, 128, 10], [198, -20, 141, 9]],
+    "SoleWearInset": [[-175, 0, 2, 7], [0, 0, 2, 6], [175, 0, 2, 7]]
+  },
+  "critical": ["PlaneBody", "OpenRearGrip", "PlaneIron", "WedgeBedding", "SoleWearInset"]
+}

@@ -1,0 +1,57 @@
+{
+  "target": "Cast iron bench vise",
+  "references": [
+    {
+      "url": "https://forwardvise.com/products/forward-0806-6-inch-bench-vise-with-swivel-base-and-anvil-6?_pos=1&_sid=f33352c4a&_ss=r",
+      "observation": "The 6-inch model provides a 152 mm jaw width, 127 mm opening, 69 mm throat, 89 mm anvil, cast-iron blue-coated body, swivel base and dual locks. Listing imagery was inaccessible during the original research."
+    },
+    {
+      "url": "https://www.penntoolco.com/yost-model-bv-6-6-inch-utility-bench-vise-56543/",
+      "observation": "The Yost BV-6 listing gives a 152 mm jaw width and 227 x 195 x 394 mm closed envelope, plus a swivel base, three mounting holes, replaceable serrated jaws, smooth anvil and Acme screw. Listing image rendering was unavailable during the original research."
+    }
+  ],
+  "estimates": "The supplied review render shows a compact vise whose assembled end-to-end handle span is about 235 mm; use that measured target instead of the earlier 394 mm listing envelope, which describes a different 6-inch vise configuration. Keep nominal 152 mm jaw faces, and infer unlisted casting, screw, wall and fastener dimensions from the visible proportions and typical utility-vise construction.",
+  "size": 235,
+  "treatment": "Keep the cast body, separated jaws, swivel foot, screw, cross handle, both end knobs, anvil and locks as physical geometry because they establish the silhouette, contact surfaces and moving interfaces; bake fine casting grain, jaw serrations and small wear relief.",
+  "history": "A well-used garage vise bolted to a workbench and repeatedly repositioned for filing and bending small parts; blue enamel is rubbed thin on jaw edges, handle knobs and lock hardware, with oil-darkened grime around the screw.",
+  "materials": {
+    "iron_blue": [0.075, 0.13, 0.18, 0.0, 0.46, "fine"],
+    "jaw_steel": [0.24, 0.27, 0.29, 0.72, 0.34, "brushed"],
+    "screw_steel": [0.19, 0.21, 0.22, 0.78, 0.3, "turned"],
+    "handle_steel": [0.28, 0.3, 0.31, 0.8, 0.27, "turned"],
+    "lock_iron": [0.11, 0.15, 0.17, 0.18, 0.5, "fine"]
+  },
+  "parts": [
+    ["swivel_lower_foot", "iron_blue", 2, "turn", "Z", [0, 0, 0], [[0, 77], [5, 82], [12, 82], [17, 74]], 48],
+    ["swivel_upper_ring", "lock_iron", 2, "turn", "Z", [0, 0, 17], [[0, 59], [6, 63], [14, 63], [18, 56]], 40],
+    ["cast_body", "iron_blue", 2, "box", [0, 17, 68], [112, 142, 78], 12],
+    ["cast_web_left", "iron_blue", 2, "plate", "X", -56, 18, [[-48, 38], [72, 38], [91, 51], [91, 98], [47, 113], [-25, 113], [-55, 96]], 8],
+    ["cast_web_right", "iron_blue", 2, "plate", "X", 56, 18, [[-48, 38], [72, 38], [91, 51], [91, 98], [47, 113], [-25, 113], [-55, 96]], 8],
+    ["fixed_jaw_block", "iron_blue", 2, "box", [0, 46, 137], [163, 36, 42], 5],
+    ["moving_jaw_carriage", "iron_blue", 2, "box", [0, -45, 110], [156, 66, 49], 7],
+    ["fixed_steel_jaw", "jaw_steel", 2, "box", [0, 26, 160], [152, 8, 34], 1.2],
+    ["moving_steel_jaw", "jaw_steel", 2, "box", [0, -24, 133], [152, 8, 34], 1.2],
+    ["anvil_pad", "jaw_steel", 2, "box", [0, 93, 115], [88, 70, 8], 2],
+    ["screw_barrel", "screw_steel", 2, "turn", "Y", [0, 0, 82], [[-99, 12], [-91, 13], [-80, 12], [4, 12], [18, 16], [27, 16]], 32],
+    ["screw_nut", "lock_iron", 1, "turn", "Y", [0, 0, 82], [[-3, 18], [0, 19], [12, 19], [15, 17]], 32],
+    ["handle_hub", "screw_steel", 1, "turn", "X", [0, -93, 82], [[-13, 12], [-10, 14], [10, 14], [13, 12]], 32],
+    ["sliding_handle", "handle_steel", 2, "turn", "X", [0, -93, 82], [[-103.5, 5], [-100, 6], [100, 6], [103.5, 5]], 32],
+    ["handle_knob_left", "handle_steel", 2, "turn", "X", [-117, -93, 82], [[0, 8], [3, 11], [22, 11], [27, 8]], 24],
+    ["handle_knob_right", "handle_steel", 2, "turn", "X", [90, -93, 82], [[0, 8], [3, 11], [22, 11], [27, 8]], 24],
+    ["lock_bolt_left", "lock_iron", 1, "turn", "Z", [-64, -22, 18], [[0, 5], [5, 6], [26, 6], [30, 4]], 6],
+    ["lock_bolt_right", "lock_iron", 1, "turn", "Z", [64, -22, 18], [[0, 5], [5, 6], [26, 6], [30, 4]], 6],
+    ["lock_knob_left", "lock_iron", 1, "box", [-64, -22, 49], [28, 17, 8], 3],
+    ["lock_knob_right", "lock_iron", 1, "box", [64, -22, 49], [28, 17, 8], 3],
+    ["mount_bolt_front", "lock_iron", 1, "turn", "Z", [0, -60, 0], [[0, 7], [5, 7], [14, 4]], 6],
+    ["mount_bolt_rear_left", "lock_iron", 1, "turn", "Z", [-54, 48, 0], [[0, 7], [5, 7], [14, 4]], 6],
+    ["mount_bolt_rear_right", "lock_iron", 1, "turn", "Z", [54, 48, 0], [[0, 7], [5, 7], [14, 4]], 6]
+  ],
+  "contacts": {
+    "sliding_handle": [[-80, -93, 82, 11], [0, -93, 82, 14], [80, -93, 82, 11]],
+    "handle_knob_left": [[-113, -93, 82, 12], [-102, -93, 82, 13]],
+    "handle_knob_right": [[98, -93, 82, 12], [109, -93, 82, 13]],
+    "fixed_steel_jaw": [[-48, 25, 160, 5], [48, 25, 160, 5]],
+    "moving_steel_jaw": [[-48, -25, 133, 5], [48, -25, 133, 5]]
+  },
+  "critical": ["cast_body", "fixed_steel_jaw", "moving_jaw_carriage", "swivel_lower_foot", "sliding_handle", "handle_knob_left", "handle_knob_right"]
+}
