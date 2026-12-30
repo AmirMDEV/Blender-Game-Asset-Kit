@@ -11,7 +11,7 @@ MODES = ('on', 'auto', 'off')
 
 
 def check_geometry(folder, levels, retained):
-    """Confirm the original triangle count survived on every named grip."""
+    """Confirm the original triangle count survived on every named part."""
     ids = [levels[0]['parts'].index(name) for name in retained]
     for i, level in enumerate(levels):
         path = (folder / level['file']).with_suffix('.groups.json')
@@ -21,14 +21,14 @@ def check_geometry(folder, levels, retained):
         if not i:
             expected = actual
         if row['sha256'] != level['sha256'] or not all(actual) or actual != expected:
-            raise ValueError(f"{level['file']} lost geometric grip detail")
+            raise ValueError(f"{level['file']} lost geometric relief detail")
 
 
 def check_mode(export, mode, grips):
     if mode not in MODES or export['normalMap'] != mode:
         raise ValueError('Normal-map policy changed')
     if sorted(export['normalGeometry']) != (sorted(grips) if mode == 'off' else []):
-        raise ValueError('Unexpected grip geometry fallback')
+        raise ValueError('Unexpected relief geometry fallback')
     for row in export['levels']:
         enabled = 'Normal' in row['channels']
         if mode != 'auto' and enabled != (mode == 'on'):
@@ -65,6 +65,29 @@ def samples(triangles, size):
     if not len(result):
         raise ValueError('No sampleable UV interiors. Increase the atlas size.')
     return result
+
+
+def projection_pixels(triangles, size):
+    """Rasterise strict UV interiors. A small mark on a large quad needs dense checks."""
+    mask = np.zeros((size,size), bool)
+    for tri in np.asarray(triangles, dtype=float).reshape(-1,3,2) * size:
+        if not np.isfinite(tri).all() or np.any(tri < 0) or np.any(tri > size):
+            raise ValueError('Projection outside atlas')
+        x0, y0 = np.floor(tri.min(axis=0)).astype(int)
+        x1, y1 = np.ceil(tri.max(axis=0)).astype(int)
+        x = np.arange(x0,x1) + .5
+        edges = np.roll(tri,-1,axis=0) - tri
+        sign = np.sign(np.linalg.det(edges[:2]))
+        for start in range(y0,y1,128):
+            y = np.arange(start,min(start+128,y1))[:,None] + .5
+            inside = np.ones((len(y),len(x)),bool)
+            for (u,v), (du,dv) in zip(tri,edges):
+                inside &= sign * ((y-v)*du - (x-u)*dv) > 1e-4
+            mask[start:start+len(y),x0:x1] |= inside
+    pixels = np.flatnonzero(mask)
+    if not len(pixels):
+        raise ValueError('Empty projection footprint')
+    return pixels
 
 
 def check_samples(channel, rgb):

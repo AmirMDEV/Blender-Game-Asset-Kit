@@ -1,4 +1,4 @@
-"""Inspect exported normal texels on the smooth grip walls of kit-generated GLBs."""
+"""Inspect normal texels covered by the actual exported carrier faces."""
 import hashlib
 import io
 import json
@@ -9,7 +9,7 @@ from PIL import Image
 
 
 def inspect_glb(path, level, transfers, near):
-    """Read the actual GLB normal texture and sample it on smooth grip walls."""
+    """Read the GLB normal texture and sample the projected surfaces."""
     raw = path.read_bytes()
     groups = json.loads(path.with_suffix('.groups.json').read_bytes())
     if not (hashlib.sha256(raw).hexdigest() == level['sha256'] == groups['sha256']):
@@ -48,6 +48,22 @@ def inspect_glb(path, level, transfers, near):
             raise ValueError("Wrong triangle count for "+name)
         row = result[name] = dict(triangles=len(faces))
         if near:
+            continue
+        if transfer.get('method') == 'paired':
+            if __package__:
+                from .material_policy import projection_pixels, check_samples
+            else:
+                from material_policy import projection_pixels, check_samples
+            if (len(faces) != transfer['proxyTriangles'] or
+                    set(transfer['projectionChecks']) != set(level['channels'])):
+                raise ValueError('Incomplete projected surface for '+name)
+            pixels = projection_pixels(uv[faces],len(texels))
+            rgb = texels.reshape(-1,3)[pixels].astype(float)/255
+            check_samples('Normal',rgb)
+            active = int((np.linalg.norm(rgb[:,:2]*2-1,axis=1)>.03).sum())
+            if active < 16:
+                raise ValueError('Missing projected relief for '+name)
+            row.update(samples=len(rgb),reliefTexels=active,reliefFraction=round(active/len(rgb),4))
             continue
         # Both ends have planar caps, which should not contain the diamond pattern.
         walls = faces[np.ptp(normals[faces],axis=1).max(axis=1)>.001]

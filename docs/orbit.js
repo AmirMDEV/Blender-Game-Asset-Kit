@@ -7,7 +7,7 @@ const mode=()=>stage.dataset.mode;
 const clamp=(x,a,b)=>Math.min(b,Math.max(a,x));
 const pressed=(el,on)=>el.setAttribute('aria-pressed',String(on));
 const meshes=new Map();
-let job, lod=0, version=0, gl, program, uniforms, active=[], comparing=false, cut=50;
+let job, lod=0, version=0, gl, program, uniforms, active=[], comparing=false, wireSplit=false, cut=50;
 let yaw=.54, pitch=.33, zoom=1, panX=0, panY=0, magnify=1, spin=false, edges=false, normals=true, frame=0;
 let map='uv';
 const vertex=`#version 300 es
@@ -117,8 +117,9 @@ void main(){
     shaded=C*(.58+.49*key+.19*fill+.08*n.y);
   }
   if(edges){
-    vec3 d=smoothstep(vec3(0.),fwidth(bary)*.82,bary);
-    shaded=mix(vec3(.86),shaded*.52,min(d.x,min(d.y,d.z)));
+    vec3 d=smoothstep(vec3(0.),fwidth(bary)*.74,bary);
+    float line=1.-min(d.x,min(d.y,d.z));
+    shaded=mix(shaded*.91,vec3(.94),line*.62);
   }
   outColour=vec4(shaded,1.);
 }`;
@@ -166,22 +167,25 @@ function render(){
   gl.uniform1i(u.edges,edges);
   gl.uniform3fv(u.centre,reference.centre);
   gl.uniform1f(u.gain,reference.gain);
-  // Both halves share the original mesh's centre, units, projection and lighting.
-  const x=active.length===2?Math.round(w*cut/100):w;
+  // Reuse a single VAO and material on both sides for normal-map comparisons.
+  const pair=wireSplit||active.length===2;
+  const x=pair?Math.round(w*cut/100):w;
   gl.enable(gl.SCISSOR_TEST);
-  active.forEach((m,i)=>{
+  for(let i=0;i<(pair?2:1);i++){
+    const m=wireSplit?reference:active[i];
+    if(pair&&(i?x===w:x===0))continue;
     gl.scissor(i?x:0,0,i?w-x:x,h);
     gl.bindVertexArray(m.vao);
     m.textures.forEach((tex,j)=>{
       gl.activeTexture(gl.TEXTURE0+j);gl.bindTexture(gl.TEXTURE_2D,tex);
     });
     gl.uniform1i(u.textured,m.textured);
-    gl.uniform1i(u.useNormal,normals&&m.hasNormal);
+    gl.uniform1i(u.useNormal,(wireSplit?i===1:normals)&&m.hasNormal);
     gl.uniform1i(u.useAO,m.ao);
     gl.uniform1f(u.normalScale,m.scale);
     gl.uniform2fv(u.factors,m.factor);
     gl.drawArrays(gl.TRIANGLES,0,m.total);
-  });
+  }
   gl.disable(gl.SCISSOR_TEST);
 }
 
@@ -299,7 +303,7 @@ function failed(e){
 function setSplit(value){
   cut=clamp(Math.round(value),0,100);
   split.setAttribute('aria-valuenow',cut);
-  split.setAttribute('aria-valuetext',cut+'% original, '+(100-cut)+'% comparison');
+  split.setAttribute('aria-valuetext',cut+'% '+$('before').textContent+', '+(100-cut)+'% '+$('after').textContent);
   split.style.setProperty('--split',cut+'%');
   const x=stage.clientWidth*cut/100;
   split.style.setProperty('--line-x',(x-clamp(x,22,stage.clientWidth-22)+22)+'px');
@@ -322,7 +326,7 @@ window.setInspectionCamera=(azimuth,elevation,distance=1)=>{
 };
 function reset(){
   panX=panY=0;magnify=1;
-  if(mode()==='orbit'&&comparing)setSplit(50);
+  if(mode()==='orbit'&&(comparing||wireSplit))setSplit(50);
   window.setInspectionCamera(job.id==='sol-02'?-.48:.54,.33);
 }
 $('spin').onclick=()=>{
@@ -335,9 +339,22 @@ $('spin').onclick=()=>{
   }
   frame=requestAnimationFrame(move);
 };
-$('edges').onclick=()=>{edges=!edges;$('edges').setAttribute('aria-pressed',String(edges));render()};
+$('edges').onclick=()=>{edges=!edges;wireSplit=false;displayMode('orbit')};
 $('normals').onclick=()=>{normals=!normals;pressed($('normals'),normals);render()};
-$('reset').onclick=reset;
+function wireView(view){
+  stop();
+  comparing=false;edges=true;wireSplit=view==='split';normals=view!=='off';cut=50;
+  displayMode('orbit');
+}
+$('wireOff').onclick=()=>wireView('off');
+$('wireOn').onclick=()=>wireView('on');
+$('wireSplit').onclick=()=>wireView('split');
+function revealStage(){
+  // Keep the result in sight on short screens when tools wrap below the viewer.
+  const box=stage.getBoundingClientRect();
+  if(box.bottom<box.height/2||box.top>innerHeight-box.height/2)stage.scrollIntoView({block:'nearest'});
+}
+$('reset').onclick=()=>{reset();revealStage()};
 function resize(factor){
   if(mode()==='uv')magnify=clamp(magnify*factor,1,8);
   else zoom=clamp(zoom*factor,.45,5);
@@ -405,6 +422,37 @@ const label=level=>level===3?'Optimised LOD 0':'LOD '+level;
 const count=n=>n.toLocaleString('en-GB');
 const titles={uv:'UV layout',normal:'Normal',metallic:'Metallic',roughness:'Roughness'};
 const mapButtons=[...document.querySelectorAll('#maps button')];
+function showWireGrid(allowed){
+  const grid=$('wireGrid');
+  grid.hidden=!(allowed&&job.primary&&record(0).hasNormal);
+  if(grid.hidden)return;
+  if(grid.dataset.job!==job.id){
+    grid.replaceChildren();
+    grid.dataset.job=job.id;
+    const pair=!!record(3)?.hasNormal;
+    grid.classList.toggle('pair',pair);
+    for(const level of pair?[0,3]:[0]){
+      const mesh=level===3?'Optimised':pair?'Original':'LOD 0';
+      const group=document.createElement('div'),title=document.createElement('p');
+      title.id='wireTitle'+level;
+      title.textContent=mesh+' · '+count(record(level).triangles)+' triangles';
+      group.setAttribute('role','group');group.setAttribute('aria-labelledby',title.id);
+      group.append(title);grid.append(group);
+      for(const state of ['off','on']){
+        const btn=document.createElement('button'),img=new Image();
+        btn.dataset.level=level;btn.dataset.normal=state;
+        img.alt='';img.dataset.uiMeaning='media';
+        img.src=root+job.id+'/'+level+'-wire-'+state+'.webp';
+        btn.append(img,'Normal map '+state);
+        btn.title=title.textContent+' · Normal map '+state;
+        btn.onclick=()=>{lod=level;wireView(state);stage.scrollIntoView({block:'nearest'})};
+        group.append(btn);
+      }
+    }
+  }
+  for(const btn of grid.querySelectorAll('button'))pressed(btn,mode()==='orbit'&&!comparing&&!wireSplit&&
+    +btn.dataset.level===lod&&(btn.dataset.normal==='on')===normals);
+}
 function showMaps(data,uv){
   const path=root+job.id+'/'+lod+'-';
   if(!data.file||(map==='normal'&&!data.hasNormal))map='uv';
@@ -433,10 +481,11 @@ async function show3D(levels,token){
     const loaded=await Promise.all(levels.map(level=>load(job.id,level,!!record(level).file,token)));
     if(token!==version)return;
     active=loaded;
-    split.hidden=$('sides').hidden=!comparing;
+    split.hidden=$('sides').hidden=!(comparing||wireSplit);
     setSplit(cut);
     canvas.dataset.state=job.id+'-'+lod;
-    $('caption').textContent=comparing?'Drag the line to compare. Drag the model to rotate.':'Drag to rotate. Scroll to zoom.';
+    $('caption').textContent=wireSplit?'Same triangles. Drag the line to isolate the normal map.':
+      comparing?'Drag the line to compare. Drag the model to rotate.':'Drag to rotate. Scroll to zoom.';
   }catch(e){if(token===version)failed(e)}
 }
 window.inspectModel=(item,changed,selectedMap=map)=>{
@@ -446,6 +495,7 @@ window.inspectModel=(item,changed,selectedMap=map)=>{
   if(lod===3&&!record(3)){lod=0;comparing=false}
   if(changed){canvas.dataset.state='idle';reset()}
   const orbit=mode()==='orbit',uv=mode()==='uv',data=record(lod),game=!!data.file;
+  if(!data.hasNormal)wireSplit=false;
   const compare=orbit&&comparing,levels=compare?[0,lod]:[lod];
   dropUnused(orbit?levels.map(i=>job.id+'-'+i):[]);
   if(!orbit)stop();
@@ -453,14 +503,25 @@ window.inspectModel=(item,changed,selectedMap=map)=>{
   $('optimized').hidden=!record(3);
   pressed($('optimized'),(orbit||uv)&&lod===3);
   pressed($('compare'),compare);
+  $('wireViews').hidden=!data.hasNormal;
+  pressed($('wireOn'),orbit&&edges&&!wireSplit&&normals);
+  pressed($('wireOff'),orbit&&edges&&!wireSplit&&!normals);
+  pressed($('wireSplit'),orbit&&wireSplit);
+  pressed($('edges'),edges);
+  pressed($('normals'),normals);
   $('pbrLabel').hidden=$('mapsLabel').hidden=!game;
   $('tools').hidden=!(orbit||uv);
   $('shading').hidden=$('spin').hidden=$('edges').hidden=!orbit;
-  $('normals').hidden=!orbit||!levels.some(i=>record(i).hasNormal);
+  $('normals').hidden=!orbit||edges||!levels.some(i=>record(i).hasNormal);
   $('glb').hidden=!game;
   if(game)$('glb').href=data.url||address('blob',data.file);
-  const type=game?(uv?'Game UVs':'PBR studio'):'Draft · automatic UVs · no PBR maps';
+  const type=game?(uv?'Game UVs':edges?'Game wireframe':'PBR studio'):'Draft · automatic UVs · no PBR maps';
   let info=label(lod)+' · '+count(data.triangles)+' triangles · '+type;
+  split.setAttribute('aria-label',wireSplit?'Show more without the normal map':'Show more of the original model');
+  if(orbit&&wireSplit){
+    $('before').textContent='Normal map off';
+    $('after').textContent='Normal map on';
+  }
   if(compare){
     const original=record(0).triangles;
     const delta=(data.triangles/original-1)*100;
@@ -472,8 +533,10 @@ window.inspectModel=(item,changed,selectedMap=map)=>{
   $('qa').querySelector('summary').textContent='Mesh and UV checks · '+label(lod);
   metrics(data);
   $('maps').hidden=true;
+  showWireGrid(mode()==='wire'||(orbit&&edges&&(lod===0||lod===3)));
   if(orbit||uv)showMaps(data,uv);
   if(orbit)show3D(levels,token);
+  if(!changed&&(orbit||uv))revealStage();
 };
 for(const btn of document.querySelectorAll('[data-lod]'))btn.onclick=()=>{
   lod=+btn.dataset.lod;
@@ -481,13 +544,14 @@ for(const btn of document.querySelectorAll('[data-lod]'))btn.onclick=()=>{
   displayMode(mode()==='uv'?'uv':'orbit');
 };
 $('compare').onclick=()=>{
+  wireSplit=false;
   comparing=!(mode()==='orbit'&&comparing);
   if(!lod)lod=1;
   cut=50;
   displayMode('orbit');
 };
 $('optimized').onclick=()=>{
-  lod=3;comparing=true;cut=50;displayMode('orbit');
+  lod=3;wireSplit=false;comparing=true;cut=50;displayMode('orbit');
 };
 for(const btn of mapButtons)btn.onclick=()=>{
   displayMode('uv',btn.dataset.map);

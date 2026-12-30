@@ -4,9 +4,9 @@
 
 Export with `--normal-map on` (the default) for a tangent-space, +Y normal map on each level. A smooth material can legitimately produce a neutral normal. Every mode keeps mesh normals, base colour and the packed roughness (green) and metallic (blue) channels. Data maps use Non-Color. Red marks bake coverage and carries no ambient occlusion.
 
-If the user requests no normal map, pass `--normal-map off`. This omits the texture and its glTF binding. The exporter keeps the full mesh for grips named by the approved proposal or `--bake-parts`, checks their triangle counts at every distance and records them in `normalGeometry`. Expect higher triangle counts. Fine shader-only bumps disappear. The source master remains unchanged.
+If the user requests no normal map, pass `--normal-map off`. This omits the texture and its glTF binding. The exporter keeps the full mesh for parts named by the approved proposal or `--bake-parts`, checks their triangle counts at every distance and records them in `normalGeometry`. Expect higher triangle counts. Fine shader-only bumps disappear. The source master remains unchanged.
 
-Use `--normal-map auto` to bake normals only for an atlas with linked normal inputs or projected grips. This matches the earlier selection rule.
+Use `--normal-map auto` to bake normals only for an atlas with linked normal inputs or projected parts.
 
 The same option works on `export_game.py`, `deliver.py`, `luna.py export` and `target.py build`. For `produce.py`, set `"normalMap": "off"` in the production card or pass the same override at build, review and verify.
 
@@ -19,9 +19,42 @@ Choose one route and a fresh destination. The second command expects a submitted
 
 ## Check the bake
 
-Each level in `Game/Export.json` records `channels` and `bakeChecks`. The exporter samples pixel centres inside UV triangles. It checks finite channel values, red coverage in the packed data and the direction and length of tangent normals. On a failed bake it tries once more on a fresh image at four Cycles samples. A retry of an isolated grip projection also increases the cage and ray reach by 25%. A second failure stops export. Check warnings and the attempt counts before approving the result.
+Each level in `Game/Export.json` records `channels` and `bakeChecks`. The exporter samples pixel centres inside UV triangles. It checks finite channel values, red coverage in the packed data and the direction and length of tangent normals. On a failed bake it tries once more on a fresh image at four Cycles samples. A retry of an isolated projection also increases the cage and ray reach by 25%. A second failure stops export. Check warnings and the attempt counts before approving the result.
 
 The exporter checks glTF texture bindings, factors, dimensions and tangents. Full delivery also decodes the embedded PNGs and samples them again using each exported mesh. See `materialCheck` in `Delivery.json`. A sampled check can miss a local seam, a subpixel face or a valid but unintended uniform finish. Inspect all three levels under grazing light. Treat partial output without a completed report as failed.
+
+## Project a paired mesh
+
+Use one detailed object and a separate low triangle **Mesh datablock** per feature. Both use the same local coordinates. Keep holes, rims, clearances and contact edges. Omit only shallow relief from the receiver. Create the receiver without linking an object into the scene.
+
+```python
+low = bpy.data.meshes.new("Plaque receiver")
+low.from_pydata(vertices, [], faces)
+low.update()
+high["game_proxy"] = low
+high["game_lod"] = 2
+```
+
+Both surfaces must be single, closed, outward-facing opaque solids. Apply modifiers, shape keys and mirroring first. Keep the source materials and UVs on `high`. The exporter packs the receiver, then Cycles projects normals, base colour, metallic, roughness and optional emission from the isolated source. Run an approved proposal or, for a standalone master, use its exact object name.
+
+```sh
+python portable/deliver.py Plate.blend Delivery --bake-parts Plaque --adaptive 180 90 --require-parts Plaque
+```
+
+The check rejects changed through-hole counts and sampled separation above 2.5% of the part span. Adaptive export and drawing proof also enforce a half-pixel limit. Distances sample vertices, edge midpoints and triangle centres in both directions. A sample can miss a local defect. Compare the saved renders under side light and verify every protected interface.
+
+Inspect `normalTransfers` in `Game/Export.json` for the actual triangle counts, cage reach and per-channel `projectionChecks`. In `NormalCheck.json`, inspect the exported carrier's texels. A flat or failed transfer requires fresh geometry or a revised receiver. Run `python tests/test_relief_proxy.py` with `BLENDER_EXE` set for an embossed, two-material [example](../tests/relief_fixture.py).
+
+## Screen every mesh
+
+Screen all levels of the approved game export. Replace the widths with the largest projected pixel spans at these distances. For each level marked `Test bake`, compare the original to a candidate in a fresh folder. This example tests the near level.
+
+```sh
+python tools/screen_delivery.py job/Delivery/Game --spans 1024 320 150
+python tools/qualify_relief.py job/Delivery/Game/LOD0.glb job/Relief --screen-px 1024
+```
+
+Keep `Export.json` and the face group files with the original meshes. The screen respects protected groups and the normal-map opt-out. The transfer pass recognises closed sweeps and shallow surfaces with flat rims, including holes. Use the paired mesh route above for other shapes. Read `Decision.json`. Check colour, roughness, metallic, normal response and the unchanged outline under side light before accepting any result.
 
 ## Complete delivery
 
@@ -66,9 +99,9 @@ Use a fresh output directory. The script opens the source in memory and never sa
 
 ## Judge the result
 
-The exporter joins the parts, packs projected UV islands, freezes triangulation and bakes 8-bit PNGs on the evaluated surfaces. It transfers colour and emission in sRGB, roughness in green, metallic in blue and tangent normals as data. No light or ambient occlusion pass is added. Only declared diamond grips use high-to-low projection. Other removed geometry leaves no baked imprint.
+The exporter joins the parts, packs projected UV islands, freezes triangulation and bakes 8-bit PNGs on the evaluated surfaces. It transfers colour and emission in sRGB, roughness in green, metallic in blue and tangent normals as data. No light or ambient occlusion pass is added. Approved paired meshes and automatic diamond grips use high-to-low projection. Distance tags alone leave no baked imprint.
 
-Use `--size 512` for quick trials, then inspect the 2048 or 4096 version. All three levels share the layout. Optional `--ratios 0.7 0.4` attempts further reductions on the interiors of parts with at least 128 faces. The exporter discards a reduction if a part boundary shifts more than 1% of the corresponding axis span, allowing one micrometre for rounding. Check the measured result. The requested ratios cannot guarantee triangle counts or preserve fits.
+Use `--size 512` for quick trials, then inspect the 2048 or 4096 version. A projected mesh uses its own distant layout. Adaptive levels each have their own atlas. Optional `--ratios 0.7 0.4` attempts further reductions on the interiors of unlocked parts with at least 128 faces. The exporter discards a reduction if a part boundary shifts more than 1% of the corresponding axis span, allowing one micrometre for rounding. Check the measured result. The requested ratios cannot guarantee triangle counts or preserve fits.
 
 If a level would match or exceed the preceding triangle count, the exporter reuses the preceding mesh and drops parts tagged for nearer views. `Game/Export.json` records `inherited` for that level. A tie still needs review. A higher count stops delivery. This fallback protects shape and UV integrity but expensive silhouette parts may still need authored proxies.
 

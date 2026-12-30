@@ -105,10 +105,19 @@ def collect(warnings, sources=None, targets=(), transfers=None, adaptive=None, m
                 mesh.materials[i] = copies[mat]
         positions = array(mesh.vertices, "co", 3)
         if ob.name in targets:
-            import bake_grips
             if lod != 2:
-                raise ValueError(f"{ob.name}: grip must survive both distant levels")
-            mesh, record = bake_grips.proxy(ob,mesh,positions,evaluated.matrix_world)
+                raise ValueError(f"{ob.name}: projected part must survive both distant levels")
+            if 'game_proxy' in ob:
+                import relief_proxy
+                mesh, record = relief_proxy.proxy(ob,mesh,evaluated.matrix_world)
+            else:
+                import bake_grips
+                mesh, record = bake_grips.proxy(ob,mesh,positions,evaluated.matrix_world)
+            if adaptive and record.get('method') == 'paired':
+                projected = record['maxDeviationUnits']*adaptive['pixels']/adaptive['spanUnits']
+                if projected > .5:
+                    raise ValueError(f"{ob.name}: projected relief exceeds half a pixel")
+                record['deviationPx'] = projected
             record['partIndex'] = len(parts)
             transfers.append(record)
             positions = array(mesh.vertices, "co", 3)
@@ -295,6 +304,26 @@ def feed(tree, src, dest):
         dest.default_value = src.default_value
 
 
+def emit_channel(tree, bsdf, surface, channel):
+    """Route unlit values for both a shared atlas and an isolated projection."""
+    emit = tree.nodes.new("ShaderNodeEmission")
+    created = [emit]
+    if channel == 'MetalRough':
+        rgb = tree.nodes.new("ShaderNodeCombineColor")
+        created.append(rgb)
+        rgb.inputs[0].default_value = 1
+        feed(tree, bsdf.inputs['Roughness'], rgb.inputs[1])
+        feed(tree, bsdf.inputs['Metallic'], rgb.inputs[2])
+        tree.links.new(rgb.outputs[0], emit.inputs[0])
+    elif channel == 'Base':
+        feed(tree, bsdf.inputs['Base Color'], emit.inputs[0])
+    else:
+        feed(tree, bsdf.inputs['Emission Color'], emit.inputs[0])
+        feed(tree, bsdf.inputs['Emission Strength'], emit.inputs[1])
+    tree.links.new(emit.outputs[0], surface)
+    return created
+
+
 def bake(ob, size, warnings, transfers=(), normal_map='on', checks=None):
     import material_policy
     scene = bpy.context.scene
@@ -317,19 +346,8 @@ def bake(ob, size, warnings, transfers=(), normal_map='on', checks=None):
     for channel in channels:
         for tree, bsdf, surface, target in inputs:
             if channel != 'Normal':
-                emit = tree.nodes.new("ShaderNodeEmission")
-                if channel == 'MetalRough':
-                    rgb = tree.nodes.new("ShaderNodeCombineColor")
-                    rgb.inputs[0].default_value = 1
-                    feed(tree, bsdf.inputs['Roughness'], rgb.inputs[1])
-                    feed(tree, bsdf.inputs['Metallic'], rgb.inputs[2])
-                    tree.links.new(rgb.outputs[0], emit.inputs[0])
-                elif channel == 'Base':
-                    feed(tree, bsdf.inputs['Base Color'], emit.inputs[0])
-                else:
-                    feed(tree, bsdf.inputs['Emission Color'], emit.inputs[0])
-                    feed(tree, bsdf.inputs['Emission Strength'], emit.inputs[1])
-                tree.links.new(emit.outputs[0], surface)
+                emit_channel(tree, bsdf, surface, channel)
+        projected = [r for r in transfers if channel == 'Normal' or r.get('method') == 'paired']
 
         def attempt(retry):
             select([ob])
@@ -347,15 +365,15 @@ def bake(ob, size, warnings, transfers=(), normal_map='on', checks=None):
                         margin=max(2, size // 512), use_selected_to_active=False)
                 if 'FINISHED' not in result or not image.is_dirty:
                     raise RuntimeError(f"Failed {channel} bake")
-                if channel == 'Normal' and transfers:
+                if projected:
                     import bake_grips
                     if retry:
                         # Only the matching source is selected, so a modestly
                         # longer projection cannot pick up neighbouring parts.
-                        for record in transfers:
+                        for record in projected:
                             record['extrusionUnits'] *= 1.25
                             record['maxRayUnits'] *= 1.25
-                    bake_grips.transfer(ob,transfers,image,UV,PART_ID,max(2,size//512))
+                    bake_grips.transfer(ob,projected,image,UV,PART_ID,max(2,size//512),channel,emit_channel)
                     select([ob])
                 buf = np.empty(len(image.pixels), dtype=np.float32)
                 image.pixels.foreach_get(buf)
@@ -573,7 +591,7 @@ def main():
     parser.add_argument("source", type=Path)
     parser.add_argument("output", type=Path)
     parser.add_argument("--size", type=int, choices=(256, 512, 1024, 2048, 4096), default=2048)
-    parser.add_argument('--bake-parts', nargs='+', default=[], metavar='GRIP')
+    parser.add_argument('--bake-parts', nargs='+', default=[], metavar='PART')
     parser.add_argument('--normal-map', choices=material_policy.MODES, default='on')
     parser.add_argument('--decals', choices=['auto'], help='Bake tagged ink at LOD1/2 and tagged fasteners at LOD2')
     parser.add_argument('--adaptive', nargs=2, type=int, metavar=('MID_PX', 'FAR_PX'))
@@ -631,10 +649,10 @@ def main():
     if sources and not args.adaptive:
         distant, _ = collect(warnings,sources,args.bake_parts,transfers)
         if sorted(args.bake_parts) != sorted(r['part'] for r in transfers):
-            raise ValueError('Choose distinct visible grips by exact name')
+            raise ValueError('Choose distinct visible parts by exact name')
     parts, scale = collect(warnings,sources)
     if retained and sorted(retained) != sorted(name for _,name,lod,_ in parts if lod==2 and name in retained):
-        raise ValueError('Choose distinct visible grips that survive both distant levels')
+        raise ValueError('Choose distinct visible parts that survive both distant levels')
     if args.adaptive:
         names = {name for _,name,_,_ in parts}
         choices = args.bake_parts + args.protect_parts
@@ -707,7 +725,8 @@ def main():
                 locked = {row['hostIndex'] for row in succeeded}
             if prior_removed-removed:
                 previous = None  # Never inherit a mesh missing an unverified mark.
-        keep_shape = locked | {i for i,(_,name,_,_) in enumerate(parts) if name in marks or name in retained}
+        keep_shape = locked | {i for i,(_,name,_,_) in enumerate(parts)
+                               if name in marks or name in retained or name in args.bake_parts}
         current = build_level(ob, parts, scale, runtime, level, ratio, warnings, removed, keep_shape)
         current.data.calc_loop_triangles()
         inherited = bool(previous and len(current.data.loop_triangles) >= levels[-1]['triangles'])
@@ -748,7 +767,7 @@ def main():
         material_policy.check_geometry(output,levels,retained)
     if transfers:
         report['normalTransfers'] = transfers
-        report['limitations'][1] = 'Near atlas retains relief geometry. Middle and far share a tangent-projected grip atlas. No AO.'
+        report['limitations'][1] = 'Near atlas retains relief geometry. Middle and far share a tangent-projected atlas. No AO.'
     if adaptive:
         report['adaptive'] = adaptive
         report['limitations'][1] = 'Separate atlases per level. Chord tolerance applies to reduced rings only. No AO.'

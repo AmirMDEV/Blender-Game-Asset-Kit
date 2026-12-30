@@ -1,6 +1,6 @@
 # Inspect a prop
 
-[Models](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/releases/tag/models-1) · [Kit and gallery](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/releases/tag/v1.8.0) · [Bake tests](relief/README.md) · [Benchmark records](BENCHMARKS.md)
+[Models](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/releases/tag/models-1) · [Kit and gallery](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/releases/tag/v1.9.0) · [Bake tests](relief/README.md) · [Benchmark records](BENCHMARKS.md)
 
 On GitHub, click a spinning example or **3D**. Drag the unpainted mesh and scroll to zoom.
 
@@ -9,11 +9,15 @@ For textures and UVs, unzip the kit and open **Gallery.html** in a current WebGL
 | Control | What it shows |
 |---|---|
 | Layers | Compare the finished Blender render, grey shape and wireframe. |
+| Wireframe | See the Blender mesh. On featured exports, select a game wireframe thumbnail to inspect it in 3D. |
+| Game wire | **Normals off** and **Normals on** show the same triangles. Drag **Split** to see where the normal map changes the light. These controls appear when a normal map exists. |
 | 3D PBR | Rotate under studio lights. Metallic controls metal reflections, roughness sets their sharpness and a normal map makes small relief catch light. Toggle the normal map to isolate its contribution. |
-| Compare | Drag the split to compare near and middle or far meshes. Relay 03 and Morrow also have **Optimised** for the new bake beside the original. |
+| Compare | Compare near and middle or far meshes. On Relay 03, Morrow or the multimeter, choose **Normals on** then **Optimised** to see the original and reduced wireframes with their triangle counts. |
 | UV & maps | Click the UV, normal, metallic or roughness image. Zoom and drag for details. A legacy export without a normal map shows it as unavailable. |
 | LOD 0, 1, 2 | Switch between the near, middle and far versions. The camera angle stays fixed. |
 | Mesh and UV checks | Inspect the selected LOD. The art critic and technical checks give separate verdicts. |
+
+Use the arrow keys on either split. Home and End reveal each side in full. The wireframe thumbnails show the near mesh. Choose any LOD above to inspect its live geometry.
 
 ## Reading the checks
 

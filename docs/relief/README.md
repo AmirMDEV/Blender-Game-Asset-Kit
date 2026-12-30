@@ -47,17 +47,48 @@ The three textures stay at 2,048 pixels. The RGBA8 estimate with mipmaps is 64 M
 - Each selected GLB had zero validator errors, UV overlaps, collapsed UV faces and hard edges missing a UV cut. Both still have thin triangles, subpixel islands and some shading breaks on flat faces. Check the warning lists before shipping.
 - The visual tests use PNG-backed GLBs. The optional KTX2 files are larger downloads than those GLBs. We separately verified their compressed uploads on desktop. Mobile performance remains unmeasured.
 
+## Luna 05
+
+**[Get the multimeter, test models and maps](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/releases/tag/models-3)** · [Wireframes](../../README.md#luna)
+
+The automatic pass found shallow relief on the **multimeter’s selector bezel**. The bezel went from 190 to 62 triangles. The whole near mesh went from 19,840 to 19,712, saving 128 triangles and 80,796 bytes. All five views passed. The original artist and critic were **GPT-6 Luna · medium**. The kit made this later conversion.
+
+| Original · 19,840 | Baked · 19,712 · normal off | Baked · 19,712 · normal on |
+|:---:|:---:|:---:|
+| ![Original wire](../inspect/luna-05/0-wire-on.webp) | ![Reduced wire without normal](../inspect/luna-05/3-wire-off.webp) | ![Reduced wire with normal](../inspect/luna-05/3-wire-on.webp) |
+
+[Matched renders](luna-05/comparison.webp) · [Decision](luna-05/decision.json) · [UV checks](luna-05/after-uv.json) · [Scores](luna-05/trial-1.json) · [GPU upload](luna-05/gpu.json)
+
+Thin triangles, small UV islands and vertex splits remain flagged. Optional KTX2 uses about 16 MiB of BC7 texture data on the tested desktop versus 64 MiB for RGBA8 with mips. It adds 58,756 download bytes. The validator flags the KTX2 format six times. The desktop loader verified the compressed upload.
+
+### What the kit kept
+
+| Example | Result | Evidence |
+|---|---|---|
+| Stamped test grille | 8,190 → 2,128 triangles. The chevrons and score line moved into normals. Three slots stayed open. All five views passed. Thin triangles need review. | [Render](grille/comparison.webp) · [Scores](grille/trial-1.json) · [UVs](grille/after-uv.json) |
+| Embossed test plate | A custom Blender receiver kept the two finishes and reduced the middle and far meshes from 8,960 to 14 triangles. Switching normals off kept 8,960 at every distance. | [On](plate/on.png) · [Off](plate/off.png) · [Nine exports](plate/checks.json) |
+| Studio microphone | Kept the original middle mesh. The replacement atlas passed the two close-ups but failed all three whole views. | [Render](studio-1/comparison.webp) · [Decision](studio-1/decision.json) · [Scores](studio-1/trial-1.json) |
+
+The grille and plate are synthetic tests. Their savings describe those fixtures only. Recreate them with [the grille generator](../../tests/test_surface_relief.py) and [Blender fixture](../../tests/relief_fixture.py).
+
 ## Try another prop
 
 Use [the exporter](../../portable/EXPORT.md) first. `--normal-map off` keeps named grips as geometry and omits the normal texture. Metallic and roughness stay. [Same-source on/off test](normal-policy.json).
 
-For a dense ribbed or knurled grip, try this additional pass from the kit root. Use an unused output directory. The browser and dependency paths come from [setup](../../GUIDE.md#install).
+Review every surface. Use roughness for polishing, metallic for exposed metal, colour for printed ink and normals for shallow shape. Keep holes, moving clearances and contact surfaces physical. Give irregular curved parts a [matching Blender mesh](../../portable/EXPORT.md#project-a-paired-mesh) before export.
+
+Run from the kit root after [setup](../../GUIDE.md#install). Use the actual maximum screen widths for near, middle and far. Test each flagged level in a fresh folder.
 
 ```sh
-python tools/qualify_relief.py job/Delivery/Game/LOD0.glb job/Relief
+python tools/screen_delivery.py job/Delivery/Game --spans 1024 320 150
+python tools/qualify_relief.py job/Delivery/Game/LOD0.glb job/Relief --screen-px 1024
 ```
 
-The tool recognises shallow ridges on closed, regularly spaced ring sections. It keeps the rims, rejects unsuitable geometry and checks the full and partial bake against an unchanged source. It places new UV strips in free space or rebuilds an unsafe atlas. It checks decoded normals, the GLB, UVs and actual browser renders. If no candidate passes, keep the source. A passing candidate still needs art review and LOD checks. Never overwrite a sealed benchmark.
+The automatic pass needs one opaque, indexed PBR mesh with UV0 and tangents. It scans every face for shallow detail with a flat rim, including concave shapes and holes. A separate pass handles repeated rings. The surface depth limit is half a screen pixel. Pass `--protect-groups 3 7` for extra exclusions. The tool also reads the adjacent export’s protections and normal-map opt-out.
+
+Candidates run in batches of up to four surface patches, ordered by triangle savings. Rejected batches can retry with only the patches that passed their close-ups. The first accepted batch ends the run. Everything else stays in geometry. Read `Decision.json` for the selection and warnings. The screen estimate alone cannot approve a bake.
+
+Check matched whole and grazing renders, actual UVs, decoded normals, file size and triangle counts. Compare each changed part to the same candidate with its new normal detail flattened. A passing candidate still needs visual review and LOD checks. Keep sealed originals separate.
 
 Use `--allow-larger-maps` only with extra texture budget. Use `--model relay-03` or `--model morrow` to repeat the fixed example cameras. For other assets the camera comes from their bounds. Keep the original part-label file beside the GLB when available.
 

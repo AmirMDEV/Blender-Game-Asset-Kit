@@ -64,17 +64,23 @@ small{font-size:12px;color:var(--muted);margin-top:6px;overflow-wrap:anywhere}
 #stage :is(canvas,#uv):active{cursor:grabbing}
 #stage[data-mode="uv"]{background:#171717}
 #stage:not([data-mode="uv"]) #uv,#stage:not([data-mode="orbit"]) canvas{display:none}
-#tools,#tools div,#levels{display:flex;gap:0 16px;align-items:center;justify-content:center;flex-wrap:wrap;font-size:14px}
-#tools :is(button,a),#levels button{min-height:44px;min-width:44px;padding:4px;display:grid;place-items:center}
+#tools,#tools div,#levels,#wireViews{display:flex;gap:0 16px;align-items:center;justify-content:center;flex-wrap:wrap;font-size:14px}
+#tools :is(button,a),#levels button,#wireViews button{min-height:44px;min-width:44px;padding:4px;display:grid;place-items:center}
+#wireViews{color:var(--muted);border-top:1px solid var(--line)}
 #levels{border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:4px;color:var(--muted)}
 #levels button{display:block}
 #tools,#tools div{gap:0 10px}
 #less,#more{font-size:20px}
 #zoom{min-width:5ch;text-align:center;font-variant-numeric:tabular-nums;color:var(--muted)}
-@media(hover:hover){:is(nav,#tools,#levels,#maps) button:enabled:hover{color:white;background:#303030}}
+@media(hover:hover){:is(nav,#tools,#levels,#maps,#wireViews,#wireGrid) button:enabled:hover{color:white;background:#303030}}
 #info{font-variant-numeric:tabular-nums;text-align:center;color:#e2e2e2}
 #maps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-block:16px}
-#maps button{display:flex;flex-direction:column;align-items:center;gap:8px;padding:0 0 8px;font-size:14px;color:var(--muted);overflow-wrap:anywhere}
+#wireGrid,#wireGrid div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#wireGrid{margin-block:16px}
+#wireGrid:not(.pair){grid-template-columns:1fr;max-width:520px;margin-inline:auto}
+#wireGrid p{grid-column:1/-1;text-align:center;font-variant-numeric:tabular-nums}
+#wireGrid img{width:100%;aspect-ratio:1.13;object-fit:contain;background:#252525}
+#maps button,#wireGrid button{display:flex;flex-direction:column;align-items:center;gap:8px;padding:0 0 8px;font-size:14px;color:var(--muted);overflow-wrap:anywhere}
 #maps img,#unmapped{display:grid;place-items:center;width:100%;aspect-ratio:1;object-fit:contain;background:#202020}
 #maps button:disabled{cursor:default}
 #summary{color:white;font-weight:600}
@@ -84,15 +90,17 @@ details{border-top:1px solid var(--line);margin-top:14px}
 summary{cursor:pointer;padding:12px 0;font-weight:600}
 @container(max-width:490px){
   nav{gap:0;justify-content:space-between}
-  #tools,#levels{gap:0 6px}
-  nav button,#levels button,#tools div,#maps button,#caption,#info{font-size:13px}
+  #tools,#levels,#wireViews{gap:0 6px}
+  nav button,#levels button,#tools div,#maps button,#caption,#info,#wireViews{font-size:13px}
   #levels button span{display:none}
-  #maps{gap:8px}
+  #maps,#wireGrid div{gap:8px}
+  #wireGrid{grid-template-columns:1fr}
+  #wireGrid button{font-size:13px}
 }
 @container(max-width:340px){
   #maps{grid-template-columns:repeat(2,minmax(0,1fr))}
   nav button span{display:none}
-  #levels,#tools div{gap:0 3px}
+  #levels,#tools div,#wireViews{gap:0 3px}
   #levels button{padding-inline:2px}
 }
 @media(max-height:480px) and (orientation:landscape){#stage:is([data-mode="orbit"],[data-mode="uv"]){width:min(100%,88vh)}}
@@ -116,6 +124,12 @@ summary{cursor:pointer;padding:12px 0;font-weight:600}
 <button type="button" role="slider" class="drag" aria-label="Grey and wireframe split" aria-orientation="horizontal"><span aria-hidden="true">↔</span></button>
 </div>
 <nav aria-label="Display"><button data-mode="layers" aria-pressed="true">Layers</button><button data-mode="final" aria-pressed="false">Final</button><button data-mode="grey" aria-pressed="false">Grey</button><button data-mode="wire" aria-pressed="false">Wireframe</button><button data-mode="orbit" aria-pressed="false">3D<span id="pbrLabel"> PBR</span></button><button data-mode="uv" aria-pressed="false">UV<span id="mapsLabel"> &amp; maps</span></button></nav>
+<div id="wireViews" role="group" aria-label="Game wireframe with and without normal maps" hidden>
+  <span>Game wire</span>
+  <button id="wireOff" aria-pressed="false" title="Wireframe without the normal map">Normals off</button>
+  <button id="wireOn" aria-pressed="false" title="Wireframe with the normal map">Normals on</button>
+  <button id="wireSplit" aria-pressed="false" aria-controls="split" title="Compare normal maps off and on over the same triangles">Split</button>
+</div>
 <div id="levels" role="group" aria-label="Level of detail">
   <button data-lod="0">LOD 0<span> · Near</span></button>
   <button data-lod="1">LOD 1<span> · Mid</span></button>
@@ -129,6 +143,7 @@ summary{cursor:pointer;padding:12px 0;font-weight:600}
 </div>
 <p id="caption"></p>
 <p id="info" aria-live="polite"></p>
+<div id="wireGrid" role="group" aria-label="Near wireframes with and without normal maps" hidden></div>
 <div id="maps" role="group" aria-label="Texture maps for selected level" hidden>
   <button data-map="uv"><img alt="" data-ui-meaning="media">UV layout</button>
   <button data-map="normal"><img alt="" data-ui-meaning="media"><span id="unmapped" hidden>Not supplied</span>Normal</button>

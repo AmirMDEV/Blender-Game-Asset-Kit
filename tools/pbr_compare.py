@@ -30,9 +30,12 @@ LIMITS = {"whole": {"min_ssim": .98, "min_iou": .995, "max_rgb_mae": 4},
 MODELS = {"relay-03": "Relay 03", "morrow": "Morrow No. 7", "auto": "Relief bake"}
 
 
-def automatic_views(path):
+def automatic_views(path, patches=None, screen=1024):
     """Freeze views from the untouched source before evaluating any candidate."""
-    from relief import locate, read_mesh
+    from relief import opportunities, read_mesh
+    if patches is None:
+        surfaces, rings, _ = opportunities(path,screen)
+        patches = rings + surfaces
     _, _, m, attr, _ = read_mesh(path)
     v = attr(m["attributes"]["POSITION"])
     tri = attr(m["indices"]).reshape(-1,3)
@@ -44,12 +47,24 @@ def automatic_views(path):
                     key=[-.98,-.16,-.14] if grazing else [.74,-1,-.91])
     rows=[camera(name,eye,center,span*1.08) for name,eye in
           [("Front",[0,0,1]),("Three-quarter",[.62,.35,1]),("Rear",[0,0,-1])]]
-    for i,patch in enumerate(locate(v,tri)):
+    for i,patch in enumerate(patches):
+        if patch.get("kind") == "surface":
+            region = v[tri[patch["indices"]]]
+            at = (region.max((0,1))+region.min((0,1)))/2
+            width = max(float(np.linalg.norm(np.ptp(region, axis=(0,1))))*1.4, span*.08)
+            normal, tangent = patch["normal"], patch["tangent"]
+            # Both cameras and lights follow the original surface in world space.
+            for title, angle in (("face", .18), ("grazing", 1.35)):
+                eye = normal + tangent*angle + .11*np.cross(normal,tangent)
+                row = camera(f"Surface {i+1} {title}", eye.tolist(), at, width, "macro", True)
+                row.update(key=(.9*tangent-.32*normal).tolist(), patch=i)
+                rows.append(row)
+            continue
         grip=patch["grid"].reshape(-1,3)
         at=(grip.max(0)+grip.min(0))/2
         width=float(np.linalg.norm(np.ptp(grip,axis=0)))*1.06
         eye=[.12,.21,1.] if patch["axis"]!=2 else [1.,.24,.1]
-        rows.append(camera(f"Grip {i+1}",eye,at,width,"macro",True))
+        rows.append(dict(camera(f"Sweep {i+1}",eye,at,width,"macro",True), patch=i))
     if len(rows)==3:
         raise ValueError("No qualifying relief on the source")
     return rows
@@ -208,7 +223,7 @@ def sheet(model, frames, rows, calibration):
     draw = ImageDraw.Draw(result)
     title = MODELS[model] + ("   /   Calibration" if calibration else "   /   PBR comparison")
     draw.text((gap, 8), title, "#f2f5fa", font=ImageFont.load_default(24))
-    headings = ["Original", "Repeat" if calibration else "Optimized", "Optimized without grip normals"]
+    headings = ["Original", "Repeat" if calibration else "Optimized", "Optimized without new normals"]
     label = ImageFont.load_default(17)
     for j, name in enumerate(frames):
         draw.text((gap + j*(width+gap), 46), headings[j], "#a7c9ea", font=label)
@@ -228,19 +243,20 @@ def sheet(model, frames, rows, calibration):
     return result
 
 
-def main(argv=None):
+def main(argv=None, patches=None):
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--model", required=True, choices=MODELS)
     for flag in ("original", "optimized", "browser", "deps", "out", "flat"):
         parser.add_argument("--" + flag, type=Path, required=flag != "flat")
     parser.add_argument("--calibrate", action="store_true")
+    parser.add_argument("--screen-px", type=int, default=1024)
     args = parser.parse_args(argv)
     if args.out.exists():
         parser.error("Output directory already exists")
     files = {"original": asset_data(args.original), "optimized": asset_data(args.optimized)}
     if args.calibrate != (files["original"] == files["optimized"]) or (args.calibrate and args.flat):
         parser.error("Use --calibrate only for identical inputs without --flat")
-    cameras = automatic_views(args.original) if args.model=="auto" else views(args.model)
+    cameras = automatic_views(args.original, patches, args.screen_px) if args.model=="auto" else views(args.model)
     control = None
     if args.flat:
         files["flat"] = asset_data(args.flat)

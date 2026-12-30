@@ -16,9 +16,21 @@ When the drawing has a `decide` list, **the artist must write Choices.json besid
 ```
 
 1. Keep visible openings, leading edges, lettering that must stay legible, supports and moving seats in mesh. Keep a full-resolution master. Never paint a black hole over a solid grille. Preserve smooth curvature and hard bevel boundaries.
-2. For each eligible solid X-axis diamond grip made with `c.knurl` compute relief in pixels as **depth in mm × middlePx / longest assembly dimension in mm**. If this is at most 0.5 px, its triangle count is at least 800, it survives middle distance and the drawing does not protect the part, choose `normal`. Estimate a knurl as 8 × teeth × rows triangles plus caps. The proxy keeps the full body, silhouette and cap seats. Only the relief moves into a tangent normal. Closest LOD retains real facets. Never overlay a smooth cylinder. Use `mesh` elsewhere. Other patterns require a separately tested proxy before selecting a normal bake.
+2. Evaluate **every part** for surface detail. For example, consider pressed ribs, grooves, stamped lettering, tread, shallow edge cuts, engraved plates and cast texture. Compute **relief pixels = depth in mm × middlePx / longest assembly dimension in mm**. Keep real geometry at the closest level. At middle and far, trial a normal map when relief measures at most 0.5 px, the simpler mesh saves triangles, the part survives both levels and the drawing allows it. Mark functional or visually critical features as protected. Use `mesh` if a trial fails, the map costs too much or the feature needs depth. Record the reason and update the protection list before reissuing a failed drawing.
 3. Oil, smears and polish primarily change roughness. Use local colour and metal changes only for a material transition. Put paint, dirt and print in the appropriate channels. A texture budget also includes seams, mips, upload bytes and material count. Check the smallest intended mip.
 4. The proof independently checks the meshes and records your choice. If it rejects the choice, keep that trial. After art review pass `--proposal PATH/Proposal.json` to `portable/deliver.py`. It takes the artist's choices from that proof. Inspect oblique highlights, gaps, seams, UV coverage and every changed region before accepting the GLBs.
+
+## Plan a high-to-low transfer
+
+List every candidate under `decide`. Any shape can use the [paired mesh route](EXPORT.md#project-a-paired-mesh). Supply the estimated cost of each mesh in its `estimates` entry. The name and kind describe the feature without selecting the algorithm.
+
+```json
+{"Plaque":{"kind":"embossing","depthMM":0.1,"triangles":8960,"proxyTriangles":14,"lastLevel":2}}
+```
+
+Use `normal` for a qualifying pair. The saved master must contain its matching receiver. The proof checks actual triangle counts and measures surface separation in both directions. A protected part uses `mesh`. A request to disable normal maps overrides the transfer at export and keeps the full geometry.
+
+For an X-axis `c.knurl` solid the exporter can build the receiver itself. Keep the existing `kind` of `diamond`, `teeth`, `rows`, `depthMM` and `lastLevel` estimates. This automatic route requires at least 800 triangles and follows the same pixel and protection limits. For printed detail see [decals](DECALS.md).
 
 ## Locate use on actual surfaces
 

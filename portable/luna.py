@@ -30,7 +30,7 @@ def issue(job, name, rules=()):
     guide = (HERE/'LUNA.md').read_text(encoding='utf8')
     guide += '\n\n## Lessons from prior reviews\n' + '\n'.join('- '+r for r in rules)
     (job/'Guide.md').write_text(guide, encoding='utf8')
-    for name in ('PRESS.md','PATINA.md','CONTROLS.md','HOUSING.md'):
+    for name in ('PRESS.md','PATINA.md','CONTROLS.md','HOUSING.md','EXPORT.md','DETAIL.md'):
         shutil.copyfile(HERE/name, job/name)
     def ps(s):
         return "'" + str(s).replace("'", "''") + "'"
@@ -42,6 +42,20 @@ def issue(job, name, rules=()):
     launch.append('if ($LASTEXITCODE) { throw "Artist step failed" }')
     (job/'Run.ps1').write_text('\n'.join(launch), encoding='utf-8-sig')
     kit.save(job/'Issued.json',{p.name:kit.sha(p) for p in job.iterdir()})
+
+
+def treatments(d):
+    args=[]
+    seen=set()
+    for key,flag in [('bakeParts','--bake-parts'),('protectParts','--protect-parts')]:
+        names=d.get(key,[])
+        check(isinstance(names,list),'Use an array of names for '+key)
+        for name in names:
+            check(isinstance(name,str) and name.strip() and not name.startswith('-')
+                  and name not in seen, 'Use distinct exact part names in '+key)
+            seen.add(name)
+        if names:args.extend([flag,*names])
+    return args
 
 
 def plan(job):
@@ -58,6 +72,7 @@ def plan(job):
           'Provide two independent sources, estimates, use history and bake reasoning')
     check(len(set(d['critical']))>=2 and 1<=d['size']<=10000 and
           len(d['detail'])==4 and d['detail'][-1]>0, 'Landmarks, dimensions or framing')
+    treatments(d)
     return d
 
 
@@ -150,7 +165,7 @@ def export(job,normal_map='on'):
              '--normal-map',normal_map,
              '--adaptive',320,150,'--size',2048,'--atlas-sizes',2048,1024,512,
              '--width',1280,'--aspect',1.15,'--ev',-.35,'--samples',10,'--product',
-             '--require-parts',*d['critical'],'--decals','auto'],job/'Convert.log')
+             '--require-parts',*d['critical'],*treatments(d),'--decals','auto'],job/'Convert.log')
     inspect(job)
 
 
@@ -162,7 +177,9 @@ def inspect(job):
     check(records.get('normalMap')==game.get('normalMap'),'Different normal-map policy')
     check(kit.sha(dest/'Master.blend')==records['master']==game['source_sha256'],'Incorrect master')
     check(len(records['levels'])==len(game['levels'])==3 and not records['checksFailed'],'Incomplete delivery')
-    receipt.retained(out,game,d['critical'],[])
+    receipt.retained(out,game,d['critical'],sorted(d.get('bakeParts',[])))
+    for stage in game['adaptive']:
+        check(set(d.get('protectParts',[])) <= set(stage['protected']), 'Missing protected part')
     receipt.profiles(out,records,False)
     parts=game['levels'][0]['parts']
     levels=[]

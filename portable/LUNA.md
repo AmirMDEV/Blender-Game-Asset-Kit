@@ -1,6 +1,10 @@
 # Target-only production run
 
-Keep roughness, metallic response and fine surface relief in the editable master. The export driver normally writes a tangent-space normal map plus packed roughness (green) and metallic (blue) for each distance. When the user requests no normal map, the finisher runs `python portable/luna.py export job --normal-map off` from the kit root. Keep functional relief in geometry because shader-only bumps disappear with that option. Use `--normal-map auto` only when the assignment calls for maps on linked normals or projected grips alone. Check `Delivery/Game/Export.json` for bake retries and `Delivery/Delivery.json` for decoded material checks. Inspect the three levels in the reimported views before accepting the delivery.
+Assess every part for baking. Keep shape, openings, moving clearances and contacts in geometry. Put polish in roughness, changes of substrate in metallic and shallow relief in normals. Preserve the editable master. In `Plan.json`, list exact names in optional `bakeParts` for projected detail and `protectParts` for fit-critical parts. Use each name once. Describe your reasoning in `treatment`.
+
+For any projected solid, attach a matching lower mesh as `high["game_proxy"]` in Blender. Use an unlinked mesh datablock in the same coordinates with the same openings and no modifiers. Keep both distance levels. The maximum surface separation must project to at most half a pixel at 320 px. Existing diamond grips can generate the lower mesh automatically. Read EXPORT.md for the checks.
+
+Use `python portable/luna.py export job --normal-map off` when requested. Listed parts retain geometry, shader-only bumps disappear and packed roughness (green) and metallic (blue) remain. Auto mode uses normal maps for linked normals or projected parts. Check `Delivery/Game/Export.json` for bake retries and `Delivery/Delivery.json` for decoded material checks. Inspect all three reimports.
 
 Treat a clear front view and a clear three-quarter view as separate checks. The console lists `heroOcclusion` samples when a control is likely to cover the lettering. Move the legend into a clear region of its support. Set the label resolution explicitly on close hero marks when curved letters show obvious chords.
 

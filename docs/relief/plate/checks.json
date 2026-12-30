@@ -1,0 +1,288 @@
+{
+  "On": {
+    "source_sha256": "a9cca9a6b0733174e6117d4a9f523094b7e99cb77d2fd4aaee27ec1aab90ad7f",
+    "export_sha256": "6e57dc6787380d159b97ac79db04f82e1593dc0ca271ce56a02d6a9a71c1a5b5",
+    "delivery_sha256": "ffedefcf0820d552a5adebff5a5c2dc19982347c6cbf47c81e5e84f19ec928c2",
+    "levels": [
+      {
+        "file": "LOD0.glb",
+        "sha256": "2e89c049284f4f46b4b0ce292ef9875a77ecd728d9a7495977a5052ee81323d5",
+        "bytes": 557772,
+        "triangles": 8960,
+        "vertices": 9753,
+        "validationErrors": 0,
+        "validationWarnings": 0,
+        "overlaps": 0,
+        "hardWithoutUVSplit": 0,
+        "surfaceErrors": []
+      },
+      {
+        "file": "LOD1.glb",
+        "sha256": "2b600064f01698ae2089bd206466a443b1407a1030d5b437b91ffabd8cd10ea8",
+        "bytes": 25408,
+        "triangles": 14,
+        "vertices": 25,
+        "validationErrors": 0,
+        "validationWarnings": 0,
+        "overlaps": 0,
+        "hardWithoutUVSplit": 0,
+        "surfaceErrors": []
+      },
+      {
+        "file": "LOD2.glb",
+        "sha256": "5f4649b2e09beb16752dbae1dca68f88150130878a18eb8ed6f87c550d83eb3b",
+        "bytes": 25408,
+        "triangles": 14,
+        "vertices": 25,
+        "validationErrors": 0,
+        "validationWarnings": 0,
+        "overlaps": 0,
+        "hardWithoutUVSplit": 0,
+        "surfaceErrors": []
+      }
+    ],
+    "normalCheck": {
+      "LOD0.glb": {
+        "Plaque": {
+          "triangles": 8960
+        }
+      },
+      "LOD1.glb": {
+        "Plaque": {
+          "triangles": 14,
+          "samples": 19030,
+          "reliefTexels": 1273,
+          "reliefFraction": 0.0669
+        }
+      },
+      "LOD2.glb": {
+        "Plaque": {
+          "triangles": 14,
+          "samples": 19030,
+          "reliefTexels": 1273,
+          "reliefFraction": 0.0669
+        }
+      }
+    },
+    "projection": [
+      {
+        "part": "Plaque",
+        "method": "paired",
+        "sourceTriangles": 8960,
+        "proxyTriangles": 14,
+        "maxDeviationUnits": 9.999983012676239e-05,
+        "extrusionUnits": 0.00014999974519014359,
+        "maxRayUnits": 0.00029999949038028717,
+        "deviationPx": 0.41865419601659737,
+        "partIndex": 0,
+        "projectionChecks": {
+          "Normal": {
+            "samples": 19030,
+            "minimum": [
+              0.4705882668495178,
+              0.4705882668495178,
+              1.0
+            ],
+            "maximum": [
+              0.529411792755127,
+              0.529411792755127,
+              1.0
+            ]
+          },
+          "Base": {
+            "samples": 19030,
+            "minimum": [
+              0.1411764770746231,
+              0.20784315466880798,
+              0.24705883860588074
+            ],
+            "maximum": [
+              0.8705883026123047,
+              0.7215686440467834,
+              0.4117647409439087
+            ]
+          },
+          "MetalRough": {
+            "samples": 19030,
+            "minimum": [
+              1.0,
+              0.2705882489681244,
+              0.0
+            ],
+            "maximum": [
+              1.0,
+              0.5803921818733215,
+              0.9803922176361084
+            ]
+          }
+        },
+        "changedTexels": 1258
+      }
+    ]
+  },
+  "Auto": {
+    "source_sha256": "a9cca9a6b0733174e6117d4a9f523094b7e99cb77d2fd4aaee27ec1aab90ad7f",
+    "export_sha256": "331f07fc6343b7b6c47c4d9efc0892d3ad6f9d1596b1636759bcd13c22147e25",
+    "delivery_sha256": "031174633f0dbf0bd8924160a346c4038eb6924b3ac0fc28695b8557f65a7444",
+    "levels": [
+      {
+        "file": "LOD0.glb",
+        "sha256": "6f65497e54afb1c45d3164143297720c196c898d0c965bf5a1212c358ae15a74",
+        "bytes": 545844,
+        "triangles": 8960,
+        "vertices": 9753,
+        "validationErrors": 0,
+        "validationWarnings": 0,
+        "overlaps": 0,
+        "hardWithoutUVSplit": 0,
+        "surfaceErrors": []
+      },
+      {
+        "file": "LOD1.glb",
+        "sha256": "ed88f6903a3dc89b86babb8ac430c8e85606e8639f1ea15e5ffa8ef7ae206ac9",
+        "bytes": 25404,
+        "triangles": 14,
+        "vertices": 25,
+        "validationErrors": 0,
+        "validationWarnings": 0,
+        "overlaps": 0,
+        "hardWithoutUVSplit": 0,
+        "surfaceErrors": []
+      },
+      {
+        "file": "LOD2.glb",
+        "sha256": "efba087810022dcabcbca357726adfc04f13754a1d8db60b9274d2c7876617f2",
+        "bytes": 25404,
+        "triangles": 14,
+        "vertices": 25,
+        "validationErrors": 0,
+        "validationWarnings": 0,
+        "overlaps": 0,
+        "hardWithoutUVSplit": 0,
+        "surfaceErrors": []
+      }
+    ],
+    "normalCheck": {
+      "LOD0.glb": {
+        "Plaque": {
+          "triangles": 8960
+        }
+      },
+      "LOD1.glb": {
+        "Plaque": {
+          "triangles": 14,
+          "samples": 19030,
+          "reliefTexels": 1273,
+          "reliefFraction": 0.0669
+        }
+      },
+      "LOD2.glb": {
+        "Plaque": {
+          "triangles": 14,
+          "samples": 19030,
+          "reliefTexels": 1273,
+          "reliefFraction": 0.0669
+        }
+      }
+    },
+    "projection": [
+      {
+        "part": "Plaque",
+        "method": "paired",
+        "sourceTriangles": 8960,
+        "proxyTriangles": 14,
+        "maxDeviationUnits": 9.999983012676239e-05,
+        "extrusionUnits": 0.00014999974519014359,
+        "maxRayUnits": 0.00029999949038028717,
+        "partIndex": 0,
+        "projectionChecks": {
+          "Normal": {
+            "samples": 19030,
+            "minimum": [
+              0.4705882668495178,
+              0.4705882668495178,
+              1.0
+            ],
+            "maximum": [
+              0.529411792755127,
+              0.529411792755127,
+              1.0
+            ]
+          },
+          "Base": {
+            "samples": 19030,
+            "minimum": [
+              0.1411764770746231,
+              0.20784315466880798,
+              0.24705883860588074
+            ],
+            "maximum": [
+              0.8705883026123047,
+              0.7215686440467834,
+              0.4117647409439087
+            ]
+          },
+          "MetalRough": {
+            "samples": 19030,
+            "minimum": [
+              1.0,
+              0.2705882489681244,
+              0.0
+            ],
+            "maximum": [
+              1.0,
+              0.5803921818733215,
+              0.9803922176361084
+            ]
+          }
+        },
+        "changedTexels": 1258
+      }
+    ]
+  },
+  "Off": {
+    "source_sha256": "a9cca9a6b0733174e6117d4a9f523094b7e99cb77d2fd4aaee27ec1aab90ad7f",
+    "export_sha256": "01982bbefabd7146427df334aa4b2192c4e7f23f9af0a2457961b357d307b169",
+    "delivery_sha256": "2ad9c0e107242b238ad6d3bd76f00ad39aa89b6731cc426019b224f20bc0e352",
+    "levels": [
+      {
+        "file": "LOD0.glb",
+        "sha256": "e20872086dc3ad4e68c4be8200dae311ce4fc7109ef8d9c401654ca6a66d75ef",
+        "bytes": 545844,
+        "triangles": 8960,
+        "vertices": 9753,
+        "validationErrors": 0,
+        "validationWarnings": 0,
+        "overlaps": 0,
+        "hardWithoutUVSplit": 0,
+        "surfaceErrors": []
+      },
+      {
+        "file": "LOD1.glb",
+        "sha256": "8b3945bf34264df06dc7f4c403596742918b54f22c26e8c7a7ae688feb072c69",
+        "bytes": 545856,
+        "triangles": 8960,
+        "vertices": 9753,
+        "validationErrors": 0,
+        "validationWarnings": 0,
+        "overlaps": 0,
+        "hardWithoutUVSplit": 0,
+        "surfaceErrors": []
+      },
+      {
+        "file": "LOD2.glb",
+        "sha256": "249d6cdca7187fe8434f64361638f54f849c3c7951b8adeac45efda9be8ca25c",
+        "bytes": 545856,
+        "triangles": 8960,
+        "vertices": 9753,
+        "validationErrors": 0,
+        "validationWarnings": 0,
+        "overlaps": 0,
+        "hardWithoutUVSplit": 0,
+        "surfaceErrors": []
+      }
+    ],
+    "normalCheck": null,
+    "projection": null
+  }
+}

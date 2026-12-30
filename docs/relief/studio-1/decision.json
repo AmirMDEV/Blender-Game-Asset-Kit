@@ -1,0 +1,51 @@
+{
+  "source": "e7b32721d10f49d7a275e5cb344ba6a49f63652f0dd515b8edb18435289cbad0",
+  "decision": "Keep original",
+  "trials": [
+    {
+      "folder": "trial-1",
+      "fraction": 1.0,
+      "profile": "native",
+      "surfaces": [
+        6527
+      ],
+      "sweeps": [],
+      "repacked": true,
+      "reasons": [
+        "View mismatch"
+      ],
+      "review": [
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "validatorWarnings": 0,
+      "passingCloseups": [
+        0
+      ]
+    }
+  ],
+  "scan": {
+    "screenPx": 420,
+    "maxDisplacementPx": 0.5,
+    "triangles": 18198,
+    "keptTriangles": {
+      "no interior savings": 8615,
+      "undercut or curvature": 9371,
+      "depth budget": 106
+    },
+    "eligible": [
+      {
+        "part": 86,
+        "before": 106,
+        "after": 34,
+        "openings": 0,
+        "depthPx": 0.26397,
+        "depthMM": 0.12
+      }
+    ],
+    "sweeps": 0,
+    "protected": [],
+    "surfaceCandidates": 1,
+    "groupSource": "sidecar"
+  }
+}

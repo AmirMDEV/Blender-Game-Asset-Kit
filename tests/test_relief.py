@@ -70,7 +70,7 @@ class ReliefTests(unittest.TestCase):
 
     def test_signed_results(self):
         extra=frontpage.read('docs/inspect/optimized.js')
-        self.assertEqual(set(extra),{'relay-03','morrow'})
+        self.assertEqual(set(extra),{'relay-03','morrow','luna-05'})
         for key,row in extra.items():
             folder=PROOF/key
             decision=read(folder/'decision.json')
@@ -87,6 +87,17 @@ class ReliefTests(unittest.TestCase):
             for field in ['triangles','bytes']:
                 self.assertLess(bake['reduced'][field],bake['source'][field])
             self.assertEqual(len(result['views']),5)
+            if key=='luna-05':
+                calibration=read(folder/'calibration.json')
+                self.assertTrue(calibration['calibration'] and calibration['passed'])
+                self.assertEqual(calibration['sha256']['original'],decision['source'])
+                self.assertEqual(len(bake['surfaces']),1)
+                self.assertEqual(bake['transfer']['missingSamples'],0)
+                close=[v for v in result['views'] if v['camera']['kind']=='macro']
+                self.assertEqual(len(close),2)
+                for view in close:
+                    self.assertGreater(view['original_vs_optimized']['ssim'],view['original_vs_flat']['ssim'])
+                continue
             confirmation=read(folder/'automatic.json')
             self.assertEqual(confirmation['sha256'],result['sha256'])
             self.assertTrue(confirmation['passed'])

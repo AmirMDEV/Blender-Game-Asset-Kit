@@ -1,5 +1,11 @@
 # Changes
 
+## 1.9.0 · Surface baking and paired wireframes
+
+- Added whole-mesh screening, projected Blender pairs and protection for openings and fit surfaces. New jobs can carry bake and protection choices in their plans.
+- Added matched normal-off and normal-on wireframes, an interactive split and a separate comparison of original and baked triangles.
+- Published the [multimeter, grille, plate and rejected microphone tests](docs/relief/README.md#luna-05). Kept the original benchmarks intact.
+
 ## 1.8.0 · PBR and lighter meshes
 
 - Added an offline PBR viewer, normal switch, LOD comparison slider and map grids.

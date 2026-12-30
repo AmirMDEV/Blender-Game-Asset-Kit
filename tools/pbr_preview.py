@@ -16,8 +16,15 @@ def main():
     job=jobs[a.id][0]
     report=json.loads((a.candidate/'Relief.json').read_bytes())
     if report['source']['sha256']!=job['sha256']:raise ValueError('Incorrect source model')
+    selected=json.loads((a.candidate.parent/'Decision.json').read_bytes())
+    if (selected.get('sha256')!=report['reduced']['sha256'] or
+        selected.get('candidate')!=a.candidate.name+'/LOD0.glb' or
+        selected.get('source')!=job['sha256'] or
+        selected.get('decision')!='Candidate ready for art review'):
+        raise ValueError('This candidate did not pass qualification')
     proof=json.loads((a.candidate/'proof/comparison.json').read_bytes())
-    if not proof['passed'] or proof['sha256']['optimized']!=report['reduced']['sha256']:
+    if (not proof['passed'] or proof['sha256']['optimized']!=report['reduced']['sha256']
+        or proof['sha256']['original']!=job['sha256']):
         raise ValueError('Missing comparison')
     path=a.candidate/'LOD0.glb'
     entry=build(dict(id=a.id,primary=True,keys=['LOD0.glb']*4,files=[str(path)]*4),3,None,root)

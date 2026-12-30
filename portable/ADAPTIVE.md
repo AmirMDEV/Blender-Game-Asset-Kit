@@ -13,8 +13,9 @@ blender --background --factory-startup --disable-autoexec --python-exit-code 1 -
 * Add `--protect-parts "Socket rim" "Dial"` for critical interfaces. Use exact
   visible object names. Protection prevents reshaping. Existing `game_lod`
   visibility tags still apply. Use tag 2 for parts needed at every distance.
-* Use `--bake-parts "Grip"` for a qualified knurl when the bake decision calls
-  for transferred relief. The carrier stays outside the ring reducer. Each
+* Use `--bake-parts "Plaque"` for an approved [paired mesh](EXPORT.md#project-a-paired-mesh)
+  or an automatic knurl. Paired relief may span up to half a pixel at the
+  chosen distance. The carrier stays outside the ring reducer. Each
   level gets its own UV layout and textures, increasing bake time and storage.
 
 The reducer recognises ordered, closed grids of convex cross sections with

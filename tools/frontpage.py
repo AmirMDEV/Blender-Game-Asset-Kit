@@ -17,21 +17,58 @@ def credit(text):
     return text
 
 
+def table(columns,rows):
+    lines=['| '+' | '.join(columns)+' |','|'+':---:|'*len(columns)]
+    for row in rows:
+        lines.append('| '+' | '.join(row)+' |')
+    return lines+['']
+
+
+def views(key,base,baked):
+    gallery=f'docs/gallery/{key}'
+    folder=f'docs/inspect/{key}'
+    def wire(i,label):
+        return [f'![{label} wireframe, normal map {state}]({folder}/{i}-wire-{state}.webp)'
+                for state in ('off','on')]
+    images=[f'![Final]({gallery}/final.webp)',f'![Grey]({gallery}/grey.webp)']
+    source_wire=f'![Wireframe]({gallery}/wire.webp)'
+    if not base.get('file'):
+        return table(['Final','Grey','Wireframe','UV'],[[*images,source_wire,f'![UV]({folder}/0-uv.webp)']])
+    headers=['Wire · normal off','Wire · normal on']
+    if base.get('hasNormal') and not baked:
+        lines=table(['Final','Grey',*headers],[[*images,*wire(0,'Game')]])
+    else:
+        lines=table(['Final','Grey','Wireframe'],[[*images,source_wire]])
+    if baked:
+        lines+=table(['Game mesh',*headers],[
+            [f"Original · {base['triangles']:,} triangles",*wire(0,'Original')],
+            [f"Baked · {baked['triangles']:,} triangles",*wire(3,'Baked')]])
+    maps=['UV','Normal','Metallic','Roughness']
+    def channels(i):
+        return [f'![{name}]({folder}/{i}-{name.lower()}.webp)'
+                if name!='Normal' or base['hasNormal'] else 'None' for name in maps]
+    if baked:
+        return lines+table(['Maps',*maps],[['Original',*channels(0)],['Baked',*channels(3)]])
+    return lines+table(maps,[channels(0)])
+
+
 def page():
     rows=[r for r in read('docs/gallery/data.js') if r['primary']]
     stats=read('docs/inspect/index.js')
+    optimized=read('docs/inspect/optimized.js')
     by_id={r['id']:r for r in rows}
     hero=[by_id[k] for k in ('relay-field','sol-02','morrow')]
     lines=['# Blender Game Asset Kit','',
            'I’m Amir Mansaray. I build tools for artists. [followamir.com](https://followamir.com/) · [Follow me on Twitter for updates · @Increment_amir](https://x.com/Increment_amir)','','| '+' | '.join('**'+credit(r['roles']['Artist'])+'**' for r in hero)+' |',
            '|:---:|:---:|:---:|',
            '| '+' | '.join(f"[![{r['title']} turnaround](docs/inspect/{r['id']}/spin.webp)](docs/inspect/{r['id']}/orbit.stl)" for r in hero)+' |','',
-           f'**[Models]({REPO}/releases/tag/models-1)** · **[Lighter meshes + maps]({REPO}/releases/tag/models-2)** · **[Kit + gallery]({REPO}/releases/tag/v1.8.0)** · [Releases]({REPO}/releases)','',
+           f'**[Models]({REPO}/releases/tag/models-1)** · **[Lighter meshes + maps]({REPO}/releases/tag/models-2)** · **[Kit + gallery]({REPO}/releases/tag/v1.9.0)** · [Releases]({REPO}/releases)','',
            '[**90% fewer QA input tokens**](docs/relief/README.md#token-check) · 66,345 → 6,606 across 63 reports. [Sol repeat build](docs/MEASUREMENTS.md) · 27,769 → 629 generated tokens.','',
            '## Give your agent a prop','',
            '```text',f'Open {REPO}','Read START.md. Find references, build, review and export a portable radio.','```','',
            '[Setup](GUIDE.md#install) · [Agent guide](START.md) · [Checks](docs/INSPECTION.md) · [Benchmarks](docs/BENCHMARKS.md)','',
-           'Open **Gallery.html** for PBR, the LOD slider, texel density, UV overlap and hard edges. [19/19 bake comparisons passed](docs/relief/README.md).','',
+           'Open **Gallery.html** for PBR, LODs, texel density, UV overlap and hard edges. [Bake tests](docs/relief/README.md) · [Multimeter and grille](docs/relief/README.md#luna-05)','',
+           'Wire pairs show the same triangles with the normal map off and on. Compare original and baked rows to see geometry savings.','',
            '[Astra](#astra) · [Sol](#sol) · [Luna](#luna)','']
     previous=None
     for row in rows:
@@ -45,17 +82,17 @@ def page():
         status=row['status'] if stats[k][0].get('file') else 'Preview LODs only'
         path=f'docs/gallery/{k}'
         orbit=f'docs/inspect/{k}/orbit.stl'
-        result={'relay-03':'22.9% fewer triangles','morrow':'5.6% fewer triangles'}.get(k)
-        results_link=f' · [**{result}**](docs/relief/README.md#{k})' if result else ''
-        cols={name:f'{path}/{image}.webp' for name,image in [('Final','final'),('Grey','grey'),('Wireframe','wire')]}
-        cols['UV']=f'docs/inspect/{k}/0-uv.webp'
-        if stats[k][0].get('file'):
-            for label in ('Normal','Metallic','Roughness'):
-                cols[label]=f'docs/inspect/{k}/0-{label.lower()}.webp' if label!='Normal' or stats[k][0]['hasNormal'] else None
+        base=stats[k][0]
+        baked=optimized.get(k)
+        results_link=''
+        if baked:
+            saving=1-baked['triangles']/base['triangles']
+            results_link=f' · [**{saving:.1%} fewer triangles**](docs/relief/README.md#{k})'
+        elif base.get('hasNormal'):
+            results_link=f' · [Blender wire]({path}/wire.webp)'
         lines.extend([f"### **{artist}** — {row['title']}",'',
-                      f"Critic · {critic} | {status} | [3D]({orbit}) · [Blender model]({REPO}/blob/benchmarks/{quote(row['key'])}) · [Files]({REPO}/tree/benchmarks/{quote(row['dir'])}){results_link}",'',
-                      '| '+' | '.join(cols)+' |','|'+':---:|'*len(cols),
-                      '| '+' | '.join(f'![{name}]({src})' if src else 'None' for name,src in cols.items())+' |',''])
+                      f"Critic · {critic} | {status} | [3D]({orbit}) · [Blender model]({REPO}/blob/benchmarks/{quote(row['key'])}) · [Files]({REPO}/tree/benchmarks/{quote(row['dir'])}){results_link}",''])
+        lines.extend(views(k,base,baked))
     return '\n'.join(lines)
 
 

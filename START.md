@@ -45,7 +45,9 @@ python portable/streak.py review work/radio
 
 Export normal, roughness and metallic maps by default. If the user asks for no normals, add `--normal-map off` to the export command. Preserve visible relief in geometry. For the automatic choice use `--normal-map auto`. See [map settings](portable/EXPORT.md).
 
-Run `python portable/audit_brief.py work/radio/Delivery` for a short check of all three exports. Keep full reports and open them for every failure or warning. Inspect reimported views for seams, shading breaks and lost detail. For repeated shallow grip details, run the [relief comparison](docs/relief/README.md#try-another-prop) unless normals are off. Keep approved candidates separate from the sealed submission.
+Run `python portable/audit_brief.py work/radio/Delivery` for a short check of all three exports. Open the full reports for warnings and failures. Inspect reimports for seams, shading breaks and lost detail.
+
+Assess **every feature** for baking. Before submission, use [paired surfaces](portable/EXPORT.md#project-a-paired-mesh) for shapes that need a custom lower mesh. After export, run the [surface comparison](docs/relief/README.md#try-another-prop) at each distance unless normals are off. Check the same wireframe with normals off and on, then compare original and reduced geometry. Keep approved candidates separate from the sealed submission.
 
 ## 5. Ask for an independent review
 

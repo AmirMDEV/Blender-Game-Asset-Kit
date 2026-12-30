@@ -3,6 +3,8 @@ name: prop-build
 description: Use when building a new realistic rigid game prop from references in Blender with the Blender Game Asset Kit, including the first master and handoff for review.
 ---
 
+Evaluate all detail by projected size, cost and visible contribution. Plan normals for shallow relief, base colour for print, roughness for polish and metallic for substrate changes. Preserve functional gaps, contact, moving clearances and the outline. Supply [paired meshes](../../../portable/EXPORT.md#project-a-paired-mesh) for eligible irregular parts. Record bake and protection decisions before submission. Honour normal-map opt-out.
+
 # Build a Game Prop
 
 For the [Sol Light route](../../../portable/STREAK.md), run separate GPT-6.2 Sol sessions at low effort for research and construction, finishing, optional preflight and independent final review. Keep the last role blind to the build. Follow the same rubric and preserve every rejection. Leave a frozen Luna run untouched. Never pool the two streaks. Record the actual model and effort for each role, then regenerate the contact sheets and role records with `portable/lineup.py`.

@@ -1,0 +1,35 @@
+{
+  "source": {
+    "sha256": "80195143e69c90151f472eea0f0d2d1e4af89c8876847ab12359dff724062afd",
+    "triangles": 8190,
+    "vertices": 7107,
+    "bytes": 405524
+  },
+  "reduced": {
+    "file": "LOD0.glb",
+    "triangles": 2128,
+    "vertices": 2152,
+    "bytes": 133576,
+    "sha256": "b447cf5d4e3cd3d536f7194e2763095a10a88f74f51f745d6c375591256450ac"
+  },
+  "transfer": {
+    "normalErrorDegreesP99": 0.2139,
+    "correctedBackFacing": 0,
+    "subpixelFaces": 0,
+    "detailTexels": 108764,
+    "missingSamples": 0
+  },
+  "grips": [],
+  "surfaces": [
+    {
+      "kind": "surface",
+      "group": 0,
+      "before": 6596,
+      "after": 534,
+      "reliefMM": 0.17,
+      "pixelsPerMetre": 2867,
+      "tiles": 1
+    }
+  ],
+  "repacked": false
+}

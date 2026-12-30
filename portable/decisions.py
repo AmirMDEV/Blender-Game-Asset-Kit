@@ -9,7 +9,11 @@ def estimates(rules):
         row=rules['estimates'][name]
         protected=name in rules['protected']
         out=dict(protected=protected,kind=row['kind'])
-        if row['kind']=='diamond':
+        if 'proxyTriangles' in row:
+            out.update(triangles=row['triangles'],proxyTriangles=row['proxyTriangles'],
+                       middleReliefPx=round(row['depthMM']*rules['middlePx']/rules['spanMM'],5),
+                       lastLevel=row['lastLevel'])
+        elif row['kind']=='diamond':
             out.update(triangles=4*row['teeth']*(2*row['rows']+1)-4,
                        middleReliefPx=round(row['depthMM']*rules['middlePx']/rules['spanMM'],5),
                        lastLevel=row['lastLevel'])
@@ -31,12 +35,18 @@ def decide(plan, facts, required=()):
         part=facts['parts'][name]
         depth=part.get('reliefMM')
         pixels=None
-        if part.get('pattern')=='diamond':
+        paired='proxyTriangles' in part
+        if paired or part.get('pattern')=='diamond':
             if not isinstance(depth,(int,float)) or not math.isfinite(depth) or depth<=0:
                 raise ValueError('Missing measured relief for '+name)
             pixels=depth*facts['middlePx']/facts['spanMM']
-        candidate=(pixels is not None and pixels<=.5 and part['triangles']>=800
-                   and part['lastLevel']>=1 and name not in facts['protected'])
+        if paired:
+            saves=(type(part['proxyTriangles']) is int and
+                   0 < part['proxyTriangles'] < part['triangles'])
+        else:
+            saves=part['triangles']>=800
+        candidate=(pixels is not None and pixels<=.5 and saves
+                   and part['lastLevel']==2 and name not in facts['protected'])
         action=item.get('action')
         if action!=('normal' if candidate else 'mesh'):
             raise ValueError('Revisit the treatment in the detail guide for '+name)
@@ -59,14 +69,21 @@ def inspect(parts,rules,objects):
         ob=objects[name]
         p=parts[name]
         relief=None
-        if ob.get('pattern')=='diamond':
+        extra={}
+        if 'game_proxy' in ob:
+            import bpy
+            import relief_proxy
+            scene=bpy.context.scene
+            scale=1000*(scene.unit_settings.scale_length if scene.unit_settings.system!='NONE' else 1)
+            relief,extra['proxyTriangles']=relief_proxy.measure(ob,ob.data,ob.matrix_world,scale)
+        elif ob.get('pattern')=='diamond':
             yz=p.used[:,1:]-(p.low[1:]+p.high[1:])/2
             radii=np.linalg.norm(yz,axis=1)
             relief=float(np.ptp(radii))
             if abs(ob['relief_mm']-relief)>.005:
                 raise ValueError('Knurl not in expected X-axis frame: '+name)
         evidence[name]=dict(triangles=p.report['triangles'],lastLevel=ob.get('game_lod',2),
-                            pattern=ob.get('pattern'),reliefMM=relief)
+                            pattern=ob.get('pattern'),reliefMM=relief,**extra)
     contacts={name:json.loads(objects[name]['contacts']) for name in parts if 'contacts' in objects[name]}
     return dict(spanMM=span,middlePx=rules['middlePx'],protected=rules.get('protected',[]),
                 parts=evidence,contacts=contacts)
@@ -74,7 +91,8 @@ def inspect(parts,rules,objects):
 
 def check_estimates(drawing,actual):
     preview={name:dict(pattern=row['kind'],reliefMM=drawing['estimates'][name].get('depthMM'),
-                       lastLevel=row.get('lastLevel',2),triangles=row.get('triangles',0))
+                       lastLevel=row.get('lastLevel',2),triangles=row.get('triangles',0),
+                       **({'proxyTriangles':row['proxyTriangles']} if 'proxyTriangles' in row else {}))
              for name,row in estimates(drawing).items()}
     return decide(actual,dict(parts=preview,middlePx=drawing['middlePx'],spanMM=drawing['spanMM'],
                               protected=drawing['protected']),drawing['decide'])

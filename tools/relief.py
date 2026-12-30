@@ -1,4 +1,4 @@
-"""Transfer shallow relief on regular section sweeps to tangent space without touching the source."""
+"""Transfer selected detail patches to tangent space without touching the source."""
 from pathlib import Path
 import io, json, struct, hashlib, argparse
 import cv2
@@ -12,6 +12,14 @@ if __package__:
     from .inspection import read_mesh
 else:
     from inspection import read_mesh
+
+
+def surface_tools():
+    if __package__:
+        from . import surface_relief
+    else:
+        import surface_relief
+    return surface_relief
 
 def unit(v):
     return v/np.maximum(np.linalg.norm(v,axis=-1,keepdims=True),1e-20)
@@ -90,6 +98,8 @@ def locate(v,f,fraction=1.):
 
 def lod(patch,quality):
     """Preserve the two physical rim loops and low frequency shape between them."""
+    if patch.get('kind')=='surface':
+        return surface_tools().proxy(patch)
     g=patch['grid']
     r,c,_=g.shape
     key=np.unique(np.r_[0,1,np.linspace(1,r-2,max(2,round((r-2)*quality))).round().astype(int),r-2,r-1])
@@ -197,6 +207,9 @@ def allocate_patches(patches,res,mask,density):
     for amount in [1,2,4,8,16]:
         charts=[]
         for patch in patches:
+            if patch.get('kind')=='surface':
+                charts.append(patch)
+                continue
             arc=patch['arc']
             boundaries=np.linspace(0,len(arc)-1,min(amount,len(arc)-1)+1).round().astype(int)
             patch['tiles']=[]
@@ -286,7 +299,7 @@ def transfer(maps,dest,old,triuv,n0,t0,n1,t1,lo,flats,repack):
     valid=(source>=0)&(target>=0)
     if not np.any(valid):raise ValueError('Empty bake')
     holes=(target>=lo)&(source<0)
-    if holes.sum()>2:raise ValueError('Incomplete grip transfer')
+    if holes.any():raise ValueError('Incomplete surface transfer')
     ys,xs=np.nonzero(valid)
     clipped,details=0,0
     errors=[]
@@ -324,7 +337,7 @@ def transfer(maps,dest,old,triuv,n0,t0,n1,t1,lo,flats,repack):
     dest_idx=labels[border]-1
     for v in flats.values():v[border]=v[valid][dest_idx]
     grip_mask[border]=grip_mask[valid][dest_idx]
-    if not errors:raise ValueError('No texels hit the grip')
+    if not errors:raise ValueError('No texels hit the detail')
     angles=np.concatenate(errors)
     if not np.isfinite(angles).all() or np.percentile(angles,99)>.75:
         raise ValueError('Tangent frame and source normal disagree')
@@ -408,32 +421,74 @@ def write_glb(path,doc,m,view,slots,maps,pos,n,uv,t):
     return dict(file=path.name,triangles=len(pos),vertices=len(rows),bytes=len(data),sha256=hashlib.sha256(data).hexdigest())
 
 
-def bake(src,out,repack=False,quality=.09,control=False,fraction=1.,profile='native'):
+def part_labels(src,data,v,f):
+    group_path=src.with_suffix('.groups.json')
+    if not group_path.exists():
+        return components(v,f)[2]
+    original=json.loads(group_path.read_bytes())
+    parts=np.asarray(original['groups'])
+    if (original['sha256']!=hashlib.sha256(data).hexdigest() or parts.shape!=(len(f),)
+            or parts.dtype.kind not in 'iu'):
+        raise ValueError('Stale face groups')
+    return parts
+
+
+def opportunities(src,screen=1024,protected=()):
+    """Score all regions and detect regular sweeps. Keep the two sets disjoint."""
+    data,doc,m,attr,view=read_mesh(src)
+    if set(m['attributes'])!={'POSITION','NORMAL','TANGENT','TEXCOORD_0'} or not (
+            doc['materials'][m['material']].get('normalTexture')):
+        raise ValueError('Use a tangented single-atlas PBR mesh with normals enabled')
+    v=attr(m['attributes']['POSITION']).astype(float)
+    f=attr(m['indices']).reshape(-1,3).astype(int)
+    parts=part_labels(src,data,v,f)
+    if set(protected)-set(parts.tolist()):
+        raise ValueError('Unknown protected face group')
+    patches,summary=surface_tools().scan(v,f,parts,screen,protected=protected)
+    rings=[]
+    for patch in locate(v,f):
+        labels=np.unique(parts[patch['indices']])
+        if len(labels)==1 and int(labels[0]) not in protected:
+            rings.append(patch)
+    reserved=np.zeros(len(f),bool)
+    for p in rings:reserved[p['indices']]=True
+    patches=[p for p in patches if not reserved[p['indices']].any()]
+    summary.update(sweeps=len(rings),protected=list(protected),
+                   surfaceCandidates=len(patches),groupSource='sidecar' if
+                   src.with_suffix('.groups.json').exists() else 'connected components')
+    return patches, rings, summary
+
+
+def bake(src,out,repack=False,quality=.09,control=False,fraction=1.,profile='native',
+         surfaces=(),sweeps=None):
     data,doc,m,attr,view=read_mesh(src)
     if set(m['attributes'])!={'POSITION','NORMAL','TANGENT','TEXCOORD_0'}:
         raise ValueError('This optimisation requires a tangented single-atlas PBR mesh')
     v,n,t,uv=[attr(m['attributes'][name]).astype(float) for name in ('POSITION','NORMAL','TANGENT','TEXCOORD_0')]
     f=attr(m['indices']).reshape(-1,3).astype(int)
-    patches=list(locate(v,f,fraction))
+    patches=[] if sweeps==[] else [p for p in locate(v,f,fraction)
+                                  if sweeps is None or p['part'] in sweeps]
+    patches.extend(dict(p) for p in surfaces)
     if not patches:raise ValueError('No qualifying shallow relief. Keep the original mesh.')
     maps,slots,sizes=read_maps(doc,m,view)
     res=len(maps['normal'])
     keep=np.ones(len(f),bool)
     for patch in patches:
+        if not keep[patch['indices']].all():raise ValueError('Overlapping selections')
         keep[patch['indices']]=False
-        patch['weight']=3.9
-    parts=components(v,f)[2]
-    group_path=src.with_suffix('.groups.json')
-    if group_path.exists():
-        original=json.loads(group_path.read_bytes())
-        if original['sha256']!=hashlib.sha256(data).hexdigest():raise ValueError('Stale face groups')
-        parts=np.asarray(original['groups'])
+        patch.setdefault('weight',3.9)
+    parts=part_labels(src,data,v,f)
     base=f[keep]
     a=v[base]
     area=np.linalg.norm(np.cross(a[:,1]-a[:,0],a[:,2]-a[:,0]),axis=1)
-    dens=res*np.sqrt(np.abs(np.linalg.det(uv[base[:,1:]]-uv[base[:,:1]]))/np.maximum(area,1e-16))
+    reference=base if len(base) else f
+    if not len(base):
+        face=v[reference]
+        area=np.linalg.norm(np.cross(face[:,1]-face[:,0],face[:,2]-face[:,0]),axis=1)
+    dens=res*np.sqrt(np.abs(np.linalg.det(uv[reference[:,1:]]-uv[reference[:,:1]]))/np.maximum(area,1e-16))
     target=float(np.median(dens))
-    repack=repack or np.percentile(dens,95)>2*np.percentile(dens,5)
+    if not np.isfinite(target) or target<=0:raise ValueError('Invalid atlas density')
+    repack=repack or (not surfaces and np.percentile(dens,95)>2*np.percentile(dens,5))
     if not repack:
         repack=not allocate_patches(patches,res,coverage(uv[base],res),target)
     p=[v[base]]
@@ -445,13 +500,14 @@ def bake(src,out,repack=False,quality=.09,control=False,fraction=1.,profile='nat
     source=[]
     if repack:
         for patch in patches:patch.pop('tiles',None)
-        charts=list(layout(v,base,uv))
+        charts=list(layout(v,base,uv)) if len(base) else []
         target=pack_charts(charts+patches,res)
         for chart in charts:
             us[0][chart['faces']]=(chart['proj']*target*chart['weight']+chart['offset'])/res
-        ts[0]=tangent_field(p[0],ns[0],us[0])
-        source.append(base)
-        parameter.append(us[0]*res)
+        if len(base):
+            ts[0]=tangent_field(p[0],ns[0],us[0])
+            source.append(base)
+            parameter.append(us[0]*res)
     results=[]
     for patch in patches:
         pos,norm,tan,proj=lod(patch,quality)
@@ -466,7 +522,7 @@ def bake(src,out,repack=False,quality=.09,control=False,fraction=1.,profile='nat
         us.append(chart_positions(patch,proj)/res)
         parameter.append(chart_positions(patch,patch['src']))
         source.append(f[prev])
-        results.append(dict(before=len(prev),after=len(pos),reliefMM=round(patch['height']*1000,4),
+        results.append(dict(kind=patch.get('kind','sweep'),group=int(label[0]),before=len(prev),after=len(pos),reliefMM=round(patch['height']*1000,4),
                             pixelsPerMetre=round(float(scale)),tiles=len(patch.get('tiles',[patch]))))
     inputs=np.vstack(source)
     pos,norm,uv_out,tan=map(np.vstack,(p,ns,us,ts))
@@ -477,6 +533,9 @@ def bake(src,out,repack=False,quality=.09,control=False,fraction=1.,profile='nat
     start=0 if repack else len(base)
     grip,report=transfer(maps,uv[inputs],np.vstack(parameter),uv_out[start:]*res,n[inputs],t[inputs],
                          norm[start:],tan[start:],len(base)-start,colors,repack)
+    if surfaces:
+        report['detailTexels']=report.pop('gripTexels')
+        report['missingSamples']=report.pop('missingGripSamples')
     for key,size in sizes.items():
         if profile in ('detail','compact'):
             if key=='orm':
@@ -501,7 +560,8 @@ def bake(src,out,repack=False,quality=.09,control=False,fraction=1.,profile='nat
         colors['normal'][grip]=[128,128,255]
         write_glb(out/'Flat.glb',doc,m,view,slots,colors,pos,norm,uv_out,tan)
     return dict(source=dict(sha256=hashlib.sha256(data).hexdigest(),triangles=len(f),vertices=len(v),bytes=len(data)),
-                reduced=level,transfer=report,grips=results,repacked=bool(repack))
+                reduced=level,transfer=report,grips=[p for p in results if p['kind']=='sweep'],
+                surfaces=[p for p in results if p['kind']=='surface'],repacked=bool(repack))
 
 
 def main():
@@ -509,6 +569,8 @@ def main():
     parser.add_argument('source',type=Path)
     parser.add_argument('output',type=Path)
     parser.add_argument('--control',action='store_true')
+    parser.add_argument('--screen-px',type=int,default=1024)
+    parser.add_argument('--protect-groups',type=int,nargs='+',default=[])
     parser.add_argument('--repack',action='store_true')
     parser.add_argument('--quality',type=float,default=.09)
     parser.add_argument('--fraction',type=float,default=1.)
@@ -516,7 +578,10 @@ def main():
     args=parser.parse_args()
     if not 0<args.quality<=.9 or not 0<args.fraction<=1 or args.output.exists():
         parser.error('Use a new output folder and a ring fraction in (0, 0.9]')
-    report=bake(args.source,args.output,args.repack,args.quality,args.control,args.fraction,args.profile)
+    patches,rings,scan=opportunities(args.source,args.screen_px,args.protect_groups)
+    report=bake(args.source,args.output,args.repack,args.quality,args.control,args.fraction,args.profile,
+                surfaces=patches,sweeps=[p['part'] for p in rings])
+    report['scan']=scan
     (args.output/'Relief.json').write_text(json.dumps(report,indent=2))
     print(json.dumps(report))
 

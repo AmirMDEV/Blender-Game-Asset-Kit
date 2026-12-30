@@ -34,7 +34,8 @@ def prepare(mode, dest):
                  "docs/MEASUREMENTS.md","tests/fixture_contract.json",
                  "requirements.txt","package.json","package-lock.json"]
         paths += ["tools/" + name for name in NEUTRAL if name != "studio.py"]
-        paths += ["tools/budgets.py"]
+        paths += ["tools/"+name for name in ("budgets.py","inspection.py","relief.py","surface_relief.py",
+                  "qualify_relief.py","screen_delivery.py","pbr_compare.py","pbr_compare.js")]
         for folder, pattern in ((".agents/skills","*/SKILL.md"),
                                 (".agents/skills","*/agents/openai.yaml"),
                                 ("portable","*.py"),("portable","*.md")):
