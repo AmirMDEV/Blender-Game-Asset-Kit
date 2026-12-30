@@ -1,0 +1,525 @@
+{
+  "pairs": [
+    {
+      "spec": {
+        "a": "Anvil",
+        "b": "Spindle",
+        "axis": "X",
+        "gap_mm": [
+          11.985,
+          12.015
+        ],
+        "max_offset_mm": 0.02
+      },
+      "a": [
+        "Anvil"
+      ],
+      "b": [
+        "Spindle"
+      ],
+      "gap_mm": 12.000000104308128,
+      "offset_mm": 0.0,
+      "transverse_delta_xyz_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "errors": []
+    },
+    {
+      "spec": {
+        "a": "Spindle",
+        "b": "Guide",
+        "axis": "X",
+        "gap_mm": [
+          -0.015,
+          0.015
+        ],
+        "max_offset_mm": 0.02
+      },
+      "a": [
+        "Spindle"
+      ],
+      "b": [
+        "Guide"
+      ],
+      "gap_mm": 0.0,
+      "offset_mm": 0.0,
+      "transverse_delta_xyz_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "errors": []
+    },
+    {
+      "spec": {
+        "a": "Guide",
+        "b": "Lock",
+        "axis": "X",
+        "gap_mm": [
+          -0.015,
+          0.015
+        ],
+        "max_offset_mm": 0.02
+      },
+      "a": [
+        "Guide"
+      ],
+      "b": [
+        "Lock"
+      ],
+      "gap_mm": 0.0,
+      "offset_mm": 9.313225746154785e-07,
+      "transverse_delta_xyz_mm": [
+        0.0,
+        0.0,
+        9.313225746154785e-07
+      ],
+      "errors": []
+    },
+    {
+      "spec": {
+        "a": "Lock",
+        "b": "Bearing",
+        "axis": "X",
+        "gap_mm": [
+          -0.015,
+          0.015
+        ],
+        "max_offset_mm": 0.02
+      },
+      "a": [
+        "Lock"
+      ],
+      "b": [
+        "Bearing"
+      ],
+      "gap_mm": 0.0,
+      "offset_mm": 0.0,
+      "transverse_delta_xyz_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "errors": []
+    },
+    {
+      "spec": {
+        "a": "Bearing",
+        "b": "Sleeve",
+        "axis": "X",
+        "gap_mm": [
+          -0.015,
+          0.015
+        ],
+        "max_offset_mm": 0.02
+      },
+      "a": [
+        "Bearing"
+      ],
+      "b": [
+        "Sleeve"
+      ],
+      "gap_mm": 0.0,
+      "offset_mm": 1.862645149230957e-06,
+      "transverse_delta_xyz_mm": [
+        0.0,
+        0.0,
+        -1.862645149230957e-06
+      ],
+      "errors": []
+    },
+    {
+      "spec": {
+        "a": "Sleeve",
+        "b": "Rim",
+        "axis": "X",
+        "gap_mm": [
+          -0.015,
+          0.015
+        ],
+        "max_offset_mm": 0.02
+      },
+      "a": [
+        "Sleeve"
+      ],
+      "b": [
+        "Rim"
+      ],
+      "gap_mm": 0.0,
+      "offset_mm": 9.313225746154785e-07,
+      "transverse_delta_xyz_mm": [
+        0.0,
+        0.0,
+        9.313225746154785e-07
+      ],
+      "errors": []
+    }
+  ],
+  "bounds": {
+    "Frame": {
+      "xmin": -14.63179,
+      "ymin": -5.51852,
+      "zmin": -7.53632,
+      "xmax": 39.68886,
+      "ymax": 5.51852,
+      "zmax": 32.0
+    },
+    "Anvil": {
+      "xmin": -3.0,
+      "ymin": -3.175,
+      "zmin": 28.825,
+      "xmax": 0.0,
+      "ymax": 3.175,
+      "zmax": 35.175
+    },
+    "Spindle": {
+      "xmin": 12.0,
+      "ymin": -3.175,
+      "zmin": 28.825,
+      "xmax": 27.0,
+      "ymax": 3.175,
+      "zmax": 35.175
+    },
+    "Plate": {
+      "xmin": 0.0,
+      "ymin": -5.72,
+      "zmin": -4.5,
+      "xmax": 24.0,
+      "ymax": -5.34,
+      "zmax": 4.5
+    },
+    "Sleeve": {
+      "xmin": 43.0,
+      "ymin": -5.75,
+      "zmin": 26.25,
+      "xmax": 57.0,
+      "ymax": 5.75,
+      "zmax": 37.75
+    },
+    "Rim": {
+      "xmin": 57.0,
+      "ymin": -7.4,
+      "zmin": 24.6,
+      "xmax": 64.0,
+      "ymax": 7.4,
+      "zmax": 39.4
+    }
+  },
+  "selfCrossings": {
+    "Frame": 0
+  },
+  "views": [
+    {
+      "part": "Index datum",
+      "view": "-Y",
+      "rays": 1682,
+      "visible": 0.98751,
+      "minimum": 0.9,
+      "occluders": [
+        "Index linear 8",
+        "Index linear 7",
+        "Index linear 10",
+        "Index linear 11"
+      ],
+      "passed": true
+    },
+    {
+      "part": "Index fixed 0",
+      "view": "-Y",
+      "rays": 1836,
+      "visible": 1.0,
+      "minimum": 0.9,
+      "occluders": [],
+      "passed": true
+    },
+    {
+      "part": "Index fixed 10",
+      "view": "-Y",
+      "rays": 1910,
+      "visible": 1.0,
+      "minimum": 0.9,
+      "occluders": [],
+      "passed": true
+    },
+    {
+      "part": "Index fixed 5",
+      "view": "-Y",
+      "rays": 1798,
+      "visible": 1.0,
+      "minimum": 0.9,
+      "occluders": [],
+      "passed": true
+    },
+    {
+      "part": "Index rotary 0",
+      "view": "-Y",
+      "rays": 1682,
+      "visible": 1.0,
+      "minimum": 0.9,
+      "occluders": [],
+      "passed": true
+    },
+    {
+      "part": "Maker",
+      "view": "-Y",
+      "rays": 2031,
+      "visible": 1.0,
+      "minimum": 0.9,
+      "occluders": [],
+      "passed": true
+    },
+    {
+      "part": "Specification",
+      "view": "-Y",
+      "rays": 2249,
+      "visible": 1.0,
+      "minimum": 0.9,
+      "occluders": [],
+      "passed": true
+    },
+    {
+      "part": "Reverse print",
+      "view": "+Y",
+      "rays": 1984,
+      "visible": 1.0,
+      "minimum": 0.9,
+      "occluders": [],
+      "passed": true
+    },
+    {
+      "part": "Anvil",
+      "view": "-Y",
+      "rays": 2048,
+      "visible": 0.9845,
+      "minimum": 0.68,
+      "occluders": [
+        "Anvil carbide face"
+      ],
+      "passed": true
+    },
+    {
+      "part": "Grip",
+      "view": "-Y",
+      "rays": 2688,
+      "visible": 1.0,
+      "minimum": 0.68,
+      "occluders": [],
+      "passed": true
+    },
+    {
+      "part": "Lock",
+      "view": "-Y",
+      "rays": 2052,
+      "visible": 0.98004,
+      "minimum": 0.68,
+      "occluders": [
+        "Frame"
+      ],
+      "passed": true
+    },
+    {
+      "part": "Plate",
+      "view": "-Y",
+      "rays": 1831,
+      "visible": 0.96805,
+      "minimum": 0.68,
+      "occluders": [
+        "Maker",
+        "Plate fastener right",
+        "Plate fastener left",
+        "Specification"
+      ],
+      "passed": true
+    },
+    {
+      "part": "Ratchet",
+      "view": "-Y",
+      "rays": 2284,
+      "visible": 1.0,
+      "minimum": 0.68,
+      "occluders": [],
+      "passed": true
+    },
+    {
+      "part": "Rim",
+      "view": "-Y",
+      "rays": 1976,
+      "visible": 0.94693,
+      "minimum": 0.68,
+      "occluders": [
+        "Index rotary 0.001",
+        "Index rotary 10.001",
+        "Index rotary 40.001",
+        "Index rotary 45.001"
+      ],
+      "passed": true
+    },
+    {
+      "part": "Sleeve",
+      "view": "-Y",
+      "rays": 1976,
+      "visible": 0.93914,
+      "minimum": 0.68,
+      "occluders": [
+        "Index linear 16",
+        "Index linear 13",
+        "Index linear 4",
+        "Index linear 7"
+      ],
+      "passed": true
+    },
+    {
+      "part": "Spindle",
+      "view": "-Y",
+      "rays": 2112,
+      "visible": 1.0,
+      "minimum": 0.68,
+      "occluders": [],
+      "passed": true
+    },
+    {
+      "part": "Ratchet grip",
+      "view": "-Y",
+      "rays": 4224,
+      "visible": 0.0,
+      "minimum": 0.68,
+      "occluders": [
+        "Ratchet"
+      ],
+      "passed": false
+    }
+  ],
+  "groups": [
+    [
+      "Anvil",
+      "Anvil carbide face",
+      "Bearing",
+      "Frame",
+      "Grip",
+      "Grip ferrule",
+      "Grip retaining shoulder",
+      "Guide",
+      "Index datum",
+      "Index fixed 0",
+      "Index fixed 10",
+      "Index fixed 5",
+      "Index linear 0",
+      "Index linear 1",
+      "Index linear 10",
+      "Index linear 11",
+      "Index linear 12",
+      "Index linear 13",
+      "Index linear 14",
+      "Index linear 15",
+      "Index linear 16",
+      "Index linear 17",
+      "Index linear 18",
+      "Index linear 19",
+      "Index linear 2",
+      "Index linear 20",
+      "Index linear 21",
+      "Index linear 22",
+      "Index linear 23",
+      "Index linear 24",
+      "Index linear 3",
+      "Index linear 4",
+      "Index linear 5",
+      "Index linear 6",
+      "Index linear 7",
+      "Index linear 8",
+      "Index linear 9",
+      "Index rotary 0",
+      "Index rotary 0.001",
+      "Index rotary 1",
+      "Index rotary 10",
+      "Index rotary 10.001",
+      "Index rotary 11",
+      "Index rotary 12",
+      "Index rotary 13",
+      "Index rotary 14",
+      "Index rotary 15",
+      "Index rotary 15.001",
+      "Index rotary 16",
+      "Index rotary 17",
+      "Index rotary 18",
+      "Index rotary 19",
+      "Index rotary 2",
+      "Index rotary 20",
+      "Index rotary 20.001",
+      "Index rotary 21",
+      "Index rotary 22",
+      "Index rotary 23",
+      "Index rotary 24",
+      "Index rotary 25",
+      "Index rotary 25.001",
+      "Index rotary 26",
+      "Index rotary 27",
+      "Index rotary 28",
+      "Index rotary 29",
+      "Index rotary 3",
+      "Index rotary 30",
+      "Index rotary 30.001",
+      "Index rotary 31",
+      "Index rotary 32",
+      "Index rotary 33",
+      "Index rotary 34",
+      "Index rotary 35",
+      "Index rotary 35.001",
+      "Index rotary 36",
+      "Index rotary 37",
+      "Index rotary 38",
+      "Index rotary 39",
+      "Index rotary 4",
+      "Index rotary 40",
+      "Index rotary 40.001",
+      "Index rotary 41",
+      "Index rotary 42",
+      "Index rotary 43",
+      "Index rotary 44",
+      "Index rotary 45",
+      "Index rotary 45.001",
+      "Index rotary 46",
+      "Index rotary 47",
+      "Index rotary 48",
+      "Index rotary 49",
+      "Index rotary 5",
+      "Index rotary 5.001",
+      "Index rotary 6",
+      "Index rotary 7",
+      "Index rotary 8",
+      "Index rotary 9",
+      "Left bearing",
+      "Lock",
+      "Maker",
+      "Plate",
+      "Plate fastener left",
+      "Plate fastener right",
+      "Ratchet",
+      "Ratchet end cap",
+      "Ratchet grip",
+      "Reverse pad",
+      "Reverse print",
+      "Rim",
+      "Sleeve",
+      "Specification",
+      "Spindle"
+    ]
+  ],
+  "failures": [
+    [
+      "Ratchet grip",
+      "hidden from -Y",
+      [
+        "Ratchet"
+      ]
+    ]
+  ],
+  "passed": false,
+  "triangles": 26900,
+  "sha256": "7653c58de6bfeb335afd53d286b032f765cc3742e1984c92eaa44e7a4746dca2",
+  "rulesSHA256": "55bb8d270b7f24edf6da9c176bb0048f2e2b6b7a2c6ac15df152c39745bc8ea1",
+  "mmPerUnit": 1000.0,
+  "warnings": []
+}

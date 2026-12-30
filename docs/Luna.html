@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Morrow No. 7 · Luna trials</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#111617;color:#f4f3ed;font:16px/1.48 system-ui,sans-serif}
+main{max-width:1920px;margin:auto;padding:clamp(14px,3vw,54px)}
+header,nav,footer{display:flex;align-items:center;flex-wrap:wrap;gap:8px}
+header,footer{justify-content:space-between;gap:18px}
+small,figcaption{font:600 12px/1.4 ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase}
+small,output,figcaption span{color:#ff9d61}
+h1{font-size:clamp(28px,3.2vw,49px);letter-spacing:-.05em;font-weight:550;margin:4px 0}
+button{font:inherit;background:#252f31;border:none;color:inherit;border-radius:6px;padding:.6em .9em;cursor:pointer}
+button:hover{background:#354344}
+button[aria-pressed=true]{background:#fda369;color:#171e20}
+section{display:grid;grid-template-columns:1fr 1fr;gap:clamp(10px,1.25vw,24px);border-top:1px solid #445051;margin:1.4em 0 1em;padding-top:1em}
+figure{min-width:0;margin:0}
+figcaption{display:flex;justify-content:space-between;padding-bottom:10px}
+figure div{aspect-ratio:1.72;overflow:hidden;border-radius:5px;background:#1f282b;cursor:crosshair}
+img{display:block;width:100%;height:100%;object-fit:contain;transform:scale(var(--zoom,1));transform-origin:var(--x,50%) var(--y,50%)}
+label{display:flex;align-items:center;gap:10px}
+input{accent-color:#ff9d61}
+output{min-width:4ch}
+p{margin:0;max-width:70ch;color:#c6cdcc}
+@media(max-width:830px){section{grid-template-columns:1fr}button{font-size:14px}nav{gap:5px}figcaption{font-size:10px}main{padding:16px}header{gap:10px}}
+</style>
+</head>
+<body><main>
+<header>
+<div><small>Workshop series &nbsp; / &nbsp; GPT-6 Luna</small><h1>Morrow No. 7</h1></div>
+<nav aria-label="Review mode"><button>Brief</button><button>Tools</button><button>Drawing</button><button>Detail</button><button>Game</button><button>Reverse</button><button>Grip</button><button>Distance</button><button>Clay</button><button>Wear</button></nav>
+</header>
+<section>
+<figure><figcaption><b></b><span>A</span></figcaption><div><img alt=""></div></figure>
+<figure><figcaption><b></b><span>B</span></figcaption><div><img alt=""></div></figure>
+</section>
+<footer><p aria-live="polite"></p><label>Zoom <input type="range" min="1" max="4" step=".25" value="1"><output>1×</output></label></footer>
+</main>
+<script>
+const modes=[
+ ['Brief only','First','Final trial','Final','Compare how each scale is supported, where the spindle ends and how the frame meets the bearings. The cameras differ across assignments.'],
+ ['Manufacturing tools','Tools','Final trial','Final','The curved frame concealed the first set of markings. The drawing sets a clear limit for the casting and gives the scale its own space.'],
+ ['First drawing proof','Section','Final trial','Final','Two fresh sessions worked from the same section. Inspect the lock, badge and treatment of the metal surfaces.'],
+ ['Scale','Detail','Straight front','Front','At a 12 mm opening the end of the sleeve should meet the 12 mm graduation and the zero on the rotating rim.'],
+ ['Studio master','Studio','Near GLB','Near','The same camera and lights show what survived the atlas bake. Move the pointer over either image to compare details.'],
+ ['Studio reverse','Back','Near GLB reverse','GameBack','Check the small monogram on the end cap, the rear badge, and the wear on the upright. Look for changes in grain on the turned sleeve.'],
+ ['Earlier inspection card','Sixth','Tangent bend and exposed grips','Final','The first card let a smooth cylinder hide the ratchet. Check both grip patterns and the highlight following the inside corners of the frame.'],
+ ['Middle GLB','Middle','Far GLB','Far','Both lose the scale markings. Both keep the expensive knurl. These are matched inspection renders at full size.'],
+ ['Clay','Clay','First build on the final drawing','Final','The same master with and without surface finishes. Check how light rolls over the continuous forging.'],
+ ['Trial 7','Seventh','Trial 10','Final','Inspect the left upright, the bridge below the badge and the turned finish of the sleeve. Each artist started in an empty scene.']
+];
+const area=document.querySelector('section'), range=document.querySelector('input'), buttons=[...document.querySelectorAll('button')];
+function zoom(){
+ area.style.setProperty('--zoom',range.value);
+ document.querySelector('output').value=range.value+'×';
+}
+function select(i){
+ const m=modes[i];
+ buttons.forEach((b,j)=>b.setAttribute('aria-pressed',j===i));
+ [...document.querySelectorAll('figure')].forEach((f,j)=>{
+  f.querySelector('b').textContent=m[2*j];
+  const image=f.querySelector('img');
+  image.alt='Morrow No. 7 · '+m[2*j];
+  image.src='luna/'+m[2*j+1]+'.png';
+ });
+ document.querySelector('p').textContent=m[4];
+ area.removeAttribute('style');
+ range.value=1;
+ zoom();
+}
+buttons.forEach((b,i)=>b.onclick=()=>select(i));
+range.oninput=zoom;
+for(const card of document.querySelectorAll('figure div')){
+ const move=e=>{
+  const rect=card.getBoundingClientRect();
+  area.style.setProperty('--x',(e.clientX-rect.left)*100/rect.width+'%');
+  area.style.setProperty('--y',(e.clientY-rect.top)*100/rect.height+'%');
+ };
+ card.onpointermove=card.onpointerdown=move;
+}
+select(location.hash==='#game'?4:location.hash==='#detail'?3:location.hash==='#grip'?6:location.hash==='#wear'?9:0);
+</script>
+</body></html>

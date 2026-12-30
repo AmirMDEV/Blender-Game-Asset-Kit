@@ -5,6 +5,8 @@ description: Use when converting an approved Blender prop for games or checking 
 
 # Verify Prop Delivery
 
+For unfamiliar rigid props with opaque Principled materials use [the generic export guide](../../../portable/EXPORT.md). Run `python portable/deliver.py job/Master.blend job/Delivery --ratios .70 .40 --profile` after review. Read `Delivery.json` and inspect `Review/`. Exit 3 preserves a failed export or timing check. The profile flag times the desktop browser. Omit it for visual diagnostics.
+
 From the kit root identify the actual master, delivery files, scale, screen sizes and target runtime. For review only, preserve all inputs. Follow [the generic audit commands](../../../docs/NEW-PROP.md#reusable-checks) for supported rigid meshes. For Relay use `python inspect_delivery.py BUILD` and `python kit.py verify BUILD --release` after delivery.
 
 1. Budget the outline, holes and contact shadows first. Bake lesser detail. Lock the exported triangulation and use the same tangent convention for baking and rendering. Assign scale and pivot deliberately. Hard normal transitions require UV cuts. Check overlaps, texel density by sheet, mip padding, normal seams and thin faces separately.

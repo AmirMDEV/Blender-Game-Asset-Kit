@@ -1,0 +1,140 @@
+{
+  "master": "9c8ab0c92fd01ebdcd918439d416db135c09c89362092ea60dc8b6f20ac3f4ce",
+  "warnings": [
+    "LOD1: UV distortion, kept tagged geometry",
+    "LOD2: >1% part boundary drift, kept unsimplified mesh"
+  ],
+  "levels": [
+    {
+      "file": "LOD0.glb",
+      "sha256": "f481a17dd1235a1c13fcf91fe78829ec511a003c66bbb49948fcd3dfdd3f07c7",
+      "triangles": 29068,
+      "vertices": 56278,
+      "bytes": 5920456,
+      "validationErrors": 0,
+      "validationWarnings": 0,
+      "truncated": false,
+      "surfaceErrors": [],
+      "surfaceReview": [
+        "coplanarNormalBreak",
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "density": {
+        "min": 9640.0950256,
+        "p05": 9729.4692275,
+        "p50": 9945.9008897,
+        "p95": 9946.0609456,
+        "p99": 9946.1594747,
+        "max": 9970.3811126,
+        "mean": 9905.0018415
+      },
+      "overlaps": 0,
+      "hardWithoutUVSplit": 0
+    },
+    {
+      "file": "LOD1.glb",
+      "sha256": "b0164f1bd49bcd75bca58ca322b9ecbdc77b01a3417ad6c6500bc1e274eb962e",
+      "triangles": 22220,
+      "vertices": 41397,
+      "bytes": 5165080,
+      "validationErrors": 0,
+      "validationWarnings": 0,
+      "truncated": false,
+      "surfaceErrors": [],
+      "surfaceReview": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "density": {
+        "min": 9643.7872247,
+        "p05": 9729.4638052,
+        "p50": 9945.8998176,
+        "p95": 9946.0572442,
+        "p99": 9946.1571609,
+        "max": 9957.2388564,
+        "mean": 9904.7380034
+      },
+      "overlaps": 0,
+      "hardWithoutUVSplit": 0
+    },
+    {
+      "file": "LOD2.glb",
+      "sha256": "af13255ea0fb4624fdfc3c606a8ca590875476c955a08ee917a2846c4f4006c5",
+      "triangles": 21420,
+      "vertices": 40279,
+      "bytes": 5106616,
+      "validationErrors": 0,
+      "validationWarnings": 0,
+      "truncated": false,
+      "surfaceErrors": [],
+      "surfaceReview": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "density": {
+        "min": 9644.6764948,
+        "p05": 9729.4637913,
+        "p50": 9945.8989067,
+        "p95": 9946.0564027,
+        "p99": 9946.1569713,
+        "max": 9950.769313,
+        "mean": 9904.5720298
+      },
+      "overlaps": 0,
+      "hardWithoutUVSplit": 0
+    }
+  ],
+  "desktop": {
+    "hero": {
+      "p50_ms": 17.5,
+      "p95_ms": 18.1,
+      "p99_ms": 18.5,
+      "mean_fps": 56.92,
+      "worst_ms": 18.8,
+      "over_1_5_periods": 0,
+      "samples": 1708
+    },
+    "near": {
+      "p50_ms": 17.5,
+      "p95_ms": 18.1,
+      "p99_ms": 18.5,
+      "mean_fps": 56.97,
+      "worst_ms": 18.9,
+      "over_1_5_periods": 0,
+      "samples": 1710
+    },
+    "mid": {
+      "p50_ms": 17.5,
+      "p95_ms": 18.1,
+      "p99_ms": 18.4,
+      "mean_fps": 57.0,
+      "worst_ms": 19,
+      "over_1_5_periods": 0,
+      "samples": 1711
+    },
+    "far": {
+      "p50_ms": 17.5,
+      "p95_ms": 18.4,
+      "p99_ms": 18.7,
+      "mean_fps": 56.75,
+      "worst_ms": 19,
+      "over_1_5_periods": 0,
+      "samples": 1703
+    },
+    "mobile": {
+      "p50_ms": 17.5,
+      "p95_ms": 18.1,
+      "p99_ms": 18.5,
+      "mean_fps": 56.92,
+      "worst_ms": 18.8,
+      "over_1_5_periods": 0,
+      "samples": 1708
+    }
+  },
+  "checksFailed": [],
+  "timing": "missed"
+}

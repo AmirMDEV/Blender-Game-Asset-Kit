@@ -1,5 +1,15 @@
 # Changes
 
+## 1.2.0
+
+- Added a new-prop exercise that withholds example assets and product recipes. Added measured drawing cards and a fresh GPT-6 Luna micrometer study with preserved attempts.
+- Added a drawing-only Morrow exercise, signed end marking, paired reverse plates, contact wear anchored to real mesh edges and a single-invocation command that preserves its first proof.
+- Prevented a failed simplification from making a distant mesh heavier than its preceding level. The fallbacks and actual costs are reported.
+- Added curved rails, turned profiles, knurls, labels, calibrated rotary scales, local contact wear, scene-relative lighting and automatic camera fitting.
+- Added checks of evaluated geometry, disconnected groups, projected dimensions and visibility of named controls from a specified direction.
+- Added a generic Principled material bake, three game levels, source part labels bound to exported faces, matched renders, UV and glTF checks and optional desktop profiling. UV distortion or excessive shape drift triggers a fallback to the tagged geometry.
+- Added Blender regression fixtures for a passing scale and intentional failures. The earlier Relay workflow and release threshold are unchanged.
+
 ## 1.1.0
 
 - Added a reference-to-delivery playbook and four project skills for unfamiliar props, material diagnosis, game delivery and calibrated Relay orders.

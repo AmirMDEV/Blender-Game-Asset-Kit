@@ -1,0 +1,39 @@
+{
+  "single_assembly": false,
+  "no_self_crossing": ["Rail", "Grip"],
+  "pairs": [
+    {
+      "a": "Stop",
+      "b": "Tube",
+      "axis": "X",
+      "gap_mm": [
+        4.99,
+        5.01
+      ],
+      "max_offset_mm": 0.02
+    }
+  ],
+  "bounds": {
+    "Collar": {
+      "xmin": [
+        15.99,
+        16.01
+      ],
+      "xmax": [
+        21.99,
+        22.01
+      ]
+    }
+  },
+  "views": [
+    {
+      "parts": [
+        "Test fixed 0",
+        "Test rotary 0",
+        "Test datum"
+      ],
+      "from": "-Y",
+      "visible_fraction": 0.9
+    }
+  ]
+}

@@ -3,6 +3,8 @@ name: prop-surface-review
 description: Use when critiquing a Blender game prop or investigating clipping, baked seams, wear patterns, UV shading or material realism against its master.
 ---
 
+For a turned control or forged rail, [place wear and text on a real face](../../../docs/INSTRUMENT.md#place-wear-and-text-on-a-real-face). Locate the actual contact, check the nearest surface and prove the mask is visible. Inspect cap lettering along its face normal and edge-on.
+
 # Review Prop Surfaces
 
 For a critique, inspect without modifying files. For a repair, retain the original view, material settings and mesh, then change only the first stage that fails. Keep camera, resolution, light rig and colour transform fixed.

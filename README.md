@@ -2,7 +2,9 @@
 
 **[Open the production playbook](PLAYBOOK.md)** · [New prop](.agents/skills/prop-build/SKILL.md) · [Surface review](.agents/skills/prop-surface-review/SKILL.md) · [Delivery](.agents/skills/prop-delivery/SKILL.md) · [Repeat Relay](.agents/skills/relay-order/SKILL.md)
 
-Run `python playbook.py check` with stock Python to verify the four project skills. Open this repository as your workspace for project discovery, or use the Markdown guides with another agent. The private release attachments include the packed Relay example.
+Run `python playbook.py check` with stock Python to verify the four project skills. Open this repository as your workspace for project discovery, or use the Markdown guides with another agent. The [Relay backup](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/releases/tag/v1.1.0) contains the packed battery. The [Morrow backup](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/releases/tag/v1.2.0) contains editable instruments and their three game levels.
+
+**Unfamiliar prop trial.** [See GPT-6 Luna build the Morrow micrometer](docs/LUNA.md). Use `python exercise.py morrow ../artist` for a drawing-only assignment, or `python exercise.py unfamiliar ../artist` for a different brief. Download the repository and open [the comparison](docs/Luna.html) for linked zoom. For a different product, use [manufacturing tools](portable/CRAFT.md), [measured assembly checks](portable/FIT.md) and [general game export](portable/EXPORT.md).
 
 Build a detailed Blender prop, inspect it in a fixed studio, then measure what survives the trip into a browser. This repository includes a working procedural example for **Relay 04.2 Field**, a portable power station.
 
@@ -45,6 +47,8 @@ npm ci --ignore-scripts
 python -m playwright install chromium
 python kit.py doctor
 python -B -m unittest discover -s tests -v
+# Blender regression covering a scale, a failed measurement, hidden marks and 12 reimport views
+python -B tests/check_portable.py
 ```
 
 If activation is unavailable, use `.\.venv\Scripts\python.exe` for each Python command. On other systems use the matching virtual environment path. Platform parity beyond the tested host remains open. **Read every recipe before executing it.** A recipe is ordinary Python with your process permissions.

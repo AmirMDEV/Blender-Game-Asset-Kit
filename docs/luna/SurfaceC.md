@@ -1,0 +1,8 @@
+# Drawing issue C
+
+Use Brief, Section, Inspection and Finishing directions with IssueB.json and the following refinements. This sheet supersedes earlier wear instructions. Inspect the first build, no edits. A new, independent artist designs the exact shapes, material hierarchy and details.
+
+- Art direction is deep oxblood lacquered enamel over a forged steel bow, dark contrast ink on satin steel scales, two blackened steel knurls and restrained brass end fittings. A dark green-black maker plate with warm cream print. Keep broad highlights on enamel but give it some grain. Use a separate enamel finish for the frame so wear only affects the bow.
+- Use a flat terminal `Cap` at x=104, no overlaid disc. Place one `Monogram` using `ins.end_ink` at x=104.009 facing +X. This and the rear inscription, front badge text and scale are all the markings. No extra labels.
+- Use `c.return_bend` with base z=0, sides=32, exponent near 3.3. For wear use ONLY `ins.rail_wear(obj,site,fraction,radii,...)` as documented in INSTRUMENT. Choose 4 to 6 areas linked to real use, including `lower-front` for a worn enamel edge, `left-front` for a thin scrape and a few smaller rubs. Use fractions .2 to .75 to keep these clear of bearings. Use asymmetric chips and streaks rather than evenly spaced dots. Vary radii from .35 to 3 mm with narrow elongated traces. Strength around .7–.95, exposed steel colour. Keep the bearing and precision surfaces clean.
+- Put the two rivets on the very front of the plate and the printed legends 0.009 mm outside the appropriate face. All axial intervals as on the drawing. Provide physical shafts from one seat to the next and keep each grip exposed. No floating lever. The lapped ends must give a 12 mm opening.

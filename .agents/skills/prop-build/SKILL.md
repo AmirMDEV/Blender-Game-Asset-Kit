@@ -5,6 +5,16 @@ description: Use when building a new realistic rigid game prop from references i
 
 # Build a Game Prop
 
+For an exact one-run test use `python portable/proof.py RECIPE.py CARD.json NEW_FOLDER --detail-mm X Y Z WIDTH` from the kit root. Use trusted local recipes only. Save `Master.blend` next to `__file__`. The last argument is the kit root. Inspect the first output before any edits. Keep failures. Count a second invocation as a retry. Require named sight checks on each exposed working surface, even a knurl inside a larger assembly. Inspect inside bends for compressed highlights.
+
+If the brief includes a drawing or inspection card, keep its tolerances fixed and run [the inspection card](../../../portable/FIT.md#drawing-inspection-card) before rendering. Require visibility witnesses for the operator-facing marks and controls. Use the given names. A hidden control or inscription can pass a distance check. For a new design, record the intended surface and direction alongside each label.
+
+For a measuring tool or graduated control, first read [calibrated instruments](../../../docs/INSTRUMENT.md) and apply the station schedule and sight-line checks. If a dimensioned drawing accompanies the brief, use it. Run a straight-on camera check for exposed moving parts, indexing and plate attachment.
+
+**For precision tools or manufactured hardware, use [the manufacturing functions and matched studio](../../../portable/CRAFT.md) first.** Supply your own design, sections and finishes. The library handles smooth variable-section rails, lathed profiles, engraved scales, knurling, wrapped text, physical grain and metre conversion. Use the studio for the complete submission, including clay and detail. It controls light energy, exposure and framing at the measured size.
+
+Use a layout with named faces and intervals. Declare a pair test for each specified gap and a seat test for each mechanical chain. Run the fit probe on the actual mesh before the final render. Identify and fix unsupported clusters, including loose markings. A stated measurement needs a mesh witness. A machine pass still needs a visual check. Look for a forged silhouette, smooth bends, axial alignment, a clear opening and a mechanically readable setting. Support the identification panel on solid material. Keep lettering inside the face margins.
+
 Work from the kit root, three levels above this folder. Read [the new prop guide](../../../docs/NEW-PROP.md) and the user's brief. When you own a fresh job use `python playbook.py new FOLDER --name "Prop name"`. Preserve an existing work folder. Work in metres with explicit millimetre conversions. Keep a repeatable construction script.
 
 1. Pick a measurable reference and a second view or diagram. Record source, known dimension, uncertain details, nearest camera and target size. Draw a section through the mechanism. Define each interface once. Derive both mating parts, markings and expected measurements from those parameters.

@@ -1,0 +1,19 @@
+{
+  "recipe": "896cb39f5790a7ebdf5b59969fcdb90558f0d8f4993af71c93963feb67426b8d",
+  "master": "9c8ab0c92fd01ebdcd918439d416db135c09c89362092ea60dc8b6f20ac3f4ce",
+  "views": {
+    "Hero": "3d92f9f7150dd489879020535efc680207c5dddb9e370109a1843f9583b54b4d",
+    "Front": "575dabd452f10ac7d13d0330b6e9f516a4d2402aab305dfcf55f46d99d815bfd",
+    "Reverse": "4b0ea96537856a92efa4dd7544472735c746abfc36def5fe0a87119da1ab0de4",
+    "Detail": "e31c993d055a3f13d8c2c67796830d9e43f234a81d3ed609abd6d249abcabc83",
+    "Clay": "d42ee4bd87977fc1858b78c04fbc86c6cd390bbb4c3f96a802faaf2284daceef"
+  },
+  "contract": "97af8628124ce5112337dfbdd2392312325bbd4fafc1c9906227dd5e5418259a",
+  "review": "required",
+  "detailMM": [
+    55.0,
+    0.0,
+    32.0,
+    36.0
+  ]
+}

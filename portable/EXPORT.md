@@ -1,0 +1,44 @@
+# Export a rigid prop
+
+## Complete delivery
+
+From the kit root use the Python environment in the [installation guide](../README.md#install). Set `BLENDER_EXE` and `RELAY_BROWSER` or use the documented defaults.
+
+```sh
+python portable/deliver.py job/Master.blend job/Delivery --ratios 0.7 0.4 --profile
+```
+
+This command creates the GLBs, renders a matched Hero, Front and Reverse for every mesh, runs Khronos validation and surface checks, then measures the five desktop loads. Without `--profile` it skips timing. The output directory must be fresh. Read `Delivery.json` and the images in `Review`. Exit 3 records failed mesh or timing checks. An unmeasured desktop result cannot establish a runtime pass.
+
+The atlas partitions evaluated triangles along shading discontinuities and projects small patches onto local planes. The optional simplifier rejects high UV distortion or excessive bounds drift. It can leave more geometry than expected. Check every actual count. The generic UV audit reports a measured density distribution. For a specific target, rerun the [surface audit](../docs/NEW-PROP.md#reusable-checks) using the project's agreed density and tolerance. A structurally valid file can still miss the artistic target.
+
+## Export only
+
+Each GLB has a `.groups.json` sidecar. Its labels match the source parts by the position and UV of every exported triangle and include the GLB hash. Pass it to `tools/surface_audit.py` with `--face-groups`. This keeps the two sides of a coincident assembly joint distinct when their edge coordinates are identical. It cannot exempt a UV overlap or a missing normal split. The full delivery command supplies these labels automatically.
+
+Use a packed, visually approved master. Save the current scene and frame with the prop visible in the active view layer. Keep the master and every previous export. Run from the kit root with Blender 5.3.1 and its bundled Cycles, NumPy and glTF support.
+
+```powershell
+& $env:BLENDER_EXE --background --factory-startup --disable-autoexec --python-exit-code 1 --python portable/export_game.py -- "job/Master.blend" "job/Game" --size 2048
+if ($LASTEXITCODE) { throw "Prop export failed" }
+```
+
+Use a fresh output directory. The script opens the source in memory and never saves it. It writes `LOD0.glb`, `LOD1.glb`, `LOD2.glb` and `Export.json`. The report lists retained objects, actual triangle and split vertex counts, metre bounds in glTF coordinates, file sizes, hashes, channels and warnings.
+
+## Prepare the source
+
+- Place the pivot at the world origin. Model at physical scale. Scene unit scale applies when a unit system is enabled. With units disabled one Blender unit means one metre.
+- The exporter evaluates viewport modifiers, curves, text and surfaces at the saved frame. Keep both viewport and render visibility enabled for game parts. Realise instances and match viewport and render subdivision levels. Hide studio geometry or set its integer custom property `game_lod` to `-1`.
+- Set `game_lod` on each object. It marks the last level that keeps the object. For example `screw["game_lod"] = 1` keeps the screw at near and middle distance. Use `0` for near-only fine details and `2` or no property for the silhouette. At least one surface must survive all levels.
+- Use an opaque Principled BSDF connected directly to Material Output. Paint or procedurally drive Base Color, Metallic, Roughness, Normal and optional Emission. Supply labels as geometry or mix them into the paint. Use authored UVs, explicit top-level Object or Generated coordinates and standard texture nodes. Keep two UV slots free for the source UV copy and game atlas. Reserve `GameAtlas`, `GameLocal`, `GameGenerated`, `GameSourceUV` and `GamePartID`.
+- Object Info, object-dependent node groups, distorted texture space from deformation and view-dependent shaders can change after merging. Coating, transparency, transmission, anisotropy, displacement and HDR detail do not transfer faithfully. Make changes to the master in a new revision.
+
+## Judge the result
+
+The exporter joins the parts, packs projected UV islands, freezes triangulation and bakes a shared set of 8-bit PNGs on the evaluated surfaces. It transfers colour and emission in sRGB, roughness in green, metallic in blue and tangent normals as data. No light or ambient occlusion pass is added. There is no high-to-low ray projection. Removed geometry leaves no baked imprint.
+
+Use `--size 512` for quick trials, then inspect the 2048 or 4096 version. All three levels share the layout. Optional `--ratios 0.7 0.4` attempts further reductions on the interiors of parts with at least 128 faces. The exporter discards a reduction if a part boundary shifts more than 1% of the corresponding axis span, allowing one micrometre for rounding. Check the measured result. The requested ratios cannot guarantee triangle counts or preserve fits.
+
+If a level would match or exceed the preceding triangle count, the exporter reuses the preceding mesh and drops parts tagged for nearer views. `Game/Export.json` records `inherited` for that level. A tie still needs review. A higher count stops delivery. This fallback protects shape and UV integrity but expensive silhouette parts may still need authored proxies.
+
+Reimport each GLB in a clean scene. Check the scale, pivot, winding, hardware seats, fine text, paint masks, gaps and transitions under grazing light. Automated UV packing can crowd thin parts or introduce seams. Inspect the smallest intended mip and profile the actual target before approving delivery.

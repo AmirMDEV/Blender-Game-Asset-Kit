@@ -11,16 +11,34 @@ NEUTRAL = ("studio.py", "surface_audit.py", "prop_record.py", "runtime_probe.js"
 VIEWS = ("Hero", "Controls", "Handle", "Front", "Side", "Rear", "Grazing", "Clay")
 
 
+MODES = ("independent", "guided", "compact", "unfamiliar", "morrow")
+
+
 def prepare(mode, dest):
-    if mode not in {"independent", "guided", "compact"}:
+    if mode not in MODES:
         raise ValueError("Unknown mode")
+    drawing = mode == "morrow"
+    if drawing:
+        mode = "unfamiliar"
     if dest.exists():
         raise FileExistsError("Use a new folder for each artist")
     paths = ["PROMPT.md", "requirements.txt", "package.json", "package-lock.json"]
-    paths += ["reference/" + name + ".png" for name in VIEWS]
+    if mode != "unfamiliar":
+        paths += ["reference/" + name + ".png" for name in VIEWS]
     if mode == "compact":
         paths += ["make.py", "samples/field.py", "docs/COMPACT.md", "ORDER.md"]
-    if mode in {"guided", "compact"}:
+    if mode == "unfamiliar":
+        paths = ["PLAYBOOK.md","README.md","playbook.py","kit.py","check_pacing.py",
+                 "docs/NEW-PROP.md","docs/INSTRUMENT.md","docs/COMPACT.md","docs/RESULTS.md",
+                 "docs/MEASUREMENTS.md","tests/fixture_contract.json",
+                 "requirements.txt","package.json","package-lock.json"]
+        paths += ["tools/" + name for name in NEUTRAL if name != "studio.py"]
+        paths += ["tools/budgets.py"]
+        for folder, pattern in ((".agents/skills","*/SKILL.md"),
+                                (".agents/skills","*/agents/openai.yaml"),
+                                ("portable","*.py"),("portable","*.md")):
+            paths += [path.relative_to(HOME).as_posix() for path in (HOME / folder).glob(pattern)]
+    elif mode in {"guided", "compact"}:
         paths += ["kit.py", "inspect_delivery.py", "docs/GUIDED.md", "docs/SCORING.md", "docs/NEW-PROP.md", "samples/budgets.json",
                   "samples/integration.json"]
         paths += [path.relative_to(HOME).as_posix() for path in (HOME / "tools").iterdir()
@@ -34,10 +52,30 @@ def prepare(mode, dest):
     for name in sorted(paths):
         output = dest / name
         output.parent.mkdir(parents=True, exist_ok=True)
-        copyfile(HOME / name, output)
+        if mode == 'unfamiliar' and name=='README.md':
+            # The full landing page links to completed work and replay commands.
+            install=(HOME/name).read_text(encoding='utf-8').split('## Install\n',1)[1]
+            setup=install.split('python kit.py doctor',1)[0]
+            if setup==install:
+                raise ValueError('Missing end of install section')
+            output.write_text('# New prop exercise\n\nStart with [the playbook](PLAYBOOK.md). '
+                              'Use the separate assignment and inspection card. Only the general '
+                              'tools are included. Skip Relay orders and completed examples.\n\n'
+                              '## Install\n'+setup+'python playbook.py check\n```\n',encoding='utf8')
+        else:
+            copyfile(HOME / name, output)
         hashes[name] = hashlib.sha256(output.read_bytes()).hexdigest()
-    record = {"mode": mode, "instructions": ["ORDER.md" if mode == "compact" else "PROMPT.md",
-                                            f"docs/{mode.upper()}.md"],
+    instructions = (["PLAYBOOK.md",".agents/skills/prop-build/SKILL.md"] if mode == "unfamiliar"
+                    else ["ORDER.md" if mode == "compact" else "PROMPT.md", f"docs/{mode.upper()}.md"])
+    if drawing:
+        for src, target in (("Assignment.md","Brief.md"), ("IssueB.json","Drawing.json")):
+            f = HOME / "docs/luna" / src
+            if f.is_symlink() or not f.is_file():
+                raise ValueError("Missing drawing input or linked file")
+            copyfile(f,dest/target)
+            hashes[target]=hashlib.sha256((dest/target).read_bytes()).hexdigest()
+        instructions = ["Brief.md", "Drawing.json"]
+    record = {"mode": "morrow" if drawing else mode, "instructions": instructions,
               "sha256": hashes}
     (dest / "Inputs.json").write_text(json.dumps(record, indent=2), encoding="utf-8")
     return record
@@ -45,7 +83,7 @@ def prepare(mode, dest):
 
 if __name__ == "__main__":
     cli = argparse.ArgumentParser(description=__doc__)
-    cli.add_argument("mode", choices=["independent", "guided", "compact"])
+    cli.add_argument("mode", choices=MODES)
     cli.add_argument("destination", type=Path)
     args = cli.parse_args()
     record = prepare(args.mode, args.destination)

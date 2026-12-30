@@ -11,6 +11,8 @@ Start in the repository root. Pick the job before opening the detailed guides. A
 
 ## One assignment, one record
 
+For new hard-surface products, start with [manufacturing operations and the standard studio](portable/CRAFT.md). Read [instrument layout](docs/INSTRUMENT.md) for graduated controls. Use [mesh measurements](portable/FIT.md) for actual gaps and attachment, then [generic game delivery](portable/EXPORT.md) after the master passes. Each tool works independently. The Relay driver remains specific to that design.
+
 Use a new directory per attempt. `Brief.md` holds the reference, measurements and acceptance criteria. Preserve the first full render, the exact source and the exported files. For a repeat order, preserve `Settings.json` and the build receipts. Keep the production scripts separate from any benchmark answer.
 
 1. **Agree the object.** Identify the purpose, closest camera, target engine, units and screen size. Record where each fact came from. For unknowns, write the estimate next to the feature it affects. Set performance and image criteria before judging the result.
@@ -21,11 +23,25 @@ Use a new directory per attempt. `Brief.md` holds the reference, measurements an
 
 ## First-run test
 
+For a strict first build issue one trusted recipe and run `python portable/proof.py artist/build.py Drawing.json proposal --detail-mm 0 0 0 30`. Set the last four values to the centre and width of a critical close-up in millimetres. The recipe receives the kit root as its last argument and must save `Master.blend` beside its own copy. The command reserves a new destination, runs the build, opens the saved file for inspection, and only then renders five views. A failed command counts as an attempt. Preserve its output. A passed command still requires art review.
+
+Create an answer-free working copy with `python exercise.py unfamiliar ../artist-kit`. It keeps the shared operations and omits product recipes, completed designs, product renders and the Luna trial folder. Give the artist a separate brief, section and inspection card. Keep answer files and rejected products out of that directory. The working copy limits the supplied files. It provides no sandbox.
+
+Prepare the inspection card before starting the artist. A reviewer should write the named dimensions, part visibility and tolerated gaps independently of the build script. [Run the card](portable/FIT.md#drawing-inspection-card) on the saved file before committing to a final proof. Fix any failing construction before rendering. Preserve every numerical report. Record the number of construction passes and full proof sets independently.
+
 Use a fresh session, a clean destination and one fixed brief. Supply the skills and references, withhold completed assets and product-specific generators. Record the model and settings. Self-checks during construction are allowed. Once the first complete proposal is submitted, freeze it before any external feedback. Record revisions separately. A supervisor may inspect, measure and relay a real approval. Supplying a fix, changing thresholds or replacing the model ends the unassisted attempt.
 
 For different products, compare craft against [the Relay example](docs/RESULTS.md) at similar screen sizes. Score silhouette and function, plausible joints, material response, typography and wear, and export fidelity. Describe evidence for each. Pixel scores apply only to a matched design and camera. A single success demonstrates that case. Keep the failed cases too.
 
 ## Keep agent context short
+
+For a new product with a trusted single-file recipe the artist can run the whole proof sequence in one command. Write the recipe to accept the kit root as its last argument and save `Master.blend` beside itself. Supply a new destination and the desired detail centre and width in millimetres.
+
+```sh
+python portable/proof.py build.py Contract.json work/proposal --detail-mm 55 0 32 36
+```
+
+The runner uses argument lists so paths with spaces stay intact. It copies the inputs, runs the generator from an empty scene, checks the evaluated drawing, renders one five-view set and stores its hashes in `Proposal.json`. A physical failure stops before the studio run. Supply the reviewer with the actual images. Keep the failed check and use another directory for a corrected build.
 
 Use `python playbook.py check` to check the local skill set. For an existing Relay project run `python playbook.py status PATH_TO_BUILD` to locate the next step without reading all logs. The status command checks saved file hashes. Run `python kit.py verify PATH_TO_BUILD --release` for the final decision. For artist comparisons preserve the first output, total generated tokens, uncached input, tool version and outside help. See [the recorded trials](docs/MEASUREMENTS.md).
 

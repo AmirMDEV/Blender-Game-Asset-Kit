@@ -1,0 +1,37 @@
+{
+  "sha256": "a4afbd0616c697ff2af3b1ca155a36d40a81a6804f5c0bcc8b0585c24903277a",
+  "samples": [
+    {
+      "part": "MORROW legend",
+      "view": "-Y",
+      "visible": 1.0,
+      "minimum": 0.5,
+      "occluders": [],
+      "passed": true
+    },
+    {
+      "part": "Reverse inspection stamp",
+      "view": "+Y",
+      "visible": 0.0,
+      "minimum": 0.5,
+      "occluders": [
+        "Reverse cast maker pad"
+      ],
+      "passed": false
+    },
+    {
+      "part": "Reverse serial and calibration",
+      "view": "+Y",
+      "visible": 0.0,
+      "minimum": 0.5,
+      "occluders": [
+        "Reverse cast maker pad"
+      ],
+      "passed": false
+    }
+  ],
+  "failures": [
+    "Reverse inspection stamp",
+    "Reverse serial and calibration"
+  ]
+}

@@ -2,10 +2,37 @@ from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
 import kit
+import exercise
 import playbook
 
 
 class PlaybookTest(unittest.TestCase):
+    def test_morrow_drawing_only(self):
+        with TemporaryDirectory() as d:
+            dest=Path(d)/'morrow'
+            issued=exercise.prepare('morrow',dest)
+            general=exercise.prepare('unfamiliar',Path(d)/'general')
+            self.assertEqual(issued['instructions'],['Brief.md','Drawing.json'])
+            self.assertEqual(issued['mode'],'morrow')
+            inputs=issued['sha256'].copy()
+            for filename in issued['instructions']:
+                self.assertEqual(inputs.pop(filename),kit.sha(dest/filename))
+            self.assertEqual(inputs,general['sha256'])
+            self.assertEqual(kit.read(dest/'Drawing.json'),kit.read(exercise.HOME/'docs/luna/IssueB.json'))
+
+    def test_unfamiliar_handoff(self):
+        with TemporaryDirectory() as d:
+            dest=Path(d)/'artist'
+            record=exercise.prepare('unfamiliar',dest)
+            self.assertIn('portable/fit_probe.py',record['sha256'])
+            self.assertIn('portable/deliver.py',record['sha256'])
+            self.assertTrue((dest/'tests/fixture_contract.json').is_file())
+            self.assertNotIn('docs/LUNA.md',(dest/'README.md').read_text(encoding='utf8'))
+            self.assertIn('python playbook.py check',(dest/'README.md').read_text(encoding='utf8'))
+            self.assertFalse(any('luna' in p.lower() or p.startswith(('reference/','samples/'))
+                                 or p.endswith(('.blend','.glb','.png')) for p in record['sha256']))
+            self.assertEqual(playbook.check_skills(dest)['skills'],playbook.SKILLS)
+
     def test_registry(self):
         self.assertEqual(len(playbook.check_skills()['skills']),4)
 

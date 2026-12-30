@@ -1,0 +1,173 @@
+{
+  "single_assembly": true,
+  "pairs": [
+    {
+      "a": "Anvil",
+      "b": "Spindle",
+      "axis": "X",
+      "gap_mm": [
+        11.985,
+        12.015
+      ],
+      "max_offset_mm": 0.02
+    },
+    {
+      "a": "Spindle",
+      "b": "Guide",
+      "axis": "X",
+      "gap_mm": [
+        -0.015,
+        0.015
+      ],
+      "max_offset_mm": 0.02
+    },
+    {
+      "a": "Guide",
+      "b": "Lock",
+      "axis": "X",
+      "gap_mm": [
+        -0.015,
+        0.015
+      ],
+      "max_offset_mm": 0.02
+    },
+    {
+      "a": "Lock",
+      "b": "Bearing",
+      "axis": "X",
+      "gap_mm": [
+        -0.015,
+        0.015
+      ],
+      "max_offset_mm": 0.02
+    },
+    {
+      "a": "Bearing",
+      "b": "Sleeve",
+      "axis": "X",
+      "gap_mm": [
+        -0.015,
+        0.015
+      ],
+      "max_offset_mm": 0.02
+    },
+    {
+      "a": "Sleeve",
+      "b": "Rim",
+      "axis": "X",
+      "gap_mm": [
+        -0.015,
+        0.015
+      ],
+      "max_offset_mm": 0.02
+    }
+  ],
+  "bounds": {
+    "Frame": {
+      "zmin": [
+        -9,
+        -6.4
+      ],
+      "zmax": [
+        31,
+        33
+      ],
+      "xmin": [
+        -18,
+        -14
+      ],
+      "xmax": [
+        39,
+        43
+      ]
+    },
+    "Anvil": {
+      "xmin": [
+        -3.1,
+        -2.9
+      ],
+      "xmax": [
+        -0.005,
+        0.005
+      ]
+    },
+    "Spindle": {
+      "xmin": [
+        11.99,
+        12.01
+      ],
+      "xmax": [
+        26.99,
+        27.01
+      ],
+      "ymin": [
+        -3.19,
+        -3.16
+      ]
+    },
+    "Plate": {
+      "zmin": [
+        -4.8,
+        -4.2
+      ],
+      "zmax": [
+        4.2,
+        4.8
+      ]
+    },
+    "Sleeve": {
+      "xmin": [
+        42.99,
+        43.01
+      ],
+      "xmax": [
+        56.99,
+        57.01
+      ]
+    },
+    "Rim": {
+      "xmin": [
+        56.99,
+        57.01
+      ],
+      "xmax": [
+        63.99,
+        64.01
+      ]
+    }
+  },
+  "views": [
+    {
+      "from": "-Y",
+      "parts": [
+        "Maker",
+        "Specification",
+        "Index fixed 0",
+        "Index fixed 5",
+        "Index fixed 10",
+        "Index rotary 0",
+        "Index datum"
+      ],
+      "visible_fraction": 0.9
+    },
+    {
+      "from": "+Y",
+      "parts": "Reverse print",
+      "visible_fraction": 0.9
+    },
+    {
+      "from": "-Y",
+      "parts": [
+        "Lock",
+        "Grip",
+        "Ratchet",
+        "Plate",
+        "Spindle",
+        "Sleeve",
+        "Rim",
+        "Anvil"
+      ],
+      "visible_fraction": 0.68
+    }
+  ]
+}

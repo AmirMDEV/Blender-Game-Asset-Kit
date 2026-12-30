@@ -1,0 +1,74 @@
+{
+  "sha256": "ab7f160a5700d074b064a55416619e9320f34155395864cb1db1f1d63292c507",
+  "samples": [
+    {
+      "part": "Knurled lock ring",
+      "view": "-Y",
+      "visible": 0.0,
+      "minimum": 0.5,
+      "occluders": [
+        "Right bearing boss"
+      ],
+      "passed": false
+    },
+    {
+      "part": "Maker name",
+      "view": "-Y",
+      "visible": 1.0,
+      "minimum": 0.5,
+      "occluders": [],
+      "passed": true
+    },
+    {
+      "part": "Model number",
+      "view": "-Y",
+      "visible": 1.0,
+      "minimum": 0.5,
+      "occluders": [],
+      "passed": true
+    },
+    {
+      "part": "Morrow 0.01 mm scale fixed 0",
+      "view": "-Y",
+      "visible": 1.0,
+      "minimum": 0.5,
+      "occluders": [],
+      "passed": true
+    },
+    {
+      "part": "Morrow 0.01 mm scale fixed 10",
+      "view": "-Y",
+      "visible": 1.0,
+      "minimum": 0.5,
+      "occluders": [],
+      "passed": true
+    },
+    {
+      "part": "Morrow 0.01 mm scale fixed 5",
+      "view": "-Y",
+      "visible": 1.0,
+      "minimum": 0.5,
+      "occluders": [],
+      "passed": true
+    },
+    {
+      "part": "Range and resolution",
+      "view": "-Y",
+      "visible": 1.0,
+      "minimum": 0.5,
+      "occluders": [],
+      "passed": true
+    },
+    {
+      "part": "Reverse maker inscription",
+      "view": "+Y",
+      "visible": 1.0,
+      "minimum": 0.5,
+      "occluders": [],
+      "passed": true
+    }
+  ],
+  "failures": [
+    "Knurled lock ring"
+  ]
+}
