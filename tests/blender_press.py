@@ -7,6 +7,9 @@ import bmesh
 import craft,press,patina,stock,housing,controls,interfaces,fit_probe
 import numpy as np
 from export_game import usable_layout
+from foundry import visible_pitch
+assert visible_pitch(340)==.5 and visible_pitch(170)==1.
+assert visible_pitch(10)==2. and visible_pitch(1200)==.32
 
 assert usable_layout(np.asarray([[0.,0.],[1.,0.],[0.,1.]]))
 assert not usable_layout(np.asarray([[0.,0.],[.001,0.],[0.,.001],
@@ -54,6 +57,7 @@ result=patina.exposed(body,'coated',sites=[(.4,.4,5)])
 assert not result['missed'] and abs(result['sites'][0][0][1]-y)<.002
 track=patina.track(body,'coated',start=(.18,.38),end=(.63,.37),radius=4)
 assert track['trail'] and track['direction']=='X' and track['contacts']==4
+assert track['sites']==patina.track(body,'coated',start=(.18,.38),end=(.63,.37),radius=4)['sites']
 try:
     patina.track(shell['frame'],start=(.1,.1),end=(.7,.7),radius=2)
 except ValueError:

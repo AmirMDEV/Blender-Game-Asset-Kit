@@ -1,5 +1,7 @@
 # Five consecutive props
 
+When additional trials are necessary, use `python portable/streak.py extend WORK "New target A" "New target B"`. This appends new subjects to the same series while retaining the original goal, previous queue and rejected submissions. Archive any `Queue-*.json` files with `Goal.json`. A frozen series cannot accept new targets.
+
 ## Sol Light
 
 Use `python portable/streak.py audit WORK` to check an active series before archiving. It reopens each closed delivery and checks the model identities, verdict and evidence chain. This does not award a pass. The separate `verify` command requires the completed streak for an active series. Use `python portable/compare_runs.py FIRST/Record/Trials.json SECOND/Record/Trials.json` to compare the same ordered targets and include every role in measured token totals.

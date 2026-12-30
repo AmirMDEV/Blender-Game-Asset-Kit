@@ -1,0 +1,3324 @@
+{
+  "benchmark": {
+    "Hero": "47aa468a2ec2834bae6c0a9c7d5a3698de19b3a848213a693629eaafa8c44bf8",
+    "Rear": "6e3a73ece6458075cde4d9bb3800557aef7f34e7f2c1b627b0c4c003398d6e91"
+  },
+  "rubric": "27cb66ef3b5b64bfed671c0e1c4320dfd667d99cc318b59cba0f964896d8527c",
+  "consecutive": 0,
+  "usage": [
+    {
+      "number": 1,
+      "drafts": 6,
+      "roles": 3,
+      "sessions": {
+        "series01": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 9,
+          "views": 1,
+          "uncached": 42543,
+          "output": 6757,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        },
+        "studio01": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 2,
+          "uncached": 25491,
+          "output": 4311,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        },
+        "judge01": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 4,
+          "uncached": 18279,
+          "output": 869,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        }
+      },
+      "web": 9,
+      "views": 7,
+      "uncached": 86313,
+      "output": 11937
+    },
+    {
+      "number": 2,
+      "drafts": 5,
+      "roles": 3,
+      "sessions": {
+        "series02": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 14,
+          "views": 1,
+          "uncached": 28854,
+          "output": 6791,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        },
+        "studio02": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 1,
+          "uncached": 21140,
+          "output": 2296,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        },
+        "judge02": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 2,
+          "uncached": 18258,
+          "output": 861,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        }
+      },
+      "web": 14,
+      "views": 4,
+      "uncached": 68252,
+      "output": 9948
+    },
+    {
+      "number": 3,
+      "drafts": 5,
+      "roles": 3,
+      "sessions": {
+        "series03": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 3,
+          "views": 1,
+          "uncached": 38240,
+          "output": 10454,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        },
+        "studio03": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 1,
+          "uncached": 23168,
+          "output": 2032,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        },
+        "judge03": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 2,
+          "uncached": 18460,
+          "output": 901,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        }
+      },
+      "web": 3,
+      "views": 4,
+      "uncached": 79868,
+      "output": 13387
+    },
+    {
+      "number": 4,
+      "drafts": 6,
+      "roles": 3,
+      "sessions": {
+        "series04": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 8,
+          "views": 1,
+          "uncached": 40049,
+          "output": 7316,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        },
+        "studio04": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 1,
+          "uncached": 18528,
+          "output": 1743,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        },
+        "judge04": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 2,
+          "uncached": 18244,
+          "output": 850,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        }
+      },
+      "web": 8,
+      "views": 4,
+      "uncached": 76821,
+      "output": 9909
+    },
+    {
+      "number": 5,
+      "drafts": 6,
+      "roles": 3,
+      "sessions": {
+        "series05": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 5,
+          "views": 1,
+          "uncached": 28676,
+          "output": 6821,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        },
+        "studio05": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 1,
+          "uncached": 29079,
+          "output": 4583,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        },
+        "judge05": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 2,
+          "uncached": 18158,
+          "output": 789,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        }
+      },
+      "web": 5,
+      "views": 4,
+      "uncached": 75913,
+      "output": 12193
+    },
+    {
+      "number": 6,
+      "drafts": 6,
+      "roles": 3,
+      "sessions": {
+        "series06": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 2,
+          "views": 1,
+          "uncached": 25674,
+          "output": 5858,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        },
+        "studio06": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 2,
+          "uncached": 27244,
+          "output": 2804,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        },
+        "judge06": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 2,
+          "uncached": 18415,
+          "output": 924,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        }
+      },
+      "web": 2,
+      "views": 5,
+      "uncached": 71333,
+      "output": 9586
+    },
+    {
+      "number": 7,
+      "drafts": 6,
+      "roles": 4,
+      "sessions": {
+        "series07": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 7,
+          "views": 1,
+          "uncached": 35056,
+          "output": 8984,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        },
+        "studio07": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 1,
+          "uncached": 29042,
+          "output": 3579,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        },
+        "quality07": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 2,
+          "uncached": 15724,
+          "output": 773,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        },
+        "judge07": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 2,
+          "uncached": 18133,
+          "output": 882,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        }
+      },
+      "web": 7,
+      "views": 6,
+      "uncached": 97955,
+      "output": 14218
+    },
+    {
+      "number": 8,
+      "drafts": 9,
+      "roles": 4,
+      "sessions": {
+        "series08": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 6,
+          "views": 1,
+          "uncached": 29623,
+          "output": 5861,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        },
+        "studio08": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 2,
+          "uncached": 26758,
+          "output": 2888,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        },
+        "quality08": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 2,
+          "uncached": 21267,
+          "output": 1805,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        },
+        "judge08": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 2,
+          "uncached": 18249,
+          "output": 809,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        }
+      },
+      "web": 6,
+      "views": 7,
+      "uncached": 95897,
+      "output": 11363
+    },
+    {
+      "number": 9,
+      "drafts": 4,
+      "roles": 4,
+      "sessions": {
+        "series09": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 21,
+          "views": 1,
+          "uncached": 30219,
+          "output": 6823,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        },
+        "studio09": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 3,
+          "views": 1,
+          "uncached": 31084,
+          "output": 5770,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        },
+        "quality09": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 1,
+          "uncached": 23552,
+          "output": 1491,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        },
+        "judge09": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 3,
+          "uncached": 18377,
+          "output": 916,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        }
+      },
+      "web": 24,
+      "views": 6,
+      "uncached": 103232,
+      "output": 15000
+    },
+    {
+      "number": 10,
+      "drafts": 11,
+      "roles": 4,
+      "sessions": {
+        "series10": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 6,
+          "views": 5,
+          "uncached": 31997,
+          "output": 7341,
+          "completed": true,
+          "efforts": [
+            "low"
+          ],
+          "viewEvidence": "Image-bearing tool results including reference or draft boards"
+        },
+        "studio10": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 1,
+          "uncached": 26239,
+          "output": 3845,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        },
+        "quality10": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 3,
+          "uncached": 36100,
+          "output": 4307,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        },
+        "judge10": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 2,
+          "uncached": 18521,
+          "output": 935,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        }
+      },
+      "web": 6,
+      "views": 11,
+      "uncached": 112857,
+      "output": 16428
+    },
+    {
+      "number": 11,
+      "drafts": 7,
+      "roles": 4,
+      "sessions": {
+        "series11": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 7,
+          "views": 1,
+          "uncached": 23324,
+          "output": 5371,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        },
+        "studio11": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 2,
+          "uncached": 28359,
+          "output": 2845,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        },
+        "quality11": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 2,
+          "uncached": 29922,
+          "output": 3527,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        },
+        "judge11": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 2,
+          "uncached": 18255,
+          "output": 933,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        }
+      },
+      "web": 7,
+      "views": 7,
+      "uncached": 99860,
+      "output": 12676
+    },
+    {
+      "number": 12,
+      "drafts": 11,
+      "roles": 4,
+      "sessions": {
+        "series12": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 12,
+          "views": 1,
+          "uncached": 35811,
+          "output": 7781,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        },
+        "studio12": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 3,
+          "uncached": 14551,
+          "output": 2902,
+          "completed": true,
+          "efforts": [
+            "low"
+          ],
+          "viewEvidence": "Image-bearing tool results including reference or draft boards"
+        },
+        "quality12": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 5,
+          "uncached": 35366,
+          "output": 3598,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        },
+        "judge12": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 3,
+          "uncached": 18360,
+          "output": 886,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        }
+      },
+      "web": 12,
+      "views": 12,
+      "uncached": 104088,
+      "output": 15167
+    },
+    {
+      "number": 13,
+      "drafts": 7,
+      "roles": 4,
+      "sessions": {
+        "series13": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 8,
+          "views": 1,
+          "uncached": 22706,
+          "output": 4860,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        },
+        "studio13": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 2,
+          "uncached": 29370,
+          "output": 3793,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        },
+        "quality13": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 2,
+          "uncached": 28932,
+          "output": 2933,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        },
+        "judge13": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 2,
+          "uncached": 18457,
+          "output": 936,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        }
+      },
+      "web": 8,
+      "views": 7,
+      "uncached": 99465,
+      "output": 12522
+    },
+    {
+      "number": 14,
+      "drafts": 6,
+      "roles": 3,
+      "sessions": {
+        "series14": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 17,
+          "views": 1,
+          "uncached": 39684,
+          "output": 8770,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        },
+        "studio14": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 7,
+          "views": 2,
+          "uncached": 28140,
+          "output": 2698,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        },
+        "judge14": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 2,
+          "uncached": 18254,
+          "output": 805,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        }
+      },
+      "web": 24,
+      "views": 5,
+      "uncached": 86078,
+      "output": 12273
+    },
+    {
+      "number": 15,
+      "drafts": 8,
+      "roles": 3,
+      "sessions": {
+        "series15": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 3,
+          "views": 1,
+          "uncached": 35265,
+          "output": 9230,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        },
+        "studio15": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 2,
+          "uncached": 28079,
+          "output": 2645,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        },
+        "judge15": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 3,
+          "uncached": 18204,
+          "output": 824,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        }
+      },
+      "web": 3,
+      "views": 6,
+      "uncached": 81548,
+      "output": 12699
+    }
+  ],
+  "decisions": [
+    {
+      "number": 1,
+      "target": "Portable shortwave world receiver",
+      "artist": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 9,
+        "views": 1,
+        "uncached": 42543,
+        "output": 6757,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "judge": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 4,
+        "uncached": 18279,
+        "output": 869,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "critic": {
+        "quality": "below",
+        "scores": {
+          "form": 3,
+          "assembly": 3,
+          "finish": 2,
+          "detail": 3,
+          "game": 3
+        },
+        "comparison": "The stepped antenna, deep grille and aligned keypad hold up beside Relay's handle and recessed controls. The feet cast convincing contact shadows. Finish is weakest. At comparable size Relay's brushed metal, textured mouldings and rubbed grip distinguish surfaces even in broad highlights. The receiver's case and keys look uniformly smooth and its bright hardware has little machining definition.",
+        "reverse": "A folded stand spans the hinged battery door, with a slotted catch and four alternating polarity marks. A screwed frequency chart sits above it. Three banks of side vents follow the shell seam. The opposite side has three ringed sockets and a ribbed wheel.",
+        "surface": "Broken scuffs follow the bottom lip and gather at the lower left corner. The close view shows faint grain on the dial and two isolated abrasion patches. The raised finger grip, key edges and antenna clip look pristine. The broad case highlights and smooth silver screw heads lack the fine variation visible on Relay.",
+        "export": "Near closely matches the master including the dial ticks, key legends and grille depth, with softer base scuffs. At 320 pixels the smaller legends and badge fasteners drop away and the dial becomes faceted. At 150 pixels the badge lettering blurs, but the antenna outline, bright grille surround, dark display, keypad and orange dial still separate clearly.",
+        "blockers": [
+          "The smooth shell and untouched handling surfaces against conspicuous dirt at the base give the receiver a cheaper, less convincing finish than Relay."
+        ],
+        "lesson": "Check a broad highlight at portfolio size for visible grain and a change in sheen where fingers repeatedly touch the surface."
+      },
+      "studio": {
+        "studio01": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 2,
+          "uncached": 25491,
+          "output": 4311,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        }
+      },
+      "drafts": 6,
+      "rule": "Check a broad highlight under the same light as the reference. Break up surface sheen on the grip and hand paths before adding dirt to the base. Look for subtle grain across the larger clean surfaces.",
+      "accepted": false,
+      "gates": [],
+      "previous": "bf521c347dbe71443eb5b4ecd429e32fdcd8e1bfab444973402046564feef244",
+      "geometry": "a196e5194c8a1bdd1bf183fec112d484e69528b6e4d4cf5776bb050006532447",
+      "levels": [
+        {
+          "sha256": "ee27d618ddd1ddc5fc8b3a12f9e31882b7a92eb35038edca119b5438547bc1ac",
+          "triangles": 65120,
+          "vertices": 98791,
+          "bytes": 9089636,
+          "validatorSHA256": "27d153cd4ce9a7de9df0ecbfc9cfa8b9c001cbf8d84f17dabcd48f211ae41878",
+          "uvSHA256": "7cf10ada238ff2794487389ae1c57aed7dcaaab2f15c283e40cd4d8a30f94af5",
+          "groupsSHA256": "cba02ba86c55623d9d229fd9d76e41ca274fa98f963a397e9e70a7aedb206d95",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 1690.7672101,
+            "p05": 1742.6923087,
+            "p50": 1747.0373013,
+            "p95": 1747.063177,
+            "p99": 1747.1481923,
+            "max": 1757.0970403,
+            "mean": 1745.8565522
+          },
+          "atlas": 2048,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        },
+        {
+          "sha256": "5c8379b64d380f11bc3d6301e435fbf201c7fe9b8ecbdd64373a5a0c3907f329",
+          "triangles": 46152,
+          "vertices": 72393,
+          "bytes": 5039392,
+          "validatorSHA256": "853aa39849af0f5f3ec96048f81e3a470e351a834194b44e6774ceb174caa976",
+          "uvSHA256": "93ad916dae3aaa5c3066048448c76ac0c77aef6d11bffb01fd74fd5ca23674c6",
+          "groupsSHA256": "e85ecf10ca8ffbd34490a5ef153ef4791e8c1a3702651d19ae4e2edcadfc5f92",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 601.0319731,
+            "p05": 619.3628503,
+            "p50": 619.4785517,
+            "p95": 619.4894674,
+            "p99": 619.5385501,
+            "max": 623.4846013,
+            "mean": 619.1719065
+          },
+          "atlas": 1024,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        },
+        {
+          "sha256": "909d1dd8670401cc7c79dbbb15527b31cd59001c9d9eec5da54f6815ffe519ee",
+          "triangles": 41372,
+          "vertices": 67036,
+          "bytes": 4718288,
+          "validatorSHA256": "a4f7d0aa016e89e23db003309daa89760489d5453d0701acbffe6a1195721d4a",
+          "uvSHA256": "ffe80ed5ad4bab889eece2191014c09de4b0c21a107756aa75e134070dfb1e1c",
+          "groupsSHA256": "90c40d8e216c970ac2b5baa7432b870b92c42d8576a2783d9832c35f7b0bf699",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 606.766761,
+            "p05": 626.7447931,
+            "p50": 626.8211901,
+            "p95": 626.8292104,
+            "p99": 626.8753045,
+            "max": 631.0721548,
+            "mean": 626.5298979
+          },
+          "atlas": 1024,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        }
+      ],
+      "submission": "d62959b0275a114639f5d4fbaa413f23ca5c95d5e222a358a09b9b533f73cf12",
+      "report": "1a9ee4d34e1a6296f389a851c99790caff1e65941c6b7c65edffcc0a8d32a77c",
+      "detail": "c738fe47ede81d6fba12f295e198af635ab7729c1d76993abea81a9663e0c2ff"
+    },
+    {
+      "number": 2,
+      "target": "Twin-lens reflex film camera",
+      "artist": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 14,
+        "views": 1,
+        "uncached": 28854,
+        "output": 6791,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "judge": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 2,
+        "uncached": 18258,
+        "output": 861,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "critic": {
+        "quality": "par",
+        "scores": {
+          "form": 3,
+          "assembly": 3,
+          "finish": 3,
+          "detail": 3,
+          "game": 3
+        },
+        "comparison": "At equal height the stepped finder, nested lens rims and grounded base have the same convincing weight and joint definition as Relay's handle mounts and bumper. The aligned aperture pointer and readout rival Relay's clear controls. Finish is weakest. Relay's fine casing grain and rubbed grip give a stronger sense of touch than the broad smooth panels here.",
+        "reverse": "Three hinge barrels span the rear door above a four-fastener exposure chart. A bottom catch bridges the door seam. The side strap loop sits on a separate mount above the fluted winding knob and raised frame counter.",
+        "surface": "Speckled abrasion concentrates along the lower front and rear edges, with a pale rubbed patch beside the winding knob. The close view shows fine directional grain on the dial, bright worn metal around the readouts and distinct blue reflections in the glass. The surrounding dark panel looks unusually smooth.",
+        "export": "Near retains the master's lens highlights, scale markings, grip grooves and contact shadow with slightly softer base wear. At 320 pixels the aperture numerals and small legends drop out but the pointer, ticks and paired readouts still separate. At 150 pixels the rims become more angular and hinge fasteners disappear. The stepped top, projecting wheel, twin dark lenses, bright trim and red controls remain distinct.",
+        "blockers": [],
+        "lesson": "Check the closest view under grazing light and verify that handled edges show finer polish than sheltered recesses."
+      },
+      "studio": {
+        "studio02": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 1,
+          "uncached": 21140,
+          "output": 2296,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        }
+      },
+      "drafts": 5,
+      "rule": "Inspect the closest view in the grazing highlight. The operator's contact edges should read as polished while sheltered corners retain their original grain and slight deposits.",
+      "accepted": true,
+      "gates": [],
+      "previous": "feed4831bee0bbae834e5aec3b1f6847fd6934afe24095e6a7e8202649b2fec3",
+      "geometry": "1d1fa3cd2a9a355560d0ac58b8cf178c04e238a20092e42cf631a84eb083d833",
+      "levels": [
+        {
+          "sha256": "8cd919d168c85beb599d78d5085054208a67253ed3378fed0c50a22319f0cb2f",
+          "triangles": 71080,
+          "vertices": 102144,
+          "bytes": 9458588,
+          "validatorSHA256": "c3b117f7ce041d7c9e48df00d6856be950be9c3e05d1fe0ad97a6dd88bc5c9f3",
+          "uvSHA256": "5ea9aed4473f2a73b6cc2423f0958016c7be70a77354d691369c6ab6ab14e3a0",
+          "groupsSHA256": "0ac926d8b2cff5da74b22572776da73aeaf379335d26b8a1c12593c308b62736",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 1901.6201461,
+            "p05": 1961.2769524,
+            "p50": 1965.4803261,
+            "p95": 1965.4897898,
+            "p99": 1965.543621,
+            "max": 1972.7423331,
+            "mean": 1964.2703465
+          },
+          "atlas": 2048,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        },
+        {
+          "sha256": "4779a169718dc535897e735e0605aa3eaad3de4fea784190c0aaee1f6c49a595",
+          "triangles": 60336,
+          "vertices": 88354,
+          "bytes": 6024564,
+          "validatorSHA256": "529e027c0d9d60ca4c17a144dc45b94d518be26c2e2e88950a3268574ad65834",
+          "uvSHA256": "6823788c3d39f28ffc42581bbfe0a0eaefe39aed680ad628ca045da491ad413b",
+          "groupsSHA256": "0e0b55e0764cfbeb677ec28600f66993e0cdf739125cb3a408ae364c559185c3",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 713.8814114,
+            "p05": 737.3497288,
+            "p50": 737.3863701,
+            "p95": 737.3909603,
+            "p99": 737.4188568,
+            "max": 740.8020937,
+            "mean": 736.9676825
+          },
+          "atlas": 1024,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        },
+        {
+          "sha256": "e298dd38860002ee5f13a2d07f613c98ed83b937f022eebb0f53c8e2ee760d82",
+          "triangles": 50428,
+          "vertices": 76453,
+          "bytes": 5312836,
+          "validatorSHA256": "5a1791f4735d182357c037e0ac2e900298ac4137b703978d461f24918bc5942a",
+          "uvSHA256": "dd1035c48264d52955066d4a7f33eee265bed660cd5feeef8f89008a0e7ad0cf",
+          "groupsSHA256": "39c59e7511dca912cc72beaa0c81d94ee128ce3dde087179d879b7f2d651e555",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 721.0248767,
+            "p05": 744.3930592,
+            "p50": 744.405833,
+            "p95": 744.4099853,
+            "p99": 744.4409655,
+            "max": 747.5879914,
+            "mean": 744.0927124
+          },
+          "atlas": 1024,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        }
+      ],
+      "submission": "f1099d72f9e834b7f8a660f44fdae415fdb44d4335bb3e12673de8d94bf7e128",
+      "report": "1edbd544994ea95bafad4190b760ff2bbbde60c6a43a7475e73995dc926a3a41",
+      "detail": "25726d2e996a7c0fb8ecbadf570a2609fbcb9c71b3923a3b75bbea82a6b60671"
+    },
+    {
+      "number": 3,
+      "target": "Analogue bench oscilloscope",
+      "artist": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 3,
+        "views": 1,
+        "uncached": 38240,
+        "output": 10454,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "judge": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 2,
+        "uncached": 18460,
+        "output": 901,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "critic": {
+        "quality": "below",
+        "scores": {
+          "form": 3,
+          "assembly": 3,
+          "finish": 2,
+          "detail": 2,
+          "game": 3
+        },
+        "comparison": "The recessed screen, layered dials and grounded stance hold up beside Relay. Finish is weakest. Relay's finely textured shell and rubbed bumper edges give it physical weight. Here the smooth cabinet and isolated brown spots look painted on. The straight front view reveals labels that the knobs obscure in the hero view.",
+        "reverse": "The rear plate carries a framed louvered grille, pinned mains inlet, fuse cap and two coaxial sockets. The side grip has stepped pivots and metal end clips. The top and side vents read as raised strips on solid paint.",
+        "surface": "The close view separates brass contacts, silver collars and dark ribbed grips. The bezel has cloudy mottling, but the broad paint fields lack grain and the identical dial faces show little handling polish. Soft brown patches cross pristine lower corner edges.",
+        "export": "Near matches the master closely. At middle distance the screws and fine legends drop out while the grid and control groups remain. At far distance the grid loses its vertical lines and the grip loses some ribs. The stepped rim, paired traces, orange controls and dark side handle still read clearly.",
+        "blockers": [
+          "Diffuse stains on smooth, intact edges fall short of Relay's localized abrasion and material texture.",
+          "The lower knobs hide parts of their legends in the hero view. The close view also shows visibly polygonal numerals on the model badge."
+        ],
+        "lesson": "Check the main three-quarter view at delivery size and move each legend until every letter clears the projected control silhouette."
+      },
+      "studio": {
+        "studio03": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 1,
+          "uncached": 23168,
+          "output": 2032,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        }
+      },
+      "drafts": 5,
+      "rule": "Check the hero projection for obscured type behind tall controls. Keep letterforms smooth in the closest crop. Use interrupted worn-through edges and hand polish over a fine-grain substrate instead of broad diffuse stains.",
+      "accepted": false,
+      "gates": [],
+      "previous": "0ddc40546346f17081b2982fbd7afe90e454fc42728d38fdd04d06fbd9908c74",
+      "geometry": "c32fd3af6ed0853eeff72c6f87e4d54ddae9b22e3cf8e0973058c268336f438e",
+      "levels": [
+        {
+          "sha256": "390cbea9374e89f2c855e25a61d9899bf54c209b2245db5bf5a1db82acceacf1",
+          "triangles": 99472,
+          "vertices": 169736,
+          "bytes": 12992948,
+          "validatorSHA256": "8934780d1961b2dbfb645674c94610dae382c5403c6a645b2757b434d3bf1d3a",
+          "uvSHA256": "e78fc2cc3e9d26d7ee91d499f061c3e5db5f6751cdc8fc05d7becf19b72041b7",
+          "groupsSHA256": "30a7150ee417239a25c02a3c20c15f1c8a8d2cf3bf943c1b6707eb0c1df4df8e",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 699.0310974,
+            "p05": 719.5992476,
+            "p50": 725.619824,
+            "p95": 725.6278814,
+            "p99": 725.6757739,
+            "max": 732.3189156,
+            "mean": 725.0211914
+          },
+          "atlas": 2048,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        },
+        {
+          "sha256": "9347c72c559be678f21817df67ff54b8d51ac2da7f6764d9624f7f14f1e0ae46",
+          "triangles": 70548,
+          "vertices": 125789,
+          "bytes": 7818044,
+          "validatorSHA256": "64bd1b4e83a145c16dd26c577ceb43bdb8c87fb61c2a628af3da2397703b3820",
+          "uvSHA256": "e933bb2a78160ff0a621d8afb1970821c76acc24d4f548986bade3453ea39873",
+          "groupsSHA256": "4c7a1aac99bae6e98358bd7cc750d9c851bac24678e3114c30587381cdbb2226",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 195.3540968,
+            "p05": 202.1198907,
+            "p50": 202.1517727,
+            "p95": 202.1551546,
+            "p99": 202.1804122,
+            "max": 205.6230747,
+            "mean": 202.0106071
+          },
+          "atlas": 1024,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        },
+        {
+          "sha256": "5b488c20a00bf12935c287807642d1429d21eb6712c8602abae83f50e94885c3",
+          "triangles": 62396,
+          "vertices": 114890,
+          "bytes": 7169876,
+          "validatorSHA256": "74d8bc484ef0d768ae57cdb0ee3f276a09427f07914bc880c6f71f4d3e374646",
+          "uvSHA256": "b692a9d272924903ee2c2214af8fc34e5c3a77610cbbf9b78d83d0bfe8b59006",
+          "groupsSHA256": "3ea9b573ba8f631bb7541ad52dac99aeb9fa37aaf3bbf632f191ad47255ea193",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 196.1092476,
+            "p05": 203.6513655,
+            "p50": 203.6715613,
+            "p95": 203.6761638,
+            "p99": 203.6952556,
+            "max": 206.4291082,
+            "mean": 203.5397745
+          },
+          "atlas": 1024,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        }
+      ],
+      "submission": "a4a617ebcbad8a2bacb45cab0438bb6e2595bb8e4fc6c06a77c57a4588291156",
+      "report": "c9c6fb503a04557483a964aab75f95e91dd5267e01c7ef1130e06680e675bb3d",
+      "detail": "f61fb4433349a23d2fba57ac09a1741a763d1f9100c0ff0c5630576f70b98f9c"
+    },
+    {
+      "number": 4,
+      "target": "Vintage mechanical taxi meter",
+      "artist": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 8,
+        "views": 1,
+        "uncached": 40049,
+        "output": 7316,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "judge": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 2,
+        "uncached": 18244,
+        "output": 850,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "critic": {
+        "quality": "below",
+        "scores": {
+          "form": 3,
+          "assembly": 3,
+          "finish": 3,
+          "detail": 2,
+          "game": 3
+        },
+        "comparison": "The grounded feet, stepped pivot and recessed bezels match Relay\u2019s convincing hardware. The weakest area is the primary readout. Relay\u2019s display has crisp curves and precise spacing. Here the large zero, two and five have conspicuous straight facets, repeated in the sign lettering. The flat, square number faces read as separate keys rather than rolling counters.",
+        "reverse": "A screwed brass serial plate sits on a ribbed service cover. The drive and clock fittings have stepped collars and square centres. The lower right cover tab crowds the clock collar. A brass bush supports the fluted side knob.",
+        "surface": "The close view shows fine vertical brushing on the silver bezel and a dark inner lip around smooth ivory faces. Paint loss clusters along the bottom edge and at the sign corner. The knob and pivot show little local handling wear.",
+        "export": "Near retains the master\u2019s pivot, decimal marker and chipped edges. At 320 pixels the wear softens but the four windows stay distinct. At 150 pixels the sign and front screws disappear while the flag silhouette, side knob, bright trim and dominant pale fare window survive.",
+        "blockers": [
+          "Coarse polygonal curves dominate the hero numerals and lettering at portfolio size.",
+          "The primary counter lacks visible curvature or other cues of a rotating mechanism."
+        ],
+        "lesson": "Check the main interface at presentation size and confirm that its moving parts read clearly with the labels hidden."
+      },
+      "studio": {
+        "studio04": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 1,
+          "uncached": 18528,
+          "output": 1743,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        }
+      },
+      "drafts": 6,
+      "rule": "Raise curve resolution for prominent text at the final camera. With labels hidden, a working mechanism should still show the shape of its moving elements, the path and physical supports.",
+      "accepted": false,
+      "gates": [],
+      "previous": "a934c37a43d20de69b97c820ac732ec03aceb4c80a635f1d45787db5b35b5624",
+      "geometry": "ef251182aaa27376b26175bc40002558c77c0102639487253eb4ec032538bfed",
+      "levels": [
+        {
+          "sha256": "62b97f87f9847840849f6e8dc19fd2965060c9e93e8c4261b9d386d206e82acd",
+          "triangles": 33356,
+          "vertices": 46033,
+          "bytes": 6356340,
+          "validatorSHA256": "79203c08578ffdfbe4c78d8b4d182f905817c93dd1fccbe1e12cbed37e4c952e",
+          "uvSHA256": "a699be5f5db6117f6db25348523b9b8dab244e441380dde6815035658634294a",
+          "groupsSHA256": "84a8ec2c1c3a75fd1fefdea06c769418e6519742e7e39d2f6d5fb08039a26b62",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 1976.1814553,
+            "p05": 2005.0421362,
+            "p50": 2040.0057481,
+            "p95": 2040.0177465,
+            "p99": 2040.0629581,
+            "max": 2046.4803506,
+            "mean": 2037.1515082
+          },
+          "atlas": 2048,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        },
+        {
+          "sha256": "96ce18a16adb387ef1342385f008c9bb40eb9fb811bec4743669e2ca6b1c2cd8",
+          "triangles": 28632,
+          "vertices": 41419,
+          "bytes": 3265796,
+          "validatorSHA256": "095bf6acd5ffd6cbfedb542e5ea2ed9d6af73444e89b605b06ba80ad4e808bb2",
+          "uvSHA256": "b3fd1623e86cebe00e6e00a6f929b6061e5e5ccfbf23f3cd43fd4a49fb683775",
+          "groupsSHA256": "f639adec48ca034168a2fe84406d5a20ad286e18f9d19fb034f944e63b4af00e",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 856.9040807,
+            "p05": 871.0610271,
+            "p50": 885.2167739,
+            "p95": 885.2221006,
+            "p99": 885.2401086,
+            "max": 887.561993,
+            "mean": 884.1268288
+          },
+          "atlas": 1024,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        },
+        {
+          "sha256": "b6b4736730c7a73b70fa2ab130270e8e337880083e9d3cd4721a8c1a26ce6ef7",
+          "triangles": 21700,
+          "vertices": 33794,
+          "bytes": 2057072,
+          "validatorSHA256": "60ad15109fae7888805d6dc1951a3ae318ec0647b2bc8802772226e244c20fb5",
+          "uvSHA256": "36200b086072b533c8f000055735796019c8192569459333549d17e6d731a1e6",
+          "groupsSHA256": "c271ba224955e05d715daab6b9d856617c0b9611aac88be173e79ca2e99b6ab0",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 212.3908168,
+            "p05": 217.8883771,
+            "p50": 219.6197877,
+            "p95": 219.6218212,
+            "p99": 219.6299456,
+            "max": 221.3299352,
+            "mean": 219.3850244
+          },
+          "atlas": 512,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        }
+      ],
+      "submission": "482523ad9997c21861c1261cf6fd845fd7cfc1903518be7ba93db633d1931338",
+      "report": "5d7319afdecc409c4c9bb39e73f6e9a79b877d799d825595246b8aa6047e7829",
+      "detail": "e63e73a7e359e51ef595eb03dcd8da227aebd99db82c4f0d98a7dd3fdf3bee01"
+    },
+    {
+      "number": 5,
+      "target": "Industrial handheld digital multimeter",
+      "artist": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 5,
+        "views": 1,
+        "uncached": 28676,
+        "output": 6821,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "judge": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 2,
+        "uncached": 18158,
+        "output": 789,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "critic": {
+        "quality": "below",
+        "scores": {
+          "form": 3,
+          "assembly": 2,
+          "finish": 2,
+          "detail": 3,
+          "game": 3
+        },
+        "comparison": "The grounded silhouette, nested screen bezel and clear selector markings hold up beside Relay. Finish is weakest. Relay's fine grain and abrasion along the base give its surfaces weight. The meter's smooth shell and isolated smudges read as molded toy plastic at equal size.",
+        "reverse": "Side ribs bridge parallel shell grooves. The back has a pinned folding stand, paired probe clips and four pads. Both lower case screw heads disappear partly behind the battery cover corners, unlike Relay's cleanly spaced panel fasteners.",
+        "surface": "The close view shows a brown mark at the lower end of the dial grip and a pale scuff by the first button. Broad clean highlights run across the bumper and grip ribs with little visible grain or abrasion on their exposed crowns. The metal socket rims contrast clearly with the dark wells.",
+        "export": "Near matches the master closely down to the dial teeth and socket rims. Middle retains the screen, key row, selector and four ports with softer wear. Far facets the bezel and socket bores but keeps the protective outline, display contrast, dial and jack grouping distinct. The supplied views share a large framing, so the 320 and 150 pixel checks are estimates.",
+        "blockers": [
+          "Battery cover corners obscure the lower case fasteners.",
+          "Sparse blotches and uniformly smooth grip surfaces fall short of the reference finish."
+        ],
+        "lesson": "At matched display size, check that each screw head has a visible clearance gap around its full circumference."
+      },
+      "studio": {
+        "studio05": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 1,
+          "uncached": 29079,
+          "output": 4583,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        }
+      },
+      "drafts": 6,
+      "rule": "Trace every visible fastener and seam from two directions. A cover must seat inside its own outline, leave space for fastener tools and stop short of the next joint.",
+      "accepted": false,
+      "gates": [],
+      "previous": "ab15055d91a2122d31144c95f6229daf0beb761ebfd10d3e1ad0ea3052f3f623",
+      "geometry": "944952ca8823622680028b18b65bdf4f0156c20f76c8bd12ef07c6b898c854b8",
+      "levels": [
+        {
+          "sha256": "866fba5189e35d52ccc2ba2f1b9573a758f765c06cbc7ba4b70429183a792e7f",
+          "triangles": 43616,
+          "vertices": 61895,
+          "bytes": 8544672,
+          "validatorSHA256": "ff45c0c9cacdb0f5ebe43325e73ab4ae2ec075e75823e39ec5734c27ca3a75bf",
+          "uvSHA256": "08b27b5d29fa3419586ccb18d8e4dc76bcaf135a5ba8c3d435766068e9d5c6b8",
+          "groupsSHA256": "0266efc90e1c49720815adae99b1aa8b6a1caee0d121c1470c52eb83147377ba",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 2687.8776754,
+            "p05": 2767.6801285,
+            "p50": 2773.6501099,
+            "p95": 2773.656437,
+            "p99": 2773.688248,
+            "max": 2785.0385139,
+            "mean": 2771.5548367
+          },
+          "atlas": 2048,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        },
+        {
+          "sha256": "0c6f2def02e705f85980e1234338e6d8bccdd9b5243b1957b2df7f248e7d8493",
+          "triangles": 32560,
+          "vertices": 50189,
+          "bytes": 3941108,
+          "validatorSHA256": "c7c5b83c575557c77f10cb3c7e731a7ea2dd4fa69797a0914e20f3df7eab4f62",
+          "uvSHA256": "9141fae1880b9f0fb2258a07ff14048b2ee87cc22ed3aaa5f60f1ee6f6f4dc50",
+          "groupsSHA256": "94e98a369dff4cf6ef6824d45b7bd50d5ee883b2dba4744e1b780e4c82f4c12c",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 1170.2419312,
+            "p05": 1208.0981735,
+            "p50": 1208.1173404,
+            "p95": 1208.1227935,
+            "p99": 1208.136178,
+            "max": 1215.5650619,
+            "mean": 1207.328434
+          },
+          "atlas": 1024,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        },
+        {
+          "sha256": "db11847c919a206b7f0e17bbf8a79423c4b9b66dbfbcc364345302bf7c31c2f9",
+          "triangles": 28904,
+          "vertices": 46926,
+          "bytes": 2737936,
+          "validatorSHA256": "2067aad8df9cf495379aaf2679693c909b49e7764e2d485af582e220e9e787f6",
+          "uvSHA256": "65c44f3cd935d648e9fa49540f5d738623834dbeb7d68a25133314e39fcff2df",
+          "groupsSHA256": "99293b8c22cedb9ded97ea54e523adf877bac83ed6792339d85cb7f3fad58ddd",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 231.5388008,
+            "p05": 239.4768991,
+            "p50": 239.4826642,
+            "p95": 239.4847098,
+            "p99": 239.4896296,
+            "max": 241.9627214,
+            "mean": 239.3596484
+          },
+          "atlas": 512,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        }
+      ],
+      "submission": "ebfcaa12bcca6d9c9e2c6e187d8a581265de6e1bb644d84aa76c03042984bcaf",
+      "report": "d6f8a395064a99eeefe51de6feccc15446554478c14528968c65feef44e2bebc",
+      "detail": "cb43fa72ad64d8fea538719027b155ec82a21eece50379bc2d12f13f5c830642"
+    },
+    {
+      "number": 6,
+      "target": "Vintage tabletop reel-to-reel tape recorder",
+      "artist": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 2,
+        "views": 1,
+        "uncached": 25674,
+        "output": 5858,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "judge": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 2,
+        "uncached": 18415,
+        "output": 924,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "critic": {
+        "quality": "below",
+        "scores": {
+          "form": 3,
+          "assembly": 2,
+          "finish": 2,
+          "detail": 3,
+          "game": 3
+        },
+        "comparison": "The offset reel spokes, paired meters and grounded feet give the recorder the same clear silhouette and weight as Relay. The dial scales rival Relay\u2019s display for clarity. Finish is weakest. Relay\u2019s grip, brushed handle and abraded base each respond differently to light and use. The recorder\u2019s smooth grip and case share a broad plastic sheen, and its bright domed fasteners lack the recessed drives visible on Relay.",
+        "reverse": "Two framed banks of louvers sit above a separate jack plate with recessed mains pins and paired RCA sockets. The back panel sits inside a rounded cabinet lip. The side is a continuous plain wrap meeting a narrow metal front trim.",
+        "surface": "The close view shows fine horizontal grain on the deck, cloudy metal on the hubs and small marks on the cream keys. Isolated soft grey spots on the deck and spoke look like stains. The grip and lower cabinet edges show little comparable handling wear.",
+        "export": "Near closely matches the master in shadows, tape path, lettering and needle positions. At 320 pixels the smaller captions drop out but the transport keys, dial ticks and meters remain distinct. At 150 pixels the hubs and guides become angular and the dial ticks disappear. The handle, twin reels, red key and separate dark control panel still read clearly.",
+        "blockers": [
+          "The close view shows the tape skimming the bottom edges of all three heads, leaving their central gaps exposed above the tape. The visible path misses the working faces.",
+          "The large uninterrupted case and grip look uniformly polished beside the scattered deck stains. The finish lacks Relay\u2019s localized edge and contact wear."
+        ],
+        "lesson": "Trace the moving strip in a close view and verify that it overlaps every working gap."
+      },
+      "studio": {
+        "studio06": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 2,
+          "uncached": 27244,
+          "output": 2804,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        }
+      },
+      "drafts": 6,
+      "rule": "Trace each moving belt, tape, pointer or slider through its entire path. Verify in the close view that the active strip crosses the centre of every working gap, with free travel and contact on the correct side.",
+      "accepted": false,
+      "gates": [],
+      "previous": "19e27e6870ed18c1799b96c31bb2b45a9d15ecbc1288e3b88bf88c28888564c9",
+      "geometry": "c09af7c91d274499d6989692724cc09f802428ac7c31ef7fd8a0589b223bfba8",
+      "levels": [
+        {
+          "sha256": "6fc39799b052ac54588ac5dbc516c597fa3a342783712f089bf8ada4c6557511",
+          "triangles": 60816,
+          "vertices": 89607,
+          "bytes": 8611780,
+          "validatorSHA256": "85fbd01ef4dbcece35c1e4a50095919279b294122793eeecd4e8b129276626a6",
+          "uvSHA256": "5a1f0b15c31c1b90234abd4e2a20147761a29d2838c05644396b7e2b61bee315",
+          "groupsSHA256": "c070ec62ea2c9838d09678befa1ccfc56bf2573679030d46192f1a90fafae46e",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 741.6155803,
+            "p05": 769.2650925,
+            "p50": 769.3297925,
+            "p95": 769.3356711,
+            "p99": 769.370441,
+            "max": 775.2985436,
+            "mean": 768.8697353
+          },
+          "atlas": 2048,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        },
+        {
+          "sha256": "c79d52a3ae75ef2a732849f5481644889b1261f61a8af5d54c1d5381258f4b71",
+          "triangles": 42600,
+          "vertices": 65640,
+          "bytes": 4618660,
+          "validatorSHA256": "5db1664405f8fd89e3291814851c2e569d125f6f5b5d12af923bdef1d5e53138",
+          "uvSHA256": "fa0ee8bc98af27db4e076cf6fadb4f468462209f1dd53233cabb2743ae6940af",
+          "groupsSHA256": "5be14fa375f39f54fe3e0fd1ddbc4434e71066fbc39b30e146e9625ac389904f",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 289.5648786,
+            "p05": 300.3464424,
+            "p50": 300.3644802,
+            "p95": 300.3683805,
+            "p99": 300.381585,
+            "max": 303.0123468,
+            "mean": 300.2038289
+          },
+          "atlas": 1024,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        },
+        {
+          "sha256": "62ff8d28a897b0f50548c7d020c030898d8daaa73e08f0980c4cc025b25a2302",
+          "triangles": 34412,
+          "vertices": 53867,
+          "bytes": 3758380,
+          "validatorSHA256": "2719115846f3f53def7aae03a601fe5cfb8c6cc8189a50724dc88c3b695d4bca",
+          "uvSHA256": "fd92db072179f124f9661607b0e9eb1e4e49f678ec290991817abbd83812ef05",
+          "groupsSHA256": "031121755868df5434a5a1e94498c8469685fcc24e90d6348e65f70f327b2d98",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 292.6737107,
+            "p05": 303.1279097,
+            "p50": 303.1364352,
+            "p95": 303.1383987,
+            "p99": 303.1599571,
+            "max": 304.786055,
+            "mean": 303.0084878
+          },
+          "atlas": 1024,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        }
+      ],
+      "submission": "da81b96ce778ae3d3ddce3e045760045ceebb10895d998f961868eb422c4dd2d",
+      "report": "c9dc065f3bb52dc7f1719d85490834cfb90fb9e88725824696fa6f316280452c",
+      "detail": "e210299ef0cde4d8b6997a0e62f96c1cb7c932ffc2bdb320b08bf9b338f8effd"
+    },
+    {
+      "number": 7,
+      "target": "Mechanical adding machine",
+      "artist": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 7,
+        "views": 1,
+        "uncached": 35056,
+        "output": 8984,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "judge": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 2,
+        "uncached": 18133,
+        "output": 882,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "critic": {
+        "quality": "below",
+        "scores": {
+          "form": 3,
+          "assembly": 3,
+          "finish": 2,
+          "detail": 3,
+          "game": 3
+        },
+        "comparison": "The bowed pull bar, clipped stylus and aligned register give the machine a clear silhouette and hierarchy. The bottom edge meets the ground shadow convincingly. The weakest area is finish. At equal size Relay shows directional brushing on the handle, fine housing grain and abrasion along the base. Here the broad painted panels look flat and the scattered chips read as isolated spots. The difference is visible at portfolio scale.",
+        "reverse": "The rounded rear cover has four corner fasteners and a separate raised instruction plate with its own four fixings. A narrow metal layer shows between the shells along the side. Two clips hold the stylus clear of the base.",
+        "surface": "The rear plate shows horizontal grain and the brown stylus has a soft sheen between brass bands. In close view the steel tracks show fine striations and bright punched rims. A small chip below a brass stop contrasts with nearly pristine guide edges and uniform dark hole interiors. The top bar and grip show little localized polishing.",
+        "export": "Near retains the master's digits, red markers, clips and panel seams. At 320 pixels the secondary legends soften and the register rims become angular, but the readout and tracks remain distinct. At 150 pixels the openings simplify to diamonds and the lower trim disappears. The bar, stylus, pale register and alternating metal and painted strips still separate clearly.",
+        "blockers": [
+          "Sparse isolated chips and uniformly smooth contact edges leave the painted housing and handled parts visibly less convincing than the benchmark."
+        ],
+        "lesson": "Check the hero view at portfolio size and make sure edge abrasion and grip polishing visibly follow contact points."
+      },
+      "studio": {
+        "studio07": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 1,
+          "uncached": 29042,
+          "output": 3579,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        },
+        "quality07": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 2,
+          "uncached": 15724,
+          "output": 773,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        }
+      },
+      "drafts": 6,
+      "rule": "From hero distance compare a frequently handled edge and a protected recess of the same material. Follow the hand path across the ridge with broken polish, directional fine scoring and pressure-dependent abrasion. Isolated chips on a smooth case do not establish use.",
+      "accepted": false,
+      "gates": [],
+      "previous": "f3b6c05646d0cf9e48f171c519dbe5e2a356874de2371f10f6a67507469113e8",
+      "geometry": "d5424f27d8cc991d01e721dae04a5a445683f20d36cd90658a402dc60e4b5ec7",
+      "levels": [
+        {
+          "sha256": "d928e3f964f84b71672720f2dbd05ae80a163f19b4f488cb672e248d3b3585c9",
+          "triangles": 69160,
+          "vertices": 102310,
+          "bytes": 9775816,
+          "validatorSHA256": "52a4c9ef93be65f155f11dec686e403edd5fb81b452dbd0aeafe67ef470c9781",
+          "uvSHA256": "2e0bbf01b87971c8960b78d9cd681bc6c05d4e542dd7013793b41cb68a4cb8ac",
+          "groupsSHA256": "669055dd124cacbb59755b7288cbec0d45052984bbd7a74a570eb170d70ce182",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 1743.3790121,
+            "p05": 1799.8086691,
+            "p50": 1799.8468506,
+            "p95": 1799.864112,
+            "p99": 1800.0041862,
+            "max": 1807.116552,
+            "mean": 1799.3740797
+          },
+          "atlas": 2048,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        },
+        {
+          "sha256": "cf8e7eac194291a6bc4292cb9482328520b09053913ac052fa6df81e18e3544a",
+          "triangles": 58796,
+          "vertices": 89645,
+          "bytes": 6098352,
+          "validatorSHA256": "a877900e43165ab9d657eee28e8fc4ceac6a84dc1ceaf24b81a375b08fe5b811",
+          "uvSHA256": "5c306c43b0615220d27658808dc0fc4cdca2a55e30e9e6ffe0df5e90dc88ae5f",
+          "groupsSHA256": "b39a5dc62c524d84a080f3685bf9453a1d17de7194c442abc9ab415a1a8c7b70",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 632.8926268,
+            "p05": 654.1908251,
+            "p50": 654.2067169,
+            "p95": 654.213434,
+            "p99": 654.2609758,
+            "max": 656.4384171,
+            "mean": 654.1422067
+          },
+          "atlas": 1024,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        },
+        {
+          "sha256": "d10eed91744af6d13bfcac73c469d8ea4f5999df40ba6bc981dbd14869bd959a",
+          "triangles": 51708,
+          "vertices": 81082,
+          "bytes": 5596016,
+          "validatorSHA256": "3f69654618d2a58a9610a3a10c0a9d20326f334ba07ed5ad063d253fba5ac413",
+          "uvSHA256": "73444423f944952e8cf9fc9fcb4e8b06064729198bdf321493e2c3bd381cfe1c",
+          "groupsSHA256": "987ab8b8d0343b3820d7bb197aa8c161e353921ce209a433bd053e6b072e3bb7",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 653.1172146,
+            "p05": 674.5705178,
+            "p50": 674.5808956,
+            "p95": 674.5883828,
+            "p99": 674.6183469,
+            "max": 677.8353454,
+            "mean": 674.5293661
+          },
+          "atlas": 1024,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        }
+      ],
+      "submission": "9750cece5edeac4ccf90465d9bc77b363fa3646b99ad360011fe7a320f26d570",
+      "report": "65bbb2855bc9ab7ba0bf7fec053adae323d91c89248c354df90e080a1dc3b0af",
+      "detail": "7a2f3c69339dfe2bd46e82767dae942095845ba35a1523db845eeb0f6b9e7bc5"
+    },
+    {
+      "number": 8,
+      "target": "Vintage aviation artificial horizon indicator",
+      "artist": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 6,
+        "views": 1,
+        "uncached": 29623,
+        "output": 5861,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "judge": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 2,
+        "uncached": 18249,
+        "output": 809,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "critic": {
+        "quality": "below",
+        "scores": {
+          "form": 3,
+          "assembly": 3,
+          "finish": 2,
+          "detail": 3,
+          "game": 3
+        },
+        "comparison": "The stepped bezel and crisp dial hierarchy hold up alongside Relay's recessed display and control surrounds. Finish is weakest. Relay's fine casing grain and abrasion along the lower bumper make handling credible. Here the barrel has broad cloudy reflections and isolated brown spots that read as applied stains.",
+        "reverse": "Stepped collars capture the cylindrical shell between the mounting flange and screwed rear cap. Two hollow brass fittings have hex flats and dark seating rings above a framed serial plate.",
+        "surface": "The close view shows bright machined ridges on the knob and a mottled scrape on the left flange. The grip and rim beside it look pristine. Similar small patches interrupt otherwise smooth paint around the bezel and across the barrel.",
+        "export": "Near preserves the master's pitch numerals, knob ridges and layered rings. At 320 pixels the numerals disappear and the model stamp softens, but the ladder and orange wings remain distinct. At 150 pixels the stamp drops out and the hub becomes polygonal. The mounting ears, knob, dark rim and tilted horizon still read clearly.",
+        "blockers": [
+          "Repeated spot-like wear on the barrel and bezel lacks corresponding abrasion at exposed edges and the grip, making the finish less convincing than Relay's."
+        ],
+        "lesson": "Trace likely contact paths and check at presentation size that wear follows those edges and grip surfaces."
+      },
+      "studio": {
+        "studio08": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 2,
+          "uncached": 26758,
+          "output": 2888,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        },
+        "quality08": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 2,
+          "uncached": 21267,
+          "output": 1805,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        }
+      },
+      "drafts": 9,
+      "rule": "Avoid repeating spot-like stains across housings and bezels. Match wear to reach, material and edge direction. At presentation size the control ridges must show more use than the adjacent sheltered recess.",
+      "accepted": false,
+      "gates": [],
+      "previous": "911ff66b1d474861ee406714a3a43c37eef062583f484e43bf8745ffd1e0d908",
+      "geometry": "48dc7d10a27fae9cfd2969f9dccae49eb46efd688ece4a3e9411fb0179ac211c",
+      "levels": [
+        {
+          "sha256": "e6ce8eb9ad399807fbf1e85831d0849ca8718a56a3a56c089b1bdc632ca1d2c7",
+          "triangles": 30232,
+          "vertices": 41408,
+          "bytes": 5261320,
+          "validatorSHA256": "4049e342e9ba2c9a0a65423ef82578babdf7c0602fa61dbe8ccbf456e4c90455",
+          "uvSHA256": "73529bdfc25ca9d4f0258de8db508fde274a2f0a3e270964b446cdcab002771e",
+          "groupsSHA256": "8aa4bd618d3c92bfa7b4f0b211b187d16fbf2357b45c8f0bf91f9cde4b3e831e",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 2959.4649645,
+            "p05": 2987.7694074,
+            "p50": 3054.2466203,
+            "p95": 3054.263058,
+            "p99": 3054.2924447,
+            "max": 3070.348978,
+            "mean": 3041.4468668
+          },
+          "atlas": 2048,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        },
+        {
+          "sha256": "594c0ffb8e6fad417365b0f137770339f6d9a3c5c3eab6396d6f18adfa771193",
+          "triangles": 21764,
+          "vertices": 30476,
+          "bytes": 2494248,
+          "validatorSHA256": "c1050e9bab392b416360ab17e0c1c1425bf905d7dd09b9f7bbf1ff33b1acf378",
+          "uvSHA256": "1dd7fc0dd9f5f802a23a769b09009604e3263ad2d9f15de54daf9c8b4ae664b8",
+          "groupsSHA256": "03743dd3bf8e7bee0c3e61fd5852507247f346c31a5165d130495e585dc70c68",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 1328.3882856,
+            "p05": 1339.6873313,
+            "p50": 1369.494878,
+            "p95": 1369.5027751,
+            "p99": 1369.5179212,
+            "max": 1371.8313324,
+            "mean": 1364.1892701
+          },
+          "atlas": 1024,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        },
+        {
+          "sha256": "3648d989ad562fb026474fef85ab4e2e45e2fb08cdc6b1fe7fb8b2e4f4e9cab0",
+          "triangles": 18364,
+          "vertices": 26782,
+          "bytes": 1681396,
+          "validatorSHA256": "95e653a001aa41cad830b1e973a91c5a9cf9cc71f58bdc0eb1234e79cdd99734",
+          "uvSHA256": "5424903eea01fefeb046bdb8a28c8650a28e4e453a66c4c97252ee64726aac86",
+          "groupsSHA256": "5a01d8323bae32a97702ae72ffcbcf103eb161de0c7c3c277390de6db1bef2b0",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 418.1450939,
+            "p05": 426.9019702,
+            "p50": 431.0650326,
+            "p95": 431.0683724,
+            "p99": 431.0737211,
+            "max": 432.0963225,
+            "mean": 429.7302362
+          },
+          "atlas": 512,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        }
+      ],
+      "submission": "28b2b1df5f8f9468337193fb0ca774441885cf3838a80546bc846b34bc4bb1ee",
+      "report": "6fd708475d85d78bb53bcf2dea512a5e3dcd0a38541522085b2d7b6760648b13",
+      "detail": "38e87d0c9985ee915a257d31c546887dd6fe9b0529bd9c8fc31ac4fb70e10a9e"
+    },
+    {
+      "number": 9,
+      "target": "Portable two-way maritime radio",
+      "artist": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 21,
+        "views": 1,
+        "uncached": 30219,
+        "output": 6823,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "judge": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 3,
+        "uncached": 18377,
+        "output": 916,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "critic": {
+        "quality": "below",
+        "scores": {
+          "form": 3,
+          "assembly": 3,
+          "finish": 2,
+          "detail": 3,
+          "game": 3
+        },
+        "comparison": "The tapered aerial, stepped collar and nested display bezel hold up alongside Relay's handle mounts and instrument surrounds. The feet sit convincingly in the contact shadow. Finish is weakest. At equal height Relay still shows brushed metal, grained panels and abrasion along the lower bumper. The radio reads as smooth molded plastic across nearly every surface, especially the broad clip and keypad.",
+        "reverse": "Four bright fasteners frame a separate dark back panel. The clip pivots between two lugs on a visible pin and flares outward between paired rib banks. A small specification plate sits below it. The side seam runs past a raised microphone cover and a ribbed grip.",
+        "surface": "The close view shows faint mottling above the screen and a small scuff beside the orange key. The metal collar catches a sharper highlight than the rubber aerial. The key faces, grip ridges and shell corners remain uniformly clean, with little visible grain or localized hand polish. A small bright patch on the clip bend is the main wear cue on the back.",
+        "export": "Near closely matches the master including the screen layout, key legends and grille supports. At 320 pixels the secondary lettering softens and the plus and minus marks disappear, but the channel number and priority key still lead. At 150 pixels the display retains only the number and the keys lose their legends. The aerial, knob, contrasting side switch, two key rows and dark speaker block retain their hierarchy.",
+        "blockers": [
+          "The smooth, nearly uniform finish across the grip, keys and clip leaves the handling surfaces visibly cheaper than Relay at portfolio scale."
+        ],
+        "lesson": "Check the hero view at delivery size and require visible changes in sheen between frequently touched ridges and sheltered recesses."
+      },
+      "studio": {
+        "studio09": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 3,
+          "views": 1,
+          "uncached": 31084,
+          "output": 5770,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        },
+        "quality09": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 1,
+          "uncached": 23552,
+          "output": 1491,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        }
+      },
+      "drafts": 4,
+      "rule": "Inspect actual contact on the raised keys, clip and grip crests in the hero view. Preserve the difference between rough sheltered grain and broken directional rubbing where fingers slide. A material assigned to the backing alone will not reach the ribs.",
+      "accepted": false,
+      "gates": [],
+      "previous": "cc4ec4d79eb749e51f62f097c0b041515a557d1b48e346454b99e16e08098a7b",
+      "geometry": "eef6abc90a95047c553b81a53fbeb69bb2abc6a6ca8f6b440103f3c5ce02ef32",
+      "levels": [
+        {
+          "sha256": "d21c3a44b352c936ccf40cc113d9294ba4b9ccd41afe953c4b98c43aef60fdf0",
+          "triangles": 41832,
+          "vertices": 58377,
+          "bytes": 7233096,
+          "validatorSHA256": "5d57b555175308b154e9c2786cc47499717a18d9c1be93bf07cc9bac88365603",
+          "uvSHA256": "3dbbac9860821bec93c799fb3481edeb6befc96d65443354b7a964881a4cb97e",
+          "groupsSHA256": "28e25b99585889adc3c640e0ee1dbb570ca2ec412fccd5c3bca88d21738ddafe",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 3216.0511536,
+            "p05": 3294.3646754,
+            "p50": 3319.6471242,
+            "p95": 3319.6686823,
+            "p99": 3319.7834391,
+            "max": 3336.1400995,
+            "mean": 3316.7281576
+          },
+          "atlas": 2048,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        },
+        {
+          "sha256": "225c0b8742bf6a447bc800d71c2abb53a8bc388d5bf82fe245a6661a0ac0c4d0",
+          "triangles": 23072,
+          "vertices": 33829,
+          "bytes": 2921444,
+          "validatorSHA256": "d44cb218a5f3818b641ed0630b50851df696fbc1cd2cc627958db3bd62b07509",
+          "uvSHA256": "c26a0598bd2f8a04d3b75bfa78daa278b1342d34c3e50b9f8536c85e43eca5ed",
+          "groupsSHA256": "605b01b56f29f2158bcfcd102b1c0175c4cec18a6de1e57f3e177ccd229c0769",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 1340.0069582,
+            "p05": 1382.0270553,
+            "p50": 1382.1078734,
+            "p95": 1382.1185457,
+            "p99": 1382.1557335,
+            "max": 1384.4134367,
+            "mean": 1381.2037617
+          },
+          "atlas": 1024,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        },
+        {
+          "sha256": "5999211a253bc1f0cd3b20a8007ce8743ae474449f9972f6c686a4ae6740ae14",
+          "triangles": 20188,
+          "vertices": 30801,
+          "bytes": 1922480,
+          "validatorSHA256": "031fa136a29c8c0dc19522827c4b9d8262c318bf9f4b53aa6196790a5790cf1b",
+          "uvSHA256": "6f6e439e72ded7d3b80bf105920a496e756659a8bb9f392c957eadf4980d8ca6",
+          "groupsSHA256": "124a752d547e7ec26185f11d0dcd44b959d6c32fc11bb22b16a2e41ff4d8c2e8",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 262.7302467,
+            "p05": 271.6131937,
+            "p50": 271.6380524,
+            "p95": 271.6424568,
+            "p99": 271.6617844,
+            "max": 272.2629865,
+            "mean": 271.4766507
+          },
+          "atlas": 512,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        }
+      ],
+      "submission": "d40d6f409147295d0ad2bba4955220c60ec6ed5c330e4db32e61d1b6a47e4ed5",
+      "report": "b9684131da1ed7a1c4c92ee2e78c46cb3adde0abec21dae635e317e760372fbd",
+      "detail": "c5f0ceda91f9d2e9dd9d96f57eec19359d176e46b9e9a71ddfbf683547d1747f"
+    },
+    {
+      "number": 10,
+      "target": "Valve guitar amplifier head",
+      "artist": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 6,
+        "views": 5,
+        "uncached": 31997,
+        "output": 7341,
+        "completed": true,
+        "efforts": [
+          "low"
+        ],
+        "viewEvidence": "Image-bearing tool results including reference or draft boards"
+      },
+      "judge": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 2,
+        "uncached": 18521,
+        "output": 935,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "critic": {
+        "quality": "below",
+        "scores": {
+          "form": 3,
+          "assembly": 2,
+          "finish": 2,
+          "detail": 3,
+          "game": 3
+        },
+        "comparison": "The recessed face, clear dial hierarchy and grounded feet hold up beside Relay. Assembly is weakest. Relay's corner guards wrap tightly around the shell and its handle pivots have nested collars and recessed drives. Here the corner tabs stand proud with exposed gaps and the handle bends abruptly into flat clamps. The repeated smooth domes give the hardware a toy-like appearance at equal width.",
+        "reverse": "Five glass valves sit behind four horizontal bars between ribbed metal blocks. The lower panel has a recessed inlet, slotted fuse caps and grouped jack sockets. On the side, the raised frame rails stop short of one another, leaving open joints at the corners.",
+        "surface": "The close view shows fine streaks on the rail, a glossy red lens and a small rub above the first dial. The cabinet has uniform cloudy mottling and the bottom rail has a thin jagged strip of exposed colour. The grip and switch surrounds show little local change in sheen compared with Relay's rubbed grip and irregular bumper abrasion.",
+        "export": "Near matches the master closely down to the scale marks and rail reflections. At 320 pixels the grain softens and the small switch legends disappear, but the dial row and lamp remain distinct. At 150 pixels the simplified knobs retain their pointers and spacing. The handle arch, dark cabinet, bright trim and pale control strip remain separate.",
+        "blockers": [
+          "Open corner joints and projecting tabs interrupt the cabinet outline on both faces.",
+          "Uniform mottling and sparse contact wear leave the broad surfaces looking less convincingly finished than the reference."
+        ],
+        "lesson": "Check each corner from both oblique views and require a continuous guard contour with no daylight between adjoining pieces."
+      },
+      "studio": {
+        "studio10": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 1,
+          "uncached": 26239,
+          "output": 3845,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        },
+        "quality10": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 3,
+          "uncached": 36100,
+          "output": 4307,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        }
+      },
+      "drafts": 11,
+      "rule": "Trace each corner joint on both oblique views. Use one continuous folded guard with depth, return and mount detail. Eliminate daylight and abrupt stops at hardware interfaces.",
+      "accepted": false,
+      "gates": [],
+      "previous": "47e3b4026b7b16adf22cdcc81db5ff06262ee5a8bc5d6897c06108aee19e4e61",
+      "geometry": "faf8ab5e4fd9877e2bee382b4b6ed71f8e87463972245aa7821fc4b0d41fe79d",
+      "levels": [
+        {
+          "sha256": "1fff7fbf4cfb65464ed488c566f8773db641b36166853db895c3a82a28370420",
+          "triangles": 63688,
+          "vertices": 100523,
+          "bytes": 10409412,
+          "validatorSHA256": "5a9e23b789ab5352f876c145ba6b6377b2369aa981832d5876fc0fdd44770b8d",
+          "uvSHA256": "0e5372ec80427baaa48d97260bee55d4a34f89cc4abc9fca8c70064e14a2d89f",
+          "groupsSHA256": "85965a96d8c088417c8ea0581f18c7044e8b0979b9aa9a1289ec414fc3303a82",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 596.218261,
+            "p05": 618.3524591,
+            "p50": 618.4574002,
+            "p95": 618.4611709,
+            "p99": 618.4845493,
+            "max": 623.6416465,
+            "mean": 618.0093655
+          },
+          "atlas": 2048,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        },
+        {
+          "sha256": "a445b6f72e1ce895110b12801c3787d7f064990e1d661194dd5e896c6d140d96",
+          "triangles": 44080,
+          "vertices": 73213,
+          "bytes": 5280648,
+          "validatorSHA256": "edb5811ebd8bf5b70ccc9bcb3ae29928ea0654005b05cbc738ea45ed59cddf32",
+          "uvSHA256": "b3ffe5e571e85feefc86a1cb9d9d7b6992238711a68f1aa711e6593a9e26b711",
+          "groupsSHA256": "427ae127eb5a33064460eb84ce6715c56e6440d540072fcf95bb7c9078a0dc6a",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 221.4376361,
+            "p05": 229.7637901,
+            "p50": 229.7763324,
+            "p95": 229.7782589,
+            "p99": 229.7926208,
+            "max": 232.8037296,
+            "mean": 229.6576896
+          },
+          "atlas": 1024,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        },
+        {
+          "sha256": "5bc6a353f2c168cbd2190952acc40cbc7d0817fddcc6cb6be907f54c88533a2a",
+          "triangles": 27432,
+          "vertices": 43250,
+          "bytes": 3449060,
+          "validatorSHA256": "0d5ba88b0a6f9a6be7f45a41e6d6eaa3bac94df7455a93a0975c23446a517cf0",
+          "uvSHA256": "0d0bf0f2c27954a96ab22fb2ee59045e7f715160d07f61876d6b2bb8530a16e6",
+          "groupsSHA256": "c261b15563e765d2a08eef2ca94ab90c4be87502be6a8f374035177f432ac51c",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 225.7459166,
+            "p05": 233.7854284,
+            "p50": 233.7907564,
+            "p95": 233.7930304,
+            "p99": 233.8049576,
+            "max": 234.6843464,
+            "mean": 233.7025826
+          },
+          "atlas": 1024,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        }
+      ],
+      "submission": "5da9311fdfe2ae8be21fea3b3f49f2892cb0a5af47dd4c064e00fc5e93d8dfcc",
+      "report": "825abe8b5cbf664852d6e3340a6bf8d597ebbeecf52efb8942ede2ae28adb51f",
+      "detail": "a17f2364b841fd1dfb2a6eca49f2756b679101b16038b1d845e03cbf2f4d1c77"
+    },
+    {
+      "number": 11,
+      "target": "Portable light meter",
+      "artist": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 7,
+        "views": 1,
+        "uncached": 23324,
+        "output": 5371,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "judge": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 2,
+        "uncached": 18255,
+        "output": 933,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "critic": {
+        "quality": "below",
+        "scores": {
+          "form": 3,
+          "assembly": 3,
+          "finish": 2,
+          "detail": 3,
+          "game": 3
+        },
+        "comparison": "The balanced dome and dial, clear reading and stepped button surrounds hold up beside Relay's control panel. Both objects sit convincingly on their contact shadows. Finish is the weakest area. At equal height Relay's brushed handle, fine case grain and irregular base abrasion give each material a distinct response to light. The meter's broad cloudy patches and flat display make it look materially cheaper.",
+        "reverse": "Four bright crosshead screws seat in dark collars around a raised battery cover with a perimeter lip, polarity marks and three thumb ribs. The side grip splits neatly along the shell seam. The orange switch sits on a dark pad across that seam.",
+        "surface": "The close view shows a satin metal collar around the matte dome and fine scratches on the left of the dial. The screen has an almost uniform mint surface right up to the bezel. Both dark keys show very similar pale thumb patches. Long straight scratches and diffuse pale smears repeat along the lower front and rear edges, with little fine grain between them.",
+        "export": "Near matches the master closely, including the dial ticks, legible legends and shell seam. At 320 pixels the collar becomes slightly angular and the case grain coarsens. At 150 pixels the ticks disappear and the rings become polygonal, but the dome, dark dial, bright display, three keys and orange side switch remain distinct within the rounded silhouette.",
+        "blockers": [
+          "Repeated cloudy wear and straight edge scratches read as applied marks rather than contact abrasion. The featureless display surface reinforces the flat printed appearance at portfolio size."
+        ],
+        "lesson": "Check adjacent touch surfaces at presentation size and vary the wear until each contact patch has a distinct outline."
+      },
+      "studio": {
+        "studio11": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 2,
+          "uncached": 28359,
+          "output": 2845,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        },
+        "quality11": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 2,
+          "uncached": 29922,
+          "output": 3527,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        }
+      },
+      "drafts": 7,
+      "rule": "Use a distinct direction, pressure and extent for neighbouring control wear. Thin display optics need a rim, a readable substrate and a restrained reflection that differs from the surrounding case.",
+      "accepted": false,
+      "gates": [],
+      "previous": "89fa9126a91ea1973cb8fa9a4ca0a8e47431de7753ea6d3d0635634d6dcefc13",
+      "geometry": "6ffdfa337b4377b0c67bfd0fc6a15288096b1940aaadd7e354077f24d08accc9",
+      "levels": [
+        {
+          "sha256": "c757dbea1800d75ac3253899123815b3e83a0a7d7e64c96e7b4bd214237b9d58",
+          "triangles": 27504,
+          "vertices": 39629,
+          "bytes": 9317660,
+          "validatorSHA256": "987f1e6cab0e383c8698160ae09aa7cb965df1e40a97df9e6acef1bda89bae50",
+          "uvSHA256": "158514ffbdef3bf2a1abab3e436694fbd44223dded3f7bbbc773d0fb54caf489",
+          "groupsSHA256": "ff6a599e2731eab8fbf5e7cd48ad9847a4e9cbe2190770b9858d96b25c3eb8f1",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 5224.0401726,
+            "p05": 5363.0470913,
+            "p50": 5386.1145049,
+            "p95": 5386.1256195,
+            "p99": 5386.1864515,
+            "max": 5395.9587737,
+            "mean": 5382.1293296
+          },
+          "atlas": 2048,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        },
+        {
+          "sha256": "928dce5fd6c7c217d34359719ede99c62a598e04625005bcdfa78f35d99ae0d4",
+          "triangles": 23992,
+          "vertices": 36427,
+          "bytes": 3738720,
+          "validatorSHA256": "eef1690f837ff5f9858b6d576bcd24444b61ded2e5f67ec48d33fcf03c39e892",
+          "uvSHA256": "494ed520501f7e16fe0126bd3abd6b1fe1eb4ed1358d61f417848caa79d7463d",
+          "groupsSHA256": "864eee0d23da1763dfc1c5dbee82ddfb586ccb7fd3843d8a8e64ff15657ad160",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 2294.5229717,
+            "p05": 2356.4091665,
+            "p50": 2366.5414474,
+            "p95": 2366.5469095,
+            "p99": 2366.5714459,
+            "max": 2370.5971677,
+            "mean": 2364.7665608
+          },
+          "atlas": 1024,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        },
+        {
+          "sha256": "1351339cb4033f9ffe95a48a6328361c17361d3ebde783408ded3bf0986dc583",
+          "triangles": 20356,
+          "vertices": 32340,
+          "bytes": 2144432,
+          "validatorSHA256": "e507dc9d4d9b4a10401f49558400af09e51f2ddbff6fadc64eca96ee51e18f65",
+          "uvSHA256": "b589b6081dc7fddb29ab93e1a2f178df179416c00a03c96bf96c354ce8cd1e11",
+          "groupsSHA256": "92db3c673096c351544e90befc4db9719071cfe4cc13f5c59fd226197512e5c3",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 715.7111457,
+            "p05": 737.9793715,
+            "p50": 738.0018817,
+            "p95": 738.004673,
+            "p99": 738.0139474,
+            "max": 740.0339544,
+            "mean": 737.5537079
+          },
+          "atlas": 512,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        }
+      ],
+      "submission": "5838ff6be4355b1b87de2b49a7c8ce47abc86f7ca4f83016f1653105fb82d09a",
+      "report": "db5193d1c5247ad50623e9f37b660d789fbd209efe28468041391d9c495a8153",
+      "detail": "f9b6d672e242cee15748a7cbb1e8aebf790e8d4d779c76001454398399760565"
+    },
+    {
+      "number": 12,
+      "target": "Mechanical parking meter",
+      "artist": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 12,
+        "views": 1,
+        "uncached": 35811,
+        "output": 7781,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "judge": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 3,
+        "uncached": 18360,
+        "output": 886,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "critic": {
+        "quality": "below",
+        "scores": {
+          "form": 3,
+          "assembly": 3,
+          "finish": 2,
+          "detail": 3,
+          "game": 3
+        },
+        "comparison": "The dial, crank and lock read as clearly as Relay's display and controls. The collar sits firmly in its shadow. Finish is weakest. Relay's handle carries continuous brushed highlights around its bends and its housing has subtle grain. Here the dominant bezel has straight horizontal streaks across the arc and the casting has conspicuous mottling across broad faces. The result looks cheaper at equal size.",
+        "reverse": "The rear scale reverses direction to match the opposite view of the pointer. A raised schedule plate has four corner fasteners and a narrow shadow. The side shows a continuous split around the head and a tapered shoulder leading into the rounded lower shell.",
+        "surface": "Chips concentrate at the lower door edge, lock and collar. The close view shows vertical brushing on the slot plate and crank, a bright rubbed lower slot lip and a small scuff on the dark grip. The bezel has a speckled highlight and the painted grain remains equally prominent away from contact areas.",
+        "export": "Near matches the master closely down to the hinge gaps and grip pin. Middle softens secondary lettering and drops small fasteners while retaining the scale and arrow. Far facets the rim and reduces the tick count, but the round head, pointer, slot, projecting grip and contrasting metal against paint remain distinct.",
+        "blockers": [
+          "Straight streaks across the circular bezel and pervasive coarse paint mottling undermine the machined and cast finishes in both hero views."
+        ],
+        "lesson": "Check the highlight at four points around a machined ring and verify that the brushing follows the local tangent at each point."
+      },
+      "studio": {
+        "studio12": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 3,
+          "uncached": 14551,
+          "output": 2902,
+          "completed": true,
+          "efforts": [
+            "low"
+          ],
+          "viewEvidence": "Image-bearing tool results including reference or draft boards"
+        },
+        "quality12": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 5,
+          "uncached": 35366,
+          "output": 3598,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        }
+      },
+      "drafts": 11,
+      "rule": "Inspect the bezel in close view. Brushing should follow its machined shape and rain should break around ridges. Leave clean intact paint between contact zones and avoid uniform coarse mottling.",
+      "accepted": false,
+      "gates": [],
+      "previous": "2685e5e48bd4be5f1a129071683357db6564075371a144e5d4630444bcb30bc9",
+      "geometry": "2810b81a05c650326c02d17c6c98c7edc49e88f30ab28b2b52aab4c95ee2db4b",
+      "levels": [
+        {
+          "sha256": "c9d416db1ebea3d74ac56e579b71092053f45dbb8702d28c35eec95cec2e7c57",
+          "triangles": 48712,
+          "vertices": 71642,
+          "bytes": 9486744,
+          "validatorSHA256": "2bc02b3c611aafde0439afb805bccdae6a91134246ea621fe45e7c7d743949b2",
+          "uvSHA256": "691acdd1b6c2d56335d6650166e13fc5c13dc65329ad5145e0e133f0c556a065",
+          "groupsSHA256": "06166b47d16bc8af6e0d258d66597b1f1ad3d7152daa0240544520a44ec14a49",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 1349.5052036,
+            "p05": 1370.9421632,
+            "p50": 1394.9148508,
+            "p95": 1394.9203723,
+            "p99": 1394.9419996,
+            "max": 1400.2990571,
+            "mean": 1391.4106276
+          },
+          "atlas": 2048,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        },
+        {
+          "sha256": "10ece1a80fc60023d3c40cd190ead950b3eedb382ce12d2d88cdd990df9d2b02",
+          "triangles": 36072,
+          "vertices": 53625,
+          "bytes": 4209348,
+          "validatorSHA256": "7930346c1b3542e95fd913f15204067f4a3f6060f5a7844d4251229e6d063670",
+          "uvSHA256": "af3c76eaaf52400f67e68035e369dbe6018883a8af059a224818e6284352e550",
+          "groupsSHA256": "a05ba9339ade2b8422e376e796d220658fd1e2ad69353bb9cf51c2cf2fb0802b",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 574.1194777,
+            "p05": 582.7275989,
+            "p50": 592.9167388,
+            "p95": 592.9189966,
+            "p99": 592.9257521,
+            "max": 595.2940192,
+            "mean": 591.4933373
+          },
+          "atlas": 1024,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        },
+        {
+          "sha256": "a27aae0c4b79eb056b56efd3ceccd7026b2e4ea1e000c5cf9f63feb709555c6c",
+          "triangles": 15992,
+          "vertices": 23694,
+          "bytes": 2675360,
+          "validatorSHA256": "6de57de816ac1cc9804bef2551a133cbf010425eebd61f66767fe0af01a06099",
+          "uvSHA256": "19741a692d5076d86b8c51de0007b9d8149e880a714b015d8698fb8dd96f508d",
+          "groupsSHA256": "77c394ed5b594325a6c38cf0e2df7b1cbfd5524163b5b6b4ffd5361f6d3e0bc9",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 583.8245444,
+            "p05": 591.8575129,
+            "p50": 602.2066421,
+            "p95": 602.2090472,
+            "p99": 602.2155526,
+            "max": 604.403365,
+            "mean": 600.8585841
+          },
+          "atlas": 1024,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        }
+      ],
+      "submission": "6b46a2b7aa74462eccc1f2d8660e0f2c81187a145bb2492b6d2826959bfc833e",
+      "report": "cbd0683d8bd0b020b1cbb96a52b8dc155fcf096682728ad19c9f5947e1740ee4",
+      "detail": "9511d4075fa697247caea078424c95c4215e570a812218bf5e60704794cfd021"
+    },
+    {
+      "number": 13,
+      "target": "Rugged field audio recorder",
+      "artist": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 8,
+        "views": 1,
+        "uncached": 22706,
+        "output": 4860,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "judge": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 2,
+        "uncached": 18457,
+        "output": 936,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "critic": {
+        "quality": "below",
+        "scores": {
+          "form": 3,
+          "assembly": 2,
+          "finish": 2,
+          "detail": 3,
+          "game": 3
+        },
+        "comparison": "The twin grilles and clear stereo display give the recorder a strong silhouette and readable controls. Assembly is weakest. Relay's handle seats, pivot hardware and gasketed panels show how parts fit together. Here the microphone blocks and straight rear clip look stacked onto the housing.",
+        "reverse": "The brushed clip projects from a two-screw spacer and ends square over the ribbed battery cover. Four raised polarity tiles sit on the cover. Side grip ribs terminate abruptly against the smooth vertical rails. The feet cast convincing contact shadows.",
+        "surface": "The close view shows dark mottling around the bezel and patches on the key faces. The grip ribs and exposed feet retain uniformly clean highlights. Relay's worn lower bumper and brushed handle show more convincing differences between handling and abrasion.",
+        "export": "Near retains the master mesh pattern, screw slots and legends. At 320 pixels the grille tops flatten and secondary lettering softens, but the cages, display and red record button stay distinct. At 150 pixels the fasteners darken and the dial simplifies while the twin heads, screen, button row and metal collars remain clear.",
+        "blockers": [
+          "The rear clip ends flat against the cover with no visible entry flare or clearance for a belt.",
+          "The exposed grip and base edges lack the localized wear that makes the reference finish convincing."
+        ],
+        "lesson": "Check spring clips in profile and verify that a strip of fabric can enter beneath the tip."
+      },
+      "studio": {
+        "studio13": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 2,
+          "uncached": 29370,
+          "output": 3793,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        },
+        "quality13": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 2,
+          "uncached": 28932,
+          "output": 2933,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        }
+      },
+      "drafts": 7,
+      "rule": "Show the usable gap under each clip, the flared entry for a strap and a believable mounting point. A clip that ends flat on the cover needs a visible spring path or opening.",
+      "accepted": false,
+      "gates": [],
+      "previous": "8257baa7f9d294025b248a7c67f1c5f949a930ed434a557a308396c55c8e4b63",
+      "geometry": "4018f5f38800976f2549981d8700826e019977151825017291f9bd6fb72be054",
+      "levels": [
+        {
+          "sha256": "3850a7606dee80fbaf4794333bd2a7d50026c2f3a3739ea045620875e1b6828e",
+          "triangles": 55448,
+          "vertices": 80741,
+          "bytes": 10436092,
+          "validatorSHA256": "9ca2af0ea354cfaefa65b49c25cd8e37b267e00293b9d4ba0cbfa87987c94ac1",
+          "uvSHA256": "4cb64c1a91afcd72276c8c61b3b45a90c728109814fd4875834662df57683c06",
+          "groupsSHA256": "60db09ce02d00a08fc7417ddddcf5a663878c5f2cc5292822f4169cf767faaca",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 2592.6085557,
+            "p05": 2660.4810394,
+            "p50": 2676.9956754,
+            "p95": 2677.0201813,
+            "p99": 2677.0850995,
+            "max": 2692.3615567,
+            "mean": 2675.1658943
+          },
+          "atlas": 2048,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        },
+        {
+          "sha256": "aaf1de1cd54b0aeaa4c865b0f50ccad4e1a3cb6dceeb067cec6239e205efa581",
+          "triangles": 36472,
+          "vertices": 54658,
+          "bytes": 4413152,
+          "validatorSHA256": "dfea6e7ad22989b4d5eb9aaf7ca497270fcd19764608ed0f2fa9244b4bab913e",
+          "uvSHA256": "1d6f883326209dc0b96f606e3d74001bdf565794d63aa2210fd9bceef5a30a56",
+          "groupsSHA256": "eb2570d22983b14891dd13002bdfc19e315cdb621a683e9f7d91c16ff087761e",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 1017.23924,
+            "p05": 1049.7553618,
+            "p50": 1049.7827802,
+            "p95": 1049.7956898,
+            "p99": 1049.8182805,
+            "max": 1052.5640646,
+            "mean": 1049.2341004
+          },
+          "atlas": 1024,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        },
+        {
+          "sha256": "aefe150a59fa5c7b73e943d93a5c052ad813dd668e44b42c4f3a6c391b101313",
+          "triangles": 30868,
+          "vertices": 48026,
+          "bytes": 4058388,
+          "validatorSHA256": "2f50b247b02ac488bbb17c11add444e0681e78cce0afc706df73480906b5e107",
+          "uvSHA256": "91f0c1f29062ccb265c57547f889ae1ec3b77cb111a4f2f3e42194c208ba2ae9",
+          "groupsSHA256": "211fb3d6e364c032bffb638289679d2c250fcf490510af3c90f561fdca087af4",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 1020.2046246,
+            "p05": 1052.4511908,
+            "p50": 1052.4678735,
+            "p95": 1052.4782123,
+            "p99": 1052.5024064,
+            "max": 1055.9762449,
+            "mean": 1052.0983602
+          },
+          "atlas": 1024,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        }
+      ],
+      "submission": "24219adda936896e6b84d74c445d1836340e575a836c0b18a6fb8ef0757c4671",
+      "report": "20765a9765b9dbfad0584640cfddffb2fc13c7ab106c8e9aa6d97c2533710afa",
+      "detail": "4a67b32fcf920a8ad63049d4d8d74bb5f833f159ef37752354241edddf6befef"
+    },
+    {
+      "number": 14,
+      "target": "Bench soldering station",
+      "artist": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 17,
+        "views": 1,
+        "uncached": 39684,
+        "output": 8770,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "judge": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 2,
+        "uncached": 18254,
+        "output": 805,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "critic": {
+        "quality": "below",
+        "scores": {
+          "form": 3,
+          "assembly": 3,
+          "finish": 2,
+          "detail": 2,
+          "game": 3
+        },
+        "comparison": "The clear display, seated cable connector and grounded base hold up beside Relay. Finish is weakest. Relay's fine paint grain, brushed handle and worn grip distinguish materials at the same scale where the station's cloudy shell and smooth grip look toy-like. The blank domes on the front panel lack the recessed drives visible on Relay.",
+        "reverse": "The rear plate carries a framed three-pin inlet and horizontal louvers. Two bolted uprights support the hollow metal sleeve. The side has raised ribs between narrow seams.",
+        "surface": "The close view shows horizontal scrapes on the base corner and faint mottling on the faceplate. The dial rim, switch and ribbed handpiece look uniformly clean. The brass cleaner reads as a cluster of angular chunks.",
+        "export": "Near matches the master closely, including the cable loop and dial ticks. At 320 pixels the small legends soften and the collars become faceted. At 150 pixels the secondary lettering drops away while the display, dial, switch, metal sleeve and cable silhouette remain distinct.",
+        "blockers": [
+          "Coarse mottling across the shell and pristine touch surfaces weaken the material distinction.",
+          "Featureless front fasteners and chunky cleaner fill lack convincing small-scale construction."
+        ],
+        "lesson": "Check a close crop for visible drive recesses and localized wear where fingers contact the controls."
+      },
+      "studio": {
+        "studio14": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 7,
+          "views": 2,
+          "uncached": 28140,
+          "output": 2698,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        }
+      },
+      "drafts": 6,
+      "rule": "Inspect a close crop of fastener drives, woven or fibrous inserts and the keys. Limit coarse paint variation and leave localized abrasion where fingers touch the controls.",
+      "accepted": false,
+      "gates": [],
+      "previous": "6005caf959c9ed36296d676d104e6e9c5c22f21c474f51cd21f5fb8e4c90ae71",
+      "geometry": "93c9564dc04b9d67dce299595eff3fef6101f843f173ba2f4f8bd168f16bc37a",
+      "levels": [
+        {
+          "sha256": "aa9cc86129d113044126b8f045f1e72b3ef90e3f954cf92389e9bf606f65cb01",
+          "triangles": 28668,
+          "vertices": 41639,
+          "bytes": 6915328,
+          "validatorSHA256": "ea37e4cca5161a9a48d220224e6aef8ed42e1c24911e3dfbca22413372d3dd9d",
+          "uvSHA256": "a572194ca3cc2111628d87b97dc6604ee5f4609e778047d86f46e98929eeb02f",
+          "groupsSHA256": "f39d498672db88c74c073e988ca5824cd30cf70b3127ac2749578ce57e51052f",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 2011.0059282,
+            "p05": 2040.8668054,
+            "p50": 2076.5460313,
+            "p95": 2076.5560589,
+            "p99": 2076.5990511,
+            "max": 2084.8328192,
+            "mean": 2072.517857
+          },
+          "atlas": 2048,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        },
+        {
+          "sha256": "6a9a399cb7722e183f33a3b2cac946d4c598d63905ec1fddfa218e8aef818947",
+          "triangles": 23328,
+          "vertices": 34983,
+          "bytes": 3099452,
+          "validatorSHA256": "55e70ea57f6eab84106636472a4246c64c86addeb3412e2f32f2a9c9d017dda5",
+          "uvSHA256": "fd623460f6efaa9ca96b2b2630aca8186fab0a2f50977566ad1f8550251f1b24",
+          "groupsSHA256": "f71060eb4239bdf68fe08e6e14863784aeaeba51a1b5d7e421100bddd3ca3cde",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 848.4322602,
+            "p05": 867.5681802,
+            "p50": 876.0271132,
+            "p95": 876.0319356,
+            "p99": 876.0473772,
+            "max": 878.6634149,
+            "mean": 874.937271
+          },
+          "atlas": 1024,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        },
+        {
+          "sha256": "2226bc5f4e3639b7551ce3c2b448e8f0da7f8357695c1e3680bc2f52430b7b10",
+          "triangles": 20056,
+          "vertices": 32047,
+          "bytes": 2004732,
+          "validatorSHA256": "00174de7308e578ffe5f5712d49ddbb5a47a480971d5b77c606198d17ffc5982",
+          "uvSHA256": "712a72df2501cf152cd04455d60b8c1244a8a74f0853217ed6c11b1db3ee3dfe",
+          "groupsSHA256": "022d3fb3cac1bf96c685c19d6b7d5b5247ab6b50e8f44bac8e8dee2b92b6278b",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 212.0882635,
+            "p05": 218.3367759,
+            "p50": 218.9705801,
+            "p95": 218.9725496,
+            "p99": 218.9805659,
+            "max": 220.6712247,
+            "mean": 218.7749913
+          },
+          "atlas": 512,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        }
+      ],
+      "submission": "2e17a983170eea9c47211fd6fe92760110d918fec2080afaef467e730904b1eb",
+      "report": "8d1ad169501c53d445c4df140961947f23a43750e1a81cfc8b53afd5ff7a62b1",
+      "detail": "9787a92db1dc14a5f595b849953a0b825deb8c798a0738546144b2f775ef1e15"
+    },
+    {
+      "number": 15,
+      "target": "Mechanical panel chronometer",
+      "artist": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 3,
+        "views": 1,
+        "uncached": 35265,
+        "output": 9230,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "judge": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 3,
+        "uncached": 18204,
+        "output": 824,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "critic": {
+        "quality": "below",
+        "scores": {
+          "form": 3,
+          "assembly": 3,
+          "finish": 2,
+          "detail": 3,
+          "game": 3
+        },
+        "comparison": "The nested bezel, stepped hand stack and carefully spaced scales match Relay\u2019s interface craft. Finish is weakest. Relay\u2019s grip, handle and housing each catch light differently across their full length. Here the broad barrel reads as smooth plastic and the identical bright screw domes look stamped out beside Relay\u2019s distinct recessed fasteners.",
+        "reverse": "A dark collar seats the barrel against the mounting plate. Six slotted heads surround the stepped cover and two secure the circular identification plate. Every slot faces vertically. The reverse shadow meets the cover and lower plate corner.",
+        "surface": "The close view shows fine horizontal brushing on the brass winding rim, a nick at its lower left and crisp flutes behind it. The faceplate has fine mottling and isolated scratches. Heavy speckling along the bottom stops at a largely pristine bevel. The side highlight is featureless and the rear grain runs in broad dark bands.",
+        "export": "Near preserves the master\u2019s scale marks, hand inserts, knob ribs and contact shadows. At 320 pixels the missing ticks leave more empty space but both dials and the paired controls remain distinct. At 150 pixels the faceted rings and plain hands still separate from the dial, with the mounting outline and contrasting knob rims intact.",
+        "blockers": [
+          "The smooth barrel, uniformly polished fasteners and abrupt boundary between bottom grime and clean exposed edge make the housing look materially cheaper than Relay."
+        ],
+        "lesson": "Check a grazing highlight at presentation size and verify that grain and edge wear remain visible across the transition from face to bevel."
+      },
+      "studio": {
+        "studio15": {
+          "models": [
+            "gpt-6.2-sol"
+          ],
+          "web": 0,
+          "views": 2,
+          "uncached": 28079,
+          "output": 2645,
+          "completed": true,
+          "efforts": [
+            "low"
+          ]
+        }
+      },
+      "drafts": 8,
+      "rule": "Follow the highlight from the broad face across the bevel. Vary the edge rub with exposure and inspect the overlap between grime and bare substrate. Avoid a clean strip between a worn base and the rim.",
+      "accepted": false,
+      "gates": [],
+      "previous": "da0b32a82388aa45fc6b586828473c0e449bd2c59b9d9266f2af00b106bd8d0a",
+      "geometry": "67f5d27b3b8d8597f27a8196a3a69ac2e7b90c863c7703d536f16e3529924790",
+      "levels": [
+        {
+          "sha256": "58ddc9bc100dec16064559fb083ffeaac0e49aedb09050a7f16042cb49b526fa",
+          "triangles": 41508,
+          "vertices": 60858,
+          "bytes": 6657280,
+          "validatorSHA256": "f2fbb9131f23b09cfbf3b3dd55e215a58aa3d128715f102cdcb7ab2aad36f6a9",
+          "uvSHA256": "99213bd736ab1d69eb5f0d8294178beed6293210991d2183d9f79567eeca84fd",
+          "groupsSHA256": "f6ec27c207d9e3fbd9fd580ee524a1672dc8590d1007dbe7db177ae392dcdf5e",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 2813.6064667,
+            "p05": 2861.385126,
+            "p50": 2924.998753,
+            "p95": 2925.0145064,
+            "p99": 2925.0600638,
+            "max": 2988.5378702,
+            "mean": 2918.3117538
+          },
+          "atlas": 2048,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        },
+        {
+          "sha256": "f0ce58ffc6125b58684fac54ad38e695189b223c295e470a13f631a594afa6cf",
+          "triangles": 28368,
+          "vertices": 41052,
+          "bytes": 3107740,
+          "validatorSHA256": "0de9806c8da4dc6e31e0be861ebc73a12aa10dfcf4f8c504f3cab68e7de9a049",
+          "uvSHA256": "6b5556874b473e38ee2cd3e2ec0ff77f7b82b4d89fb4fd2cee7e90071630da22",
+          "groupsSHA256": "0fe4575733173be8c5c78fb01d59743031eaee63e7d572c7f67d5d7674c0f353",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 1243.8377059,
+            "p05": 1278.8029439,
+            "p50": 1306.5353107,
+            "p95": 1306.5434003,
+            "p99": 1306.5662272,
+            "max": 1331.5604866,
+            "mean": 1303.5773262
+          },
+          "atlas": 1024,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        },
+        {
+          "sha256": "4ebe43d4841dd66a14c59bd2b37295ec1bc7c3a6ca7f970c3e7f41421d39bf8c",
+          "triangles": 20368,
+          "vertices": 33001,
+          "bytes": 2013852,
+          "validatorSHA256": "db2e717d110cf111a14f03871470afa7d5099312216a092261b6a5213662d117",
+          "uvSHA256": "610600cd0fb8cdaf82ffc4e1c4fd5cdaa320d3b5129e3139dd38268c8f334fa4",
+          "groupsSHA256": "115cd4b73128a7dbff9c2dd7e940914985590b51f656d283fdcbf169dfeb1377",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 354.4580407,
+            "p05": 366.7015794,
+            "p50": 370.2763079,
+            "p95": 370.2793758,
+            "p99": 370.2903661,
+            "max": 396.2968753,
+            "mean": 369.6267947
+          },
+          "atlas": 512,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        }
+      ],
+      "submission": "546cae7a05e38fae32fea2ef6888061c9c90ac6ba0dc08dfd34982c88264bdd0",
+      "report": "0a2a613e18b8a49b887744bc5aa893356e119641da0e903b89e16a51097adfcd",
+      "detail": "1a17f1c531a9259cc729c66dc36214b680256a7555aa0935d61a93af0acf1f3f"
+    }
+  ],
+  "head": "98df089377c6ed44c52457d8764b2b87a0e82c6857cb269cc2a27cd40c838a49"
+}

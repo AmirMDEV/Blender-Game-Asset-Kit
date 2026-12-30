@@ -1,6 +1,14 @@
 # Changes
 
+## Gallery and agent quick start
+
+- Added the single-prop [agent instructions](START.md), a copyable prompt and the [setup guide](GUIDE.md). The review command now supports individual jobs outside a series.
+- Published 46 main versions and 199 working files in the searchable offline gallery. Added separate material, grey and wireframe renders, plus draggable splits and keyboard controls.
+- Added checks for model credits, file links, missing views and blank wireframes. Moved installation instructions out of the front page and updated the blind exercise packager.
+
 ## In progress · Instrument and prop benchmarks
+
+- Varied wear by part identity and retained a visible secondary grain scale in broad highlights. Kept the small relief in physical units and checked deterministic rebuilds.
 
 - Added an audit for closed deliveries during a live series. The archive verifier links each submitted source, verdict and game mesh to the recorded artist and independent critic.
 

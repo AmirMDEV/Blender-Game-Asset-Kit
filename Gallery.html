@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prop gallery · Blender Game Asset Kit</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:dark;font-family:system-ui,sans-serif;background:#161616;color:#f4f4f4;--line:#424242;--muted:#b9b9b9}
+body{margin:0}a{color:inherit;text-underline-offset:4px}button,input,select{font:inherit;color:inherit}
+button,select{cursor:pointer}button{border:0;background:none}
+button:focus-visible,input:focus-visible,select:focus-visible,a:focus-visible{outline:2px solid white;outline-offset:2px}
+header,main{max-width:1510px;margin:auto;padding-inline:clamp(16px,3.5vw,60px)}
+header{display:flex;justify-content:space-between;align-items:center;padding-block:16px;gap:12px;font-weight:600}
+header a{font-weight:400;font-size:14px;color:var(--muted)}
+main{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(294px,1fr);gap:clamp(24px,4vw,70px);padding-bottom:36px}
+section,aside{min-width:0;border-top:1px solid var(--line)}
+h1{font-size:clamp(22px,2.2vw,35px);letter-spacing:-.03em;line-height:1.16;margin:18px 0 8px}
+h2{font-size:18px;margin:18px 0 12px}
+p{line-height:1.5;color:var(--muted);margin:0;font-size:14px}
+#stage{position:relative;margin:16px auto 0;width:min(100%,68vh);aspect-ratio:1.13;overflow:hidden;isolation:isolate;user-select:none;--a:35%;--b:67%;background:#252525}
+#stage img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:fill;pointer-events:none}
+#stage[data-mode="layers"] #grey{clip-path:inset(0 0 0 var(--a))}
+#stage[data-mode="layers"] #wire{clip-path:inset(0 0 0 var(--b))}
+#stage[data-mode="final"] :is(#grey,#wire),#stage[data-mode="grey"] #wire,#stage:not([data-mode="layers"]) .drag{display:none}
+.drag{position:absolute;top:0;bottom:0;left:var(--a);width:44px;transform:translateX(-50%);touch-action:none;cursor:ew-resize;padding:0}
+.drag:last-child{left:var(--b)}
+.drag:before{content:"";position:absolute;top:0;left:50%;height:100%;width:1px;background:#fff;box-shadow:0 0 3px #0009}
+.drag span{position:relative;display:grid;place-items:center;width:32px;height:32px;border-radius:50%;background:white;color:#171717;margin:auto;font-size:22px;box-shadow:0 1px 4px #0005}
+.drag:focus-visible{outline-offset:-3px}
+nav{display:flex;align-items:center;justify-content:center;gap:clamp(12px,2vw,32px);margin:6px 0}
+nav button{min-height:44px;font-size:14px;padding:6px 0;color:var(--muted)}
+button[aria-pressed="true"]{font-weight:650;color:white;text-decoration:underline;text-underline-offset:6px}
+#caption{text-align:center;min-height:24px}
+dl{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:6px 20px;font-size:14px;border-top:1px solid var(--line);padding-top:14px;margin:14px 0}
+dt{color:var(--muted)}dd{margin:0;overflow-wrap:anywhere}
+.links{display:flex;gap:22px;flex-wrap:wrap;font-size:14px;margin-top:16px}
+input[type="search"],select{background:#202020;border:1px solid #606060;border-radius:5px;padding:10px 12px;width:100%;min-height:44px}
+.filters{display:flex;align-items:center;gap:12px;margin:10px 0}
+select{width:auto;max-width:50%;flex:1}
+label{display:flex;align-items:center;gap:6px;font-size:14px;min-height:44px;cursor:pointer}
+input[type="checkbox"]{width:18px;height:18px;accent-color:#dadada;margin:0}
+#items{margin-top:8px;max-height:calc(100vh - 270px);overflow-y:auto;scrollbar-color:#686868 #1c1c1c;padding-right:6px}
+#items button{display:flex;gap:14px;align-items:center;padding:11px 8px;width:100%;border-top:1px solid var(--line);text-align:left}
+#items button[aria-current="true"]{background:#303030}
+#items button[aria-current="true"] strong{text-decoration:underline;text-underline-offset:3px}
+#items button:hover{background:#252525}
+#items img{width:82px;height:72px;object-fit:contain;flex-shrink:0}
+strong,small{display:block}strong{font-size:15px;line-height:1.3;font-weight:550}
+small{font-size:12px;color:var(--muted);margin-top:6px;overflow-wrap:anywhere}
+#items button:focus-visible{outline-offset:-3px}
+@media(max-width:780px){main{display:flex;flex-direction:column;gap:30px}#stage{width:min(100%,64vh)}header{font-size:14px}#items{max-height:65vh}h1{margin-top:14px}nav{gap:18px}#caption{min-height:0}dl{gap:6px 12px}nav button{font-size:13px}header a{white-space:nowrap}}
+</style>
+</head>
+<body>
+<header>Blender Game Asset Kit <a href="https://followamir.com/">Amir Mansaray</a></header>
+<main>
+<section aria-labelledby="title">
+<h1 id="title" tabindex="-1"></h1>
+<p id="summary"></p>
+<div id="stage" data-mode="layers">
+<img id="final" data-ui-meaning="media" alt="Finished model">
+<img id="grey" data-ui-meaning="media" alt="Unpainted shape">
+<img id="wire" data-ui-meaning="media" alt="Wireframe of rendered triangles">
+<button type="button" role="slider" class="drag" aria-label="Final and grey split" aria-orientation="horizontal"><span aria-hidden="true">↔</span></button>
+<button type="button" role="slider" class="drag" aria-label="Grey and wireframe split" aria-orientation="horizontal"><span aria-hidden="true">↔</span></button>
+</div>
+<nav aria-label="Display"><button data-mode="layers" aria-pressed="true">Layers</button><button data-mode="final" aria-pressed="false">Final</button><button data-mode="grey" aria-pressed="false">Grey</button><button data-mode="wire" aria-pressed="false">Wireframe</button></nav>
+<p id="caption"></p>
+<dl id="roles"></dl>
+<div class="links"><a id="master">Open Blender file</a><a id="folder">View test files</a><a href="https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/main/docs/BENCHMARKS.md">Role index</a></div>
+</section>
+<aside aria-labelledby="heading">
+<h2 id="heading">Choose a model</h2>
+<input type="search" id="search" aria-label="Search props and versions" placeholder="Search props and versions">
+<div class="filters"><select id="group" aria-label="Model family"><option value="">All families</option><option>Astra</option><option>Sol</option><option>Luna</option><option>Unverified</option></select><label><input type="checkbox" id="working">Include drafts</label></div>
+<p id="count" aria-live="polite"></p>
+<div id="items"></div>
+</aside>
+</main>
+<script src="docs/gallery/data.js"></script>
+<script>
+'use strict';
+const by=id=>document.getElementById(id), stage=by('stage'), handles=[...stage.querySelectorAll('.drag')], cuts=[35,67];
+const modes={layers:'Drag the lines to compare the finish, shape and mesh.',final:'Final shows the colours, materials and wear.',grey:'Grey shows the same shapes under a plain material.',wire:'Wireframe shows the triangles Blender draws.'};
+function setCut(i,value){
+  const lo=i===0?4:cuts[0]+15,hi=i===0?cuts[1]-15:96;
+  cuts[i]=Math.max(lo,Math.min(hi,Math.round(value)));
+  stage.style.setProperty(i?'--b':'--a',cuts[i]+'%');
+  handles.forEach((h,j)=>{
+    h.setAttribute('aria-valuemin',j?cuts[0]+15:4);
+    h.setAttribute('aria-valuemax',j?96:cuts[1]-15);
+    h.setAttribute('aria-valuenow',cuts[j]);
+  });
+}
+handles.forEach((handle,i)=>{
+  setCut(i,cuts[i]);
+  handle.onpointerdown=e=>{handle.setPointerCapture(e.pointerId);e.preventDefault()};
+  handle.onpointermove=e=>{
+    if(!handle.hasPointerCapture(e.pointerId))return;
+    const r=stage.getBoundingClientRect();setCut(i,(e.clientX-r.left)/r.width*100);
+  };
+  handle.onkeydown=e=>{
+    const target={ArrowLeft:cuts[i]-2,ArrowRight:cuts[i]+2,Home:0,End:100}[e.key];
+    if(target!==undefined){e.preventDefault();setCut(i,target)}
+  };
+});
+by('caption').textContent=modes.layers;
+for(const button of document.querySelectorAll('nav button'))button.onclick=()=>{
+  const mode=button.dataset.mode;
+  stage.dataset.mode=mode;
+  by('caption').textContent=modes[mode];
+  for(const b of document.querySelectorAll('nav button'))b.setAttribute('aria-pressed',String(b===button));
+};
+let selected;
+const directory='docs/gallery/';
+const address=(type,p)=>'https://github.com/AmirMDEV/Blender-Game-Asset-Kit/'+type+'/benchmarks/'+p.split('/').map(encodeURIComponent).join('/');
+function choose(item,focus){
+  selected=item;
+  by('title').textContent=item.title;
+  by('summary').textContent=item.family+' · '+item.status;
+  for(const key of ['final','grey','wire'])by(key).src=directory+item.id+'/'+key+'.webp';
+  by('roles').replaceChildren();
+  for(const [role,value] of Object.entries(item.roles)){
+    const dt=document.createElement('dt'),dd=document.createElement('dd');
+    dt.textContent=role;dd.textContent=value;by('roles').append(dt,dd)
+  }
+  by('master').href=address('blob',item.key);
+  by('folder').href=address('tree',item.dir);
+  for(const el of by('items').children)el.setAttribute('aria-current',String(el.dataset.id===item.id));
+  history.replaceState(null,'','#'+item.id);
+  if(focus && matchMedia('(max-width:780px)').matches){by('title').focus({preventScroll:true});by('title').scrollIntoView({block:'start'})}
+}
+function draw(){
+  const query=by('search').value.toLowerCase().trim(),family=by('group').value;
+  const rows=window.galleryData.filter(a=>(by('working').checked||a.primary)&&(!family||a.family===family)&&(a.title+' '+a.key+' '+a.artist+' '+a.status).toLowerCase().includes(query));
+  by('count').textContent=rows.length?rows.length+' matching '+(rows.length===1?'model':'models'):'No results. Try a shorter name or include drafts.';
+  by('items').replaceChildren();
+  for(const item of rows){
+    const button=document.createElement('button'),img=new Image(),label=document.createElement('div'),name=document.createElement('strong'),detail=document.createElement('small');
+    button.dataset.id=item.id;button.type='button';button.onclick=()=>choose(item,true);
+    img.alt='';img.loading='lazy';img.src=directory+item.id+'/final.webp';img.dataset.uiMeaning='media';
+    name.textContent=item.title;detail.textContent=item.family+' · '+item.status;
+    if(!item.primary)detail.textContent+=' · '+item.key;
+    label.append(name,detail);button.append(img,label);by('items').append(button)
+  }
+  if(rows.length)choose(rows.includes(selected)?selected:rows[0],false);
+}
+for(const id of ['search','group','working'])by(id).addEventListener('input',draw);
+selected=window.galleryData.find(a=>a.id===location.hash.slice(1));
+if(selected&&!selected.primary)by('working').checked=true;
+draw();
+</script>
+</body>
+</html>

@@ -73,8 +73,35 @@ def start(root,targets,model=MODEL,baseline=None):
     kit.save(root/'Goal.json',goal)
 
 
+def add_targets(current,new):
+    check(new and all(isinstance(t,str) and t.strip() for t in new),'Empty queue extension')
+    joined=current+new
+    check(len({t.strip().casefold() for t in joined})==len(joined),'Repeated target')
+    return joined
+
+
+def extend(root,new):
+    check(not (root/'Frozen.json').exists(),'Series frozen')
+    goal,_,count=load(root)
+    check(count<NEEDED,'Streak complete')
+    add_targets(goal['targets'],new)
+    first=len(goal['targets'])+1
+    previous=sorted(root.glob('Queue-*.json'))
+    with (root/f'Queue-{first:05}.json').open('x',encoding='utf8') as f:
+        json.dump(dict(first=first,targets=new,
+                       previous=kit.sha(previous[-1] if previous else root/'Goal.json')),f,indent=2)
+
+
 def load(root):
     goal=kit.read(root/'Goal.json')
+    previous=root/'Goal.json'
+    for extension in sorted(root.glob('Queue-*.json')):
+        row=kit.read(extension)
+        first=len(goal['targets'])+1
+        check(extension.name==f'Queue-{first:05}.json' and row['first']==first
+              and row['previous']==kit.sha(previous),'Changed queue order')
+        goal['targets']=add_targets(goal['targets'],row['targets'])
+        previous=extension
     check((goal['model']==MODEL or goal['model']==SOL and goal.get('effort')=='low')
           and goal['benchmark']==anchor() and goal['rubric']==kit.sha(RUBRIC)
           and goal['consecutive']==NEEDED,'Changed standard')
@@ -129,7 +156,10 @@ def review(job,create):
     if create:
         folder.mkdir()
         text=RUBRIC.read_text(encoding='utf8')
-        if kit.read(job.parent/'Goal.json')['model']==SOL:
+        series=job.parent/'Goal.json'
+        if not series.is_file():
+            text=text.replace('final Luna critic','independent final critic')
+        elif kit.read(series)['model']==SOL:
             text=text.replace('final Luna critic','final GPT-6.2 Sol Light critic')
         (folder/'Readme.md').write_text(text+'\nTarget is '+
             (job/'Target.txt').read_text(encoding='utf8')+'\n',encoding='utf8')
@@ -204,7 +234,7 @@ def verify(root,*,audit=False):
 
 if __name__=='__main__':
     parser=argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('action',choices=('start','issue','review','close','verify','audit','status','freeze'))
+    parser.add_argument('action',choices=('start','issue','review','close','verify','audit','status','freeze','extend'))
     parser.add_argument('--model',choices=(MODEL,SOL),default=MODEL)
     parser.add_argument('--baseline',type=Path)
     parser.add_argument('folder',type=Path)
@@ -214,6 +244,7 @@ if __name__=='__main__':
     where=args.folder.resolve()
     if args.action=='start':start(where,args.args,args.model,args.baseline)
     if args.action=='freeze':freeze(where)
+    if args.action=='extend':extend(where,args.args)
     if args.action=='issue':issue(where,args.pipeline)
     if args.action=='review':review(where,True)
     if args.action=='close':close(where,*args.args)

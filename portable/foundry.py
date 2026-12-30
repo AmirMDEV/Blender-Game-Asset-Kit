@@ -128,6 +128,12 @@ def _clamp(socket):
     return socket
 
 
+def visible_pitch(span_mm):
+    # At 900 px draft width, a typical hero occupies about 680 px. Hold the
+    # secondary surface variation near four pixels. Keep fine relief physical.
+    return max(.32,min(2.,170./span_mm)) if span_mm and span_mm>0 else .54
+
+
 def _manufacture(f, process, rng, refined=False, direction='X'):
     pitch, variation, depth, _ = _PROCESSES[process]
     if process=='metal':
@@ -152,10 +158,26 @@ def _manufacture(f, process, rng, refined=False, direction='X'):
     if refined:
         # Microscopic grain alone disappears in a reduced atlas. Add a second,
         # resolvable scale of die texture or parallel tool marks, in mm.
-        spacing=tuple(.034 if axis==direction else .88 for axis in 'XYZ')
+        import craft
+        support=visible_pitch(getattr(craft,'product_span_mm',None))
+        spacing=tuple(support*.064 if axis==direction else support for axis in 'XYZ')
         f.p=_vector(f,'MULTIPLY',shifted,spacing) if process=='metal' else shifted
-        satin=f.noise(1. if process=='metal' else .54)
+        satin=f.noise(1. if process=='metal' else support)
         f.p=shifted
+        if process!='metal':
+            # Faint pigment variation remains visible outside the specular
+            # highlight. Multiplication preserves hue and linked base maps.
+            albedo=f.bs.inputs['Base Color']
+            mix=f.make('ShaderNodeMixRGB')
+            mix.blend_type='MULTIPLY'
+            mix.inputs[0].default_value=1.
+            if albedo.is_linked:
+                f.link(albedo.links[0].from_socket,mix.inputs[1])
+            else:
+                mix.inputs[1].default_value=albedo.default_value
+            gain=op('ADD',1.,op('MULTIPLY',satin,.56 if process=='cast' else .40))
+            f.link(gain,mix.inputs[2])
+            f.link(mix.outputs[0],albedo)
         delta=op('ADD',delta,op('MULTIPLY',satin,.24 if process=='metal' else .28))
         f.height(satin,.012 if process=='metal' else .034,.41)
     f.link(_clamp(op('ADD', base, delta)), rough)

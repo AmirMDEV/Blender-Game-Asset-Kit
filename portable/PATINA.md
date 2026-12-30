@@ -1,5 +1,7 @@
 # Automatic surface treatment
 
+The secondary finish scale targets roughly four pixels across each grain cluster in the 900-pixel draft. The fine relief remains in millimetres. A large or narrow shape can project differently. Inspect the actual 1,280-pixel review and baked game versions. Wear varies with part name and seed, so keep both stable during material comparisons. For adjacent keys, vary the travel and pressure as well as the noise pattern. A display needs a seated rim and a separate optical response. Inspect reflections at an angle.
+
 For a repeated hand motion, call `patina.track(grip, 'rubber', face='-Y', start=(.16,.63), end=(.72,.58), radius=4, seed=19)`. Choose the object the hand actually touches. Coordinates are normalized fractions in unsigned local axis order across the chosen face. The radius is in millimetres. Four samples locate the path on the mesh. A missed sample raises an error. A narrow hole between samples or a separate overlying part can still interfere. Use separate strokes on disconnected pieces. One call replaces the previous treatment on that object. A track omits floor dirt. Use `protected` to exclude a recess.
 
 The draft reports path counts, convex edge clusters and pieces that only received point contacts. These numbers diagnose placement. Inspect the actual hero image and a close view to decide whether the hand travel, support edges and original machining are visible after baking.

@@ -16,6 +16,21 @@ def example(i, accepted=True):
 
 
 class Consecutive(unittest.TestCase):
+    def test_append_queue_only(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            streak.start(root,[f'Case {i}' for i in range(5)])
+            head=kit.sha(root/'Goal.json')
+            streak.extend(root,['New item'])
+            with self.assertRaisesRegex(ValueError,'Repeated target'):
+                streak.extend(root,[' new ITEM '])
+            streak.extend(root,['Last item'])
+            self.assertEqual(streak.load(root)[0]['targets'][-2:],['New item','Last item'])
+            self.assertEqual(kit.sha(root/'Goal.json'),head)
+            p=root/'Queue-00006.json'
+            p.write_text(p.read_text()+' ')
+            with self.assertRaisesRegex(ValueError,'queue order'):streak.load(root)
+
     def test_audit_cannot_award_streak(self):
         with tempfile.TemporaryDirectory() as tmp:
             root=Path(tmp)

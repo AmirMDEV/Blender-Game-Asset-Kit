@@ -288,6 +288,9 @@ def auto(obj, process='coated', *, contacts=None, protected=(), seed=7,
     resolved=[]
     missed=[]
     from random import Random
+    from zlib import crc32
+    # A shared seed across a row of controls must not stamp the same wear map.
+    seed=crc32(obj.name.encode('utf8'),seed)
     rng=Random(seed)
     for i,(point,radius) in enumerate(contacts):
         hit,_,_,_=tree.find_nearest(Vector(point),radius)

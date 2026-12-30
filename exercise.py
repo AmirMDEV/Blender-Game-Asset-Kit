@@ -59,7 +59,11 @@ def prepare(mode, dest):
         output.parent.mkdir(parents=True, exist_ok=True)
         if mode == 'unfamiliar' and name=='README.md':
             # The full landing page links to completed work and replay commands.
-            install=(HOME/name).read_text(encoding='utf-8').split('## Install\n',1)[1]
+            guide=HOME/'GUIDE.md'
+            install=(guide if guide.exists() else HOME/name).read_text(encoding='utf-8')
+            _,marker,install=install.partition('## Install\n')
+            if not marker:
+                raise ValueError('Missing installation guide')
             setup=install.split('python kit.py doctor',1)[0]
             if setup==install:
                 raise ValueError('Missing end of install section')
