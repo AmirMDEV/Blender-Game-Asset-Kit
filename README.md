@@ -1,528 +1,396 @@
 # Blender Game Asset Kit
 
-![Relay power station, twin-lens camera and micrometer in finished, grey and wireframe layers](docs/gallery/cover.png)
+I’m Amir Mansaray. I build tools for artists. [followamir.com](https://followamir.com/) · [Follow me on Twitter for updates · @Increment_amir](https://x.com/Increment_amir)
 
-Give an AI agent the name of a real object. It finds photos, builds a 3D model in Blender, adds materials and wear, then makes three versions for a game.
+| **GPT-6.3 Astra · xhigh** | **GPT-6.2 Sol · low** | **GPT-6 Luna · medium** |
+|:---:|:---:|:---:|
+| [![Relay 04.2 · Field finish turnaround](docs/inspect/relay-field/spin.webp)](docs/inspect/relay-field/orbit.stl) | [![Twin-lens reflex film camera turnaround](docs/inspect/sol-02/spin.webp)](docs/inspect/sol-02/orbit.stl) | [![Morrow No. 7 · Micrometer turnaround](docs/inspect/morrow/spin.webp)](docs/inspect/morrow/orbit.stl) |
 
-I’m **Amir Mansaray**. I build tools for artists and enjoy photography. I made this kit to see how closely an AI can match a real object, and to show where it still needs help. [@Increment_amir on X](https://x.com/Increment_amir) · [followamir.com](https://followamir.com/)
+**[Download models](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/releases/tag/models-1)** · **[Production kit + gallery](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/releases/tag/v1.7.0)** · [All versions](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/releases)
 
-## Make your first prop
-
-Give your agent access to this private repo and a computer where it can run Blender. Copy the prompt below and change the last line.
+## Give your agent a prop
 
 ```text
 Open https://github.com/AmirMDEV/Blender-Game-Asset-Kit
-Read START.md on the main branch. Follow it from start to finish.
-Find your own reference photos. Build and review the prop from scratch.
-Return the Blender file, game models, pictures and a short quality report.
-
-My prop is a portable shortwave radio.
+Read START.md. Find references, build, review and export a portable radio.
 ```
 
-Your agent needs web access and a way to open images and run commands. The [setup guide](GUIDE.md#install) lists Blender, Python, Node.js and the browser tools. Blender MCP is optional.
+[Setup](GUIDE.md#install) · [Agent guide](START.md) · [Checks](docs/INSPECTION.md) · [Benchmarks](docs/BENCHMARKS.md)
 
-**What you get** · A `.blend` file you can edit and three `.glb` files for close, middle and distant views. Check frame rate in your own scene before claiming 60 FPS.
+Open **Gallery.html** to rotate, zoom and switch LODs (near, mid, far). Inspect texel density, UV overlap, gaps and hard edges.
 
-[Agent instructions](START.md) · [Full playbook](PLAYBOOK.md) · [Setup](GUIDE.md#install) · [Benchmark files](docs/BENCHMARKS.md)
-
-## See how the models were built
-
-**Final** shows the materials and wear. **Grey** makes the shape easier to see. **Wireframe** shows the triangles Blender draws. Each row uses the same camera for all three pictures.
-
-To slide between layers, download [the main branch](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/archive/refs/heads/main.zip), unzip it and open **Gallery.html**. You can search by prop, switch views or include working drafts. No server or Blender installation is needed to browse.
-
-The **artist** builds the model. A **finisher** can improve it. A **preflight reviewer** checks the work while changes are still possible. The final **critic** judges the pictures after the model is locked.
-
-Each role shows the exact model and reasoning setting where known. `xhigh` means extra high effort. Sol Light uses `low`. **Unverified** means the old records do not confirm a role. **Below Relay** means the model missed at least one check against the power station.
-
-**The results so far** · One of 15 Sol Light props and one of six Luna props passed the Relay test. Neither reached five passes in a row. The gallery includes failures so you can see where the process needs work.
-
-[Astra](#astra) · [Sol](#sol) · [Luna](#luna) · [All scores and files](docs/BENCHMARKS.md)
+[Astra](#astra) · [Sol](#sol) · [Luna](#luna)
 
 ## Astra
 
-Start with Relay 04.2 Field. This is the quality reference for the later tests. Earlier Relay versions show how the shape and finish changed.
+### **GPT-6.3 Astra · xhigh** — Relay 04.2 · Field finish
 
-### Relay 04.2 · Field finish
+Critic · GPT-6.3 Astra · xhigh | Quality reference | [Rotate in 3D](docs/inspect/relay-field/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Relay-04%20Field/Master/Relay04_Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Relay-04%20Field)
 
-**Artist** gpt-6.3-astra · xhigh · **Critic** gpt-6.3-astra · xhigh
+| Final | Grey | Wireframe | UV |
+|:---:|:---:|:---:|:---:|
+| ![Final](docs/gallery/relay-field/final.webp) | ![Grey](docs/gallery/relay-field/grey.webp) | ![Wireframe](docs/gallery/relay-field/wire.webp) | ![UV](docs/inspect/relay-field/0-uv.webp) |
 
-| Final | Grey | Wireframe |
-|:---:|:---:|:---:|
-| ![Relay 04.2 · Field finish final](docs/gallery/relay-field/final.webp) | ![Relay 04.2 · Field finish grey](docs/gallery/relay-field/grey.webp) | ![Relay 04.2 · Field finish wire](docs/gallery/relay-field/wire.webp) |
+### **GPT-6.3 Astra · xhigh** — Relay 04.2 · Original finish
 
-**Quality reference** · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Relay-04%20Field/Master/Relay04_Master.blend) · [Files and notes](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Relay-04%20Field)
+Critic · Unverified | Earlier finish | [Rotate in 3D](docs/inspect/relay-original/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Relay-04/Master/Relay04_Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Relay-04)
 
-### Relay 04.2 · Original finish
+| Final | Grey | Wireframe | UV |
+|:---:|:---:|:---:|:---:|
+| ![Final](docs/gallery/relay-original/final.webp) | ![Grey](docs/gallery/relay-original/grey.webp) | ![Wireframe](docs/gallery/relay-original/wire.webp) | ![UV](docs/inspect/relay-original/0-uv.webp) |
 
-**Artist** gpt-6.3-astra · xhigh · **Critic** Unverified
+### **GPT-6.3 Astra · xhigh** — Relay 04.1
 
-| Final | Grey | Wireframe |
-|:---:|:---:|:---:|
-| ![Relay 04.2 · Original finish final](docs/gallery/relay-original/final.webp) | ![Relay 04.2 · Original finish grey](docs/gallery/relay-original/grey.webp) | ![Relay 04.2 · Original finish wire](docs/gallery/relay-original/wire.webp) |
+Critic · Unverified | Preview LODs only | [Rotate in 3D](docs/inspect/relay-041/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Relay-04/Iterations/04.1/Relay04_Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Relay-04/Iterations/04.1)
 
-**Earlier finish** · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Relay-04/Master/Relay04_Master.blend) · [Files and notes](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Relay-04)
+| Final | Grey | Wireframe | UV |
+|:---:|:---:|:---:|:---:|
+| ![Final](docs/gallery/relay-041/final.webp) | ![Grey](docs/gallery/relay-041/grey.webp) | ![Wireframe](docs/gallery/relay-041/wire.webp) | ![UV](docs/inspect/relay-041/0-uv.webp) |
 
-### Relay 04.1
+### **GPT-6.3 Astra · xhigh** — Relay 03
 
-**Artist** gpt-6.3-astra · xhigh · **Critic** Unverified
+Critic · Unverified | Design study | [Rotate in 3D](docs/inspect/relay-03/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Relay-03/Master/Relay03_Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Relay-03/Master)
 
-| Final | Grey | Wireframe |
-|:---:|:---:|:---:|
-| ![Relay 04.1 final](docs/gallery/relay-041/final.webp) | ![Relay 04.1 grey](docs/gallery/relay-041/grey.webp) | ![Relay 04.1 wire](docs/gallery/relay-041/wire.webp) |
+| Final | Grey | Wireframe | UV |
+|:---:|:---:|:---:|:---:|
+| ![Final](docs/gallery/relay-03/final.webp) | ![Grey](docs/gallery/relay-03/grey.webp) | ![Wireframe](docs/gallery/relay-03/wire.webp) | ![UV](docs/inspect/relay-03/0-uv.webp) |
 
-**Design study** · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Relay-04/Iterations/04.1/Relay04_Master.blend) · [Files and notes](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Relay-04/Iterations/04.1)
+### **GPT-6.3 Astra · xhigh** — Relay 02
 
-### Relay 03
+Critic · Unverified | Design study | [Rotate in 3D](docs/inspect/relay-02/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Relay-02/Master/Relay02_Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Relay-02/Master)
 
-**Artist** gpt-6.3-astra · xhigh · **Critic** Unverified
+| Final | Grey | Wireframe | UV |
+|:---:|:---:|:---:|:---:|
+| ![Final](docs/gallery/relay-02/final.webp) | ![Grey](docs/gallery/relay-02/grey.webp) | ![Wireframe](docs/gallery/relay-02/wire.webp) | ![UV](docs/inspect/relay-02/0-uv.webp) |
 
-| Final | Grey | Wireframe |
-|:---:|:---:|:---:|
-| ![Relay 03 final](docs/gallery/relay-03/final.webp) | ![Relay 03 grey](docs/gallery/relay-03/grey.webp) | ![Relay 03 wire](docs/gallery/relay-03/wire.webp) |
+### **GPT-6.3 Astra · xhigh** — Relay 01
 
-**Design study** · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Relay-03/Master/Relay03_Master.blend) · [Files and notes](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Relay-03/Master)
+Critic · Unverified | First study | [Rotate in 3D](docs/inspect/relay-01/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Relay-01/Relay.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Relay-01)
 
-### Relay 02
+| Final | Grey | Wireframe | UV |
+|:---:|:---:|:---:|:---:|
+| ![Final](docs/gallery/relay-01/final.webp) | ![Grey](docs/gallery/relay-01/grey.webp) | ![Wireframe](docs/gallery/relay-01/wire.webp) | ![UV](docs/inspect/relay-01/0-uv.webp) |
 
-**Artist** gpt-6.3-astra · xhigh · **Critic** Unverified
+### **GPT-6.3 Astra · xhigh** — Vesper 9D · Studio microphone
 
-| Final | Grey | Wireframe |
-|:---:|:---:|:---:|
-| ![Relay 02 final](docs/gallery/relay-02/final.webp) | ![Relay 02 grey](docs/gallery/relay-02/grey.webp) | ![Relay 02 wire](docs/gallery/relay-02/wire.webp) |
+Critic · GPT-6.3 Astra · xhigh | Studio study | [Rotate in 3D](docs/inspect/studio/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Studio/Final/Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Studio)
 
-**Design study** · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Relay-02/Master/Relay02_Master.blend) · [Files and notes](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Relay-02/Master)
-
-### Relay 01
-
-**Artist** gpt-6.3-astra · xhigh · **Critic** Unverified
-
-| Final | Grey | Wireframe |
-|:---:|:---:|:---:|
-| ![Relay 01 final](docs/gallery/relay-01/final.webp) | ![Relay 01 grey](docs/gallery/relay-01/grey.webp) | ![Relay 01 wire](docs/gallery/relay-01/wire.webp) |
-
-**First study** · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Relay-01/Relay.blend) · [Files and notes](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Relay-01)
-
-### Vesper 9D · Studio microphone
-
-**Artist** gpt-6.3-astra · xhigh · **Critic** gpt-6.3-astra · xhigh
-
-| Final | Grey | Wireframe |
-|:---:|:---:|:---:|
-| ![Vesper 9D · Studio microphone final](docs/gallery/studio/final.webp) | ![Vesper 9D · Studio microphone grey](docs/gallery/studio/grey.webp) | ![Vesper 9D · Studio microphone wire](docs/gallery/studio/wire.webp) |
-
-**Studio study** · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Studio/Final/Master.blend) · [Files and notes](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Studio)
-
-[Back to the top](#blender-game-asset-kit)
+| Final | Grey | Wireframe | UV |
+|:---:|:---:|:---:|:---:|
+| ![Final](docs/gallery/studio/final.webp) | ![Grey](docs/gallery/studio/grey.webp) | ![Wireframe](docs/gallery/studio/wire.webp) | ![UV](docs/inspect/studio/0-uv.webp) |
 
 ## Sol
 
-The first two builds used medium effort. The independent prop tests used low effort, called Sol Light. A separate Sol Light critic reviewed each locked submission.
+### **GPT-6.2 Sol · medium** — Relay · Production build
 
-### Relay · Production build
+Critic · GPT-6.3 Astra · xhigh | Repeat order | [Rotate in 3D](docs/inspect/sol-repeat/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Relay-Sol-Lab/05-production/job/Build/Master/Relay04_Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Relay-Sol-Lab/05-production)
 
-**Artist** gpt-6.2-sol · medium · **Critic** gpt-6.3-astra · xhigh
+| Final | Grey | Wireframe | UV |
+|:---:|:---:|:---:|:---:|
+| ![Final](docs/gallery/sol-repeat/final.webp) | ![Grey](docs/gallery/sol-repeat/grey.webp) | ![Wireframe](docs/gallery/sol-repeat/wire.webp) | ![UV](docs/inspect/sol-repeat/0-uv.webp) |
 
-| Final | Grey | Wireframe |
-|:---:|:---:|:---:|
-| ![Relay · Production build final](docs/gallery/sol-repeat/final.webp) | ![Relay · Production build grey](docs/gallery/sol-repeat/grey.webp) | ![Relay · Production build wire](docs/gallery/sol-repeat/wire.webp) |
+### **GPT-6.2 Sol · medium** — Relay · Independent build
 
-**Repeat order** · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Relay-Sol-Lab/05-production/job/Build/Master/Relay04_Master.blend) · [Files and notes](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Relay-Sol-Lab/05-production)
+Critic · GPT-6.3 Astra · xhigh | First study | [Rotate in 3D](docs/inspect/sol-from-name/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Relay-Sol-Lab/01-independent/master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Relay-Sol-Lab/01-independent)
 
-### Relay · Independent build
+| Final | Grey | Wireframe | UV |
+|:---:|:---:|:---:|:---:|
+| ![Final](docs/gallery/sol-from-name/final.webp) | ![Grey](docs/gallery/sol-from-name/grey.webp) | ![Wireframe](docs/gallery/sol-from-name/wire.webp) | ![UV](docs/inspect/sol-from-name/0-uv.webp) |
 
-**Artist** gpt-6.2-sol · medium · **Critic** gpt-6.3-astra · xhigh
+### **GPT-6.2 Sol · low** — Portable shortwave world receiver
 
-| Final | Grey | Wireframe |
-|:---:|:---:|:---:|
-| ![Relay · Independent build final](docs/gallery/sol-from-name/final.webp) | ![Relay · Independent build grey](docs/gallery/sol-from-name/grey.webp) | ![Relay · Independent build wire](docs/gallery/sol-from-name/wire.webp) |
+Critic · GPT-6.2 Sol · low | Below Relay | [Rotate in 3D](docs/inspect/sol-01/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Sol-Light/01/Draft006/Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Sol-Light/01)
 
-**First study** · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Relay-Sol-Lab/01-independent/master.blend) · [Files and notes](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Relay-Sol-Lab/01-independent)
+| Final | Grey | Wireframe | UV |
+|:---:|:---:|:---:|:---:|
+| ![Final](docs/gallery/sol-01/final.webp) | ![Grey](docs/gallery/sol-01/grey.webp) | ![Wireframe](docs/gallery/sol-01/wire.webp) | ![UV](docs/inspect/sol-01/0-uv.webp) |
 
-### Portable shortwave world receiver
+### **GPT-6.2 Sol · low** — Twin-lens reflex film camera
 
-**Artist** gpt-6.2-sol · low · **Finisher** gpt-6.2-sol · low · **Critic** gpt-6.2-sol · low
+Critic · GPT-6.2 Sol · low | Pass | [Rotate in 3D](docs/inspect/sol-02/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Sol-Light/02/Draft005/Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Sol-Light/02)
 
-| Final | Grey | Wireframe |
-|:---:|:---:|:---:|
-| ![Portable shortwave world receiver final](docs/gallery/sol-01/final.webp) | ![Portable shortwave world receiver grey](docs/gallery/sol-01/grey.webp) | ![Portable shortwave world receiver wire](docs/gallery/sol-01/wire.webp) |
+| Final | Grey | Wireframe | UV |
+|:---:|:---:|:---:|:---:|
+| ![Final](docs/gallery/sol-02/final.webp) | ![Grey](docs/gallery/sol-02/grey.webp) | ![Wireframe](docs/gallery/sol-02/wire.webp) | ![UV](docs/inspect/sol-02/0-uv.webp) |
 
-**Below Relay** · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Sol-Light/01/Draft006/Master.blend) · [Files and notes](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Sol-Light/01)
+### **GPT-6.2 Sol · low** — Analogue bench oscilloscope
 
-### Twin-lens reflex film camera
+Critic · GPT-6.2 Sol · low | Below Relay | [Rotate in 3D](docs/inspect/sol-03/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Sol-Light/03/Draft005/Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Sol-Light/03)
 
-**Artist** gpt-6.2-sol · low · **Finisher** gpt-6.2-sol · low · **Critic** gpt-6.2-sol · low
+| Final | Grey | Wireframe | UV |
+|:---:|:---:|:---:|:---:|
+| ![Final](docs/gallery/sol-03/final.webp) | ![Grey](docs/gallery/sol-03/grey.webp) | ![Wireframe](docs/gallery/sol-03/wire.webp) | ![UV](docs/inspect/sol-03/0-uv.webp) |
 
-| Final | Grey | Wireframe |
-|:---:|:---:|:---:|
-| ![Twin-lens reflex film camera final](docs/gallery/sol-02/final.webp) | ![Twin-lens reflex film camera grey](docs/gallery/sol-02/grey.webp) | ![Twin-lens reflex film camera wire](docs/gallery/sol-02/wire.webp) |
+### **GPT-6.2 Sol · low** — Vintage mechanical taxi meter
 
-**Pass** · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Sol-Light/02/Draft005/Master.blend) · [Files and notes](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Sol-Light/02)
+Critic · GPT-6.2 Sol · low | Below Relay | [Rotate in 3D](docs/inspect/sol-04/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Sol-Light/04/Draft006/Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Sol-Light/04)
 
-### Analogue bench oscilloscope
+| Final | Grey | Wireframe | UV |
+|:---:|:---:|:---:|:---:|
+| ![Final](docs/gallery/sol-04/final.webp) | ![Grey](docs/gallery/sol-04/grey.webp) | ![Wireframe](docs/gallery/sol-04/wire.webp) | ![UV](docs/inspect/sol-04/0-uv.webp) |
 
-**Artist** gpt-6.2-sol · low · **Finisher** gpt-6.2-sol · low · **Critic** gpt-6.2-sol · low
+### **GPT-6.2 Sol · low** — Industrial handheld digital multimeter
 
-| Final | Grey | Wireframe |
-|:---:|:---:|:---:|
-| ![Analogue bench oscilloscope final](docs/gallery/sol-03/final.webp) | ![Analogue bench oscilloscope grey](docs/gallery/sol-03/grey.webp) | ![Analogue bench oscilloscope wire](docs/gallery/sol-03/wire.webp) |
+Critic · GPT-6.2 Sol · low | Below Relay | [Rotate in 3D](docs/inspect/sol-05/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Sol-Light/05/Draft006/Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Sol-Light/05)
 
-**Below Relay** · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Sol-Light/03/Draft005/Master.blend) · [Files and notes](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Sol-Light/03)
+| Final | Grey | Wireframe | UV |
+|:---:|:---:|:---:|:---:|
+| ![Final](docs/gallery/sol-05/final.webp) | ![Grey](docs/gallery/sol-05/grey.webp) | ![Wireframe](docs/gallery/sol-05/wire.webp) | ![UV](docs/inspect/sol-05/0-uv.webp) |
 
-### Vintage mechanical taxi meter
+### **GPT-6.2 Sol · low** — Vintage tabletop reel-to-reel tape recorder
 
-**Artist** gpt-6.2-sol · low · **Finisher** gpt-6.2-sol · low · **Critic** gpt-6.2-sol · low
+Critic · GPT-6.2 Sol · low | Below Relay | [Rotate in 3D](docs/inspect/sol-06/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Sol-Light/06/Draft006/Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Sol-Light/06)
 
-| Final | Grey | Wireframe |
-|:---:|:---:|:---:|
-| ![Vintage mechanical taxi meter final](docs/gallery/sol-04/final.webp) | ![Vintage mechanical taxi meter grey](docs/gallery/sol-04/grey.webp) | ![Vintage mechanical taxi meter wire](docs/gallery/sol-04/wire.webp) |
+| Final | Grey | Wireframe | UV |
+|:---:|:---:|:---:|:---:|
+| ![Final](docs/gallery/sol-06/final.webp) | ![Grey](docs/gallery/sol-06/grey.webp) | ![Wireframe](docs/gallery/sol-06/wire.webp) | ![UV](docs/inspect/sol-06/0-uv.webp) |
 
-**Below Relay** · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Sol-Light/04/Draft006/Master.blend) · [Files and notes](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Sol-Light/04)
+### **GPT-6.2 Sol · low** — Mechanical adding machine
 
-### Industrial handheld digital multimeter
+Critic · GPT-6.2 Sol · low | Below Relay | [Rotate in 3D](docs/inspect/sol-07/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Sol-Light/07/Draft006/Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Sol-Light/07)
 
-**Artist** gpt-6.2-sol · low · **Finisher** gpt-6.2-sol · low · **Critic** gpt-6.2-sol · low
+| Final | Grey | Wireframe | UV |
+|:---:|:---:|:---:|:---:|
+| ![Final](docs/gallery/sol-07/final.webp) | ![Grey](docs/gallery/sol-07/grey.webp) | ![Wireframe](docs/gallery/sol-07/wire.webp) | ![UV](docs/inspect/sol-07/0-uv.webp) |
 
-| Final | Grey | Wireframe |
-|:---:|:---:|:---:|
-| ![Industrial handheld digital multimeter final](docs/gallery/sol-05/final.webp) | ![Industrial handheld digital multimeter grey](docs/gallery/sol-05/grey.webp) | ![Industrial handheld digital multimeter wire](docs/gallery/sol-05/wire.webp) |
+### **GPT-6.2 Sol · low** — Vintage aviation artificial horizon indicator
 
-**Below Relay** · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Sol-Light/05/Draft006/Master.blend) · [Files and notes](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Sol-Light/05)
+Critic · GPT-6.2 Sol · low | Below Relay | [Rotate in 3D](docs/inspect/sol-08/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Sol-Light/08/Draft009/Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Sol-Light/08)
 
-### Vintage tabletop reel-to-reel tape recorder
+| Final | Grey | Wireframe | UV |
+|:---:|:---:|:---:|:---:|
+| ![Final](docs/gallery/sol-08/final.webp) | ![Grey](docs/gallery/sol-08/grey.webp) | ![Wireframe](docs/gallery/sol-08/wire.webp) | ![UV](docs/inspect/sol-08/0-uv.webp) |
 
-**Artist** gpt-6.2-sol · low · **Finisher** gpt-6.2-sol · low · **Critic** gpt-6.2-sol · low
+### **GPT-6.2 Sol · low** — Portable two-way maritime radio
 
-| Final | Grey | Wireframe |
-|:---:|:---:|:---:|
-| ![Vintage tabletop reel-to-reel tape recorder final](docs/gallery/sol-06/final.webp) | ![Vintage tabletop reel-to-reel tape recorder grey](docs/gallery/sol-06/grey.webp) | ![Vintage tabletop reel-to-reel tape recorder wire](docs/gallery/sol-06/wire.webp) |
+Critic · GPT-6.2 Sol · low | Below Relay | [Rotate in 3D](docs/inspect/sol-09/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Sol-Light/09/Draft004/Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Sol-Light/09)
 
-**Below Relay** · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Sol-Light/06/Draft006/Master.blend) · [Files and notes](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Sol-Light/06)
+| Final | Grey | Wireframe | UV |
+|:---:|:---:|:---:|:---:|
+| ![Final](docs/gallery/sol-09/final.webp) | ![Grey](docs/gallery/sol-09/grey.webp) | ![Wireframe](docs/gallery/sol-09/wire.webp) | ![UV](docs/inspect/sol-09/0-uv.webp) |
 
-### Mechanical adding machine
+### **GPT-6.2 Sol · low** — Valve guitar amplifier head
 
-**Artist** gpt-6.2-sol · low · **Finisher** gpt-6.2-sol · low · **Preflight** gpt-6.2-sol · low · **Critic** gpt-6.2-sol · low
+Critic · GPT-6.2 Sol · low | Below Relay | [Rotate in 3D](docs/inspect/sol-10/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Sol-Light/10/Draft011/Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Sol-Light/10)
 
-| Final | Grey | Wireframe |
-|:---:|:---:|:---:|
-| ![Mechanical adding machine final](docs/gallery/sol-07/final.webp) | ![Mechanical adding machine grey](docs/gallery/sol-07/grey.webp) | ![Mechanical adding machine wire](docs/gallery/sol-07/wire.webp) |
+| Final | Grey | Wireframe | UV |
+|:---:|:---:|:---:|:---:|
+| ![Final](docs/gallery/sol-10/final.webp) | ![Grey](docs/gallery/sol-10/grey.webp) | ![Wireframe](docs/gallery/sol-10/wire.webp) | ![UV](docs/inspect/sol-10/0-uv.webp) |
 
-**Below Relay** · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Sol-Light/07/Draft006/Master.blend) · [Files and notes](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Sol-Light/07)
+### **GPT-6.2 Sol · low** — Portable light meter
 
-### Vintage aviation artificial horizon indicator
+Critic · GPT-6.2 Sol · low | Below Relay | [Rotate in 3D](docs/inspect/sol-11/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Sol-Light/11/Draft007/Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Sol-Light/11)
 
-**Artist** gpt-6.2-sol · low · **Finisher** gpt-6.2-sol · low · **Preflight** gpt-6.2-sol · low · **Critic** gpt-6.2-sol · low
+| Final | Grey | Wireframe | UV |
+|:---:|:---:|:---:|:---:|
+| ![Final](docs/gallery/sol-11/final.webp) | ![Grey](docs/gallery/sol-11/grey.webp) | ![Wireframe](docs/gallery/sol-11/wire.webp) | ![UV](docs/inspect/sol-11/0-uv.webp) |
 
-| Final | Grey | Wireframe |
-|:---:|:---:|:---:|
-| ![Vintage aviation artificial horizon indicator final](docs/gallery/sol-08/final.webp) | ![Vintage aviation artificial horizon indicator grey](docs/gallery/sol-08/grey.webp) | ![Vintage aviation artificial horizon indicator wire](docs/gallery/sol-08/wire.webp) |
+### **GPT-6.2 Sol · low** — Mechanical parking meter
 
-**Below Relay** · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Sol-Light/08/Draft009/Master.blend) · [Files and notes](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Sol-Light/08)
+Critic · GPT-6.2 Sol · low | Below Relay | [Rotate in 3D](docs/inspect/sol-12/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Sol-Light/12/Draft011/Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Sol-Light/12)
 
-### Portable two-way maritime radio
+| Final | Grey | Wireframe | UV |
+|:---:|:---:|:---:|:---:|
+| ![Final](docs/gallery/sol-12/final.webp) | ![Grey](docs/gallery/sol-12/grey.webp) | ![Wireframe](docs/gallery/sol-12/wire.webp) | ![UV](docs/inspect/sol-12/0-uv.webp) |
 
-**Artist** gpt-6.2-sol · low · **Finisher** gpt-6.2-sol · low · **Preflight** gpt-6.2-sol · low · **Critic** gpt-6.2-sol · low
+### **GPT-6.2 Sol · low** — Rugged field audio recorder
 
-| Final | Grey | Wireframe |
-|:---:|:---:|:---:|
-| ![Portable two-way maritime radio final](docs/gallery/sol-09/final.webp) | ![Portable two-way maritime radio grey](docs/gallery/sol-09/grey.webp) | ![Portable two-way maritime radio wire](docs/gallery/sol-09/wire.webp) |
+Critic · GPT-6.2 Sol · low | Below Relay | [Rotate in 3D](docs/inspect/sol-13/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Sol-Light/13/Draft007/Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Sol-Light/13)
 
-**Below Relay** · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Sol-Light/09/Draft004/Master.blend) · [Files and notes](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Sol-Light/09)
+| Final | Grey | Wireframe | UV |
+|:---:|:---:|:---:|:---:|
+| ![Final](docs/gallery/sol-13/final.webp) | ![Grey](docs/gallery/sol-13/grey.webp) | ![Wireframe](docs/gallery/sol-13/wire.webp) | ![UV](docs/inspect/sol-13/0-uv.webp) |
 
-### Valve guitar amplifier head
+### **GPT-6.2 Sol · low** — Bench soldering station
 
-**Artist** gpt-6.2-sol · low · **Finisher** gpt-6.2-sol · low · **Preflight** gpt-6.2-sol · low · **Critic** gpt-6.2-sol · low
+Critic · GPT-6.2 Sol · low | Below Relay | [Rotate in 3D](docs/inspect/sol-14/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Sol-Light/14/Draft006/Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Sol-Light/14)
 
-| Final | Grey | Wireframe |
-|:---:|:---:|:---:|
-| ![Valve guitar amplifier head final](docs/gallery/sol-10/final.webp) | ![Valve guitar amplifier head grey](docs/gallery/sol-10/grey.webp) | ![Valve guitar amplifier head wire](docs/gallery/sol-10/wire.webp) |
+| Final | Grey | Wireframe | UV |
+|:---:|:---:|:---:|:---:|
+| ![Final](docs/gallery/sol-14/final.webp) | ![Grey](docs/gallery/sol-14/grey.webp) | ![Wireframe](docs/gallery/sol-14/wire.webp) | ![UV](docs/inspect/sol-14/0-uv.webp) |
 
-**Below Relay** · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Sol-Light/10/Draft011/Master.blend) · [Files and notes](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Sol-Light/10)
+### **GPT-6.2 Sol · low** — Mechanical panel chronometer
 
-### Portable light meter
+Critic · GPT-6.2 Sol · low | Below Relay | [Rotate in 3D](docs/inspect/sol-15/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Sol-Light/15/Draft008/Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Sol-Light/15)
 
-**Artist** gpt-6.2-sol · low · **Finisher** gpt-6.2-sol · low · **Preflight** gpt-6.2-sol · low · **Critic** gpt-6.2-sol · low
-
-| Final | Grey | Wireframe |
-|:---:|:---:|:---:|
-| ![Portable light meter final](docs/gallery/sol-11/final.webp) | ![Portable light meter grey](docs/gallery/sol-11/grey.webp) | ![Portable light meter wire](docs/gallery/sol-11/wire.webp) |
-
-**Below Relay** · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Sol-Light/11/Draft007/Master.blend) · [Files and notes](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Sol-Light/11)
-
-### Mechanical parking meter
-
-**Artist** gpt-6.2-sol · low · **Finisher** gpt-6.2-sol · low · **Preflight** gpt-6.2-sol · low · **Critic** gpt-6.2-sol · low
-
-| Final | Grey | Wireframe |
-|:---:|:---:|:---:|
-| ![Mechanical parking meter final](docs/gallery/sol-12/final.webp) | ![Mechanical parking meter grey](docs/gallery/sol-12/grey.webp) | ![Mechanical parking meter wire](docs/gallery/sol-12/wire.webp) |
-
-**Below Relay** · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Sol-Light/12/Draft011/Master.blend) · [Files and notes](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Sol-Light/12)
-
-### Rugged field audio recorder
-
-**Artist** gpt-6.2-sol · low · **Finisher** gpt-6.2-sol · low · **Preflight** gpt-6.2-sol · low · **Critic** gpt-6.2-sol · low
-
-| Final | Grey | Wireframe |
-|:---:|:---:|:---:|
-| ![Rugged field audio recorder final](docs/gallery/sol-13/final.webp) | ![Rugged field audio recorder grey](docs/gallery/sol-13/grey.webp) | ![Rugged field audio recorder wire](docs/gallery/sol-13/wire.webp) |
-
-**Below Relay** · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Sol-Light/13/Draft007/Master.blend) · [Files and notes](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Sol-Light/13)
-
-### Bench soldering station
-
-**Artist** gpt-6.2-sol · low · **Finisher** gpt-6.2-sol · low · **Critic** gpt-6.2-sol · low
-
-| Final | Grey | Wireframe |
-|:---:|:---:|:---:|
-| ![Bench soldering station final](docs/gallery/sol-14/final.webp) | ![Bench soldering station grey](docs/gallery/sol-14/grey.webp) | ![Bench soldering station wire](docs/gallery/sol-14/wire.webp) |
-
-**Below Relay** · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Sol-Light/14/Draft006/Master.blend) · [Files and notes](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Sol-Light/14)
-
-### Mechanical panel chronometer
-
-**Artist** gpt-6.2-sol · low · **Finisher** gpt-6.2-sol · low · **Critic** gpt-6.2-sol · low
-
-| Final | Grey | Wireframe |
-|:---:|:---:|:---:|
-| ![Mechanical panel chronometer final](docs/gallery/sol-15/final.webp) | ![Mechanical panel chronometer grey](docs/gallery/sol-15/grey.webp) | ![Mechanical panel chronometer wire](docs/gallery/sol-15/wire.webp) |
-
-**Below Relay** · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Sol-Light/15/Draft008/Master.blend) · [Files and notes](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Sol-Light/15)
-
-[Back to the top](#blender-game-asset-kit)
+| Final | Grey | Wireframe | UV |
+|:---:|:---:|:---:|:---:|
+| ![Final](docs/gallery/sol-15/final.webp) | ![Grey](docs/gallery/sol-15/grey.webp) | ![Wireframe](docs/gallery/sol-15/wire.webp) | ![UV](docs/inspect/sol-15/0-uv.webp) |
 
 ## Luna
 
-The first group uses the same quality test as Sol Light. Three unfinished props have no final verdict. The earlier studies at the end used different rules.
+### **GPT-6 Luna · medium** — Portable shortwave world receiver
 
-### Portable shortwave world receiver
+Critic · GPT-6 Luna · medium | Below Relay | [Rotate in 3D](docs/inspect/luna-01/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Streak/01/Draft005/Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Streak/01)
 
-**Artist** gpt-6-luna · medium · **Finishing review** gpt-6-luna · medium · **Critic** gpt-6-luna · medium
+| Final | Grey | Wireframe | UV |
+|:---:|:---:|:---:|:---:|
+| ![Final](docs/gallery/luna-01/final.webp) | ![Grey](docs/gallery/luna-01/grey.webp) | ![Wireframe](docs/gallery/luna-01/wire.webp) | ![UV](docs/inspect/luna-01/0-uv.webp) |
 
-| Final | Grey | Wireframe |
-|:---:|:---:|:---:|
-| ![Portable shortwave world receiver final](docs/gallery/luna-01/final.webp) | ![Portable shortwave world receiver grey](docs/gallery/luna-01/grey.webp) | ![Portable shortwave world receiver wire](docs/gallery/luna-01/wire.webp) |
+### **GPT-6 Luna · medium** — Twin-lens reflex film camera
 
-**Below Relay** · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Streak/01/Draft005/Master.blend) · [Files and notes](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Streak/01)
+Critic · GPT-6 Luna · medium | Below Relay | [Rotate in 3D](docs/inspect/luna-02/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Streak/02/Draft007/Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Streak/02)
 
-### Twin-lens reflex film camera
+| Final | Grey | Wireframe | UV |
+|:---:|:---:|:---:|:---:|
+| ![Final](docs/gallery/luna-02/final.webp) | ![Grey](docs/gallery/luna-02/grey.webp) | ![Wireframe](docs/gallery/luna-02/wire.webp) | ![UV](docs/inspect/luna-02/0-uv.webp) |
 
-**Artist** gpt-6-luna · medium · **Finishing review** gpt-6-luna · medium · **Critic** gpt-6-luna · medium
+### **GPT-6 Luna · medium** — Analogue bench oscilloscope
 
-| Final | Grey | Wireframe |
-|:---:|:---:|:---:|
-| ![Twin-lens reflex film camera final](docs/gallery/luna-02/final.webp) | ![Twin-lens reflex film camera grey](docs/gallery/luna-02/grey.webp) | ![Twin-lens reflex film camera wire](docs/gallery/luna-02/wire.webp) |
+Critic · GPT-6 Luna · medium | Below Relay | [Rotate in 3D](docs/inspect/luna-03/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Streak/03/Draft004/Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Streak/03)
 
-**Below Relay** · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Streak/02/Draft007/Master.blend) · [Files and notes](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Streak/02)
+| Final | Grey | Wireframe | UV |
+|:---:|:---:|:---:|:---:|
+| ![Final](docs/gallery/luna-03/final.webp) | ![Grey](docs/gallery/luna-03/grey.webp) | ![Wireframe](docs/gallery/luna-03/wire.webp) | ![UV](docs/inspect/luna-03/0-uv.webp) |
 
-### Analogue bench oscilloscope
+### **GPT-6 Luna · medium** — Vintage mechanical taxi meter
 
-**Artist** gpt-6-luna · medium · **Finishing review** gpt-6-luna · medium · **Critic** gpt-6-luna · medium
+Critic · GPT-6 Luna · medium | Below Relay | [Rotate in 3D](docs/inspect/luna-04/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Streak/04/Draft006/Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Streak/04)
 
-| Final | Grey | Wireframe |
-|:---:|:---:|:---:|
-| ![Analogue bench oscilloscope final](docs/gallery/luna-03/final.webp) | ![Analogue bench oscilloscope grey](docs/gallery/luna-03/grey.webp) | ![Analogue bench oscilloscope wire](docs/gallery/luna-03/wire.webp) |
+| Final | Grey | Wireframe | UV |
+|:---:|:---:|:---:|:---:|
+| ![Final](docs/gallery/luna-04/final.webp) | ![Grey](docs/gallery/luna-04/grey.webp) | ![Wireframe](docs/gallery/luna-04/wire.webp) | ![UV](docs/inspect/luna-04/0-uv.webp) |
 
-**Below Relay** · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Streak/03/Draft004/Master.blend) · [Files and notes](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Streak/03)
+### **GPT-6 Luna · medium** — Industrial handheld digital multimeter
 
-### Vintage mechanical taxi meter
+Critic · GPT-6 Luna · medium | Pass | [Rotate in 3D](docs/inspect/luna-05/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Streak/05/Draft006/Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Streak/05)
 
-**Artist** gpt-6-luna · medium · **Finishing review** gpt-6-luna · medium · **Critic** gpt-6-luna · medium
+| Final | Grey | Wireframe | UV |
+|:---:|:---:|:---:|:---:|
+| ![Final](docs/gallery/luna-05/final.webp) | ![Grey](docs/gallery/luna-05/grey.webp) | ![Wireframe](docs/gallery/luna-05/wire.webp) | ![UV](docs/inspect/luna-05/0-uv.webp) |
 
-| Final | Grey | Wireframe |
-|:---:|:---:|:---:|
-| ![Vintage mechanical taxi meter final](docs/gallery/luna-04/final.webp) | ![Vintage mechanical taxi meter grey](docs/gallery/luna-04/grey.webp) | ![Vintage mechanical taxi meter wire](docs/gallery/luna-04/wire.webp) |
+### **GPT-6 Luna · medium** — Vintage tabletop reel-to-reel tape recorder
 
-**Below Relay** · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Streak/04/Draft006/Master.blend) · [Files and notes](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Streak/04)
+Critic · GPT-6 Luna · medium | Below Relay | [Rotate in 3D](docs/inspect/luna-06/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Streak/06/Draft011/Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Streak/06)
 
-### Industrial handheld digital multimeter
+| Final | Grey | Wireframe | UV |
+|:---:|:---:|:---:|:---:|
+| ![Final](docs/gallery/luna-06/final.webp) | ![Grey](docs/gallery/luna-06/grey.webp) | ![Wireframe](docs/gallery/luna-06/wire.webp) | ![UV](docs/inspect/luna-06/0-uv.webp) |
 
-**Artist** gpt-6-luna · medium · **Finishing review** gpt-6-luna · medium · **Critic** gpt-6-luna · medium
+### **GPT-6 Luna · medium** — Mechanical adding machine
 
-| Final | Grey | Wireframe |
-|:---:|:---:|:---:|
-| ![Industrial handheld digital multimeter final](docs/gallery/luna-05/final.webp) | ![Industrial handheld digital multimeter grey](docs/gallery/luna-05/grey.webp) | ![Industrial handheld digital multimeter wire](docs/gallery/luna-05/wire.webp) |
+Critic · No final review | Preview LODs only | [Rotate in 3D](docs/inspect/luna-07/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Streak/07/Draft008/Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Streak/07)
 
-**Pass** · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Streak/05/Draft006/Master.blend) · [Files and notes](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Streak/05)
+| Final | Grey | Wireframe | UV |
+|:---:|:---:|:---:|:---:|
+| ![Final](docs/gallery/luna-07/final.webp) | ![Grey](docs/gallery/luna-07/grey.webp) | ![Wireframe](docs/gallery/luna-07/wire.webp) | ![UV](docs/inspect/luna-07/0-uv.webp) |
 
-### Vintage tabletop reel-to-reel tape recorder
+### **GPT-6 Luna · medium** — Vintage aviation artificial horizon indicator
 
-**Artist** gpt-6-luna · medium · **Finishing review** gpt-6-luna · medium · **Critic** gpt-6-luna · medium
+Critic · No final review | Preview LODs only | [Rotate in 3D](docs/inspect/luna-08/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Streak/08/Draft004/Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Streak/08)
 
-| Final | Grey | Wireframe |
-|:---:|:---:|:---:|
-| ![Vintage tabletop reel-to-reel tape recorder final](docs/gallery/luna-06/final.webp) | ![Vintage tabletop reel-to-reel tape recorder grey](docs/gallery/luna-06/grey.webp) | ![Vintage tabletop reel-to-reel tape recorder wire](docs/gallery/luna-06/wire.webp) |
+| Final | Grey | Wireframe | UV |
+|:---:|:---:|:---:|:---:|
+| ![Final](docs/gallery/luna-08/final.webp) | ![Grey](docs/gallery/luna-08/grey.webp) | ![Wireframe](docs/gallery/luna-08/wire.webp) | ![UV](docs/inspect/luna-08/0-uv.webp) |
 
-**Below Relay** · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Streak/06/Draft011/Master.blend) · [Files and notes](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Streak/06)
+### **GPT-6 Luna · medium** — Portable two-way maritime radio
 
-### Mechanical adding machine
+Critic · No final review | Preview LODs only | [Rotate in 3D](docs/inspect/luna-09/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Streak/09/Draft002/Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Streak/09)
 
-**Artist** gpt-6-luna · medium · **Finishing review** gpt-6-luna · medium · **Critic** No final review
+| Final | Grey | Wireframe | UV |
+|:---:|:---:|:---:|:---:|
+| ![Final](docs/gallery/luna-09/final.webp) | ![Grey](docs/gallery/luna-09/grey.webp) | ![Wireframe](docs/gallery/luna-09/wire.webp) | ![UV](docs/inspect/luna-09/0-uv.webp) |
 
-| Final | Grey | Wireframe |
-|:---:|:---:|:---:|
-| ![Mechanical adding machine final](docs/gallery/luna-07/final.webp) | ![Mechanical adding machine grey](docs/gallery/luna-07/grey.webp) | ![Mechanical adding machine wire](docs/gallery/luna-07/wire.webp) |
+### **GPT-6 Luna · medium** — Morrow No. 7 · Micrometer
 
-**Unsubmitted** · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Streak/07/Draft008/Master.blend) · [Files and notes](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Streak/07)
+Critic · Unverified | Transfer study | [Rotate in 3D](docs/inspect/morrow/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Micrometer/10-issue/Issued/Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Micrometer)
 
-### Vintage aviation artificial horizon indicator
+| Final | Grey | Wireframe | UV |
+|:---:|:---:|:---:|:---:|
+| ![Final](docs/gallery/morrow/final.webp) | ![Grey](docs/gallery/morrow/grey.webp) | ![Wireframe](docs/gallery/morrow/wire.webp) | ![UV](docs/inspect/morrow/0-uv.webp) |
 
-**Artist** gpt-6-luna · medium · **Finishing review** gpt-6-luna · medium · **Critic** No final review
+### **GPT-6 Luna · medium** — Vesper 9 · Microphone
 
-| Final | Grey | Wireframe |
-|:---:|:---:|:---:|
-| ![Vintage aviation artificial horizon indicator final](docs/gallery/luna-08/final.webp) | ![Vintage aviation artificial horizon indicator grey](docs/gallery/luna-08/grey.webp) | ![Vintage aviation artificial horizon indicator wire](docs/gallery/luna-08/wire.webp) |
+Critic · Unverified | Transfer study | [Rotate in 3D](docs/inspect/vesper/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/E/Issued/Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/E)
 
-**Unsubmitted** · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Streak/08/Draft004/Master.blend) · [Files and notes](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Streak/08)
+| Final | Grey | Wireframe | UV |
+|:---:|:---:|:---:|:---:|
+| ![Final](docs/gallery/vesper/final.webp) | ![Grey](docs/gallery/vesper/grey.webp) | ![Wireframe](docs/gallery/vesper/wire.webp) | ![UV](docs/inspect/vesper/0-uv.webp) |
 
-### Portable two-way maritime radio
+### **GPT-6 Luna · medium** — Route 38 · Roadside mailbox
 
-**Artist** gpt-6-luna · medium · **Critic** No final review
+Critic · GPT-6.3 Astra · xhigh | Blind study | [Rotate in 3D](docs/inspect/route/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Forge/BlindE/Issued/Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Forge/BlindE)
 
-| Final | Grey | Wireframe |
-|:---:|:---:|:---:|
-| ![Portable two-way maritime radio final](docs/gallery/luna-09/final.webp) | ![Portable two-way maritime radio grey](docs/gallery/luna-09/grey.webp) | ![Portable two-way maritime radio wire](docs/gallery/luna-09/wire.webp) |
+| Final | Grey | Wireframe | UV |
+|:---:|:---:|:---:|:---:|
+| ![Final](docs/gallery/route/final.webp) | ![Grey](docs/gallery/route/grey.webp) | ![Wireframe](docs/gallery/route/wire.webp) | ![UV](docs/inspect/route/0-uv.webp) |
 
-**Unsubmitted** · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Streak/09/Draft002/Master.blend) · [Files and notes](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Streak/09)
+### **GPT-6 Luna · medium** — Vintage brass fire hose nozzle
 
-### Morrow No. 7 · Micrometer
+Critic · GPT-6 Luna · medium | Earlier review passed | [Rotate in 3D](docs/inspect/job-01/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/TargetOnly/Job01/Revision/Release/Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/TargetOnly/Job01)
 
-**Artist** gpt-6-luna · medium · **Critic** Unverified
+| Final | Grey | Wireframe | UV |
+|:---:|:---:|:---:|:---:|
+| ![Final](docs/gallery/job-01/final.webp) | ![Grey](docs/gallery/job-01/grey.webp) | ![Wireframe](docs/gallery/job-01/wire.webp) | ![UV](docs/inspect/job-01/0-uv.webp) |
 
-| Final | Grey | Wireframe |
-|:---:|:---:|:---:|
-| ![Morrow No. 7 · Micrometer final](docs/gallery/morrow/final.webp) | ![Morrow No. 7 · Micrometer grey](docs/gallery/morrow/grey.webp) | ![Morrow No. 7 · Micrometer wire](docs/gallery/morrow/wire.webp) |
+### **GPT-6 Luna · medium** — Cast iron bench vise
 
-**Transfer study** · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Micrometer/10-issue/Issued/Master.blend) · [Files and notes](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Micrometer)
+Critic · GPT-6 Luna · medium | Earlier review passed | [Rotate in 3D](docs/inspect/job-02/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/TargetOnly/Job02/Revision/Service/Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/TargetOnly/Job02)
 
-### Vesper 9 · Microphone
+| Final | Grey | Wireframe | UV |
+|:---:|:---:|:---:|:---:|
+| ![Final](docs/gallery/job-02/final.webp) | ![Grey](docs/gallery/job-02/grey.webp) | ![Wireframe](docs/gallery/job-02/wire.webp) | ![UV](docs/inspect/job-02/0-uv.webp) |
 
-**Artist** gpt-6-luna · medium · **Critic** Unverified
+### **GPT-6 Luna · medium** — Railroad conductor's signal lantern
 
-| Final | Grey | Wireframe |
-|:---:|:---:|:---:|
-| ![Vesper 9 · Microphone final](docs/gallery/vesper/final.webp) | ![Vesper 9 · Microphone grey](docs/gallery/vesper/grey.webp) | ![Vesper 9 · Microphone wire](docs/gallery/vesper/wire.webp) |
+Critic · GPT-6 Luna · medium | Needs work | [Rotate in 3D](docs/inspect/job-03/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/TargetOnly/Job03/Revision/Patina/Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/TargetOnly/Job03)
 
-**Transfer study** · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/E/Issued/Master.blend) · [Files and notes](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/E)
+| Final | Grey | Wireframe | UV |
+|:---:|:---:|:---:|:---:|
+| ![Final](docs/gallery/job-03/final.webp) | ![Grey](docs/gallery/job-03/grey.webp) | ![Wireframe](docs/gallery/job-03/wire.webp) | ![UV](docs/inspect/job-03/0-uv.webp) |
 
-### Route 38 · Roadside mailbox
+### **GPT-6 Luna · medium** — Vintage carpenter's wooden hand plane
 
-**Artist** gpt-6-luna · medium · **Critic** gpt-6.3-astra · xhigh
+Critic · GPT-6 Luna · medium | Earlier review passed | [Rotate in 3D](docs/inspect/job-04/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/TargetOnly/Job04/Fixed/Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/TargetOnly/Job04)
 
-| Final | Grey | Wireframe |
-|:---:|:---:|:---:|
-| ![Route 38 · Roadside mailbox final](docs/gallery/route/final.webp) | ![Route 38 · Roadside mailbox grey](docs/gallery/route/grey.webp) | ![Route 38 · Roadside mailbox wire](docs/gallery/route/wire.webp) |
+| Final | Grey | Wireframe | UV |
+|:---:|:---:|:---:|:---:|
+| ![Final](docs/gallery/job-04/final.webp) | ![Grey](docs/gallery/job-04/grey.webp) | ![Wireframe](docs/gallery/job-04/wire.webp) | ![UV](docs/inspect/job-04/0-uv.webp) |
 
-**Blind study** · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Forge/BlindE/Issued/Master.blend) · [Files and notes](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Forge/BlindE)
+### **GPT-6 Luna · medium** — Portable red dry powder fire extinguisher
 
-### Vintage brass fire hose nozzle
+Critic · GPT-6 Luna · medium | Earlier review passed | [Rotate in 3D](docs/inspect/job-05/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/TargetOnly/Job05/Fixed/Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/TargetOnly/Job05)
 
-**Artist** gpt-6-luna · medium · **Critic** gpt-6-luna · medium
+| Final | Grey | Wireframe | UV |
+|:---:|:---:|:---:|:---:|
+| ![Final](docs/gallery/job-05/final.webp) | ![Grey](docs/gallery/job-05/grey.webp) | ![Wireframe](docs/gallery/job-05/wire.webp) | ![UV](docs/inspect/job-05/0-uv.webp) |
 
-| Final | Grey | Wireframe |
-|:---:|:---:|:---:|
-| ![Vintage brass fire hose nozzle final](docs/gallery/job-01/final.webp) | ![Vintage brass fire hose nozzle grey](docs/gallery/job-01/grey.webp) | ![Vintage brass fire hose nozzle wire](docs/gallery/job-01/wire.webp) |
+### **GPT-6 Luna · medium** — Vintage mechanical kitchen scale
 
-**Earlier review passed** · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/TargetOnly/Job01/Revision/Release/Master.blend) · [Files and notes](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/TargetOnly/Job01)
+Critic · GPT-6 Luna · medium | Needs work | [Rotate in 3D](docs/inspect/job-06/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/TargetOnly/Job06/Revision/Patina/Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/TargetOnly/Job06)
 
-### Cast iron bench vise
+| Final | Grey | Wireframe | UV |
+|:---:|:---:|:---:|:---:|
+| ![Final](docs/gallery/job-06/final.webp) | ![Grey](docs/gallery/job-06/grey.webp) | ![Wireframe](docs/gallery/job-06/wire.webp) | ![UV](docs/inspect/job-06/0-uv.webp) |
 
-**Artist** gpt-6-luna · medium · **Critic** gpt-6-luna · medium
+### **GPT-6 Luna · medium** — Steel claw hammer
 
-| Final | Grey | Wireframe |
-|:---:|:---:|:---:|
-| ![Cast iron bench vise final](docs/gallery/job-02/final.webp) | ![Cast iron bench vise grey](docs/gallery/job-02/grey.webp) | ![Cast iron bench vise wire](docs/gallery/job-02/wire.webp) |
+Critic · GPT-6 Luna · medium | Earlier review passed | [Rotate in 3D](docs/inspect/job-07/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/TargetOnly/Job07/Service/Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/TargetOnly/Job07)
 
-**Earlier review passed** · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/TargetOnly/Job02/Revision/Service/Master.blend) · [Files and notes](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/TargetOnly/Job02)
+| Final | Grey | Wireframe | UV |
+|:---:|:---:|:---:|:---:|
+| ![Final](docs/gallery/job-07/final.webp) | ![Grey](docs/gallery/job-07/grey.webp) | ![Wireframe](docs/gallery/job-07/wire.webp) | ![UV](docs/inspect/job-07/0-uv.webp) |
 
-### Railroad conductor's signal lantern
+### **GPT-6 Luna · medium** — Industrial pressure gauge
 
-**Artist** gpt-6-luna · medium · **Critic** gpt-6-luna · medium
+Critic · GPT-6 Luna · medium | Earlier review passed | [Rotate in 3D](docs/inspect/job-08/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/TargetOnly/Job08/Fixed/Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/TargetOnly/Job08)
 
-| Final | Grey | Wireframe |
-|:---:|:---:|:---:|
-| ![Railroad conductor's signal lantern final](docs/gallery/job-03/final.webp) | ![Railroad conductor's signal lantern grey](docs/gallery/job-03/grey.webp) | ![Railroad conductor's signal lantern wire](docs/gallery/job-03/wire.webp) |
+| Final | Grey | Wireframe | UV |
+|:---:|:---:|:---:|:---:|
+| ![Final](docs/gallery/job-08/final.webp) | ![Grey](docs/gallery/job-08/grey.webp) | ![Wireframe](docs/gallery/job-08/wire.webp) | ![UV](docs/inspect/job-08/0-uv.webp) |
 
-**Needs work** · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/TargetOnly/Job03/Revision/Patina/Master.blend) · [Files and notes](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/TargetOnly/Job03)
+### **GPT-6 Luna · medium** — Enamel stovetop kettle
 
-### Vintage carpenter's wooden hand plane
+Critic · GPT-6 Luna · medium | Earlier review passed | [Rotate in 3D](docs/inspect/job-09/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/TargetOnly/Job09/Release/Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/TargetOnly/Job09)
 
-**Artist** gpt-6-luna · medium · **Critic** gpt-6-luna · medium
+| Final | Grey | Wireframe | UV |
+|:---:|:---:|:---:|:---:|
+| ![Final](docs/gallery/job-09/final.webp) | ![Grey](docs/gallery/job-09/grey.webp) | ![Wireframe](docs/gallery/job-09/wire.webp) | ![UV](docs/inspect/job-09/0-uv.webp) |
 
-| Final | Grey | Wireframe |
-|:---:|:---:|:---:|
-| ![Vintage carpenter's wooden hand plane final](docs/gallery/job-04/final.webp) | ![Vintage carpenter's wooden hand plane grey](docs/gallery/job-04/grey.webp) | ![Vintage carpenter's wooden hand plane wire](docs/gallery/job-04/wire.webp) |
+### **GPT-6 Luna · medium** — Bolt-action bicycle floor pump
 
-**Earlier review passed** · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/TargetOnly/Job04/Fixed/Master.blend) · [Files and notes](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/TargetOnly/Job04)
+Critic · GPT-6 Luna · medium | Earlier review passed | [Rotate in 3D](docs/inspect/job-10/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/TargetOnly/Job10/Fixed/Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/TargetOnly/Job10)
 
-### Portable red dry powder fire extinguisher
-
-**Artist** gpt-6-luna · medium · **Critic** gpt-6-luna · medium
-
-| Final | Grey | Wireframe |
-|:---:|:---:|:---:|
-| ![Portable red dry powder fire extinguisher final](docs/gallery/job-05/final.webp) | ![Portable red dry powder fire extinguisher grey](docs/gallery/job-05/grey.webp) | ![Portable red dry powder fire extinguisher wire](docs/gallery/job-05/wire.webp) |
-
-**Earlier review passed** · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/TargetOnly/Job05/Fixed/Master.blend) · [Files and notes](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/TargetOnly/Job05)
-
-### Vintage mechanical kitchen scale
-
-**Artist** gpt-6-luna · medium · **Critic** gpt-6-luna · medium
-
-| Final | Grey | Wireframe |
-|:---:|:---:|:---:|
-| ![Vintage mechanical kitchen scale final](docs/gallery/job-06/final.webp) | ![Vintage mechanical kitchen scale grey](docs/gallery/job-06/grey.webp) | ![Vintage mechanical kitchen scale wire](docs/gallery/job-06/wire.webp) |
-
-**Needs work** · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/TargetOnly/Job06/Revision/Patina/Master.blend) · [Files and notes](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/TargetOnly/Job06)
-
-### Steel claw hammer
-
-**Artist** gpt-6-luna · medium · **Critic** gpt-6-luna · medium
-
-| Final | Grey | Wireframe |
-|:---:|:---:|:---:|
-| ![Steel claw hammer final](docs/gallery/job-07/final.webp) | ![Steel claw hammer grey](docs/gallery/job-07/grey.webp) | ![Steel claw hammer wire](docs/gallery/job-07/wire.webp) |
-
-**Earlier review passed** · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/TargetOnly/Job07/Service/Master.blend) · [Files and notes](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/TargetOnly/Job07)
-
-### Industrial pressure gauge
-
-**Artist** gpt-6-luna · medium · **Critic** gpt-6-luna · medium
-
-| Final | Grey | Wireframe |
-|:---:|:---:|:---:|
-| ![Industrial pressure gauge final](docs/gallery/job-08/final.webp) | ![Industrial pressure gauge grey](docs/gallery/job-08/grey.webp) | ![Industrial pressure gauge wire](docs/gallery/job-08/wire.webp) |
-
-**Earlier review passed** · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/TargetOnly/Job08/Fixed/Master.blend) · [Files and notes](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/TargetOnly/Job08)
-
-### Enamel stovetop kettle
-
-**Artist** gpt-6-luna · medium · **Critic** gpt-6-luna · medium
-
-| Final | Grey | Wireframe |
-|:---:|:---:|:---:|
-| ![Enamel stovetop kettle final](docs/gallery/job-09/final.webp) | ![Enamel stovetop kettle grey](docs/gallery/job-09/grey.webp) | ![Enamel stovetop kettle wire](docs/gallery/job-09/wire.webp) |
-
-**Earlier review passed** · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/TargetOnly/Job09/Release/Master.blend) · [Files and notes](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/TargetOnly/Job09)
-
-### Bolt-action bicycle floor pump
-
-**Artist** gpt-6-luna · medium · **Critic** gpt-6-luna · medium
-
-| Final | Grey | Wireframe |
-|:---:|:---:|:---:|
-| ![Bolt-action bicycle floor pump final](docs/gallery/job-10/final.webp) | ![Bolt-action bicycle floor pump grey](docs/gallery/job-10/grey.webp) | ![Bolt-action bicycle floor pump wire](docs/gallery/job-10/wire.webp) |
-
-**Earlier review passed** · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/TargetOnly/Job10/Fixed/Master.blend) · [Files and notes](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/TargetOnly/Job10)
-
-[Back to the top](#blender-game-asset-kit)
-
-## Check the results
-
-A pass needs at least 3 out of 4 for shape, assembly, finish, detail and how well the game copy matches. A serious visible fault also blocks a pass. Judge the pictures for yourself. One review does not prove a repeatable result.
-
-[Matched trials and token counts](docs/MATCHED.md) · [Sol Light](docs/sol-light/) · [Luna](docs/luna-frozen/) · [Earlier tests](docs/TARGETS.md) · [All source files and renders](docs/BENCHMARKS.md)
-
-The gallery uses new renders of the archived models. The original review pictures and decisions are preserved on the [benchmarks branch](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks). The optional draft list also includes unfinished experiments, checks and replays. Where an older study has only one documented critic for the series, that credit applies to the study as a whole.
-
-For a smaller checkout, use `git clone --single-branch --branch main https://github.com/AmirMDEV/Blender-Game-Asset-Kit.git`.
+| Final | Grey | Wireframe | UV |
+|:---:|:---:|:---:|:---:|
+| ![Final](docs/gallery/job-10/final.webp) | ![Grey](docs/gallery/job-10/grey.webp) | ![Wireframe](docs/gallery/job-10/wire.webp) | ![UV](docs/inspect/job-10/0-uv.webp) |

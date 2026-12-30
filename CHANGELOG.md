@@ -1,5 +1,11 @@
 # Changes
 
+## 1.7.0 · Interactive gallery
+
+- Added offline 3D, UV maps and three levels of detail for every gallery entry.
+- Separated 74 exported sets from 171 preview sets. Matched saved UV audits by file hash.
+- Published three model packs separately from the kit. Added GitHub turnarounds and 46 rotatable STL previews.
+
 ## Gallery and agent quick start
 
 - Added the single-prop [agent instructions](START.md), a copyable prompt and the [setup guide](GUIDE.md). The review command now supports individual jobs outside a series.

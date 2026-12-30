@@ -3,6 +3,8 @@
 *.py -text diff=python whitespace=cr-at-eol
 *.png binary
 *.webp binary
+*.stl binary
+docs/inspect/*/*.js -diff -text
 *.jpg binary
 *.glb binary
 *.blend binary

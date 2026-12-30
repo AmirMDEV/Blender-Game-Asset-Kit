@@ -50,6 +50,25 @@ strong,small{display:block}strong{font-size:15px;line-height:1.3;font-weight:550
 small{font-size:12px;color:var(--muted);margin-top:6px;overflow-wrap:anywhere}
 #items button:focus-visible{outline-offset:-3px}
 @media(max-width:780px){main{display:flex;flex-direction:column;gap:30px}#stage{width:min(100%,64vh)}header{font-size:14px}#items{max-height:65vh}h1{margin-top:14px}nav{gap:18px}#caption{min-height:0}dl{gap:6px 12px}nav button{font-size:13px}header a{white-space:nowrap}}
+[hidden]{display:none!important}
+#stage:is([data-mode="orbit"],[data-mode="uv"]) :is(#final,#grey,#wire){display:none}
+#stage :is(canvas,#uv){width:100%;height:100%;object-fit:contain;touch-action:none;cursor:grab;pointer-events:auto}
+#stage canvas:focus-visible,#uv:focus-visible{outline:2px solid white;outline-offset:-3px}
+#stage :is(canvas,#uv):active{cursor:grabbing}
+#stage[data-mode="uv"]{background:#171717}
+#stage:not([data-mode="uv"]) #uv,#stage:not([data-mode="orbit"]) canvas{display:none}
+#tools,#levels{display:flex;gap:16px;align-items:center;justify-content:center;flex-wrap:wrap;font-size:14px}
+#tools button,#levels button{min-height:44px;padding:4px;white-space:nowrap}
+#levels{border-top:1px solid var(--line);border-bottom:1px solid var(--line);margin-bottom:10px;color:var(--muted)}
+#tools{gap:14px}
+#tools :is(button,a){min-width:38px}
+#info{font-variant-numeric:tabular-nums}
+#summary{color:white;font-weight:600}
+#metrics{font-variant-numeric:tabular-nums;grid-template-columns:auto 1fr}
+#metrics dd{text-align:right}
+details{border-top:1px solid var(--line);margin-top:14px}
+summary{cursor:pointer;padding:12px 0;font-weight:600}
+@media(max-width:560px){nav,#levels,#tools{gap:0;justify-content:space-between}#levels button{font-size:13px}#tools{flex-wrap:wrap}#caption{font-size:13px}}
 </style>
 </head>
 <body>
@@ -62,11 +81,17 @@ small{font-size:12px;color:var(--muted);margin-top:6px;overflow-wrap:anywhere}
 <img id="final" data-ui-meaning="media" alt="Finished model">
 <img id="grey" data-ui-meaning="media" alt="Unpainted shape">
 <img id="wire" data-ui-meaning="media" alt="Wireframe of rendered triangles">
+<canvas id="orbit" data-ui-meaning="media" tabindex="0" aria-label="Drag or use arrow keys to rotate. Plus and minus zoom. Home resets."></canvas>
+<img id="uv" tabindex="0" data-ui-meaning="media" draggable="false" alt="UV layout. Scroll or use plus and minus to zoom, then drag to pan.">
 <button type="button" role="slider" class="drag" aria-label="Final and grey split" aria-orientation="horizontal"><span aria-hidden="true">↔</span></button>
 <button type="button" role="slider" class="drag" aria-label="Grey and wireframe split" aria-orientation="horizontal"><span aria-hidden="true">↔</span></button>
 </div>
-<nav aria-label="Display"><button data-mode="layers" aria-pressed="true">Layers</button><button data-mode="final" aria-pressed="false">Final</button><button data-mode="grey" aria-pressed="false">Grey</button><button data-mode="wire" aria-pressed="false">Wireframe</button></nav>
+<nav aria-label="Display"><button data-mode="layers" aria-pressed="true">Layers</button><button data-mode="final" aria-pressed="false">Final</button><button data-mode="grey" aria-pressed="false">Grey</button><button data-mode="wire" aria-pressed="false">Wireframe</button><button data-mode="orbit" aria-pressed="false">3D</button><button data-mode="uv" aria-pressed="false">UV</button></nav>
+<div id="levels" role="group" aria-label="Level of detail"><button data-lod="0">LOD 0 · Near</button><button data-lod="1">LOD 1 · Mid</button><button data-lod="2">LOD 2 · Far</button></div>
+<div id="tools" hidden><button id="spin" aria-pressed="false">Spin</button><button id="edges" aria-pressed="false">Edges</button><button id="less" aria-label="Zoom out" title="Zoom out">−</button><button id="more" aria-label="Zoom in" title="Zoom in">+</button><button id="reset">Reset</button><a id="glb">Game file</a></div>
 <p id="caption"></p>
+<p id="info" aria-live="polite"></p>
+<details id="qa"><summary>Mesh and UV checks</summary><p id="origin"></p><dl id="metrics"></dl><p id="explain">Texel density is the number of texture pixels per metre. UV islands are flattened pieces of the model. A gap between them stops colours bleeding at a distance.</p></details>
 <dl id="roles"></dl>
 <div class="links"><a id="master">Open Blender file</a><a id="folder">View test files</a><a href="https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/main/docs/BENCHMARKS.md">Role index</a></div>
 </section>
@@ -79,6 +104,8 @@ small{font-size:12px;color:var(--muted);margin-top:6px;overflow-wrap:anywhere}
 </aside>
 </main>
 <script src="docs/gallery/data.js"></script>
+<script src="docs/inspect/index.js"></script>
+<script src="docs/orbit.js"></script>
 <script>
 'use strict';
 const by=id=>document.getElementById(id), stage=by('stage'), handles=[...stage.querySelectorAll('.drag')], cuts=[35,67];
@@ -109,7 +136,8 @@ by('caption').textContent=modes.layers;
 for(const button of document.querySelectorAll('nav button'))button.onclick=()=>{
   const mode=button.dataset.mode;
   stage.dataset.mode=mode;
-  by('caption').textContent=modes[mode];
+  by('caption').textContent=modes[mode]||'';
+  inspectModel(selected,false);
   for(const b of document.querySelectorAll('nav button'))b.setAttribute('aria-pressed',String(b===button));
 };
 let selected;
@@ -118,7 +146,7 @@ const address=(type,p)=>'https://github.com/AmirMDEV/Blender-Game-Asset-Kit/'+ty
 function choose(item,focus){
   selected=item;
   by('title').textContent=item.title;
-  by('summary').textContent=item.family+' · '+item.status;
+  by('summary').textContent=item.roles.Artist+' · '+item.status;
   for(const key of ['final','grey','wire'])by(key).src=directory+item.id+'/'+key+'.webp';
   by('roles').replaceChildren();
   for(const [role,value] of Object.entries(item.roles)){
@@ -127,6 +155,7 @@ function choose(item,focus){
   }
   by('master').href=address('blob',item.key);
   by('folder').href=address('tree',item.dir);
+  inspectModel(item,true);
   for(const el of by('items').children)el.setAttribute('aria-current',String(el.dataset.id===item.id));
   history.replaceState(null,'','#'+item.id);
   if(focus && matchMedia('(max-width:780px)').matches){by('title').focus({preventScroll:true});by('title').scrollIntoView({block:'start'})}
