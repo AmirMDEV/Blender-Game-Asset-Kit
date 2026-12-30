@@ -23,6 +23,20 @@ Each level in `Game/Export.json` records `channels` and `bakeChecks`. The export
 
 The exporter checks glTF texture bindings, factors, dimensions and tangents. Full delivery also decodes the embedded PNGs and samples them again using each exported mesh. See `materialCheck` in `Delivery.json`. A sampled check can miss a local seam, a subpixel face or a valid but unintended uniform finish. Inspect all three levels under grazing light. Treat partial output without a completed report as failed.
 
+## Automatic curved receivers
+
+Use a fresh delivery directory and list eligible **solid mesh objects** by exact name. Set the middle and far widths to the largest screen spans in pixels. The command tries progressively denser receivers on a copy, projects all material channels and checks the reimported GLBs.
+
+```sh
+python portable/deliver.py Master.blend Delivery --adaptive 320 150 --auto-curves Shell Bezel --protect-parts Socket
+```
+
+The editable master stays unchanged. Read `Delivery/Curves/Receivers.json` for each trial and `Delivery/Curves/Master.blend` for the derived master. An existing `game_proxy` takes precedence. Protection, failure to find a safe reduction and `--normal-map off` keep the source geometry. If a projection fails during baking, keep the original and inspect the report before trying again.
+
+For a new recipe, import `curve_proxy` and call `result = curve_proxy.attach(high, middle_px=320)` before saving the Blender file. A `generated` result attaches an unlinked lower mesh. Include the part in `bakeParts` or the artist decision. Use the sealed proposal route once it has an approved decision.
+
+Trials use Blender’s edge collapse on a temporary copy. They preserve marked seams, creases and material borders and check connectedness, winding, through-hole count and self-intersections. A trial must save triangles. The sampled surface distance in both directions must stay within half a pixel and 2.5% of the part span. Extents along 67 directions must stay within a quarter pixel. The automatic check uses the part’s own size, which is conservative for small parts. Protect mating faces and moving parts explicitly. Passing sampled checks still requires matching renders at the switch distance, including grazing light and the outlines of openings.
+
 ## Project a paired mesh
 
 Use one detailed object and a separate low triangle **Mesh datablock** per feature. Both use the same local coordinates. Keep holes, rims, clearances and contact edges. Omit only shallow relief from the receiver. Create the receiver without linking an object into the scene.
@@ -54,7 +68,7 @@ python tools/screen_delivery.py job/Delivery/Game --spans 1024 320 150
 python tools/qualify_relief.py job/Delivery/Game/LOD0.glb job/Relief --screen-px 1024
 ```
 
-Keep `Export.json` and the face group files with the original meshes. The screen respects protected groups and the normal-map opt-out. The transfer pass recognises closed sweeps and shallow surfaces with flat rims, including holes. Use the paired mesh route above for other shapes. Read `Decision.json`. Check colour, roughness, metallic, normal response and the unchanged outline under side light before accepting any result.
+Keep `Export.json` and the face group files with the original meshes. The screen respects protected groups and the normal-map opt-out. The transfer pass recognises closed sweeps, flat rims and curved patches. It preserves the projected rim edges, including holes. Use `--curved-only` to isolate curved regions and `--only-groups 0 2` to focus on particular face groups. It tries two batches of four ranked patches by default. Increase `--surface-batches` to search further. Read `Decision.json`. Check colour, roughness, metallic, normal response and the unchanged outline under side light before accepting any result.
 
 ## Complete delivery
 

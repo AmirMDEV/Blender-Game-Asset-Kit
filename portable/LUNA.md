@@ -2,7 +2,7 @@
 
 Assess every part for baking. Keep shape, openings, moving clearances and contacts in geometry. Put polish in roughness, changes of substrate in metallic and shallow relief in normals. Preserve the editable master. In `Plan.json`, list exact names in optional `bakeParts` for projected detail and `protectParts` for fit-critical parts. Use each name once. Describe your reasoning in `treatment`.
 
-For any projected solid, attach a matching lower mesh as `high["game_proxy"]` in Blender. Use an unlinked mesh datablock in the same coordinates with the same openings and no modifiers. Keep both distance levels. The maximum surface separation must project to at most half a pixel at 320 px. Existing diamond grips can generate the lower mesh automatically. Read EXPORT.md for the checks.
+For curved solids, call `curve_proxy.attach(high, middle_px=320)` before saving the master. A `generated` result supplies the matching lower mesh. If it returns `keep`, preserve the geometry or supply a checked unlinked lower mesh in `high["game_proxy"]` with the same openings. Keep both distance levels. Maximum separation must project to at most half a pixel at 320 px. Existing diamond grips have their own transfer. Read EXPORT.md for the checks.
 
 Use `python portable/luna.py export job --normal-map off` when requested. Listed parts retain geometry, shader-only bumps disappear and packed roughness (green) and metallic (blue) remain. Auto mode uses normal maps for linked normals or projected parts. Check `Delivery/Game/Export.json` for bake retries and `Delivery/Delivery.json` for decoded material checks. Inspect all three reimports.
 

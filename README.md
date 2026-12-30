@@ -6,7 +6,7 @@ I’m Amir Mansaray. I build tools for artists. [followamir.com](https://followa
 |:---:|:---:|:---:|
 | [![Relay 04.2 · Field finish turnaround](docs/inspect/relay-field/spin.webp)](docs/inspect/relay-field/orbit.stl) | [![Twin-lens reflex film camera turnaround](docs/inspect/sol-02/spin.webp)](docs/inspect/sol-02/orbit.stl) | [![Morrow No. 7 · Micrometer turnaround](docs/inspect/morrow/spin.webp)](docs/inspect/morrow/orbit.stl) |
 
-**[Models](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/releases/tag/models-1)** · **[Lighter meshes + maps](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/releases/tag/models-2)** · **[Kit + gallery](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/releases/tag/v1.9.0)** · [Releases](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/releases)
+**[Models](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/releases/tag/models-1)** · **[Lighter meshes + maps](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/releases/tag/models-2)** · **[Kit + gallery](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/releases/tag/v1.10.0)** · [Releases](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/releases)
 
 [**90% fewer QA input tokens**](docs/relief/README.md#token-check) · 66,345 → 6,606 across 63 reports. [Sol repeat build](docs/MEASUREMENTS.md) · 27,769 → 629 generated tokens.
 
@@ -19,7 +19,7 @@ Read START.md. Find references, build, review and export a portable radio.
 
 [Setup](GUIDE.md#install) · [Agent guide](START.md) · [Checks](docs/INSPECTION.md) · [Benchmarks](docs/BENCHMARKS.md)
 
-Open **Gallery.html** for PBR, LODs, texel density, UV overlap and hard edges. [Bake tests](docs/relief/README.md) · [Multimeter and grille](docs/relief/README.md#luna-05)
+Open **Gallery.html** for PBR, LODs, UVs, texel density and hard edges. [Bake tests](docs/relief/README.md) · [Curved surfaces](docs/relief/curved.md)
 
 Wire pairs show the same triangles with the normal map off and on. Compare original and baked rows to see geometry savings.
 
@@ -225,15 +225,21 @@ Critic · GPT-6.2 Sol · low | Below Relay | [3D](docs/inspect/sol-07/orbit.stl)
 
 ### **GPT-6.2 Sol · low** — Vintage aviation artificial horizon indicator
 
-Critic · GPT-6.2 Sol · low | Below Relay | [3D](docs/inspect/sol-08/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Sol-Light/08/Draft009/Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Sol-Light/08) · [Blender wire](docs/gallery/sol-08/wire.webp)
+Critic · GPT-6.2 Sol · low | Below Relay | [3D](docs/inspect/sol-08/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Sol-Light/08/Draft009/Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Sol-Light/08) · [**1.0% fewer triangles**](docs/relief/curved.md#sol-08)
 
-| Final | Grey | Wire · normal off | Wire · normal on |
-|:---:|:---:|:---:|:---:|
-| ![Final](docs/gallery/sol-08/final.webp) | ![Grey](docs/gallery/sol-08/grey.webp) | ![Game wireframe, normal map off](docs/inspect/sol-08/0-wire-off.webp) | ![Game wireframe, normal map on](docs/inspect/sol-08/0-wire-on.webp) |
+| Final | Grey | Wireframe |
+|:---:|:---:|:---:|
+| ![Final](docs/gallery/sol-08/final.webp) | ![Grey](docs/gallery/sol-08/grey.webp) | ![Wireframe](docs/gallery/sol-08/wire.webp) |
 
-| UV | Normal | Metallic | Roughness |
-|:---:|:---:|:---:|:---:|
-| ![UV](docs/inspect/sol-08/0-uv.webp) | ![Normal](docs/inspect/sol-08/0-normal.webp) | ![Metallic](docs/inspect/sol-08/0-metallic.webp) | ![Roughness](docs/inspect/sol-08/0-roughness.webp) |
+| Game mesh | Wire · normal off | Wire · normal on |
+|:---:|:---:|:---:|
+| Original · 30,232 triangles | ![Original wireframe, normal map off](docs/inspect/sol-08/0-wire-off.webp) | ![Original wireframe, normal map on](docs/inspect/sol-08/0-wire-on.webp) |
+| Baked · 29,936 triangles | ![Baked wireframe, normal map off](docs/inspect/sol-08/3-wire-off.webp) | ![Baked wireframe, normal map on](docs/inspect/sol-08/3-wire-on.webp) |
+
+| Maps | UV | Normal | Metallic | Roughness |
+|:---:|:---:|:---:|:---:|:---:|
+| Original | ![UV](docs/inspect/sol-08/0-uv.webp) | ![Normal](docs/inspect/sol-08/0-normal.webp) | ![Metallic](docs/inspect/sol-08/0-metallic.webp) | ![Roughness](docs/inspect/sol-08/0-roughness.webp) |
+| Baked | ![UV](docs/inspect/sol-08/3-uv.webp) | ![Normal](docs/inspect/sol-08/3-normal.webp) | ![Metallic](docs/inspect/sol-08/3-metallic.webp) | ![Roughness](docs/inspect/sol-08/3-roughness.webp) |
 
 ### **GPT-6.2 Sol · low** — Portable two-way maritime radio
 
@@ -273,15 +279,21 @@ Critic · GPT-6.2 Sol · low | Below Relay | [3D](docs/inspect/sol-11/orbit.stl)
 
 ### **GPT-6.2 Sol · low** — Mechanical parking meter
 
-Critic · GPT-6.2 Sol · low | Below Relay | [3D](docs/inspect/sol-12/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Sol-Light/12/Draft011/Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Sol-Light/12) · [Blender wire](docs/gallery/sol-12/wire.webp)
+Critic · GPT-6.2 Sol · low | Below Relay | [3D](docs/inspect/sol-12/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Sol-Light/12/Draft011/Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Sol-Light/12) · [**0.2% fewer triangles**](docs/relief/curved.md#sol-12)
 
-| Final | Grey | Wire · normal off | Wire · normal on |
-|:---:|:---:|:---:|:---:|
-| ![Final](docs/gallery/sol-12/final.webp) | ![Grey](docs/gallery/sol-12/grey.webp) | ![Game wireframe, normal map off](docs/inspect/sol-12/0-wire-off.webp) | ![Game wireframe, normal map on](docs/inspect/sol-12/0-wire-on.webp) |
+| Final | Grey | Wireframe |
+|:---:|:---:|:---:|
+| ![Final](docs/gallery/sol-12/final.webp) | ![Grey](docs/gallery/sol-12/grey.webp) | ![Wireframe](docs/gallery/sol-12/wire.webp) |
 
-| UV | Normal | Metallic | Roughness |
-|:---:|:---:|:---:|:---:|
-| ![UV](docs/inspect/sol-12/0-uv.webp) | ![Normal](docs/inspect/sol-12/0-normal.webp) | ![Metallic](docs/inspect/sol-12/0-metallic.webp) | ![Roughness](docs/inspect/sol-12/0-roughness.webp) |
+| Game mesh | Wire · normal off | Wire · normal on |
+|:---:|:---:|:---:|
+| Original · 48,712 triangles | ![Original wireframe, normal map off](docs/inspect/sol-12/0-wire-off.webp) | ![Original wireframe, normal map on](docs/inspect/sol-12/0-wire-on.webp) |
+| Baked · 48,624 triangles | ![Baked wireframe, normal map off](docs/inspect/sol-12/3-wire-off.webp) | ![Baked wireframe, normal map on](docs/inspect/sol-12/3-wire-on.webp) |
+
+| Maps | UV | Normal | Metallic | Roughness |
+|:---:|:---:|:---:|:---:|:---:|
+| Original | ![UV](docs/inspect/sol-12/0-uv.webp) | ![Normal](docs/inspect/sol-12/0-normal.webp) | ![Metallic](docs/inspect/sol-12/0-metallic.webp) | ![Roughness](docs/inspect/sol-12/0-roughness.webp) |
+| Baked | ![UV](docs/inspect/sol-12/3-uv.webp) | ![Normal](docs/inspect/sol-12/3-normal.webp) | ![Metallic](docs/inspect/sol-12/3-metallic.webp) | ![Roughness](docs/inspect/sol-12/3-roughness.webp) |
 
 ### **GPT-6.2 Sol · low** — Rugged field audio recorder
 
@@ -335,15 +347,21 @@ Critic · GPT-6 Luna · medium | Below Relay | [3D](docs/inspect/luna-01/orbit.s
 
 ### **GPT-6 Luna · medium** — Twin-lens reflex film camera
 
-Critic · GPT-6 Luna · medium | Below Relay | [3D](docs/inspect/luna-02/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Streak/02/Draft007/Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Streak/02) · [Blender wire](docs/gallery/luna-02/wire.webp)
+Critic · GPT-6 Luna · medium | Below Relay | [3D](docs/inspect/luna-02/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Luna-Transfer/Streak/02/Draft007/Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Luna-Transfer/Streak/02) · [**0.1% fewer triangles**](docs/relief/curved.md#luna-02)
 
-| Final | Grey | Wire · normal off | Wire · normal on |
-|:---:|:---:|:---:|:---:|
-| ![Final](docs/gallery/luna-02/final.webp) | ![Grey](docs/gallery/luna-02/grey.webp) | ![Game wireframe, normal map off](docs/inspect/luna-02/0-wire-off.webp) | ![Game wireframe, normal map on](docs/inspect/luna-02/0-wire-on.webp) |
+| Final | Grey | Wireframe |
+|:---:|:---:|:---:|
+| ![Final](docs/gallery/luna-02/final.webp) | ![Grey](docs/gallery/luna-02/grey.webp) | ![Wireframe](docs/gallery/luna-02/wire.webp) |
 
-| UV | Normal | Metallic | Roughness |
-|:---:|:---:|:---:|:---:|
-| ![UV](docs/inspect/luna-02/0-uv.webp) | ![Normal](docs/inspect/luna-02/0-normal.webp) | ![Metallic](docs/inspect/luna-02/0-metallic.webp) | ![Roughness](docs/inspect/luna-02/0-roughness.webp) |
+| Game mesh | Wire · normal off | Wire · normal on |
+|:---:|:---:|:---:|
+| Original · 40,652 triangles | ![Original wireframe, normal map off](docs/inspect/luna-02/0-wire-off.webp) | ![Original wireframe, normal map on](docs/inspect/luna-02/0-wire-on.webp) |
+| Baked · 40,618 triangles | ![Baked wireframe, normal map off](docs/inspect/luna-02/3-wire-off.webp) | ![Baked wireframe, normal map on](docs/inspect/luna-02/3-wire-on.webp) |
+
+| Maps | UV | Normal | Metallic | Roughness |
+|:---:|:---:|:---:|:---:|:---:|
+| Original | ![UV](docs/inspect/luna-02/0-uv.webp) | ![Normal](docs/inspect/luna-02/0-normal.webp) | ![Metallic](docs/inspect/luna-02/0-metallic.webp) | ![Roughness](docs/inspect/luna-02/0-roughness.webp) |
+| Baked | ![UV](docs/inspect/luna-02/3-uv.webp) | ![Normal](docs/inspect/luna-02/3-normal.webp) | ![Metallic](docs/inspect/luna-02/3-metallic.webp) | ![Roughness](docs/inspect/luna-02/3-roughness.webp) |
 
 ### **GPT-6 Luna · medium** — Analogue bench oscilloscope
 

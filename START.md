@@ -47,7 +47,7 @@ Export normal, roughness and metallic maps by default. If the user asks for no n
 
 Run `python portable/audit_brief.py work/radio/Delivery` for a short check of all three exports. Open the full reports for warnings and failures. Inspect reimports for seams, shading breaks and lost detail.
 
-Assess **every feature** for baking. Before submission, use [paired surfaces](portable/EXPORT.md#project-a-paired-mesh) for shapes that need a custom lower mesh. After export, run the [surface comparison](docs/relief/README.md#try-another-prop) at each distance unless normals are off. Check the same wireframe with normals off and on, then compare original and reduced geometry. Keep approved candidates separate from the sealed submission.
+Assess **every feature** for baking. For curved solids, try [automatic receivers](portable/EXPORT.md#automatic-curved-receivers) before building a custom mesh. After export, run the [surface comparison](docs/relief/README.md#try-another-prop) at each distance unless normals are off. Check the same wireframe with normals off and on, then compare original and reduced geometry. Keep approved candidates separate from the sealed submission.
 
 ## 5. Ask for an independent review
 

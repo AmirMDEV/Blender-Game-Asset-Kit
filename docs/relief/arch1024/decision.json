@@ -1,0 +1,53 @@
+{
+  "source": "d972299480aea9101cfa5a802eb5d55ff55fe5c01a402d9f681390d7e49fdaa8",
+  "decision": "Candidate ready for art review",
+  "trials": [
+    {
+      "folder": "trial-1",
+      "fraction": 1.0,
+      "profile": "native",
+      "surfaces": [
+        0
+      ],
+      "sweeps": [],
+      "repacked": false,
+      "reasons": [],
+      "review": [
+        "poorTriangles"
+      ],
+      "validatorWarnings": 0,
+      "passingCloseups": [
+        0
+      ]
+    }
+  ],
+  "scan": {
+    "screenPx": 1024,
+    "maxDisplacementPx": 0.5,
+    "triangles": 8190,
+    "keptTriangles": {
+      "flat surface": 534,
+      "no interior savings": 1060
+    },
+    "eligible": [
+      {
+        "part": 0,
+        "kind": "curved",
+        "before": 6596,
+        "after": 1786,
+        "openings": 3,
+        "lockedVertices": 530,
+        "bendMM": 4.77,
+        "deviationPx": 0.383074,
+        "deviationMM": 0.059855
+      }
+    ],
+    "sweeps": 0,
+    "protected": [],
+    "curvedCandidates": 1,
+    "surfaceCandidates": 1,
+    "groupSource": "connected components"
+  },
+  "candidate": "trial-1/LOD0.glb",
+  "sha256": "53274fe65bbc97be1abbbde0520df47780e217f97fc48b24878c8f62bc3effcc"
+}

@@ -84,6 +84,8 @@ def main():
     group=parser.add_mutually_exclusive_group()
     group.add_argument('--proposal',type=Path,help='Verified proof with artist choices')
     group.add_argument('--bake-parts',nargs='+',help='Explicit opt-in for legacy masters without a decision record')
+    group.add_argument('--auto-curves',nargs='+',metavar='PART',
+                       help='Build curved receivers for named solids in a derived master')
     parser.add_argument('--samples',type=int,default=12)
     parser.add_argument('--product',action='store_true',help='Long lens for matched hero and reverse views')
     parser.add_argument('--width',type=int,default=1440)
@@ -92,12 +94,14 @@ def main():
         parser.error('Use a square or landscape aspect from 1 to 3')
     if args.protect_parts and not args.adaptive:
         parser.error('--protect-parts needs --adaptive')
+    if args.auto_curves and not args.adaptive:
+        parser.error('--auto-curves needs the middle and far pixel spans in --adaptive')
     if args.adaptive and not 0 < args.adaptive[1] < args.adaptive[0]:
         parser.error('Provide descending positive screen spans')
     master = args.master.resolve(strict=True)
     adjacent=master.with_name('Proposal.json')
     if adjacent.exists() and 'decision' in kit.read(adjacent):
-        if args.bake_parts or (args.proposal and args.proposal.resolve()!=adjacent):
+        if args.auto_curves or args.bake_parts or (args.proposal and args.proposal.resolve()!=adjacent):
             parser.error('Cannot override an artist decision attached to the master')
         args.proposal=adjacent
     out = args.out.resolve()
@@ -108,6 +112,23 @@ def main():
                '--disable-autoexec','--python-exit-code','1','--python']
     names=verified_parts(args.proposal,master) if args.proposal else (args.bake_parts or [])
     out.mkdir(parents=True,exist_ok=False)
+    if args.auto_curves:
+        work=out/'Curves'
+        original=master
+        kit.run([*blender,ROOT/'portable/curve_proxy.py','--',master,work,
+                 '--middle-px',args.adaptive[0],'--parts',*args.auto_curves,
+                 '--normal-map',args.normal_map,
+                 *(['--protect-parts',*args.protect_parts] if args.protect_parts else [])],
+                out/'Curves.log')
+        curves=kit.read(work/'Receivers.json')
+        master=work/'Master.blend'
+        if curves['sourceSHA256']!=kit.sha(original) or curves['derivedSHA256']!=kit.sha(master):
+            raise ValueError('Changed input or receiver master')
+        names=curves['bakeParts']
+        if args.normal_map=='off':
+            # Pass retained parts through the exporter's full-resolution check.
+            names=sorted(set(args.auto_curves)-set(args.protect_parts))
+        args.protect_parts=sorted((set(args.protect_parts)|set(args.auto_curves))-set(names))
     game = out / 'Game'
     kit.run([*blender,ROOT/'portable/export_game.py','--',master,game,'--size',args.size,
              '--normal-map',args.normal_map,
@@ -143,6 +164,12 @@ def main():
              '--samples',args.samples,'--width',args.width,'--aspect',args.aspect],out/'Review.log')
     report = dict(master=kit.sha(master),warnings=export['warnings'],levels=[],desktop={},
                   normalMap=args.normal_map,normalGeometry=export['normalGeometry'])
+    if args.auto_curves:
+        report['autoCurves']=dict(sourceSHA256=curves['sourceSHA256'],
+                                  receiptSHA256=kit.sha(work/'Receivers.json'),
+                                  protected=args.protect_parts,bakeParts=curves['bakeParts'])
+        if kit.sha(original)!=curves['sourceSHA256']:
+            raise ValueError('Curved source changed during delivery')
     report['gameViews']={p.stem:kit.sha(p) for p in sorted((out/'Review').glob('*.png'))}
     if args.decals:
         report.update(decalTransfers=decals,decalSkipped=export.get('decalSkipped',[]))

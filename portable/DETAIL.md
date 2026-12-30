@@ -22,7 +22,7 @@ When the drawing has a `decide` list, **the artist must write Choices.json besid
 
 ## Plan a high-to-low transfer
 
-List every candidate under `decide`. Any shape can use the [paired mesh route](EXPORT.md#project-a-paired-mesh). Supply the estimated cost of each mesh in its `estimates` entry. The name and kind describe the feature without selecting the algorithm.
+List every candidate under `decide`. Try [automatic curved receivers](EXPORT.md#automatic-curved-receivers) for curved solids. For exact art direction use the [paired mesh route](EXPORT.md#project-a-paired-mesh). Supply the estimated cost of each mesh in its `estimates` entry. The name and kind describe the feature without selecting the algorithm.
 
 ```json
 {"Plaque":{"kind":"embossing","depthMM":0.1,"triangles":8960,"proxyTriangles":14,"lastLevel":2}}

@@ -1,0 +1,183 @@
+{
+  "sourceSHA256": "384d15c03b8730b3757755e06b16fe123fae6a0ca965b6b3001414db88d9e70b",
+  "on": {
+    "master": "760c7e6fc4a894ba217cc9e29773d1d73a7cde44cca35c3eb98259a4ca1dfc6b",
+    "deliverySHA256": "a4234f166985586d26c359fc58170ab7783091cdceb425815a5b216f5a3c10c8",
+    "exportSHA256": "ff797372bc07b6f1a6392cfc3f5e1fc34188b32a082b5acd01d914b1894c1c30",
+    "levels": [
+      {
+        "file": "LOD0.glb",
+        "triangles": 8192,
+        "vertices": 7549,
+        "bytes": 551564,
+        "sha256": "4f05050aed585e748f30fe9cb099258c2ad3c8031ddc595ebf061b9b1d8fea41",
+        "validationErrors": 0,
+        "validationWarnings": 0,
+        "overlaps": 0,
+        "hardWithoutUVSplit": 0,
+        "surfaceErrors": [],
+        "surfaceReview": []
+      },
+      {
+        "file": "LOD1.glb",
+        "triangles": 4096,
+        "vertices": 3769,
+        "bytes": 389948,
+        "sha256": "30679d904efeba0870213a185dca9158bf97df13c6a63cc3c4e58c42e48dd6a0",
+        "validationErrors": 0,
+        "validationWarnings": 0,
+        "overlaps": 0,
+        "hardWithoutUVSplit": 0,
+        "surfaceErrors": [],
+        "surfaceReview": []
+      },
+      {
+        "file": "LOD2.glb",
+        "triangles": 4096,
+        "vertices": 3769,
+        "bytes": 389948,
+        "sha256": "f2f51c7c85ec7427d1ff349de0bf046aeb3c28534bf9c0d5a53a43706003189a",
+        "validationErrors": 0,
+        "validationWarnings": 0,
+        "overlaps": 0,
+        "hardWithoutUVSplit": 0,
+        "surfaceErrors": [],
+        "surfaceReview": []
+      }
+    ],
+    "explicitExportSHA256": "ff797372bc07b6f1a6392cfc3f5e1fc34188b32a082b5acd01d914b1894c1c30",
+    "byteIdenticalToExplicitRoute": true,
+    "selection": {
+      "sourceSHA256": "384d15c03b8730b3757755e06b16fe123fae6a0ca965b6b3001414db88d9e70b",
+      "derivedSHA256": "760c7e6fc4a894ba217cc9e29773d1d73a7cde44cca35c3eb98259a4ca1dfc6b",
+      "normalMap": "on",
+      "parts": [
+        {
+          "part": "Flute",
+          "decision": "generated",
+          "trials": [
+            {
+              "ratio": 0.08,
+              "triangles": 654,
+              "silhouettePx": 0.8033284143958237,
+              "rejected": "silhouette exceeds 0.25 px"
+            },
+            {
+              "ratio": 0.16,
+              "triangles": 1310,
+              "silhouettePx": 0.3442269027517668,
+              "rejected": "silhouette exceeds 0.25 px"
+            },
+            {
+              "ratio": 0.3,
+              "triangles": 2456,
+              "silhouettePx": 0.2534573244355373,
+              "rejected": "silhouette exceeds 0.25 px"
+            },
+            {
+              "ratio": 0.5,
+              "triangles": 4096,
+              "silhouettePx": 0.1152260914914075,
+              "deviationPx": 0.19032282049702773
+            }
+          ],
+          "sourceTriangles": 8192,
+          "spanUnits": 0.06618399918079376,
+          "middlePx": 180,
+          "lockedEdges": 0,
+          "proxyTriangles": 4096
+        }
+      ],
+      "bakeParts": [
+        "Flute"
+      ],
+      "protected": []
+    },
+    "normalCheck": {
+      "LOD0.glb": {
+        "Flute": {
+          "triangles": 8192
+        }
+      },
+      "LOD1.glb": {
+        "Flute": {
+          "triangles": 4096,
+          "samples": 53568,
+          "reliefTexels": 18539,
+          "reliefFraction": 0.3461
+        }
+      },
+      "LOD2.glb": {
+        "Flute": {
+          "triangles": 4096,
+          "samples": 53568,
+          "reliefTexels": 18539,
+          "reliefFraction": 0.3461
+        }
+      }
+    }
+  },
+  "off": {
+    "master": "dccfd353f5b655dbef0ec9485e75ea177df3ba64c3ebbdec05fb26a53631953c",
+    "deliverySHA256": "94cb16d6e50ef040be6e78c6447f9c43fe77432aef97c2ba217bf2528ce78ae2",
+    "exportSHA256": "1008565e0257c9394b4bdd4beb8d422f7f193a51389cdb951f0f82ad91b912da",
+    "levels": [
+      {
+        "file": "LOD0.glb",
+        "triangles": 8192,
+        "vertices": 7549,
+        "bytes": 482884,
+        "sha256": "feb47ba10c3026208d82f1100658c9ff78f30ed8a42d2cdc78d5cb9e423e3573",
+        "validationErrors": 0,
+        "validationWarnings": 0,
+        "overlaps": 0,
+        "hardWithoutUVSplit": 0,
+        "surfaceErrors": [],
+        "surfaceReview": []
+      },
+      {
+        "file": "LOD1.glb",
+        "triangles": 8192,
+        "vertices": 7549,
+        "bytes": 482896,
+        "sha256": "ee0ef7c4cf1c4cdb93a2a6b143c0824230f04979e71554c76ba3d733c52a23a9",
+        "validationErrors": 0,
+        "validationWarnings": 0,
+        "overlaps": 0,
+        "hardWithoutUVSplit": 0,
+        "surfaceErrors": [],
+        "surfaceReview": []
+      },
+      {
+        "file": "LOD2.glb",
+        "triangles": 8192,
+        "vertices": 7549,
+        "bytes": 482896,
+        "sha256": "d1267810f104bde7c140e963487859b748d56fbd05e8535dcc8a2d5ab96b6d35",
+        "validationErrors": 0,
+        "validationWarnings": 0,
+        "overlaps": 0,
+        "hardWithoutUVSplit": 0,
+        "surfaceErrors": [],
+        "surfaceReview": []
+      }
+    ],
+    "explicitExportSHA256": "b6b3fa94e175bf5ab6b9f70f82f31ebdb431ab396612d9498348abc40c6006ba",
+    "byteIdenticalToExplicitRoute": true,
+    "selection": {
+      "sourceSHA256": "384d15c03b8730b3757755e06b16fe123fae6a0ca965b6b3001414db88d9e70b",
+      "derivedSHA256": "dccfd353f5b655dbef0ec9485e75ea177df3ba64c3ebbdec05fb26a53631953c",
+      "normalMap": "off",
+      "parts": [
+        {
+          "part": "Flute",
+          "decision": "keep",
+          "trials": [],
+          "reason": "normal maps disabled"
+        }
+      ],
+      "bakeParts": [],
+      "protected": []
+    }
+  }
+}

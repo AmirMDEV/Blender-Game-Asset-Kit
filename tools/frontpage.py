@@ -62,12 +62,12 @@ def page():
            'I’m Amir Mansaray. I build tools for artists. [followamir.com](https://followamir.com/) · [Follow me on Twitter for updates · @Increment_amir](https://x.com/Increment_amir)','','| '+' | '.join('**'+credit(r['roles']['Artist'])+'**' for r in hero)+' |',
            '|:---:|:---:|:---:|',
            '| '+' | '.join(f"[![{r['title']} turnaround](docs/inspect/{r['id']}/spin.webp)](docs/inspect/{r['id']}/orbit.stl)" for r in hero)+' |','',
-           f'**[Models]({REPO}/releases/tag/models-1)** · **[Lighter meshes + maps]({REPO}/releases/tag/models-2)** · **[Kit + gallery]({REPO}/releases/tag/v1.9.0)** · [Releases]({REPO}/releases)','',
+           f'**[Models]({REPO}/releases/tag/models-1)** · **[Lighter meshes + maps]({REPO}/releases/tag/models-2)** · **[Kit + gallery]({REPO}/releases/tag/v1.10.0)** · [Releases]({REPO}/releases)','',
            '[**90% fewer QA input tokens**](docs/relief/README.md#token-check) · 66,345 → 6,606 across 63 reports. [Sol repeat build](docs/MEASUREMENTS.md) · 27,769 → 629 generated tokens.','',
            '## Give your agent a prop','',
            '```text',f'Open {REPO}','Read START.md. Find references, build, review and export a portable radio.','```','',
            '[Setup](GUIDE.md#install) · [Agent guide](START.md) · [Checks](docs/INSPECTION.md) · [Benchmarks](docs/BENCHMARKS.md)','',
-           'Open **Gallery.html** for PBR, LODs, texel density, UV overlap and hard edges. [Bake tests](docs/relief/README.md) · [Multimeter and grille](docs/relief/README.md#luna-05)','',
+           'Open **Gallery.html** for PBR, LODs, UVs, texel density and hard edges. [Bake tests](docs/relief/README.md) · [Curved surfaces](docs/relief/curved.md)','',
            'Wire pairs show the same triangles with the normal map off and on. Compare original and baked rows to see geometry savings.','',
            '[Astra](#astra) · [Sol](#sol) · [Luna](#luna)','']
     previous=None
@@ -87,7 +87,8 @@ def page():
         results_link=''
         if baked:
             saving=1-baked['triangles']/base['triangles']
-            results_link=f' · [**{saving:.1%} fewer triangles**](docs/relief/README.md#{k})'
+            proof='curved' if '/models-4/' in baked['url'] else 'README'
+            results_link=f' · [**{saving:.1%} fewer triangles**](docs/relief/{proof}.md#{k})'
         elif base.get('hasNormal'):
             results_link=f' · [Blender wire]({path}/wire.webp)'
         lines.extend([f"### **{artist}** — {row['title']}",'',

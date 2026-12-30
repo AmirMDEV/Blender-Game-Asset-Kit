@@ -59,8 +59,7 @@ def project(points, tri, faces, normals, budget):
         return 'undercut or curvature'
     u = axes[0]
     v = np.cross(z, u)
-    # A flat rim permits an exact plane even for a non-convex patch with holes.
-    # A bowed boundary needs an explicit low mesh, not a guessed silhouette.
+    # Nonplanar regions go to the adaptive curved fitter in scan().
     rel = points[np.unique(high)]-origin
     span = float(np.linalg.norm(np.ptp(rel, axis=0)))
     tol = max(span*1e-5, 1e-10)
@@ -101,6 +100,10 @@ def project(points, tri, faces, normals, budget):
 
 def scan(v, f, labels, screen=1024, limit=.5, protected=()):
     """Account for every source face including protected and rejected regions."""
+    if __package__:
+        from .curved import regions
+    else:
+        from curved import regions
     if not np.isfinite([screen, limit]).all() or screen <= 0 or limit <= 0:
         raise ValueError('Positive projected span and displacement required')
     points, inverse = np.unique(v, axis=0, return_inverse=True)
@@ -123,7 +126,14 @@ def scan(v, f, labels, screen=1024, limit=.5, protected=()):
         except (shapely.errors.GEOSException, np.linalg.LinAlgError, KeyError):
             patch = 'ambiguous projection'
         if isinstance(patch, str):
-            skip[patch] += len(faces)
+            remaining=len(faces)
+            if len(faces)>=32 and patch in ('nonplanar rim','depth budget','undercut or curvature',
+                                             'no interior savings'):
+                for curved in regions(points,tri,faces,normals,limit/pixels):
+                    curved.update(part=group,deviation_px=curved['height']*pixels)
+                    eligible.append(curved)
+                    remaining-=len(curved['indices'])
+            if remaining:skip[patch]+=remaining
             continue
         patch.update(part=group, pixels=patch['height']*pixels)
         eligible.append(patch)
@@ -133,12 +143,22 @@ def scan(v, f, labels, screen=1024, limit=.5, protected=()):
 
 
 def describe(p):
-    return dict(part=p['part'], before=len(p['indices']), after=len(p['low']),
+    if p['kind']=='curved':
+        return dict(part=p['part'],kind='curved',before=len(p['indices']),after=len(p['low']),
+                    openings=p['holes'],lockedVertices=p['locked'],bendMM=round(1000*p['bend'],5),
+                    deviationPx=round(p['deviation_px'],6),deviationMM=round(1000*p['height'],6))
+    return dict(part=p['part'],kind='surface',before=len(p['indices']), after=len(p['low']),
                 openings=p['holes'], depthPx=round(p['pixels'], 5),
                 depthMM=round(1000*p['height'], 5))
 
 
 def proxy(p):
+    if p['kind']=='curved':
+        if __package__:
+            from .curved import proxy as fit
+        else:
+            from curved import proxy as fit
+        return fit(p)
     pos = p['low']
     n = np.broadcast_to(p['normal'], pos.shape)
     t = np.broadcast_to(np.r_[p['tangent'], -1.], (*pos.shape[:2], 4))

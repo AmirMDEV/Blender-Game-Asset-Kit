@@ -35,7 +35,9 @@ def automatic_views(path, patches=None, screen=1024):
     from relief import opportunities, read_mesh
     if patches is None:
         surfaces, rings, _ = opportunities(path,screen)
-        patches = rings + surfaces
+        # Standalone diagnostic views use the first trial. During qualification
+        # the caller passes the exact selected batch, including partial retries.
+        patches = rings + surfaces[:4]
     _, _, m, attr, _ = read_mesh(path)
     v = attr(m["attributes"]["POSITION"])
     tri = attr(m["indices"]).reshape(-1,3)
@@ -48,7 +50,7 @@ def automatic_views(path, patches=None, screen=1024):
     rows=[camera(name,eye,center,span*1.08) for name,eye in
           [("Front",[0,0,1]),("Three-quarter",[.62,.35,1]),("Rear",[0,0,-1])]]
     for i,patch in enumerate(patches):
-        if patch.get("kind") == "surface":
+        if patch.get("kind") in ("surface","curved"):
             region = v[tri[patch["indices"]]]
             at = (region.max((0,1))+region.min((0,1)))/2
             width = max(float(np.linalg.norm(np.ptp(region, axis=(0,1))))*1.4, span*.08)
@@ -249,6 +251,8 @@ def main(argv=None, patches=None):
     for flag in ("original", "optimized", "browser", "deps", "out", "flat"):
         parser.add_argument("--" + flag, type=Path, required=flag != "flat")
     parser.add_argument("--calibrate", action="store_true")
+    parser.add_argument("--calibrate-from", type=Path,
+                        help="Repeat a saved comparison's cameras on its unchanged original")
     parser.add_argument("--screen-px", type=int, default=1024)
     args = parser.parse_args(argv)
     if args.out.exists():
@@ -256,7 +260,15 @@ def main(argv=None, patches=None):
     files = {"original": asset_data(args.original), "optimized": asset_data(args.optimized)}
     if args.calibrate != (files["original"] == files["optimized"]) or (args.calibrate and args.flat):
         parser.error("Use --calibrate only for identical inputs without --flat")
-    cameras = automatic_views(args.original, patches, args.screen_px) if args.model=="auto" else views(args.model)
+    if args.calibrate_from:
+        earlier=json.loads(args.calibrate_from.read_bytes())
+        if not args.calibrate or earlier['sha256']['original']!=hashlib.sha256(files['original']).hexdigest():
+            parser.error('Calibration needs the same source and --calibrate')
+        cameras=[v['camera'] for v in earlier['views']]
+        if not cameras or earlier['width']!=SIZE:
+            parser.error('Expected a complete comparison at the current resolution')
+    else:
+        cameras = automatic_views(args.original, patches, args.screen_px) if args.model=="auto" else views(args.model)
     control = None
     if args.flat:
         files["flat"] = asset_data(args.flat)

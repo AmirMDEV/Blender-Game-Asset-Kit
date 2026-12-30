@@ -26,7 +26,7 @@ class PlaybookTest(unittest.TestCase):
             record=exercise.prepare('unfamiliar',dest)
             self.assertIn('portable/fit_probe.py',record['sha256'])
             self.assertIn('portable/deliver.py',record['sha256'])
-            for file in ('screen_delivery.py','qualify_relief.py','surface_relief.py','pbr_compare.js'):
+            for file in ('screen_delivery.py','qualify_relief.py','surface_relief.py','curved.py','pbr_compare.js'):
                 self.assertIn('tools/'+file,record['sha256'])
             self.assertTrue((dest/'tests/fixture_contract.json').is_file())
             self.assertNotIn('docs/LUNA.md',(dest/'README.md').read_text(encoding='utf8'))

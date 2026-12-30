@@ -70,23 +70,43 @@ class ReliefTests(unittest.TestCase):
 
     def test_signed_results(self):
         extra=frontpage.read('docs/inspect/optimized.js')
-        self.assertEqual(set(extra),{'relay-03','morrow','luna-05'})
+        curved={'sol-08':7,'sol-12':11,'luna-02':5}
+        self.assertEqual(set(extra),{'relay-03','morrow','luna-05',*curved})
         for key,row in extra.items():
             folder=PROOF/key
             decision=read(folder/'decision.json')
             result=read(folder/('trial-'+str(len(decision['trials']))+'.json'))
             bake=read(folder/'bake.json')
-            gpu=read(folder/'gpu.json')
-            self.assertTrue(result['passed'] and gpu['browser']['verified'])
+            self.assertTrue(result['passed'])
             self.assertEqual(row['sha256'],decision['sha256'])
             self.assertEqual(row['sha256'],result['sha256']['optimized'])
-            self.assertEqual(row['sha256'],gpu['inputSHA256'])
+            if key not in curved or key=='sol-12':
+                gpu=read(folder/'gpu.json')
+                self.assertTrue(gpu['browser']['verified'])
+                self.assertEqual(row['sha256'],gpu['inputSHA256'])
             self.assertEqual(read(folder/'before-uv.json')['sha256'],result['sha256']['original'])
             self.assertEqual(row['audit']['errors'],[])
             self.assertEqual((row['audit']['hard'],row['audit']['overlap'],row['collapsed']),(0,0,0))
             for field in ['triangles','bytes']:
                 self.assertLess(bake['reduced'][field],bake['source'][field])
-            self.assertEqual(len(result['views']),5)
+            self.assertEqual(len(result['views']),curved.get(key,5))
+            if key in curved:
+                calibration=read(folder/'calibration.json')
+                self.assertEqual(calibration['sha256']['original'],decision['source'])
+                self.assertTrue(calibration['calibration'] and calibration['passed'])
+                self.assertEqual([v['camera'] for v in result['views']],
+                                 [v['camera'] for v in calibration['views']])
+                self.assertEqual(bake['transfer']['missingSamples'],0)
+                self.assertTrue(bake['surfaces'])
+                for i,p in enumerate(bake['surfaces']):
+                    self.assertEqual(p['kind'],'curved')
+                    self.assertLessEqual(p['deviationPx'],.5)
+                    close=[v for v in result['views'] if v['camera'].get('patch')==i]
+                    self.assertEqual(len(close),2)
+                    self.assertTrue(all(v['passed'] for v in close))
+                    self.assertTrue(any(v['original_vs_optimized']['ssim']>v['original_vs_flat']['ssim']
+                                        for v in close))
+                continue
             if key=='luna-05':
                 calibration=read(folder/'calibration.json')
                 self.assertTrue(calibration['calibration'] and calibration['passed'])

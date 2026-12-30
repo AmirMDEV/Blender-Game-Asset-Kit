@@ -98,7 +98,7 @@ def locate(v,f,fraction=1.):
 
 def lod(patch,quality):
     """Preserve the two physical rim loops and low frequency shape between them."""
-    if patch.get('kind')=='surface':
+    if patch.get('kind') in ('surface','curved'):
         return surface_tools().proxy(patch)
     g=patch['grid']
     r,c,_=g.shape
@@ -207,7 +207,7 @@ def allocate_patches(patches,res,mask,density):
     for amount in [1,2,4,8,16]:
         charts=[]
         for patch in patches:
-            if patch.get('kind')=='surface':
+            if patch.get('kind') in ('surface','curved'):
                 charts.append(patch)
                 continue
             arc=patch['arc']
@@ -449,11 +449,13 @@ def opportunities(src,screen=1024,protected=()):
     for patch in locate(v,f):
         labels=np.unique(parts[patch['indices']])
         if len(labels)==1 and int(labels[0]) not in protected:
+            patch['group']=int(labels[0])
             rings.append(patch)
     reserved=np.zeros(len(f),bool)
     for p in rings:reserved[p['indices']]=True
     patches=[p for p in patches if not reserved[p['indices']].any()]
     summary.update(sweeps=len(rings),protected=list(protected),
+                   curvedCandidates=sum(p['kind']=='curved' for p in patches),
                    surfaceCandidates=len(patches),groupSource='sidecar' if
                    src.with_suffix('.groups.json').exists() else 'connected components')
     return patches, rings, summary
@@ -524,6 +526,9 @@ def bake(src,out,repack=False,quality=.09,control=False,fraction=1.,profile='nat
         source.append(f[prev])
         results.append(dict(kind=patch.get('kind','sweep'),group=int(label[0]),before=len(prev),after=len(pos),reliefMM=round(patch['height']*1000,4),
                             pixelsPerMetre=round(float(scale)),tiles=len(patch.get('tiles',[patch]))))
+        if patch.get('kind')=='curved':
+            results[-1].pop('reliefMM')
+            results[-1].update(surface_tools().describe(patch))
     inputs=np.vstack(source)
     pos,norm,uv_out,tan=map(np.vstack,(p,ns,us,ts))
     if repack:
@@ -561,7 +566,7 @@ def bake(src,out,repack=False,quality=.09,control=False,fraction=1.,profile='nat
         write_glb(out/'Flat.glb',doc,m,view,slots,colors,pos,norm,uv_out,tan)
     return dict(source=dict(sha256=hashlib.sha256(data).hexdigest(),triangles=len(f),vertices=len(v),bytes=len(data)),
                 reduced=level,transfer=report,grips=[p for p in results if p['kind']=='sweep'],
-                surfaces=[p for p in results if p['kind']=='surface'],repacked=bool(repack))
+                surfaces=[p for p in results if p['kind']!='sweep'],repacked=bool(repack))
 
 
 def main():

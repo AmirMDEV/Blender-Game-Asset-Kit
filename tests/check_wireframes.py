@@ -42,7 +42,7 @@ def check(browser, width, height, audit=None):
         inspect(f'{model}-{level}-{name}')
         return Image.open(io.BytesIO(loc('#stage').screenshot())).convert('RGB')
 
-    for model in ('relay-03', 'morrow', 'luna-05'):
+    for model in ('relay-03', 'morrow', 'luna-05', 'sol-08', 'sol-12', 'luna-02'):
         page.goto(URL + '#' + model)
         # A hash change alone does not trigger a new document load.
         if not loc(f'[data-id="{model}"][aria-current="true"]').count():

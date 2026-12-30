@@ -30,9 +30,11 @@ def grille(depth=.00017):
     return points, np.array(tris)
 
 
-def fixture(path):
+def fixture(path,bend=0.):
     from shapely import build_area, multilinestrings, constrained_delaunay_triangles, get_coordinates
     vertices, faces = grille()
+    if bend:
+        vertices[:,2]+=bend*(1-(vertices[:,1]/.05)**2)
     edges = np.array(sorted(boundary(faces)))
     region = build_area(multilinestrings(vertices[edges,:2]))
     back = get_coordinates(constrained_delaunay_triangles(region)).reshape(-1,4,2)[:,:3]
@@ -50,10 +52,12 @@ def fixture(path):
         strips.setdefault((axis,start[1-axis],np.sign(end[axis]-start[axis])),[]).append((a,b))
     for i,((axis,_,sign),side) in enumerate(strips.items()):
         a,b=vertices[np.array(side)].transpose(1,0,2)
-        quads=np.stack((b,a,a-[0,0,.004],b-[0,0,.004]),axis=1)
+        lower_a,lower_b=a.copy(),b.copy()
+        lower_a[:,2]=lower_b[:,2]=-.004
+        quads=np.stack((b,a,lower_a,lower_b),axis=1)
         tri=quads[:,[0,1,2,0,2,3]].reshape(-1,3,3)
         pos.append(tri)
-        coords.append(np.stack((.24+tri[:,:,axis]*2.8,.63+i*.022-tri[:,:,2]*2.8),axis=-1))
+        coords.append(np.stack((.24+tri[:,:,axis]*2.8,.63+i*.022-tri[:,:,2]*(2 if bend else 2.8)),axis=-1))
     pos,uv=map(np.vstack,(pos,coords))
     norms=relief.unit(np.cross(pos[:,1]-pos[:,0],pos[:,2]-pos[:,0]))
     n=np.repeat(norms[:,None],3,axis=1)
@@ -158,9 +162,10 @@ class Surfaces(unittest.TestCase):
 
 
 if __name__=='__main__':
-    if len(sys.argv)==2 and sys.argv[1].endswith('.glb'):
+    if len(sys.argv) in (2,3) and sys.argv[1].endswith('.glb'):
         dest=Path(sys.argv[1])
         if dest.exists():raise SystemExit('Use a new file')
-        print(fixture(dest))
+        if len(sys.argv)==3 and sys.argv[2]!='--curved':raise SystemExit('Expected --curved')
+        print(fixture(dest,.0046 if '--curved' in sys.argv else 0.))
     else:
         unittest.main()

@@ -1,5 +1,10 @@
 # Changes
 
+## 1.10.0 · Automatic curved retopology
+
+- Added automatic Blender receivers for selected solids and adaptive fitting for curved GLB patches. Protected parts and normal-map opt-out preserve geometry.
+- Added [calibrated comparisons](docs/relief/curved.md) for a ring, a bowed grille and three existing props. The gallery now has six original versus optimised meshes.
+
 ## 1.9.0 · Surface baking and paired wireframes
 
 - Added whole-mesh screening, projected Blender pairs and protection for openings and fit surfaces. New jobs can carry bake and protection choices in their plans.

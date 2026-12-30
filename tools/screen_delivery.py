@@ -45,7 +45,7 @@ def screen(game, spans):
                 surfaces,sweeps,scan = relief.opportunities(game/name,px,protected)
                 saved = sum(len(p['indices'])-len(p['low']) for p in surfaces)
                 row.update(decision='Test bake' if surfaces or sweeps else 'Keep geometry',
-                           surfacePatches=len(surfaces),sweeps=len(sweeps),
+                           surfacePatches=len(surfaces),curvedPatches=scan['curvedCandidates'],sweeps=len(sweeps),
                            possibleSurfaceTrianglesSaved=saved,triangles=scan['triangles'])
             except ValueError as error:
                 row.update(decision='Keep geometry',reason=str(error))

@@ -3,7 +3,7 @@ name: prop-build
 description: Use when building a new realistic rigid game prop from references in Blender with the Blender Game Asset Kit, including the first master and handoff for review.
 ---
 
-Evaluate all detail by projected size, cost and visible contribution. Plan normals for shallow relief, base colour for print, roughness for polish and metallic for substrate changes. Preserve functional gaps, contact, moving clearances and the outline. Supply [paired meshes](../../../portable/EXPORT.md#project-a-paired-mesh) for eligible irregular parts. Record bake and protection decisions before submission. Honour normal-map opt-out.
+Evaluate detail by projected size, cost and visible contribution. Plan normals for shallow relief, base colour for print, roughness for polish and metallic for substrate changes. Preserve functional gaps, contact, moving clearances and the outline. Try [automatic receivers](../../../portable/EXPORT.md#automatic-curved-receivers) on eligible curved solids. Preserve hand-made receivers. Record bake and protection decisions before submission. Honour normal-map opt-out.
 
 # Build a Game Prop
 

@@ -1,0 +1,82 @@
+{
+  "source": {
+    "sha256": "c9d416db1ebea3d74ac56e579b71092053f45dbb8702d28c35eec95cec2e7c57",
+    "triangles": 48712,
+    "vertices": 71642,
+    "bytes": 9486744
+  },
+  "reduced": {
+    "file": "LOD0.glb",
+    "triangles": 48624,
+    "vertices": 71468,
+    "bytes": 9342712,
+    "sha256": "0882dce3d453765d6a9f6eecc351351f26300a55cbf780975c8ac020972bab77"
+  },
+  "transfer": {
+    "normalErrorDegreesP99": 0.2971,
+    "correctedBackFacing": 0,
+    "subpixelFaces": 0,
+    "detailTexels": 2962,
+    "missingSamples": 0
+  },
+  "grips": [],
+  "surfaces": [
+    {
+      "kind": "curved",
+      "group": 0,
+      "before": 142,
+      "after": 78,
+      "pixelsPerMetre": 1394,
+      "tiles": 1,
+      "part": 0,
+      "openings": 0,
+      "lockedVertices": 48,
+      "bendMM": 2.99999,
+      "deviationPx": 0.454844,
+      "deviationMM": 0.20921
+    },
+    {
+      "kind": "curved",
+      "group": 0,
+      "before": 48,
+      "after": 40,
+      "pixelsPerMetre": 1394,
+      "tiles": 1,
+      "part": 0,
+      "openings": 0,
+      "lockedVertices": 28,
+      "bendMM": 4.92926,
+      "deviationPx": 0.338961,
+      "deviationMM": 0.155909
+    },
+    {
+      "kind": "curved",
+      "group": 0,
+      "before": 48,
+      "after": 40,
+      "pixelsPerMetre": 1394,
+      "tiles": 1,
+      "part": 0,
+      "openings": 0,
+      "lockedVertices": 28,
+      "bendMM": 4.92927,
+      "deviationPx": 0.338946,
+      "deviationMM": 0.155902
+    },
+    {
+      "kind": "curved",
+      "group": 0,
+      "before": 48,
+      "after": 40,
+      "pixelsPerMetre": 1394,
+      "tiles": 1,
+      "part": 0,
+      "openings": 0,
+      "lockedVertices": 28,
+      "bendMM": 4.92926,
+      "deviationPx": 0.338961,
+      "deviationMM": 0.155909
+    }
+  ],
+  "repacked": false
+}

@@ -12,7 +12,7 @@ For textures and UVs, unzip the kit and open **Gallery.html** in a current WebGL
 | Wireframe | See the Blender mesh. On featured exports, select a game wireframe thumbnail to inspect it in 3D. |
 | Game wire | **Normals off** and **Normals on** show the same triangles. Drag **Split** to see where the normal map changes the light. These controls appear when a normal map exists. |
 | 3D PBR | Rotate under studio lights. Metallic controls metal reflections, roughness sets their sharpness and a normal map makes small relief catch light. Toggle the normal map to isolate its contribution. |
-| Compare | Compare near and middle or far meshes. On Relay 03, Morrow or the multimeter, choose **Normals on** then **Optimised** to see the original and reduced wireframes with their triangle counts. |
+| Compare | Compare near and middle or far meshes. Where **Optimised** appears, choose **Normals on** then **Optimised** to see original and reduced wireframes with triangle counts. |
 | UV & maps | Click the UV, normal, metallic or roughness image. Zoom and drag for details. A legacy export without a normal map shows it as unavailable. |
 | LOD 0, 1, 2 | Switch between the near, middle and far versions. The camera angle stays fixed. |
 | Mesh and UV checks | Inspect the selected LOD. The art critic and technical checks give separate verdicts. |

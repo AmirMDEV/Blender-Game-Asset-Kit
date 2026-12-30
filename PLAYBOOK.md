@@ -19,7 +19,7 @@ For a sheet-metal housing start with the [assembly plan](portable/PLAN.md). The 
 
 Use the [production card and receipt](portable/RECEIPT.md) to keep setup, required parts, switch distances, print transfers, comparisons and timing consistent. Never score your own submission. Reject uniform wear stamps, unreadable type, implausible joints and visible bake damage even if every mechanical test passes.
 
-Evaluate the entire asset for [surface transfers](portable/EXPORT.md#screen-every-mesh). Keep the editable geometry. Preserve silhouettes, holes, parallax, contact and motion. Test all other features by projected size and visible benefit. Compare wireframes using the same light and camera. Record what stayed in geometry and why.
+Evaluate the entire asset for [surface transfers](portable/EXPORT.md#screen-every-mesh). Keep the editable geometry. Preserve silhouettes, holes, parallax, contact and motion. Try [automatic curved receivers](portable/EXPORT.md#automatic-curved-receivers) on eligible solids. Inspect every changed part, including its outline at the largest intended width. Compare wireframes under the same light and camera. Record what stayed in geometry and why.
 
 For a measured section use [form and manufacture](portable/FORM.md) to compile references into the actual boundary, compare three projected silhouettes to unrelated products and apply [process-specific finishes](portable/FOUNDRY.md). Use `portable/proof.py` with `--paired` for one submission with a clean replay. Use `portable/deliver.py` with `--adaptive MID FAR --decals auto` for distance-specific print transfer.
 

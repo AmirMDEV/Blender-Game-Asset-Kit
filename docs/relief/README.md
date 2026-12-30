@@ -1,5 +1,7 @@
 # Bake tests
 
+[Automatic curved retopology](curved.md) covers curved solids, bowed panels and three more game props.
+
 [Get both models and full-size maps](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/releases/tag/models-2) · [Viewer controls](../INSPECTION.md) · [Token check](#token-check)
 
 Both examples already had game textures. We moved more of the raised detail into those textures. The comparison starts with the original **near game mesh**, not the much denser Blender source.
@@ -75,7 +77,7 @@ The grille and plate are synthetic tests. Their savings describe those fixtures 
 
 Use [the exporter](../../portable/EXPORT.md) first. `--normal-map off` keeps named grips as geometry and omits the normal texture. Metallic and roughness stay. [Same-source on/off test](normal-policy.json).
 
-Review every surface. Use roughness for polishing, metallic for exposed metal, colour for printed ink and normals for shallow shape. Keep holes, moving clearances and contact surfaces physical. Give irregular curved parts a [matching Blender mesh](../../portable/EXPORT.md#project-a-paired-mesh) before export.
+Review every surface. Use roughness for polishing, metallic for exposed metal, colour for printed ink and normals for shallow shape. Keep holes, moving clearances and contact surfaces physical. Try [automatic receivers](curved.md) before building a manual mesh.
 
 Run from the kit root after [setup](../../GUIDE.md#install). Use the actual maximum screen widths for near, middle and far. Test each flagged level in a fresh folder.
 
@@ -84,7 +86,7 @@ python tools/screen_delivery.py job/Delivery/Game --spans 1024 320 150
 python tools/qualify_relief.py job/Delivery/Game/LOD0.glb job/Relief --screen-px 1024
 ```
 
-The automatic pass needs one opaque, indexed PBR mesh with UV0 and tangents. It scans every face for shallow detail with a flat rim, including concave shapes and holes. A separate pass handles repeated rings. The surface depth limit is half a screen pixel. Pass `--protect-groups 3 7` for extra exclusions. The tool also reads the adjacent export’s protections and normal-map opt-out.
+The automatic pass needs one opaque, indexed PBR mesh with UV0 and tangents. It scans every face for planar detail, curved surfaces and repeated rings. The planar and curved paths limit geometric deviation to half a screen pixel. Pass `--protect-groups 3 7` for extra exclusions. The tool also reads the adjacent export’s protections and normal-map opt-out.
 
 Candidates run in batches of up to four surface patches, ordered by triangle savings. Rejected batches can retry with only the patches that passed their close-ups. The first accepted batch ends the run. Everything else stays in geometry. Read `Decision.json` for the selection and warnings. The screen estimate alone cannot approve a bake.
 

@@ -1,0 +1,134 @@
+{
+  "triangles": {
+    "original": 8192,
+    "optimized": 4096,
+    "flat": 4096,
+    "repeat": 8192
+  },
+  "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3070 Laptop GPU (0x000024DD) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "babylon": "9.40.0",
+  "browser": "brave.exe",
+  "version": "159.0.8154.113",
+  "studio_sha256": "324c5c2a1f51defc4f24c4f1fc356051f765566b1763d07f07ff523ec6e64008",
+  "control": {
+    "normal_size": [
+      512,
+      512
+    ],
+    "neutralised_texels": 75909
+  },
+  "sha256": {
+    "original": "4f05050aed585e748f30fe9cb099258c2ad3c8031ddc595ebf061b9b1d8fea41",
+    "optimized": "30679d904efeba0870213a185dca9158bf97df13c6a63cc3c4e58c42e48dd6a0",
+    "flat": "a5f9c80602a1609fde77cd69baf4f3fd303084b518452df7d2b0341e4b151ea0"
+  },
+  "limits": {
+    "whole": {
+      "min_ssim": 0.98,
+      "min_iou": 0.995,
+      "max_rgb_mae": 4
+    },
+    "macro": {
+      "min_ssim": 0.9,
+      "min_iou": 0.97,
+      "max_rgb_mae": 10
+    }
+  },
+  "calibrated": true,
+  "width": 1024,
+  "views": [
+    {
+      "camera": {
+        "name": "Outer section",
+        "eye": [
+          0,
+          0,
+          1
+        ],
+        "height": 1024,
+        "kind": "macro",
+        "center": [
+          0.024,
+          0,
+          0
+        ],
+        "width": 0.028,
+        "key": [
+          0.74,
+          -1,
+          -0.91
+        ],
+        "intensity": 3.1
+      },
+      "original_vs_optimized": {
+        "ssim": 0.9952853,
+        "silhouette_iou": 0.9984746,
+        "rgb_mae": 0.695603,
+        "pixels_over_8_pct": 0.735,
+        "foreground_pixels": 720683
+      },
+      "passed": true,
+      "original_vs_flat": {
+        "ssim": 0.9913173,
+        "silhouette_iou": 0.9984746,
+        "rgb_mae": 2.866492,
+        "pixels_over_8_pct": 8.75614,
+        "foreground_pixels": 720683
+      },
+      "optimized_vs_flat": {
+        "ssim": 0.9933183,
+        "silhouette_iou": 1.0,
+        "rgb_mae": 2.414423,
+        "pixels_over_8_pct": 7.10557,
+        "foreground_pixels": 721293
+      }
+    },
+    {
+      "camera": {
+        "name": "Grazing light",
+        "eye": [
+          0.86,
+          0.22,
+          1
+        ],
+        "height": 1024,
+        "kind": "macro",
+        "center": [
+          0.024,
+          0,
+          0
+        ],
+        "width": 0.028,
+        "key": [
+          -0.98,
+          -0.16,
+          -0.14
+        ],
+        "intensity": 4.6
+      },
+      "original_vs_optimized": {
+        "ssim": 0.9952178,
+        "silhouette_iou": 0.9986749,
+        "rgb_mae": 0.680476,
+        "pixels_over_8_pct": 1.7084,
+        "foreground_pixels": 676013
+      },
+      "passed": true,
+      "original_vs_flat": {
+        "ssim": 0.9925163,
+        "silhouette_iou": 0.9986749,
+        "rgb_mae": 2.163944,
+        "pixels_over_8_pct": 8.68696,
+        "foreground_pixels": 676013
+      },
+      "optimized_vs_flat": {
+        "ssim": 0.9945493,
+        "silhouette_iou": 1.0,
+        "rgb_mae": 1.775837,
+        "pixels_over_8_pct": 7.43888,
+        "foreground_pixels": 676446
+      }
+    }
+  ],
+  "passed": true
+}

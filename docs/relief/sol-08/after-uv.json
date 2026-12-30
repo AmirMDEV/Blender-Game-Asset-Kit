@@ -1,0 +1,196 @@
+{
+  "file": "LOD0.glb",
+  "sha256": "82ad2fbe4b41099cbca704e7ebaf2c49365e503182c03070a6d51811ec1c567b",
+  "thresholds": {
+    "px_per_m": null,
+    "density_tolerance": 0.25,
+    "gutter_px": 4,
+    "border_px": 2,
+    "normal_break_deg": 1,
+    "vector_tolerance": 0.001,
+    "min_quality": 0.1,
+    "max_stretch": 2.0,
+    "allow_open": false,
+    "require_closed": false
+  },
+  "textureSizes": {
+    "normalTexture": [
+      2048,
+      2048
+    ],
+    "baseColorTexture": [
+      2048,
+      2048
+    ],
+    "metallicRoughnessTexture": [
+      2048,
+      2048
+    ]
+  },
+  "vertices": 41053,
+  "triangles": {
+    "count": 29936,
+    "zeroArea": 0,
+    "collapsedUV": 0,
+    "subTexelArea": 11619,
+    "quality": {
+      "min": 0.0009788,
+      "p05": 0.0366967,
+      "p50": 0.5812521,
+      "p95": 0.9228931,
+      "p99": 0.9887706,
+      "max": 1.0,
+      "mean": 0.5314437
+    },
+    "belowQuality": 4859,
+    "belowQualityAreaPct": 24.37614,
+    "worstFaces": [
+      24198,
+      8731,
+      8722,
+      24207,
+      24194
+    ],
+    "areaM2": 0.10513801
+  },
+  "density": {
+    "pxPerMetre": {
+      "min": 2545.1457428,
+      "p05": 2987.7694633,
+      "p50": 3053.9231175,
+      "p95": 3054.6571052,
+      "p99": 3056.2551471,
+      "max": 3070.348978,
+      "mean": 3037.7575221
+    },
+    "areaWeighted": {
+      "min": 2545.1457428,
+      "p05": 2987.7694074,
+      "p50": 3054.2435238,
+      "p95": 3054.2629612,
+      "p99": 3054.2922173,
+      "max": 3070.348978,
+      "mean": 3041.4284383
+    },
+    "lowestFaces": [
+      29894,
+      29934,
+      29865,
+      29891,
+      29884
+    ],
+    "highestFaces": [
+      12160,
+      14168,
+      12061,
+      11775,
+      27102
+    ]
+  },
+  "stretch": {
+    "ratio": {
+      "min": 1.0,
+      "p05": 1.0000072,
+      "p50": 1.0009986,
+      "p95": 1.044997,
+      "p99": 1.0594038,
+      "max": 1.4398991,
+      "mean": 1.0112725
+    },
+    "areaWeighted": {
+      "min": 1.0,
+      "p05": 1.0,
+      "p50": 1.0000123,
+      "p95": 1.0449976,
+      "p99": 1.0487236,
+      "max": 1.4398991,
+      "mean": 1.0086142
+    },
+    "overLimit": 0,
+    "overLimitAreaPct": 0.0,
+    "worstFaces": [
+      29865,
+      29894,
+      29934,
+      29891,
+      29884
+    ]
+  },
+  "uv": {
+    "islands": 4871,
+    "positiveSignedFaces": 86,
+    "mirroredIslands": 2,
+    "mixedOrientationIslands": 0,
+    "negativeSignedFaces": 29850,
+    "signChangesInsideIsland": 0,
+    "outOfBoundsFaces": 0,
+    "overlap": {
+      "positiveAreaPairs": 0,
+      "affectedFaces": 0,
+      "pairSumPx2": 0.0,
+      "examplePairs": []
+    },
+    "minGutterPx": 5.851074,
+    "islandPairsBelowGutter": 0,
+    "minBorderPx": 2.925659,
+    "raster": {
+      "coveragePercent": 23.1845,
+      "trianglesWithoutSample": 10547,
+      "closestEmptyTexelGap": null,
+      "searchRadius": 4,
+      "emptyBorderTexels": 3
+    }
+  },
+  "topology": {
+    "reconstructedComponents": 164,
+    "matchedEdges": 44904,
+    "closedComponents": 164,
+    "negativeVolumeComponents": 0,
+    "zeroVolumeComponents": 0,
+    "negativeVolumeFirstFaces": [],
+    "sourceGroupLabels": true,
+    "coincidentEdgeClusters": 0,
+    "ambiguousOrNonmanifoldClusters": 0,
+    "unmatchedBoundaryEdges": 0,
+    "openComponents": 0,
+    "openComponentFirstFaces": [],
+    "sameDirectionEdges": 0,
+    "splitIndexEdges": 20537,
+    "normalBreaks": 12172,
+    "uvSeams": 19504,
+    "smoothUVSeams": 7332,
+    "hardWithoutUVSplit": 0,
+    "coplanarNormalBreaks": 0,
+    "coplanarIndexSplitsWithoutUVOrNormalBreak": 1033,
+    "hardWithoutUVFacePairs": [],
+    "intentionalOpenDeclared": false
+  },
+  "normals": {
+    "nonUnit": 0,
+    "opposingCorners": 0,
+    "perpendicularCorners": 0,
+    "opposingFaceExamples": []
+  },
+  "tangent": {
+    "present": true,
+    "nonUnit": 0,
+    "invalidSign": 0,
+    "positiveHandedVertices": 40963,
+    "negativeHandedVertices": 90,
+    "nonOrthogonal": 0,
+    "badBasis": 0,
+    "degenerateAtNormal": 0,
+    "tangentOpposesU": 0,
+    "bitangentOpposesMinusV": 0,
+    "signMismatchCorners": 0,
+    "signMismatchFaces": 0,
+    "signMismatchExamples": []
+  },
+  "errors": [],
+  "review": [
+    "coplanarIndexSplit",
+    "noTexelCentre",
+    "poorTriangles"
+  ],
+  "verdict": "REVIEW"
+}

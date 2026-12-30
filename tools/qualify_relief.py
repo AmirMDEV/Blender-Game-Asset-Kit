@@ -80,9 +80,14 @@ def main(argv=None):
                         help='Largest projected span of this LOD, in pixels')
     parser.add_argument('--protect-groups',type=int,nargs='+',default=[],
                         help='Face group IDs that must keep their geometry')
+    parser.add_argument('--curved-only',action='store_true',help='Test only automatic curved receivers')
+    parser.add_argument('--surface-batches',type=int,default=2,
+                        help='Maximum batches of four ranked patches. Keep remaining geometry untouched.')
+    parser.add_argument('--only-groups',type=int,nargs='+',help='Restrict trials to these face groups')
     parser.add_argument('--allow-larger-maps',action='store_true')
     args=parser.parse_args(argv)
     if args.screen_px<1:parser.error('Use a positive screen span')
+    if args.surface_batches<1:parser.error('Use a positive surface batch limit')
     src=args.source.resolve()
     out=args.output
     if out.exists() or not src.is_file():parser.error('Choose an existing GLB and a new output folder')
@@ -107,6 +112,17 @@ def main(argv=None):
     if not args.browser:parser.error('Provide --browser or set RELAY_BROWSER')
     try:
         surfaces,rings,info['scan']=relief.opportunities(src,args.screen_px,args.protect_groups)
+        if args.curved_only:
+            info['curvedOnly']=True
+            surfaces=[p for p in surfaces if p['kind']=='curved']
+            rings=[]
+        if args.only_groups:
+            info['onlyGroups']=args.only_groups
+            surfaces=[p for p in surfaces if p['part'] in args.only_groups]
+            rings=[p for p in rings if p['group'] in args.only_groups]
+        info['surfaceBatchLimit']=args.surface_batches
+        info['eligibleAfterFilters']=len(surfaces)
+        surfaces=surfaces[:4*args.surface_batches]
     except ValueError as error:
         info['reason']=str(error)
         finish()
