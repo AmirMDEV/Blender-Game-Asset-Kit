@@ -10,10 +10,10 @@ from aging import Field
 
 _PROCESSES = {
     # foundry process, dirt colour, polished roughness, scratch relief in mm
-    'coated': ('coated', (.075, .052, .032), .30, .006),
+    'coated': ('coated', (.075, .052, .032), .245, .006),
     'metal': ('metal', (.055, .042, .027), .22, .003),
-    'rubber': ('moulded', (.052, .043, .034), .39, .002),
-    'plastic': ('moulded', (.055, .043, .031), .30, .002),
+    'rubber': ('moulded', (.052, .043, .034), .33, .002),
+    'plastic': ('moulded', (.055, .043, .031), .215, .002),
     'cast': ('cast', (.075, .053, .033), .35, .006),
 }
 
@@ -111,7 +111,7 @@ def _contact_finish(mat, contacts, protected, process, intensity, direction):
     trace.node.use_clamp=True
     if allow is not None:
         trace=op('MULTIPLY',trace,allow)
-    f.coat(op('MULTIPLY',trace,.65),(.19,.128,.075),.62,.0)
+    f.coat(op('MULTIPLY',trace,.37 if process in ('plastic','rubber') else .55),(.19,.128,.075),.62,.0)
     f.height(trace,.023,.38)
     # Fractured broad halo, with the highest concentration near the contact centre.
     breakup = op('ADD', op('MULTIPLY', f.noise(.65), .13), op('MULTIPLY', f.noise(3.7), .065))
@@ -120,7 +120,7 @@ def _contact_finish(mat, contacts, protected, process, intensity, direction):
     halo.node.use_clamp = True
     if allow is not None:
         halo = op('MULTIPLY', halo, allow)
-    dirty = op('MULTIPLY',halo,.22)
+    dirty = op('MULTIPLY',halo,.12)
     f.coat(dirty, _PROCESSES[process][1], .68, 0.)
 
     # Broad thumb/handling polish blends the existing substrate response.
@@ -129,7 +129,11 @@ def _contact_finish(mat, contacts, protected, process, intensity, direction):
     polish.node.use_clamp = True
     if allow is not None:
         polish = op('MULTIPLY', polish, allow)
-    f.coat(polish, None, _PROCESSES[process][2], None)
+    # Keep manufacturing variation visible through the polished contact.
+    # Vary the pressure across the footprint instead of flattening roughness.
+    pressure=op('ADD',.74,op('MULTIPLY',f.noise(.56),1.6))
+    pressure.node.use_clamp=True
+    f.coat(op('MULTIPLY',pressure,polish), None, _PROCESSES[process][2], None)
 
     # Sparse, directional fine scores: stretched noise creates broken lines;
     # contact gating keeps the scratches off sheltered faces.
@@ -145,7 +149,7 @@ def _contact_finish(mat, contacts, protected, process, intensity, direction):
     grain.inputs['Detail'].default_value = 2.1
     grain.inputs['Roughness'].default_value = .72
     f.link(mapping.outputs['Vector'], grain.inputs['Vector'])
-    threshold = op('SUBTRACT', grain.outputs['Fac'], .76)
+    threshold = op('SUBTRACT', grain.outputs['Fac'], .67)
     scratch = op('MULTIPLY', threshold, 25. * intensity)
     scratch = op('MULTIPLY', scratch, polish)
     scratch.node.use_clamp = True
@@ -159,6 +163,22 @@ def _contact_finish(mat, contacts, protected, process, intensity, direction):
     else:
         f.coat(scratch, None, .48, None)
     f.height(scratch, _PROCESSES[process][3], .33, True)
+    # Wider, interrupted rubs survive ordinary viewing distances. They follow
+    # the declared movement and stay inside the protected contact mask.
+    sweep=f.make('ShaderNodeTexNoise')
+    sweep.inputs['Scale'].default_value=.218
+    sweep.inputs['Detail'].default_value=2.5
+    f.link(mapping.outputs['Vector'],sweep.inputs['Vector'])
+    drag=op('MULTIPLY',op('SUBTRACT',sweep.outputs['Fac'],.586),11.)
+    drag.node.use_clamp=True
+    burnish=op('MULTIPLY',drag,polish)
+    if process=='coated':
+        f.coat(op('MULTIPLY',burnish,.54),(.27,.242,.19),.33,.61)
+    elif process in ('rubber','plastic'):
+        f.coat(op('MULTIPLY',burnish,.34),(.19,.156,.12),.41,0.)
+    else:
+        f.coat(burnish,None,.155,None)
+    f.height(burnish,.021,.43,True)
 
 
 def _sill(obj,process,amount,protected):
@@ -189,11 +209,11 @@ def _sill(obj,process,amount,protected):
     keep=1.
     for center,radius in protected:
         keep=op('MULTIPLY',keep,ramp(f.distance(center,(radius,)*3),.82,6.))
-    factor=op('MULTIPLY',keep,min(amount,1.1))
+    factor=op('MULTIPLY',keep,min(amount,.72))
     stain=op('MULTIPLY',ramp(spot,-.24,1.38),factor)
     dirt=op('MULTIPLY',ramp(mottled,.51,3.65),factor)
     f.coat(op('MULTIPLY',stain,.54),(.026,.019,.011),.63,0.)
-    f.coat(op('MULTIPLY',dirt,.92),(.245,.171,.108),.75,0.)
+    f.coat(op('MULTIPLY',dirt,.8),(.18,.131,.084),.75,0.)
     f.height(dirt,.075,.55)
     if process=='coated':
         rub=ramp(op('SUBTRACT',mottled,op('MULTIPLY',grad,1.9)),.99,6.)
@@ -246,7 +266,7 @@ def auto(obj, process='coated', *, contacts=None, protected=(), seed=7,
     protected = _sites(protected)
     core = _PROCESSES[process][0]
     report = foundry.finish(obj, process=core, seed=seed, contacts=contacts,
-                            protected=protected, used=True, strength=intensity, refined=True)
+                            protected=protected, used=True, strength=intensity, refined=True, direction=direction)
     mat = obj.active_material
     if intensity and os.getenv('PROP_CLEAN') != '1':
         _contact_finish(mat, contacts, protected, process, intensity, direction)

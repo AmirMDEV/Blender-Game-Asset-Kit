@@ -1,4 +1,4 @@
-"""Build a review sheet and audit summary from consecutive sealed Luna trials."""
+"""Build a review sheet and audit summary from consecutive sealed trials."""
 from pathlib import Path
 import argparse
 import sys
@@ -20,6 +20,7 @@ def measured(root,row,observed,model=streak.MODEL):
     streak.check(row.get('studio',extra)==extra,'Changed studio')
     roles=[artist,critic,*extra.values()]
     record=dict(number=int(n),drafts=len(list((root/n).glob('Draft*'))),roles=len(roles))
+    record['sessions']={'series'+n:artist,**extra,'judge'+n:critic}
     for key in ('web','views','uncached','output'):
         record[key]=sum(r[key] for r in roles) if all(key in r for r in roles) else None
     return record
@@ -84,7 +85,9 @@ def report(root,dest):
                      fmt('uncached'),fmt('output')])+' |')
     levels=[v for r in rows for v in r['levels']]
     warnings=sorted({key for l in levels for key in l['review']})
-    lines.extend(['','Token counts include artist, studio and critic roles where reported by the host. They exclude the coordinator, cached input and runtime costs. The cases differ, so these counts cannot establish savings.','',
+    lines.extend(['','## Who made the decisions','',
+        'In [Trials.json](Trials.json), each usage record identifies the model and observed effort when available. `series` researched and built the prop. `studio` or `prescreen` refined it. An optional `quality` pass inspected the unsubmitted model. Only `judge` assessed the sealed views. Each session has the trial number as a suffix.','',
+        'Token counts include artist, studio, preflight and critic roles where reported by the host. They exclude the coordinator, cached input and runtime costs. The cases differ, so these counts cannot establish savings.','',
         f"Audited {len(levels)} game files. Found {sum(l['overlaps'] for l in levels)} positive-area UV overlap pairs and {sum(l['hardWithoutUVSplit'] for l in levels)} unsplit hard edges. Surface checks still flag {', '.join(warnings) or 'no advisories'}. Inspect the per-level distribution in [Trials.json](Trials.json). No frame-rate claim follows from a mesh budget.",
         '','## What changed',''])
     for r in rows:

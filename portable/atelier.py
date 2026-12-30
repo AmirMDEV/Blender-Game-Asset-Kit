@@ -12,6 +12,8 @@ import interfaces
 
 def main(job, dest):
     craft.reset()
+    settings=json.loads((job/'Plan.json').read_bytes())
+    craft.product_span_mm=settings['size']
     runpy.run_path(str(job / 'model.py'), run_name='__main__')
     bpy.context.view_layer.update()
     objects = list(bpy.context.scene.objects)
@@ -20,7 +22,6 @@ def main(job, dest):
     physical = [ob for ob in objects if not ob.get('game_ink')]
     metrics = repair.apply(physical)
     bpy.context.view_layer.update()
-    settings=json.loads((job/'Plan.json').read_bytes())
     seats=interfaces.seat(min(1.2,settings['size']*.006)) if settings.get('autoSeat') else []
     parts, _, warnings = fit_probe.inventory()
     ink_seats=[]
@@ -38,11 +39,14 @@ def main(job, dest):
     patterns=interfaces.preserve_patterns(body,contact_report,float(max(hi-lo)))
     missed={ob.name:json.loads(ob['patina_report']).get('missed') for ob in physical
             if 'patina_report' in ob}
+    hero=[]
+    access=[]
+    hidden=interfaces.hidden(parts,hero,access)
     record = dict(size=(hi-lo).tolist(), geometry=identity.geometry(parts), warnings=warnings,
                   missedContacts={k:v for k,v in missed.items() if v},
                   groups=sorted(groups,key=len,reverse=True), repaired=metrics['changed'],seats=seats,
-                  labelReview=interfaces.labels(parts),hidden=interfaces.hidden(parts),gaps=offsets,
-                  inkSeats=ink_seats,patterns=patterns,
+                  labelReview=interfaces.labels(parts),hidden=hidden,heroOcclusion=hero,gaps=offsets,
+                  inkSeats=ink_seats,patterns=patterns,driverAccess=access,
                   topology={ob.name:parts[ob.name].report for ob in physical
                             if any(parts[ob.name].report[k] for k in ('boundary_edges','overused_edges',
                                     'inconsistent_winding_edges','loose_edges','degenerate_triangles'))},

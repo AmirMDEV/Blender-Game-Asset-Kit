@@ -7,7 +7,7 @@ import fit_probe
 from mathutils.bvhtree import BVHTree
 
 
-def hidden(parts):
+def hidden(parts,hero=None,access=None):
     """Find components with no visible face sample. Review only, not proof of burial."""
     names=[]
     vertices=[]
@@ -22,6 +22,56 @@ def hidden(parts):
         names.append(name)
     tree=BVHTree.FromPolygons(vertices,faces,all_triangles=True)
     distance=2*float(np.ptp(vertices,axis=0).max())
+    if access is not None:
+        # Project a conservative driver clearance cylinder. A covered rim is
+        # meaningful even when the centre of a screw is still visible.
+        for name in names:
+            ob=bpy.data.objects[name]
+            if not ob.get('drive') or ob.get('axis') not in ('X','Y','Z'):
+                continue
+            p=parts[name]
+            axis='XYZ'.index(ob['axis'])
+            vec=Vector((0,0,0))
+            vec[axis]=ob['direction']
+            direction=(ob.matrix_world.to_3x3()@vec).normalized()
+            if max(abs(i) for i in direction)<.999:continue
+            k=int(np.argmax(np.abs(direction)))
+            u,v=[j for j in range(3) if j!=k]
+            origin=Vector((p.high+p.low)*.5)
+            origin[k]=p.high[k] if direction[k]>0 else p.low[k]
+            r=min(p.high[u]-p.low[u],p.high[v]-p.low[v])*.44
+            hits={}
+            for i in range(17):
+                pt=origin+direction*.025
+                if i:
+                    pt[u]+=r*np.sin(i*np.pi/8)
+                    pt[v]+=r*np.cos(i*np.pi/8)
+                index=tree.ray_cast(pt,direction,max(3.,6*r))[2]
+                if index is not None and owners[index]!=name:
+                    other=owners[index]
+                    hits[other]=hits.get(other,0)+1
+            if hits:
+                access.append(dict(fastener=name,by=max(hits,key=hits.get),rays=sum(hits.values())))
+    if hero is not None:
+        # Screen normal clearance is insufficient when a tall handle stands
+        # beside a legend. Sample the glyph surface toward the hero lens.
+        eye=Vector((-.45,-1,.37)).normalized()
+        for name,p in parts.items():
+            ob=bpy.data.objects[name]
+            if not ob.get('game_ink') or not len(p.used) or ob.get('ink_direction','-Y')!='-Y':
+                continue
+            if int(np.argmin(p.high-p.low))!=1:
+                continue
+            points=p.used[np.linspace(0,len(p.used)-1,min(40,len(p.used))).astype(int)]
+            blocked={}
+            for point in points:
+                index=tree.ray_cast(Vector(point)+eye*.03,eye,distance)[2]
+                if index is not None:
+                    other=owners[index]
+                    blocked[other]=blocked.get(other,0)+1
+            ratio=sum(blocked.values())/len(points)
+            if ratio>=.10:
+                hero.append(dict(label=name,occluded=round(ratio,2),by=max(blocked,key=blocked.get)))
     directions=[Vector(d).normalized() for d in
                 [(0,-1,0),(0,1,0),(0,0,1),(0,0,-1),(1,0,0),(-1,0,0),
                  (-.32,-1,.37),(.33,1,.3),(.5,-1,-.31),(-.45,.92,-.36)]]

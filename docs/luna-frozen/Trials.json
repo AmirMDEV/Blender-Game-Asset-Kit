@@ -1,0 +1,1119 @@
+{
+  "benchmark": {
+    "Hero": "47aa468a2ec2834bae6c0a9c7d5a3698de19b3a848213a693629eaafa8c44bf8",
+    "Rear": "6e3a73ece6458075cde4d9bb3800557aef7f34e7f2c1b627b0c4c003398d6e91"
+  },
+  "rubric": "27cb66ef3b5b64bfed671c0e1c4320dfd667d99cc318b59cba0f964896d8527c",
+  "consecutive": 0,
+  "usage": [
+    {
+      "number": 1,
+      "drafts": 5,
+      "roles": 3,
+      "sessions": {
+        "series01": {
+          "models": [
+            "gpt-6-luna"
+          ],
+          "web": 5,
+          "views": 11,
+          "uncached": 91288,
+          "output": 35738,
+          "completed": true
+        },
+        "prescreen01": {
+          "models": [
+            "gpt-6-luna"
+          ],
+          "web": 0,
+          "views": 1,
+          "uncached": 6902,
+          "output": 727,
+          "completed": true
+        },
+        "judge01": {
+          "models": [
+            "gpt-6-luna"
+          ],
+          "web": 0,
+          "views": 8,
+          "uncached": 17346,
+          "output": 2243,
+          "completed": true
+        }
+      },
+      "web": 5,
+      "views": 20,
+      "uncached": 115536,
+      "output": 38708
+    },
+    {
+      "number": 2,
+      "drafts": 7,
+      "roles": 3,
+      "sessions": {
+        "series02": {
+          "models": [
+            "gpt-6-luna"
+          ],
+          "web": 10,
+          "views": 8,
+          "uncached": 140520,
+          "output": 70455,
+          "completed": true
+        },
+        "prescreen02": {
+          "models": [
+            "gpt-6-luna"
+          ],
+          "web": 0,
+          "views": 1,
+          "uncached": 7644,
+          "output": 1175,
+          "completed": true
+        },
+        "judge02": {
+          "models": [
+            "gpt-6-luna"
+          ],
+          "web": 0,
+          "views": 8,
+          "uncached": 20750,
+          "output": 2160,
+          "completed": true
+        }
+      },
+      "web": 10,
+      "views": 17,
+      "uncached": 168914,
+      "output": 73790
+    },
+    {
+      "number": 3,
+      "drafts": 4,
+      "roles": 3,
+      "sessions": {
+        "series03": {
+          "models": [
+            "gpt-6-luna"
+          ],
+          "web": 6,
+          "views": 1,
+          "uncached": 42983,
+          "output": 8034,
+          "completed": true
+        },
+        "prescreen03": {
+          "models": [
+            "gpt-6-luna"
+          ],
+          "web": 0,
+          "views": 1,
+          "uncached": 6521,
+          "output": 773,
+          "completed": true
+        },
+        "judge03": {
+          "models": [
+            "gpt-6-luna"
+          ],
+          "web": 0,
+          "views": 4,
+          "uncached": 17094,
+          "output": 1626,
+          "completed": true
+        }
+      },
+      "web": 6,
+      "views": 6,
+      "uncached": 66598,
+      "output": 10433
+    },
+    {
+      "number": 4,
+      "drafts": 6,
+      "roles": 3,
+      "sessions": {
+        "series04": {
+          "models": [
+            "gpt-6-luna"
+          ],
+          "web": 4,
+          "views": 3,
+          "uncached": 80611,
+          "output": 26497,
+          "completed": true
+        },
+        "prescreen04": {
+          "models": [
+            "gpt-6-luna"
+          ],
+          "web": 0,
+          "views": 3,
+          "uncached": 31823,
+          "output": 6821,
+          "completed": true
+        },
+        "judge04": {
+          "models": [
+            "gpt-6-luna"
+          ],
+          "web": 0,
+          "views": 8,
+          "uncached": 20026,
+          "output": 1897,
+          "completed": true
+        }
+      },
+      "web": 4,
+      "views": 14,
+      "uncached": 132460,
+      "output": 35215
+    },
+    {
+      "number": 5,
+      "drafts": 6,
+      "roles": 3,
+      "sessions": {
+        "series05": {
+          "models": [
+            "gpt-6-luna"
+          ],
+          "web": 14,
+          "views": 5,
+          "uncached": 111175,
+          "output": 35540,
+          "completed": true
+        },
+        "prescreen05": {
+          "models": [
+            "gpt-6-luna"
+          ],
+          "web": 0,
+          "views": 1,
+          "uncached": 15533,
+          "output": 1834,
+          "completed": true
+        },
+        "judge05": {
+          "models": [
+            "gpt-6-luna"
+          ],
+          "web": 0,
+          "views": 3,
+          "uncached": 19922,
+          "output": 1779,
+          "completed": true
+        }
+      },
+      "web": 14,
+      "views": 9,
+      "uncached": 146630,
+      "output": 39153
+    },
+    {
+      "number": 6,
+      "drafts": 11,
+      "roles": 3,
+      "sessions": {
+        "series06": {
+          "models": [
+            "gpt-6-luna"
+          ],
+          "web": 6,
+          "views": 4,
+          "uncached": 85854,
+          "output": 31094,
+          "completed": true
+        },
+        "prescreen06": {
+          "models": [
+            "gpt-6-luna"
+          ],
+          "web": 0,
+          "views": 6,
+          "uncached": 55510,
+          "output": 14071,
+          "completed": true
+        },
+        "judge06": {
+          "models": [
+            "gpt-6-luna"
+          ],
+          "web": 0,
+          "views": 8,
+          "uncached": 20131,
+          "output": 1947,
+          "completed": true
+        }
+      },
+      "web": 6,
+      "views": 18,
+      "uncached": 161495,
+      "output": 47112
+    }
+  ],
+  "decisions": [
+    {
+      "number": 1,
+      "target": "Portable shortwave world receiver",
+      "artist": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "web": 5,
+        "views": 11,
+        "uncached": 91288,
+        "output": 35738,
+        "completed": true
+      },
+      "judge": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "web": 0,
+        "views": 8,
+        "uncached": 17346,
+        "output": 2243,
+        "completed": true
+      },
+      "critic": {
+        "quality": "below",
+        "scores": {
+          "form": 3,
+          "assembly": 2,
+          "finish": 2,
+          "detail": 3,
+          "game": 3
+        },
+        "comparison": "At the same apparent size, the receiver has a coherent portable-radio silhouette and a readable speaker/display/control hierarchy. Relay feels more fully engineered: its handle mounts, protective corners, seams, vents and panel fasteners form a convincing assembly on every visible side. The receiver is visibly cheaper in finish and rear construction; the simple smooth carry handle and broad uninterrupted rear area do not reach Relay's density of purposeful part breaks.",
+        "reverse": "The rear has a large inset rectangular cover with four corner screws, a low horizontal bar with two bright end pieces and a release label, plus a row of small dark slots. The cover reads as a mostly blank plate rather than a clearly assembled battery/service door; the side grips and antenna mount are visible, but the rear lacks Relay's convincing vent ribs, service label and robust panel integration.",
+        "surface": "The close view gives the display bezel and knobs a mottled brushed-metal look, but the bright metal is blotchy and the face panel remains very smooth. The body has little visible grain or handling wear, while Relay shows believable scuffing concentrated on its lower bumper and more varied material response across its panels. No strong wear pattern or convincing edge-use evidence appears on the receiver.",
+        "export": "LOD0 is a credible visual match to the master: silhouette, antenna, handle, speaker, display and controls stay aligned. At the 320-pixel view, LOD1 keeps the shape and control layout but its display and small labels blur noticeably. At 150 pixels, LOD2 preserves the silhouette, speaker and control grouping, but the display becomes a blank cyan rectangle and the knobs lose their finer definition; the hierarchy survives, though the apparent dead screen weakens the product read.",
+        "blockers": [
+          "The reverse cover reads as a broad unfinished blank plate, with weak service-door and ventilation construction compared with the reference.",
+          "The receiver's smooth body and lightly varied materials lack the reference's convincing wear, grain and edge-use evidence.",
+          "The far game view renders the display blank, making a key interface element look inactive."
+        ],
+        "lesson": "Check every side at portfolio scale: require the rear panel to show purposeful functional breaks and the distant display to retain a visible active read."
+      },
+      "rule": "Give the reverse a working closure, hinges or catches and a purpose for every opening. Verify contrasting wear and edge polish at hero scale. Keep essential dial marks, active display digits and pointers at lod=2 so they survive even when automatic decal transfer fails.",
+      "accepted": false,
+      "gates": [],
+      "previous": "8394d0e205bbfa6b3d2bef97d34bafcba8c6c73db16daff214e948b675bec59f",
+      "geometry": "939c2d25589fbd11b5a7d7f79a1a130c8848f24b030f21c63ad52f5d1c049ec3",
+      "levels": [
+        {
+          "sha256": "a3b49b4df7b80226c5206486e640799aec16167b7987de6cd18c7aa43ff86f74",
+          "triangles": 36064,
+          "vertices": 54027,
+          "bytes": 6039376,
+          "validatorSHA256": "310bd067dbd1086b8959e24f24cff570f12d429ad1bef7daef92de17b7262df3",
+          "uvSHA256": "72256bdf265b5373e148fccba207c099f9ddb2545dbd9c8d9961f482a07d45fe",
+          "groupsSHA256": "982e4525c3f8d89889fcf24a477edd37e1c7936e86d5e7dda01a68c03532e54b",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 2013.5663865,
+            "p05": 2065.098472,
+            "p50": 2077.8748158,
+            "p95": 2077.8811887,
+            "p99": 2077.9555554,
+            "max": 2088.8594474,
+            "mean": 2076.0120108
+          },
+          "atlas": 2048,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        },
+        {
+          "sha256": "16d0120962d59ea463a98f6f976872d392f922779befc268fc27f915c82e0aa4",
+          "triangles": 18452,
+          "vertices": 27250,
+          "bytes": 2347512,
+          "validatorSHA256": "a41928273f0b7c684c6efa96429e478d8bb2a3ad8ab901547e2c3534629e6085",
+          "uvSHA256": "5e7592ee3eae1804252aaa302d06f4b2701f1ccd53c9afb8a19a2ee5a9a23681",
+          "groupsSHA256": "674dca7461012e37c39cff2883e3413e7a0b0d93559eff41ea7e58dd064601aa",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 880.8759931,
+            "p05": 906.3390214,
+            "p50": 908.4150395,
+            "p95": 908.4179817,
+            "p99": 908.4403877,
+            "max": 909.4695497,
+            "mean": 907.6930329
+          },
+          "atlas": 1024,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        },
+        {
+          "sha256": "9a44df878fd741e12f6235ecc464bfc9590ac014850cccb7341118b7a7e6ac55",
+          "triangles": 16436,
+          "vertices": 24943,
+          "bytes": 1602752,
+          "validatorSHA256": "63b22d12a368364053367d4c8905e2a3652b87f7714d52a8c74cf39d87cb703f",
+          "uvSHA256": "23f3808109f12e32adbf6a7b7472ea2ef28f0e926aa33241f2d01f1cc9ea9436",
+          "groupsSHA256": "60b38f516cc6959161cd1787085612b7b563fe71bc4806f928764dbad4f95014",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 204.6915495,
+            "p05": 211.0502633,
+            "p50": 211.1350814,
+            "p95": 211.1363307,
+            "p99": 211.1469919,
+            "max": 211.5893751,
+            "mean": 210.9721862
+          },
+          "atlas": 512,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        }
+      ],
+      "submission": "57fe45114f98f5f6c66233ba3b1061bc7158b2963f8a30184df701674e25acf5",
+      "report": "fdf3cbbe41a6d9012db8203781b4d73023c597bfe4bf0847ce2a6deccc478a2b",
+      "detail": "d8307d6d63642192a82b51b3764cd4e92837232bfea14f4026a9169dae469d51"
+    },
+    {
+      "number": 2,
+      "target": "Twin-lens reflex film camera",
+      "artist": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "web": 10,
+        "views": 8,
+        "uncached": 140520,
+        "output": 70455,
+        "completed": true
+      },
+      "judge": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "web": 0,
+        "views": 8,
+        "uncached": 20750,
+        "output": 2160,
+        "completed": true
+      },
+      "critic": {
+        "quality": "below",
+        "scores": {
+          "form": 3,
+          "assembly": 3,
+          "finish": 2,
+          "detail": 2,
+          "game": 3
+        },
+        "comparison": "At matched presentation size the camera has a readable, deliberate silhouette and a more restrained control layout than the reference, but Relay's seams, material transitions, and wear feel more convincingly manufactured. The camera's weakest area is finish: its metal surfaces read as irregular mottling rather than controlled machining and use wear.",
+        "reverse": "The rear has a framed film door with two visible hinge barrels, a small release/latch, a frame indicator, and a side crank on a raised hub. These parts make the back feel considered, though the door and side shell remain broad, plain panels without the reference's convincing layered construction and edge wear.",
+        "surface": "The body is mostly smooth dark coating with little visible handling wear. The close view shows bright, blotchy grain across the silver lens rings and trim; the finder hood has similarly cloudy, uneven metal. Small brass index dots and screws add material contrast, but the wear does not follow plausible contact edges as it does on the reference's rubbed lower bumper.",
+        "export": "LOD0 is a credible visual match to the master. LOD1 keeps the silhouette and paired-lens/control hierarchy, with side trim and small markings softened. LOD2 preserves the main shape and lens pair, while the side wheel loses its center detail and the lower side plate becomes much simpler. Across the 320- and 150-pixel views the primary hierarchy survives; fine legends appropriately disappear, though some small control detail is lost early.",
+        "blockers": [
+          "The two front lens assemblies meet in a crowded, pinched junction; their overlapping bright rings and index dots make the central construction look fused rather than cleanly mounted.",
+          "The prominent silver trim and finder hood have conspicuously cloudy, noisy surface variation that reads as a material artifact instead of intentional machining or localized wear."
+        ],
+        "lesson": "Keep wear tied to contact and machining direction: inspect a close crop and confirm that metal grain follows the part while abrasion concentrates on exposed edges."
+      },
+      "rule": "Keep separate rings separated at their widest outer diameters. Trace a ray through every open housing. Inspect a close view for machining direction and use the restrained stock metal finishes. Put abrasion at exposed contacts, away from sheltered trim.",
+      "accepted": false,
+      "gates": [],
+      "previous": "731a7c1a16f548f4e81607ba444c0f6bc9ebcb5baedc81e61ff6350959583634",
+      "geometry": "4ebb9768e03200b76c21adeafa3240a66b2f308555f33789d3329d14175dacfe",
+      "levels": [
+        {
+          "sha256": "1b68513a96fa86960a7b94c3b505cfa59a4aae163b547eca9a848298eff9f892",
+          "triangles": 40652,
+          "vertices": 57138,
+          "bytes": 6181924,
+          "validatorSHA256": "05dbf6a19abd1bf4626423a40f4ff94643a767a66e1b2ec30487f9dd8147eb5c",
+          "uvSHA256": "efd5bd4311337b9cd641629fcf08a612a530b6053615acb8a055e6e30f4e780a",
+          "groupsSHA256": "4cc00d9d52f855e4ec2c62946c7021cbfbc1e0eb7d71d91fe9095766ac660ef3",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 2252.194479,
+            "p05": 2310.564248,
+            "p50": 2323.916701,
+            "p95": 2323.9227028,
+            "p99": 2323.9565555,
+            "max": 2333.5436891,
+            "mean": 2322.1283994
+          },
+          "atlas": 2048,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        },
+        {
+          "sha256": "329ff1b8a96dbcf17d7cb1c48f4e2abec7c5bd8b0573abe7c5bd842d48ca786e",
+          "triangles": 29372,
+          "vertices": 42884,
+          "bytes": 3113192,
+          "validatorSHA256": "90f5b1829be63ec650e09067f5f9ec77e568a5dad67361725be584ae1609c5a0",
+          "uvSHA256": "fd6bd8bd8631633ea7d663611c323fa7366bd71c0e94c7011053b43d40f9a7f8",
+          "groupsSHA256": "53eb5094f9fddae09504968141e0f8d2db1250dc9064325bf4b0f4b71bed6791",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 967.4561819,
+            "p05": 995.5400606,
+            "p50": 999.0084437,
+            "p95": 999.0116487,
+            "p99": 999.0246741,
+            "max": 1002.7188336,
+            "mean": 998.3350841
+          },
+          "atlas": 1024,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        },
+        {
+          "sha256": "1d3e102db0d814d70bc5a49ba1a909badb850c90a20e13336290386dedb7e600",
+          "triangles": 23380,
+          "vertices": 34308,
+          "bytes": 2071772,
+          "validatorSHA256": "2eec67df1588f422a874bc6e9ba03fac1bdd64283abfb81f4dd74eb1636a70ce",
+          "uvSHA256": "071b29e96c7242a977d819f16a8a1da21581c23c2c9b24297a60c46458d456bb",
+          "groupsSHA256": "86dd052b04bfbe0539cb2c1d2e78513caf81b980e264bb5cfc600a42660e533e",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 251.7152985,
+            "p05": 259.7071039,
+            "p50": 260.1260812,
+            "p95": 260.1275808,
+            "p99": 260.1324779,
+            "max": 261.5829591,
+            "mean": 259.9406734
+          },
+          "atlas": 512,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        }
+      ],
+      "submission": "1d3fc22b4d78d206cdf3b4f15d28066de875eba349c63fd931a29234a6c297b7",
+      "report": "001b022661c6a90ed8239a8514309c590adc36d6e8e5fcbd57333ec1ef6ca132",
+      "detail": "fe2491feb438bff1008a931bb3c37e096297397fda069b94ecc407f2e3aa1e23"
+    },
+    {
+      "number": 3,
+      "target": "Analogue bench oscilloscope",
+      "artist": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "web": 6,
+        "views": 1,
+        "uncached": 42983,
+        "output": 8034,
+        "completed": true
+      },
+      "judge": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "web": 0,
+        "views": 4,
+        "uncached": 17094,
+        "output": 1626,
+        "completed": true
+      },
+      "critic": {
+        "quality": "below",
+        "scores": {
+          "form": 3,
+          "assembly": 2,
+          "finish": 2,
+          "detail": 2,
+          "game": 2
+        },
+        "comparison": "The candidate reads clearly as a compact bench instrument, with a readable CRT and grouped controls, but it feels much less resolved and convincing than the reference power station. Its weakest area is assembly: three pale controls visibly hang below the front-panel edge, while the reference consistently seats its ports, guards, and fasteners into coherent housings.",
+        "reverse": "The side has a row of diagonal vents, but the rear is a broad, nearly featureless inset rectangle with no connectors, service detail, or useful construction cues. The top carry handle is present, though its mounting and the casing transitions are much simpler than the reference's substantial handle feet and layered panels.",
+        "surface": "The body has a cloudy, noisy mottling across broad areas that reads more like a repeated texture than material-specific wear; the close view shows the same noise on the bezel and controls, with little convincing edge polish or localized hand wear. The green screen grid is crisp in the close view, but the small knobs look flat and speckled, and the lower controls lack convincing depth and mounting.",
+        "export": "LOD0 preserves the master silhouette, screen, and control groups at near distance, but drops the model badge and small front labels. LOD1 keeps the major hierarchy at middle distance while losing most labeling and the grille detail. LOD2 remains recognizable at far distance, but its screen grid disappears and the housing texture becomes coarse and blotchy; the silhouette survives, while material breaks and control definition weaken.",
+        "blockers": [
+          "Three lower front controls protrude below the panel edge and appear detached or incorrectly mounted.",
+          "The rear panel is largely blank and unfinished compared with the carefully constructed front.",
+          "Broad, uniform-looking surface mottling and flat, speckled controls make the finish look materially cheaper than the reference."
+        ],
+        "lesson": "Seat every control within a defined panel or bezel, then check a straight-on render for any part crossing the panel boundary."
+      },
+      "rule": "Measure each control from the real face with stock.plane and check its full outline in the straight-on render. Reject controls crossing the panel edge, obstructing a display, floating below the chassis or overlapping lettering. Resolve the reverse with functional details. Use the calibrated finishes to avoid flat, mottled hardware.",
+      "accepted": false,
+      "gates": [],
+      "previous": "9c34911fbaf2dd3f037a347bb474e9e7e41b9b604d68b22fc92f5d0d882b41d8",
+      "geometry": "950c78aa6dfc2a93ca994867e6bfebb77684d7cee43e79803c0f2e0bddbc0191",
+      "levels": [
+        {
+          "sha256": "8993f76bc59307d0f0b10a64e6f6135f4b6292c037bf0a11bef2366d3e2b5141",
+          "triangles": 35732,
+          "vertices": 55650,
+          "bytes": 6216520,
+          "validatorSHA256": "f9b3fc559d541b3d8f56d8185b659ad0574d136996ed2686be7800f8e1e5a0a9",
+          "uvSHA256": "fc8aa307415840a5a22909a8a1dd17516be3542b101f4e6783bce5a43a5488ec",
+          "groupsSHA256": "83b5b428edb8a2b1894c790e2d771f85bb690d2a17c0e120118288c270094ec5",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 1444.9100985,
+            "p05": 1492.0356597,
+            "p50": 1492.0455697,
+            "p95": 1492.0504801,
+            "p99": 1492.0846389,
+            "max": 1500.5976538,
+            "mean": 1491.8283742
+          },
+          "atlas": 2048,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        },
+        {
+          "sha256": "d019f56b794a8fb91c5bd55f879448be3b40faae3a7ab986f679ff81be64180e",
+          "triangles": 16196,
+          "vertices": 27103,
+          "bytes": 2238972,
+          "validatorSHA256": "701382edd20e3c7776d39e2b25394cb8c1880daa866fcb8a9b58ff481b2e4c0f",
+          "uvSHA256": "522cf8d446fc2900a7b7f5a50a52f8ba488b2304a6bb820dd07181054a74a6b8",
+          "groupsSHA256": "c87417df4bed98696834216239b9f68031d546d957b66679b8d1413409790b15",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 632.8393604,
+            "p05": 651.7740769,
+            "p50": 651.778666,
+            "p95": 651.7814038,
+            "p99": 651.795739,
+            "max": 655.1179007,
+            "mean": 651.7056704
+          },
+          "atlas": 1024,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        },
+        {
+          "sha256": "755e7591019d117d1a078950b3a6c3fe4a1528890994f53f54018b5fba5829e0",
+          "triangles": 7468,
+          "vertices": 13489,
+          "bytes": 929752,
+          "validatorSHA256": "0cce9433f29f04531a51630641ad607dc8ef574b52d82f14f0f9dd9a480ce17e",
+          "uvSHA256": "d85eee135ce72e77af457a42620ad845168d1c5a1bb0e6846dc1c575baf91903",
+          "groupsSHA256": "e9c013b3936f10f413151a82f7ac2d3fc30dda33537b69467ceefafe7190ab8c",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 177.7257537,
+            "p05": 183.0913548,
+            "p50": 183.0925106,
+            "p95": 183.0929731,
+            "p99": 183.0968615,
+            "max": 184.8113375,
+            "mean": 183.0759427
+          },
+          "atlas": 512,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        }
+      ],
+      "submission": "f2188d1ac733715834702ea93436ada0329642e2ffac463a0f1277ad73b65f37",
+      "report": "080de4e1c6741fdebf2751d8f4f700ed25b9a88ed2fdb64085c397364bd0fb06",
+      "detail": "d24cce3fdac09d423da3b4ba49d3b3b5907f196560de1bf758a35275e4010b64"
+    },
+    {
+      "number": 4,
+      "target": "Vintage mechanical taxi meter",
+      "artist": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "web": 4,
+        "views": 3,
+        "uncached": 80611,
+        "output": 26497,
+        "completed": true
+      },
+      "judge": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "web": 0,
+        "views": 8,
+        "uncached": 20026,
+        "output": 1897,
+        "completed": true
+      },
+      "critic": {
+        "quality": "below",
+        "scores": {
+          "form": 3,
+          "assembly": 3,
+          "finish": 2,
+          "detail": 3,
+          "game": 3
+        },
+        "comparison": "At the same apparent size, the meter has a clear silhouette and a convincing array of controls, and its reverse has deliberate construction. Relay is more consistently resolved: its panel edges, casing transitions and wear feel tightly controlled. Finish is the weakest area; the meter's broad face has coarse, cloudy grain and its lower corrosion looks more like a repeated overlay than localized use.",
+        "reverse": "The reverse has a distinct dark service plate, three exposed hinges on the left, two brass fasteners on the right, a central sealed fitting, and a side-mounted crank with a brass sleeve and dark grip. These parts read as attached hardware; the red sign is blank from behind. The bottom plate and swivel support remain visible and grounded.",
+        "surface": "The close view shows legible counter numerals, a brushed-looking face plate, raised bezel, and small fasteners. The face grain is coarse and uneven at this distance, with cloudy mottling across the plate. Green casing wear is concentrated near the lower edge, but appears broad and soft; the metal bezel and sign frame have little distinct hand wear.",
+        "export": "LOD0 closely matches the master in silhouette, sign, counter grouping, side crank, and support. LOD1 keeps the same hierarchy, though small print and the cash-button label soften. LOD2 preserves the major shapes and control grouping at the far view; the small legends and button text disappear, which is acceptable at that scale. No major silhouette or support break is visible across the three levels.",
+        "blockers": [
+          "The broad face plate's coarse cloudy grain and the lower casing's soft, broad corrosion make the finish visibly less controlled and less convincing than the reference."
+        ],
+        "lesson": "Keep wear tied to edges and contact points; inspect a close crop and confirm the face grain stays fine while corrosion forms distinct localized patches."
+      },
+      "studio": {
+        "prescreen04": {
+          "models": [
+            "gpt-6-luna"
+          ],
+          "web": 0,
+          "views": 3,
+          "uncached": 31823,
+          "output": 6821,
+          "completed": true
+        }
+      },
+      "drafts": 6,
+      "rule": "Match metal grain to the manufacturing process in a close crop. Break lower wear into small high-contrast contact patches. Reject soft corrosion clouds across the full width.",
+      "accepted": false,
+      "gates": [],
+      "previous": "449b4a4ee665ebd03d714563d91eb58ac1e67a0e856ee91648f5d68993e2ad2c",
+      "geometry": "4bf905d7335534761f72ee86e60367bcb99da84c47e9ab0e82e3d06d5990fd6a",
+      "levels": [
+        {
+          "sha256": "43b5eeabd1d37654c3ae80b8af3c11efae7cb1bb8e78cdb474501ca2b8679d5d",
+          "triangles": 32444,
+          "vertices": 49135,
+          "bytes": 5609516,
+          "validatorSHA256": "2edd30e6dc10f802f33d0c9034d4219fba93a4e66760e91b318d47e1b68f30b5",
+          "uvSHA256": "56d9912834be669f1f07ee6c50f991424afbd7ae602ada20372162fa08d70cb3",
+          "groupsSHA256": "ca2bd1e67a794457f3d6d001df3bcb825fa25743e8acb24b64bf0f86b4f47796",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 1472.1741385,
+            "p05": 1509.3291641,
+            "p50": 1524.0272199,
+            "p95": 1524.0307248,
+            "p99": 1524.0556521,
+            "max": 1535.1914618,
+            "mean": 1522.6480287
+          },
+          "atlas": 2048,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        },
+        {
+          "sha256": "bb14dfc1673eb38ff68a3d495a36cb9ed33306cd2c1055fb95779f6d35db2bdd",
+          "triangles": 23956,
+          "vertices": 37828,
+          "bytes": 2830052,
+          "validatorSHA256": "66c1648d95a5bad668c43e4d9be5544cc164e69b0ebe8162987fe4f27b8cf7f4",
+          "uvSHA256": "f679a1153ffa9d59fcbf04faa049cb4763715bba47788b76c60a584301a3e574",
+          "groupsSHA256": "1988d5fb8566b54660279305a0ab9c1856c9099af86eafe60bb5ad8d40099226",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 650.9437852,
+            "p05": 668.8300804,
+            "p50": 673.4275562,
+            "p95": 673.429868,
+            "p99": 673.4372067,
+            "max": 677.6467451,
+            "mean": 672.9546036
+          },
+          "atlas": 1024,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        },
+        {
+          "sha256": "538113188fa6dbb34a63d6579fa83302b4c38afc980bafd8b31ccff782e84f6c",
+          "triangles": 22260,
+          "vertices": 36058,
+          "bytes": 2155296,
+          "validatorSHA256": "13a29fd65eba47132a59415a7486fd2dc957b403f594f2663ed63c928a97e64a",
+          "uvSHA256": "ad0f7ea15e279a979efc23677aa136859c7f18808baac0c7b97ecfe7d4d65c25",
+          "groupsSHA256": "d592677cef6539ab66912481f86865c0858f6fb9cf9ecef5946867d71840100e",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 178.5988725,
+            "p05": 183.664477,
+            "p50": 184.9265741,
+            "p95": 184.927373,
+            "p99": 184.9311215,
+            "max": 186.4443429,
+            "mean": 184.8198219
+          },
+          "atlas": 512,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        }
+      ],
+      "submission": "fd5a1c32bbc4db789ef44a049a2ff855f5c1717372075866a0fc70a344060e02",
+      "report": "9202d14500b45fb6429ab48fcb4e12fc5cac1c024bc9f4b9687ff8366e145462",
+      "detail": "273d2ae0a55a9f06af14c0a1bcf2d5df35ed4696511b5e8d5b7e850bc5454c21"
+    },
+    {
+      "number": 5,
+      "target": "Industrial handheld digital multimeter",
+      "artist": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "web": 14,
+        "views": 5,
+        "uncached": 111175,
+        "output": 35540,
+        "completed": true
+      },
+      "judge": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "web": 0,
+        "views": 3,
+        "uncached": 19922,
+        "output": 1779,
+        "completed": true
+      },
+      "critic": {
+        "quality": "par",
+        "scores": {
+          "form": 3,
+          "assembly": 3,
+          "finish": 3,
+          "detail": 3,
+          "game": 3
+        },
+        "comparison": "At the same apparent size, the multimeter holds its own as a believable, well-shaped handheld tool. Its clean bezel, inset face, selector and four sockets read clearly. Relay has richer layered construction, more convincing fasteners and more small-scale material variation; the multimeter's broad, mostly uninterrupted rear panel and simpler side treatment make it less richly worked. Weakest area is detail density and assembly evidence on the rear, though the kickstand and battery cover give it useful construction cues.",
+        "reverse": "The rear has a recessed battery door with a visible perimeter seam and four corner fasteners, plus a hinged wire kickstand with a top crossbar and two long legs reaching a lower crossbar. The broad shell bumper wraps around the back and the side ribs remain visible. The stand reads as a functional support, though its narrow exposed legs are much less substantial than Relay's layered rear panel, venting and secured label.",
+        "surface": "The close view shows a brushed, slightly mottled metallic display surround, glossy dark screen, teal molded face, dark selector with a warm ring, and individually seated metal-rimmed probe sockets. Scratched and chipped wear is concentrated along the outer bumper and lower face, with smaller scuffs near controls; it gives the object use without obscuring its layout. Grain and roughness are restrained and consistent. Some small legends are soft, but the screen and main labels remain legible at close range.",
+        "export": "LOD0 closely matches the master hero in silhouette, bezel, selector, buttons, four sockets and wear placement. LOD1 keeps the same layout and material breaks, but the top branding and several legends soften noticeably. LOD2 drops small labels and button lettering and blurs the display readout, while preserving the case silhouette, screen block, selector and socket row at the intended far span. Distance hierarchy survives; the display is the clearest loss.",
+        "blockers": [],
+        "lesson": "At every reduced level, keep the display's main readout crisp while simplifying secondary legends; compare the readout at the intended far pixel span before export."
+      },
+      "studio": {
+        "prescreen05": {
+          "models": [
+            "gpt-6-luna"
+          ],
+          "web": 0,
+          "views": 1,
+          "uncached": 15533,
+          "output": 1834,
+          "completed": true
+        }
+      },
+      "drafts": 6,
+      "rule": "Test the primary indication at 150 pixels. Give it a contrasting persistent surface, preserve semantic characters and verify button hierarchy through all three levels.",
+      "accepted": true,
+      "gates": [],
+      "previous": "bd9b910ca18793f77b233e9269f45234059e7bf091390a87808043d6305a91c9",
+      "geometry": "b1c94b3c1b13eb0a9262d86c2d121a2b4e49c7aab87ad9d00c920568ad52705e",
+      "levels": [
+        {
+          "sha256": "673405b396b05df6ecf5db8144d91bcfde8660c6be808e7dfe027ec45301f6e6",
+          "triangles": 19840,
+          "vertices": 29571,
+          "bytes": 4453348,
+          "validatorSHA256": "0298d6ce96b2097c34a31acb19f1543262f7d3a68aac587a92c28b49e97b56e6",
+          "uvSHA256": "60e681a71c1c8e7a03283f47d6fee79b40fbd788527daf87cee595b1e2d0d6d9",
+          "groupsSHA256": "60d5b3b052864d3ce8c73c7d4a9a05c1c0d8f8eaafba864f3ea1611881b4938c",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 2795.5669433,
+            "p05": 2856.7419295,
+            "p50": 2884.5875815,
+            "p95": 2884.6018146,
+            "p99": 2884.6231725,
+            "max": 2891.6590819,
+            "mean": 2881.5960478
+          },
+          "atlas": 2048,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        },
+        {
+          "sha256": "d2da419a1e714b99f9be4f165a498d67e57cf1499a71ea911d84ae6d9e8aad16",
+          "triangles": 11284,
+          "vertices": 16985,
+          "bytes": 1700472,
+          "validatorSHA256": "d9abb4a506f7f0c226c2b4c8e5a21287433ae961f2ad4f9253a5c002b9c41479",
+          "uvSHA256": "1078bcf895a11b1a50006a5e67729475a5830e6217818e911b20f034daf29496",
+          "groupsSHA256": "37717db80ec87bf8dc02a181ebd3586e9a8c705613e5fccd98e24b3b511b2787",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 1330.63246,
+            "p05": 1360.011898,
+            "p50": 1373.270526,
+            "p95": 1373.2780846,
+            "p99": 1373.2853586,
+            "max": 1377.9809617,
+            "mean": 1371.9334677
+          },
+          "atlas": 1024,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        },
+        {
+          "sha256": "e716c0419425908183e55750d3cf2c57138d5c6f2e60141cc05f84c0f7edb25a",
+          "triangles": 7348,
+          "vertices": 11281,
+          "bytes": 852168,
+          "validatorSHA256": "91abbdf94dd66ff0ad77fbc9ecf50bcf2882a9f8fdb6f6dda4a65d742e9984bb",
+          "uvSHA256": "59168120d854e0f3ef3c7de6e495ec4a70ae83e4f09b602b47a5c3704ec7ef32",
+          "groupsSHA256": "f01fc5c4e962d50459a1b7a7df5d8fa2b87880428a947fbd2aaf5af0314052a0",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 497.0538829,
+            "p05": 507.6948387,
+            "p50": 512.6394811,
+            "p95": 512.6422339,
+            "p99": 512.6469636,
+            "max": 514.3578866,
+            "mean": 512.2015807
+          },
+          "atlas": 512,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        }
+      ],
+      "submission": "f6f0f0ef44bac43cf7b9eb8c041d8535b935e45a43be434321c2e746d72dc8e5",
+      "report": "a9a9a1c92b69ecc7eb786f98f88a0b2e93aba007786e57a0b53fc62bb141136a",
+      "detail": "a7497b2d965643de957e55b3f9e9fd431fa5490cb291a5c1385d5032c1207335"
+    },
+    {
+      "number": 6,
+      "target": "Vintage tabletop reel-to-reel tape recorder",
+      "artist": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "web": 6,
+        "views": 4,
+        "uncached": 85854,
+        "output": 31094,
+        "completed": true
+      },
+      "judge": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "web": 0,
+        "views": 8,
+        "uncached": 20131,
+        "output": 1947,
+        "completed": true
+      },
+      "critic": {
+        "quality": "below",
+        "scores": {
+          "form": 2,
+          "assembly": 2,
+          "finish": 2,
+          "detail": 2,
+          "game": 2
+        },
+        "comparison": "At the same apparent size, Relay has convincing mass, carefully layered housings, refined functional controls, and much stronger material variation. This recorder reads clearly as a tabletop reel machine, but its broad smooth casing, simple handle, and toy-like controls look substantially less crafted. Weakest area is assembly and tape-path integration.",
+        "reverse": "The back has a large shallow service plate, four visible fasteners, a few vents, and a label; the side is mostly an uninterrupted rounded shell with only a thin seam and sparse wear. It is present and recognizable, but lacks the layered paneling, substantial edge construction, and convincing depth visible on Relay's rear and side.",
+        "surface": "The casing is mostly uniformly smooth and clean, with faint grime at a few edges and small scuffs on the reverse. The close view shows metallic-looking heads and a textured dark faceplate, but the broad brown tape is a flat strip that visibly crosses in front of the head blocks; the buttons and panel edges also have soft, simplified forms. Wear and machining cues are much weaker than Relay's varied, controlled surface treatment.",
+        "export": "LOD0 closely matches the master. LOD1 keeps the same silhouette and controls with only modest detail loss. LOD2 removes reel spokes and speaker perforations and simplifies the knobs; at the intended far view the overall hierarchy remains, but the large blank speaker and faceted reels make it look noticeably cheaper. The near export is a credible match to its source, while the source itself falls short of Relay's craft standard.",
+        "blockers": [
+          "The tape visibly runs across the front of the head blocks as a flat strip, weakening the machine's mechanical credibility.",
+          "The casing, handle, and controls have broad soft forms and sparse material variation that make the asset look toy-like beside the benchmark.",
+          "At the far game level, reel spokes and speaker perforations disappear, leaving conspicuously blank simplified forms."
+        ],
+        "lesson": "Thread moving parts through visible guides and test the path in a close front view; reject it if the strip crosses the faces of the mechanisms instead of sitting in a coherent channel."
+      },
+      "studio": {
+        "prescreen06": {
+          "models": [
+            "gpt-6-luna"
+          ],
+          "web": 0,
+          "views": 6,
+          "uncached": 55510,
+          "output": 14071,
+          "completed": true
+        }
+      },
+      "drafts": 11,
+      "rule": "Trace moving parts through real contact points and inspect the front close-up. Reject paths across solid faces. Retain repeated functional patterns at distance where their loss would leave a blank surface.",
+      "accepted": false,
+      "gates": [],
+      "previous": "6ea77d5fdef24fc54e5aec29c9b3fe557bf67873bc560c11fd21c67376532a1a",
+      "geometry": "39b0bc0535132f369b538cfcec2b6d53bcbd4ba472b3c1a9408b22920578edbb",
+      "levels": [
+        {
+          "sha256": "2eb949619aa1a7c1adeca7bc7c29700af45b90881a519c4c433cc5e47e7de272",
+          "triangles": 57708,
+          "vertices": 82262,
+          "bytes": 8067128,
+          "validatorSHA256": "0de889e20c4887bd764927ed8f6232c000c72a7e9aa2d3e41c7d1770de1c8ce7",
+          "uvSHA256": "7581203b3e7cf3ca5cb4d6431aa5239aaa9bef34abb3c6faa7854007fd84fef5",
+          "groupsSHA256": "91fc1913a19c0fcffa2fb290bf9b438762be18a8131e7a24e9981b87a423128d",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 1053.7581625,
+            "p05": 1085.3931467,
+            "p50": 1089.1564479,
+            "p95": 1089.1597153,
+            "p99": 1089.1818786,
+            "max": 1095.4107386,
+            "mean": 1088.37843
+          },
+          "atlas": 2048,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        },
+        {
+          "sha256": "161b76ba5f974ca66ae8b71bfc3534ee3c2126e19f3e77452caba97d77539685",
+          "triangles": 37624,
+          "vertices": 57300,
+          "bytes": 3975696,
+          "validatorSHA256": "8ad9be772d56b9a66a4daaa46eab4d9a6b76ea84e0350e5b6b38450a560c9d13",
+          "uvSHA256": "ff8e2dc43aa6ca76b5b2deaf8660e4fb92e3e1d54366d0dc0a5a6e968777ae8e",
+          "groupsSHA256": "83d59addf0037e4527cbd5f7f62be9ed5c43491da192f464b36b331965b28b82",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 450.6481734,
+            "p05": 464.7229908,
+            "p50": 466.3328099,
+            "p95": 466.3342316,
+            "p99": 466.3465754,
+            "max": 471.1717131,
+            "mean": 466.0167696
+          },
+          "atlas": 1024,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        },
+        {
+          "sha256": "b842706e15f566116640d3bd789e4a0c186ff1308c12900ac066bcc85b53d6c0",
+          "triangles": 21616,
+          "vertices": 34291,
+          "bytes": 2047076,
+          "validatorSHA256": "2c36774bc039a21d92b4640755b774b9d6cab9c3dd73f0e8415f2921c30d4264",
+          "uvSHA256": "2b5b14835c44af18efc97351f606322e6a2f5ad1d4b06fd8479de321975cfdb4",
+          "groupsSHA256": "0cacfc47c05581687ef29820760a0eb59bb67adf814b8b2affb15ffa9e833870",
+          "validationWarnings": 0,
+          "surfaceWarnings": 3,
+          "density": {
+            "min": 30.2154078,
+            "p05": 31.725255,
+            "p50": 31.8125472,
+            "p95": 31.8130218,
+            "p99": 31.8155668,
+            "max": 34.6483908,
+            "mean": 31.7906825
+          },
+          "atlas": 512,
+          "review": [
+            "coplanarIndexSplit",
+            "noTexelCentre",
+            "poorTriangles"
+          ],
+          "hardWithoutUVSplit": 0,
+          "overlaps": 0
+        }
+      ],
+      "submission": "6438d2153830cbb3a9fffb108f8c0ad1dc824b5f98ac9213b5f132dd4679ad68",
+      "report": "654764b39c1bb14a8d7dec0e1c33fa750173efb17d6b79bcc6e92d800514168d",
+      "detail": "e42d5b08f0e49098e4837e854329fb8b62667ac0e9c134abbfe0429dea8a28a5"
+    }
+  ],
+  "head": "31d10eaf7898b04dbbc9e5735a91205a2a6c4c04c173d7e21221359214af4892"
+}

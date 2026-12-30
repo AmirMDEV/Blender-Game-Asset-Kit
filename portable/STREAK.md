@@ -2,6 +2,10 @@
 
 ## Sol Light
 
+After finishing, an optional independent preflight may inspect and repair the **unsubmitted** master. Hand over one writer at a time. Use `quality01` for trial 01 and record the observed model and effort. Ask the reviewer to trace the operating path, inspect driver access at the full tool diameter, read the graphics from the hero view and compare the exposed grip with a protected recess. Correct visible faults and render again before submission. Only the final critic can award parity.
+
+Rebuild the evidence after each decision with `python portable/lineup.py WORK WORK/Record`. Preserve the model IDs and reasoning efforts for each session. A compact reviewer packet belongs with its editable source, three game exports, unsuccessful drafts, failed exports, measured costs and verdict. To check a downloaded benchmark branch, run `python portable/verify_library.py LIBRARY`. Keep third-party research photographs and raw conversations out of the snapshot.
+
 Use `python portable/streak.py start WORK "Name A" "Name B" "Name C" "Name D" "Name E" --model gpt-6.2-sol` for a new GPT-6.2 Sol Light run. Select `low` effort for every role. Keep each artist, studio finisher and final critic in a fresh session. The studio receives the current working files and the Relay hero for craft comparison. It fixes visible problems and submits. The final critic gets only the review folder. The model name in the review instructions follows the selected route. The five assessment criteria, thresholds, evidence and anchor remain the same.
 
 For a matched run, freeze the earlier series with `python portable/streak.py freeze BASE` after reviewing all submitted jobs. Keep unfinished work unscored. Add `--baseline BASE` to the new start command with the same target list. Only reviewed general lessons carry over. The count restarts at zero. Store each role's observed `efforts` array alongside `models` in Models.json. The Sol route requires exactly `["low"]` for all three. The operator can assign local session names, mapping them to `series01`, `studio01` and `judge01`. Never combine results across models. Verification of a frozen run is an integrity check only.
@@ -26,6 +30,10 @@ Use the Python and npm dependencies in the root README. Blender 5.3.1 must be on
 Run `blender -b -t 4 --factory-startup --python-exit-code 1 -P tests/blender_press.py` to check rolled profiles, a corner breakthrough, material placement and a loose control. Run `python -m unittest discover -s tests` for the workflow and ledger checks.
 
 ## What is deterministic
+
+The exporter checks chart bounds before it bakes. A collapsed layout at a reduced size triggers a repack, doubling the side length up to the previous level. UV and shading validation still apply to every actual file. The report records actual dimensions. For example, a change from 512 to 1024 quadruples the number of texels at that level. Do not list the requested minimum as the delivered budget. The text exporter also orients reversed faces on converted type before joining the atlas mesh. Unexpected winding after correction fails the export.
+
+The draft console reports likely obstructions to printed type along the hero direction. This samples up to 40 glyph points using a parallel ray approximation. Use it to focus the inspection. It cannot certify a perspective camera, legibility or mechanical sense.
 
 Run `python portable/lineup.py WORK WORK/Record` after closing a trial to refresh the contact sheets, per-stage counts and JSON evidence. A contact sheet shows the actual game mesh at the render size for inspection. The game-level selection thresholds are 320 and 150 pixels. For a distance check, inspect a copy at those object spans as well. Record replays separately, even if the same submitted source converts better with the latest exporter.
 

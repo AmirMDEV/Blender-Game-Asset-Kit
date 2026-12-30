@@ -1,6 +1,11 @@
 # Changes
 
-## In progress · Luna production trials
+## In progress · Instrument and prop benchmarks
+
+- Recorded the artist, studio, preflight and final critic separately. Added matched-prefix trial totals and a verifier for the private benchmark archive. Frozen Luna results remain distinct from ongoing Sol Light trials.
+- Aligned brushed metal grain with the tool direction. Kept texture visible in contact polish. Added a driver clearance check, a test for inaccessible screw heads and a UV coverage check before baking.
+
+- Added local benchmark verification, a hero-view check for partly hidden legends, controlled hand polish, conservative UV repacking on crowded atlases and a correction for reversed glyph walls. Preserved the independent art verdict when rerunning infrastructure tests.
 
 - Added a separate GPT-6.2 Sol Light route and frozen baseline records. Enforced model and low reasoning on every Sol role, retained identical quality thresholds and added supported repeating patterns to the far preview.
 

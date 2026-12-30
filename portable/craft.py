@@ -213,6 +213,16 @@ def knurl(name, left, right, radius, center, mat, teeth=48, rows=6, depth=.19, l
     return obj
 
 
+def print_resolution(height,requested):
+    """Scale curved type by its estimated height in the 1280 px studio."""
+    span=globals().get('product_span_mm')
+    if not span:
+        return requested
+    pixels=abs(height)*.7*1100/span
+    floor=6 if pixels>=54 else 5 if pixels>=32 else 4 if pixels>=19 else 3 if pixels>=12 else 2
+    return max(requested,floor)
+
+
 def ink(name, text, x, y, z, height, mat, lod=0, radius=None, angle=0., rotate=0., resolution=3):
     """Centred text on a front plane or wrapped round a horizontal shaft. Angles in radians."""
     font=bpy.data.curves.new(name,'FONT')
@@ -221,7 +231,7 @@ def ink(name, text, x, y, z, height, mat, lod=0, radius=None, angle=0., rotate=0
     font.align_y='CENTER'
     font.size=height*MM
     font.extrude=.007*MM
-    font.resolution_u=resolution
+    font.resolution_u=print_resolution(height,resolution)
     obj=bpy.data.objects.new(name,font)
     bpy.context.collection.objects.link(obj)
     bpy.context.view_layer.update()

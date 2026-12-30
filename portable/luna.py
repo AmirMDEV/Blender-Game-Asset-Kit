@@ -103,6 +103,10 @@ def draft(job):
     if e.get('missedContacts'):
         print('Off-surface wear, relocate in local mm', list(e['missedContacts'])[:8])
     print('Distance pattern review',{k:v['status'] for k,v in e.get('patterns',{}).items()})
+    if e.get('heroOcclusion'):
+        print('Check angled view',e['heroOcclusion'][:6])
+    if e.get('driverAccess'):
+        print('Check screw access',e['driverAccess'][:8])
     print('Seated',len(e['seats']),'print placements',len(e['inkSeats']),'check labels',e['labelReview'][:8],
           'inspect topology', list(e['topology'])[:8], 'possibly hidden', e['hidden'][:12],flush=True)
     target.blender('studio.py',dest/'Review.log',dest/'Master.blend',dest/'Views',

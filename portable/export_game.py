@@ -71,6 +71,20 @@ def collect(warnings, sources=None, targets=(), transfers=None, adaptive=None, m
             continue
         evaluated = ob.evaluated_get(graph)
         mesh = bpy.data.meshes.new_from_object(evaluated, preserve_all_data_layers=True, depsgraph=graph)
+        if ob.get('game_ink'):
+            # Converted text may weld a counter wall in reverse. Correct the
+            # export copy only, retaining the source glyphs and vertex positions.
+            import bmesh
+            bm=bmesh.new()
+            bm.from_mesh(mesh)
+            if any(e.is_manifold and not e.is_contiguous for e in bm.edges):
+                bmesh.ops.recalc_face_normals(bm,faces=list(bm.faces))
+                if any(e.is_manifold and not e.is_contiguous for e in bm.edges):
+                    raise ValueError(f'{ob.name}: could not orient glyph faces')
+                bm.to_mesh(mesh)
+                mesh.update()
+                warnings.append(f'{ob.name}: corrected text winding')
+            bm.free()
         if not mesh.polygons:
             warnings.append(f"{ob.name}: no surface to export")
             continue
@@ -193,7 +207,17 @@ def project_charts(mesh, uv):
     uv.data.foreach_set('uv',np.ascontiguousarray(coords,dtype=np.float32).ravel())
 
 
-def atlas(parts, size):
+def usable_layout(coords):
+    # Islands can span the whole tile while almost every pixel is padding.
+    if (not np.isfinite(coords).all() or coords.min() < -1e-6 or coords.max() > 1.000001
+            or np.ptp(coords,axis=0).min() <= .1):
+        return False
+    tri=coords.astype(np.float64).reshape(-1,3,2)
+    a,b=tri[:,1]-tri[:,0],tri[:,2]-tri[:,0]
+    return .5*np.abs(a[:,0]*b[:,1]-a[:,1]*b[:,0]).sum() >= .01
+
+
+def atlas(parts, size, ceiling=None):
     select([item[0] for item in parts])
     if len(parts) > 1:
         bpy.ops.object.join()
@@ -209,13 +233,23 @@ def atlas(parts, size):
     if not uv or uv.name != UV:
         raise ValueError("Reserve one free UV layer named GameAtlas for the bake")
     mesh.uv_layers.active = uv
-    project_charts(mesh,uv)
-    bpy.ops.object.mode_set(mode="EDIT")
-    bpy.ops.mesh.select_all(action='SELECT')
-    bpy.ops.uv.select_all(action='SELECT')
-    bpy.ops.uv.pack_islands(shape_method='AABB', rotate_method='CARDINAL',
-                            margin_method='FRACTION', margin=max(2.4, size / 700) / size)
-    bpy.ops.object.mode_set(mode="OBJECT")
+    while True:
+        project_charts(mesh,uv)
+        bpy.ops.object.mode_set(mode="EDIT")
+        bpy.ops.mesh.select_all(action='SELECT')
+        bpy.ops.uv.select_all(action='SELECT')
+        bpy.ops.uv.pack_islands(shape_method='AABB', rotate_method='CARDINAL',
+                                margin_method='FRACTION', margin=max(2.4, size / 700) / size)
+        bpy.ops.object.mode_set(mode="OBJECT")
+        uv=mesh.uv_layers[UV]
+        coords=array(uv.data,'uv',2)
+        if usable_layout(coords):
+            break
+        if not ceiling or size>=ceiling:
+            raise ValueError('Atlas too dense for the UV padding budget')
+        size=min(ceiling,size*2)
+        print('Retrying UV layout at',size,flush=True)
+    ob['packed_size']=size
     return ob
 
 
@@ -588,7 +622,8 @@ def main():
                          limitPx=.4, protected=args.protect_parts, parts=[])
             records = []
             parts,_ = collect(warnings, sources, args.bake_parts, records, state, marks)
-            ob = atlas(parts,sizes[level])
+            ob = atlas(parts,sizes[level],sizes[level-1])
+            sizes[level]=ob['packed_size']
             images = bake(ob,sizes[level],warnings,records)
             material = runtime_material(images)
             if level == 1:

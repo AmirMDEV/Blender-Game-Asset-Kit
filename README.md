@@ -1,8 +1,10 @@
 # Blender Game Asset Kit
 
-**[Luna production goal](portable/STREAK.md)** · [Artist guide](portable/LUNA.md) · [Independent review](portable/PARITY.md)
+**[Sol Light and Luna trial protocol](portable/STREAK.md)** · [Artist guide](portable/LUNA.md) · [Independent review](portable/PARITY.md) · [Frozen Luna record](docs/luna-frozen/)
 
-The new track tests five consecutive GPT‑6 Luna submissions against the approved Relay 04.2 power station. It separates in-run revision, independent final judgement and measured game delivery. The earlier ten trials are a separate benchmark.
+The current series tests GPT-6.2 Sol Light against the approved Relay 04.2 power station. Five distinct props must pass in order. Each artist receives a prop name and finds references independently. A separate critic sees only the locked comparison views. Luna stopped after six submissions and one pass. Its earlier ten trials form a separate benchmark.
+
+See [the six matched targets and observed token counts](docs/MATCHED.md). The GPT-6 Luna series used medium reasoning. The GPT-6.2 Sol Light series used low reasoning. Both scored one pass in the first six trials.
 
 **[Start with a prop name alone](portable/AUTONOMY.md)** · [Ten Luna results](docs/TARGETS.md) · [Private release](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/releases/tag/v1.6.0)
 

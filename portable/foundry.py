@@ -128,8 +128,10 @@ def _clamp(socket):
     return socket
 
 
-def _manufacture(f, process, rng, refined=False):
+def _manufacture(f, process, rng, refined=False, direction='X'):
     pitch, variation, depth, _ = _PROCESSES[process]
+    if process=='metal':
+        pitch=tuple(pitch[0] if axis==direction else pitch[1] for axis in 'XYZ')
     op = f.op
     f.p = _vector(f, 'ADD', f.p, tuple(rng.uniform(-.1, .1) for _ in range(3)))
     shifted = f.p
@@ -145,11 +147,20 @@ def _manufacture(f, process, rng, refined=False):
     base = rough.links[0].from_socket if rough.is_linked else rough.default_value
     weight=(.028 if process=='metal' else .16) if refined else 1.
     broad = op('MULTIPLY',roll,weight) if refined else roll
-    strength=(.32 if process=='metal' else .5) if refined else 1.
+    strength=(.32 if process=='metal' else .78) if refined else 1.
     delta = op('MULTIPLY', op('ADD', grain, broad), variation*strength)
+    if refined:
+        # Microscopic grain alone disappears in a reduced atlas. Add a second,
+        # resolvable scale of die texture or parallel tool marks, in mm.
+        spacing=tuple(.034 if axis==direction else .88 for axis in 'XYZ')
+        f.p=_vector(f,'MULTIPLY',shifted,spacing) if process=='metal' else shifted
+        satin=f.noise(1. if process=='metal' else .54)
+        f.p=shifted
+        delta=op('ADD',delta,op('MULTIPLY',satin,.24 if process=='metal' else .28))
+        f.height(satin,.012 if process=='metal' else .034,.41)
     f.link(_clamp(op('ADD', base, delta)), rough)
     f.height(roll, .085*weight, .38)
-    f.height(grain, depth*(.46 if refined else 1.), .53)
+    f.height(grain, depth*((.46 if process=='metal' else .91) if refined else 1.), .53)
 
 
 def _wear(f, local, process, strokes, strength):
@@ -180,7 +191,7 @@ def _wear(f, local, process, strokes, strength):
     f.height(mask, .038 if process == 'coated' else .011, .52, True)
 
 
-def finish(obj, process='coated', seed=7, contacts=(), protected=(), used=True, strength=1., refined=False):
+def finish(obj, process='coated', seed=7, contacts=(), protected=(), used=True, strength=1., refined=False, direction='X'):
     """Replace this object's foundry pass. A clean pass retains the process finish."""
     if process not in _PROCESSES:
         raise ValueError('Choose coated, metal, moulded or cast')
@@ -201,7 +212,7 @@ def finish(obj, process='coated', seed=7, contacts=(), protected=(), used=True, 
     mat[_SOURCE] = source
     f = Field(mat)
     local = f.p
-    _manufacture(f, process, Random(seed),refined)
+    _manufacture(f, process, Random(seed),refined,direction)
     if strokes:
         _wear(f, local, process, strokes, strength)
     if obj.data.users > 1 and obj.material_slots[0].link == 'DATA':

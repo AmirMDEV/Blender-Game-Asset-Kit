@@ -5,6 +5,8 @@ description: Use when building a new realistic rigid game prop from references i
 
 # Build a Game Prop
 
+For the [Sol Light route](../../../portable/STREAK.md), run separate GPT-6.2 Sol sessions at low effort for research and construction, finishing, optional preflight and independent final review. Keep the last role blind to the build. Follow the same rubric and preserve every rejection. Leave a frozen Luna run untouched. Never pool the two streaks. Record the actual model and effort for each role, then regenerate the contact sheets and role records with `portable/lineup.py`.
+
 For a Luna-exclusive benchmark, use [the ordered production protocol](../../../portable/STREAK.md). An artist gets only a target and generic kit. Tell the Luna studio reviewer and independent final Luna critic the actual target name. Relay supplies the craft standard only. Never reject a subject for being a different type of product. Keep all results including rejections in declared order and add a reviewed lesson after every one.
 
 If given a target alone, own the entire [target-only workflow](../../../portable/AUTONOMY.md). Start a fresh Luna artist with just the issued folder. It must find references itself. Run through export, use an independent Luna critic, record one reviewed improvement per job, and recheck corrections in new folders. Avoid providing a prepared drawing, answer, examples or source links on this route.

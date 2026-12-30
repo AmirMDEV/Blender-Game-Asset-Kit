@@ -5,9 +5,21 @@ sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'portable'))
 import bpy
 import bmesh
 import craft,press,patina,stock,housing,controls,interfaces,fit_probe
+import numpy as np
+from export_game import usable_layout
+
+assert usable_layout(np.asarray([[0.,0.],[1.,0.],[0.,1.]]))
+assert not usable_layout(np.asarray([[0.,0.],[.001,0.],[0.,.001],
+                                     [1.,1.],[1.,.999],[.999,1.]]))
+assert not usable_layout(np.asarray([[0.,0.],[1.,0.],[0.,np.nan]]))
 
 craft.reset()
 mat=stock.material('rubber')
+assert craft.print_resolution(14,2)==2
+craft.product_span_mm=200
+assert craft.print_resolution(14,2)>=5 and craft.print_resolution(1,2)==2
+assert craft.print_resolution(10,9)==9
+del craft.product_span_mm
 for axis in 'XYZ':
     for lip in [None,0,.1]:
         obj=press.frame('Test',(11.,4.,12.),(125,93,9),(113,81,5),3,mat,axis,lip=lip)
@@ -74,6 +86,15 @@ assert len(groups)>1
 offsets=list(interfaces.gaps(parts,groups,3.))
 assert offsets and .1<offsets[0][-1][1]<1.,offsets
 assert interfaces.seat(1.) and len(interfaces.inventory()[1])==1
+parts,_,_=fit_probe.inventory()
+obscured=[]
+interfaces.hidden(parts,obscured)
+assert not any(row['label']=='Type' for row in obscured)
+press.loft('Hood',[(y-37,9,25,2,-39,14),(y-18,9,25,2,-39,14)],metal,'Y')
+bpy.context.view_layer.update()
+parts,_,_=fit_probe.inventory()
+interfaces.hidden(parts,obscured)
+assert any(row['label']=='Type' and row['by']=='Hood' for row in obscured),obscured
 print('PASS press profiles, contact wear, assembly and labels')
 
 craft.reset()
@@ -91,3 +112,12 @@ assert len(groups)==1
 assert interfaces.preserve_patterns(parts,fit_probe.contacts(parts),180,10)['Repeat']['status']=='review budget'
 assert interfaces.preserve_patterns(parts,fit_probe.contacts(parts),180)['Repeat']['status']=='retained'
 print('PASS patterned structures, support, budget and batch seating')
+
+press.screw('Case screw',(0,6,0),3,1.5,mat,axis='Y',direction=1)
+press.loft('Partial cover',[(7.7,8,10,1,6,0),(8.2,8,10,1,6,0)],mat,'Y')
+bpy.context.view_layer.update()
+parts,_,_=fit_probe.inventory()
+access=[]
+interfaces.hidden(parts,[],access)
+assert len(access)==1 and access[0]['by']=='Partial cover' and 0<access[0]['rays']<9,access
+print('PASS tool access, partial rim obstruction')
