@@ -1,5 +1,12 @@
 # Changes
 
+## 1.4.0
+
+- Rebuilt Vesper as a desk microphone with an open vertical grille, captured tilt joint, push key and moulded cable. Added a clean control and repeatable wear measurements.
+- Added adaptive cross-section simplification, per-level rebakes and checks for features that must survive every switch.
+- Added separate reviewer packs, per-criterion vetoes and checks against stale images. Updated the production skills and added sloped camera visibility tests.
+- Preserved the blind red microphone trial separately. Use the v1.3.0 tag to recover the previous kit.
+
 ## 1.3.0
 
 - Added a blind broadcast microphone task, six recorded Luna trials and hash-checked decisions about geometry, normal transfer and material wear.

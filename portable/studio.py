@@ -121,6 +121,7 @@ def main():
     parser.add_argument('--game', type=Path, help='Folder with LOD0.glb to LOD2.glb')
     parser.add_argument('--samples', type=int, default=12)
     parser.add_argument('--width', type=int, default=1440)
+    parser.add_argument('--aspect', type=float, default=1.72, help='Width divided by height, 1 to 3')
     parser.add_argument('--views', nargs='+', choices=tuple(VIEWS), default=tuple(VIEWS))
     parser.add_argument('--detail-mm', type=float, nargs=4, metavar=('X','Y','Z','WIDTH'),
                         help='Centre and frame width for an oblique detail in millimetres')
@@ -133,7 +134,9 @@ def main():
         paths.update({f'LOD{i}':(args.game / f'LOD{i}.glb').resolve(strict=True) for i in range(3)})
     frames = {}
     records = {}
-    aspect = 1.72
+    aspect = args.aspect
+    if not 1 <= aspect <= 3:
+        parser.error('Use a square or landscape aspect from 1 to 3')
     for name,path in paths.items():
         scene,points = load(path)
         low,high = points.min(0),points.max(0)

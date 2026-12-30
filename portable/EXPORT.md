@@ -2,6 +2,10 @@
 
 ## Complete delivery
 
+For measured distance switches, run `python portable/deliver.py job/Master.blend job/Delivery --adaptive 420 190 --require-parts Logo Key --protect-parts Socket --profile` with the actual spans and object names. See [adaptive geometry](ADAPTIVE.md). Required parts must survive the distance tags. Protection keeps a part's section unchanged if present. Do both for a fit-critical socket. Use `--aspect 1` for square proof and delivery frames. All commands use fresh output folders.
+
+Supply `--game job/Delivery/Review` during [review preparation](GRADE.md) and require `--require-game` at verification. Verify the GLB and source hashes in `Delivery.json` independently.
+
 New drawings follow [the treatment rules](DETAIL.md). Run `python portable/deliver.py Issued/Master.blend Delivery --proposal Issued/Proposal.json --ratios .68 .4 --profile`. An adjacent decision receipt is also detected automatically. Changing the master, recipe, drawing, choices or inspection invalidates that receipt. A legacy master without a decision receipt can request explicit, named transfers with `--bake-parts Grip Ratchet`.
 
 For approved diamond grips Cycles casts from the smooth proxy to one matching high mesh at a time. The close version retains the original geometry. The other two versions use a second atlas with the projected tangent normals. The cap stays flat. This trades an additional atlas for fewer vertices. Measure actual texture bytes and residency, particularly if two distances may appear together. Run `python tests/check_bake.py Delivery/Game` and inspect the gloss at grazing angles. A unique triangle count, a nonempty file or a picture of the normal map alone cannot establish a good transfer.

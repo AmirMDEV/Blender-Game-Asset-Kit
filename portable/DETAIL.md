@@ -32,3 +32,5 @@ Use `import contact` and `contact.mark(obj,event,side,point,radii,cause)`. The u
 | `dust` or `grime` | Deposited dielectric film on sheltered lips, recesses or feet |
 
 Target a few credible marks. Check both the master and the baked atlas under side light. A projected contact proves placement on one mesh only.
+
+For worn finishes capture the [controlled wear comparison](WEAR.md) and have a [separate reviewer](GRADE.md) inspect the same object clean, handled and reimported. Retain functional identifiers at each required distance.

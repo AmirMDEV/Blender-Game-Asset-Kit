@@ -2,6 +2,8 @@
 
 ## Drawing inspection card
 
+For a sloped control use a vector pointing **towards** the observer. For example `"from": [-0.32,-1,0.37]` matches the standard studio Hero direction. The checker normalizes it. Use the frontal or rear axis separately for features intended to read straight on.
+
 Use `portable/accept.py` for a numerical check against an independent drawing. It combines part envelopes, paired dimensions, front or back visibility and the optional connected-assembly requirement. [The fixture](../tests/fixture_contract.json) shows the JSON format. Keep each card outside the generator. Check the script and model version before comparing results.
 
 ```powershell

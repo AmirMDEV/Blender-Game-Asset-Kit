@@ -1,0 +1,414 @@
+{
+  "master": "a385e0100d0369351fb8a906b49f1c2b4d6729a832d5c37a451ec8ea898e4598",
+  "levels": [
+    {
+      "file": "LOD0.glb",
+      "sha256": "2ad24405d13eb6e2ec97deb7d9949db800c57820f894170e821bbbe50e9b040c",
+      "triangles": 24556,
+      "vertices": 31248,
+      "bytes": 8635132,
+      "validationErrors": 0,
+      "validationWarnings": 0,
+      "truncated": false,
+      "surfaceErrors": [],
+      "surfaceReview": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "density": {
+        "min": 2446.7977609,
+        "p05": 2482.4951661,
+        "p50": 2525.3718825,
+        "p95": 2525.3791667,
+        "p99": 2525.4042311,
+        "max": 2532.4381877,
+        "mean": 2520.7697795
+      },
+      "overlaps": 0,
+      "hardWithoutUVSplit": 0,
+      "closedComponents": 124
+    },
+    {
+      "file": "LOD1.glb",
+      "sha256": "e7b32721d10f49d7a275e5cb344ba6a49f63652f0dd515b8edb18435289cbad0",
+      "triangles": 18198,
+      "vertices": 23691,
+      "bytes": 8284060,
+      "validationErrors": 0,
+      "validationWarnings": 0,
+      "truncated": false,
+      "surfaceErrors": [],
+      "surfaceReview": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "density": {
+        "min": 2480.4667247,
+        "p05": 2518.1004491,
+        "p50": 2560.1227681,
+        "p95": 2560.1317632,
+        "p99": 2560.1539249,
+        "max": 2566.2261893,
+        "mean": 2556.1267768
+      },
+      "overlaps": 0,
+      "hardWithoutUVSplit": 0,
+      "closedComponents": 118
+    },
+    {
+      "file": "LOD2.glb",
+      "sha256": "0f76955897e06de1f1696b9cd6667bfae2e0da9fca7c50a09aa5109d8a7417d9",
+      "triangles": 11748,
+      "vertices": 15532,
+      "bytes": 8060560,
+      "validationErrors": 0,
+      "validationWarnings": 0,
+      "truncated": false,
+      "surfaceErrors": [],
+      "surfaceReview": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "density": {
+        "min": 2551.3830215,
+        "p05": 2595.7438094,
+        "p50": 2631.508471,
+        "p95": 2631.5160676,
+        "p99": 2631.5352354,
+        "max": 2637.9794192,
+        "mean": 2627.7632783
+      },
+      "overlaps": 0,
+      "hardWithoutUVSplit": 0,
+      "closedComponents": 87
+    }
+  ],
+  "requiredParts": [
+    "Action",
+    "Flight",
+    "Star",
+    "Brand",
+    "Screen",
+    "Transmit paddle",
+    "Clutch bolt",
+    "Line cable"
+  ],
+  "adaptive": [
+    {
+      "level": 1,
+      "span": 420,
+      "changedParts": 74,
+      "maxChordPx": 0.398670359613056
+    },
+    {
+      "level": 2,
+      "span": 190,
+      "changedParts": 69,
+      "maxChordPx": 0.39078288900925184
+    }
+  ],
+  "art": {
+    "identity": 4,
+    "function": 3,
+    "assembly": 4,
+    "legibility": 4,
+    "wear": 3,
+    "game": 3
+  },
+  "shown": [
+    {
+      "part": "Brand",
+      "view": "-Y",
+      "rays": 2026,
+      "visible": 1.0,
+      "minimum": 0.97,
+      "occluders": [],
+      "passed": true
+    },
+    {
+      "part": "Flight",
+      "view": "-Y",
+      "rays": 1746,
+      "visible": 1.0,
+      "minimum": 0.97,
+      "occluders": [],
+      "passed": true
+    },
+    {
+      "part": "Pattern",
+      "view": "+Y",
+      "rays": 1861,
+      "visible": 1.0,
+      "minimum": 0.97,
+      "occluders": [],
+      "passed": true
+    },
+    {
+      "part": "Action",
+      "view": "[-0.32, -1, 0.37]",
+      "rays": 1881,
+      "visible": 1.0,
+      "minimum": 0.94,
+      "occluders": [],
+      "passed": true
+    },
+    {
+      "part": "Channel",
+      "view": "[-0.32, -1, 0.37]",
+      "rays": 2026,
+      "visible": 1.0,
+      "minimum": 0.94,
+      "occluders": [],
+      "passed": true
+    },
+    {
+      "part": "Right print",
+      "view": "[-0.32, -1, 0.37]",
+      "rays": 1883,
+      "visible": 1.0,
+      "minimum": 0.94,
+      "occluders": [],
+      "passed": true
+    },
+    {
+      "part": "Ruby lens",
+      "view": "[-0.32, -1, 0.37]",
+      "rays": 2005,
+      "visible": 1.0,
+      "minimum": 0.94,
+      "occluders": [],
+      "passed": true
+    }
+  ],
+  "wear": {
+    "worn": "1419004cd959eb4f339d7223275d88d33912452b8d887344e382a2b7ea72cbf8",
+    "clean": "35a63b2edb5f3e06e936168ebd881e1799f9c048693fcae0fc983734786944e5",
+    "spec": {
+      "frameWidth": 420,
+      "regions": {
+        "rolled crown": [
+          0.31,
+          0.14,
+          0.45,
+          0.21
+        ],
+        "cage": [
+          0.34,
+          0.25,
+          0.42,
+          0.39
+        ],
+        "chin": [
+          0.36,
+          0.47,
+          0.45,
+          0.51
+        ],
+        "thumb key": [
+          0.39,
+          0.77,
+          0.56,
+          0.82
+        ],
+        "casting edge": [
+          0.31,
+          0.855,
+          0.54,
+          0.906
+        ]
+      }
+    },
+    "channelDelta": 24,
+    "regions": {
+      "rolled crown": {
+        "changed": 259,
+        "pixels": 1711
+      },
+      "cage": {
+        "changed": 43,
+        "pixels": 1947
+      },
+      "chin": {
+        "changed": 180,
+        "pixels": 646
+      },
+      "thumb key": {
+        "changed": 139,
+        "pixels": 1491
+      },
+      "casting edge": {
+        "changed": 395,
+        "pixels": 2134
+      }
+    },
+    "visible": true
+  },
+  "desktop": {
+    "far": {
+      "sha256": "0f76955897e06de1f1696b9cd6667bfae2e0da9fca7c50a09aa5109d8a7417d9",
+      "file": "LOD2.glb",
+      "browser": "brave.exe",
+      "version": "159.0.8154.113",
+      "viewport_css": [
+        1280,
+        720
+      ],
+      "dpr": 1,
+      "minActiveProps": 40,
+      "measuredSeconds": 30.0003,
+      "summary": {
+        "p50_ms": 16.7,
+        "p95_ms": 16.9,
+        "p99_ms": 17,
+        "mean_fps": 60.0,
+        "worst_ms": 17.4,
+        "over_1_5_periods": 0,
+        "samples": 1800
+      },
+      "gpu_ms_stats": {
+        "p50_ms": 1.8,
+        "p95_ms": 4.827,
+        "p99_ms": 6.194,
+        "worst_ms": 8.452,
+        "samples": 1800
+      }
+    },
+    "hero": {
+      "sha256": "2ad24405d13eb6e2ec97deb7d9949db800c57820f894170e821bbbe50e9b040c",
+      "file": "LOD0.glb",
+      "browser": "brave.exe",
+      "version": "159.0.8154.113",
+      "viewport_css": [
+        1280,
+        720
+      ],
+      "dpr": 1,
+      "minActiveProps": 1,
+      "measuredSeconds": 30.000300000000003,
+      "summary": {
+        "p50_ms": 16.7,
+        "p95_ms": 17,
+        "p99_ms": 17.1,
+        "mean_fps": 60.0,
+        "worst_ms": 17.4,
+        "over_1_5_periods": 0,
+        "samples": 1800
+      },
+      "gpu_ms_stats": {
+        "p50_ms": 1.32,
+        "p95_ms": 3.218,
+        "p99_ms": 3.579,
+        "worst_ms": 15.101,
+        "samples": 1800
+      }
+    },
+    "mid": {
+      "sha256": "e7b32721d10f49d7a275e5cb344ba6a49f63652f0dd515b8edb18435289cbad0",
+      "file": "LOD1.glb",
+      "browser": "brave.exe",
+      "version": "159.0.8154.113",
+      "viewport_css": [
+        1280,
+        720
+      ],
+      "dpr": 1,
+      "minActiveProps": 40,
+      "measuredSeconds": 30.0001,
+      "summary": {
+        "p50_ms": 16.7,
+        "p95_ms": 16.8,
+        "p99_ms": 17,
+        "mean_fps": 60.0,
+        "worst_ms": 18.3,
+        "over_1_5_periods": 0,
+        "samples": 1800
+      },
+      "gpu_ms_stats": {
+        "p50_ms": 1.914,
+        "p95_ms": 5.47,
+        "p99_ms": 6.793,
+        "worst_ms": 8.062,
+        "samples": 1800
+      }
+    },
+    "mobile": {
+      "sha256": "e7b32721d10f49d7a275e5cb344ba6a49f63652f0dd515b8edb18435289cbad0",
+      "file": "LOD1.glb",
+      "browser": "brave.exe",
+      "version": "159.0.8154.113",
+      "viewport_css": [
+        844,
+        390
+      ],
+      "dpr": 1.5,
+      "minActiveProps": 40,
+      "measuredSeconds": 30.0001,
+      "summary": {
+        "p50_ms": 16.7,
+        "p95_ms": 16.8,
+        "p99_ms": 16.9,
+        "mean_fps": 60.0,
+        "worst_ms": 17.3,
+        "over_1_5_periods": 0,
+        "samples": 1800
+      },
+      "gpu_ms_stats": {
+        "p50_ms": 1.025,
+        "p95_ms": 3.089,
+        "p99_ms": 16.878,
+        "worst_ms": 19.146,
+        "samples": 1800
+      }
+    },
+    "near": {
+      "sha256": "2ad24405d13eb6e2ec97deb7d9949db800c57820f894170e821bbbe50e9b040c",
+      "file": "LOD0.glb",
+      "browser": "brave.exe",
+      "version": "159.0.8154.113",
+      "viewport_css": [
+        1280,
+        720
+      ],
+      "dpr": 1,
+      "minActiveProps": 40,
+      "measuredSeconds": 30.0001,
+      "summary": {
+        "p50_ms": 16.7,
+        "p95_ms": 16.8,
+        "p99_ms": 17,
+        "mean_fps": 60.0,
+        "worst_ms": 17.9,
+        "over_1_5_periods": 0,
+        "samples": 1800
+      },
+      "gpu_ms_stats": {
+        "p50_ms": 3.021,
+        "p95_ms": 5.891,
+        "p99_ms": 8.271,
+        "worst_ms": 11.845,
+        "samples": 1800
+      }
+    }
+  },
+  "originalRedMic": {
+    "master": "81ca7a724b1d81ed25a06bbb781f98a933111f3c4355290f039fff03e5bd1172",
+    "standardTriangles": [
+      30004,
+      23652,
+      23100
+    ],
+    "adaptiveTriangles": [
+      30004,
+      11896,
+      9000
+    ],
+    "adaptiveSHA256": [
+      "76a20159e77c88db9143778a7b68f79961b8c9e9a6f8e1c88bc1f7162a5f534a",
+      "fed086599eb4d2e56eeb90443789eb9c1d5a38fad566edcb5ba6de3eaa187e1b",
+      "6a340a000e86376c2a6d9df635840aaaf93a502423f6ccf42527d9e9caf51446"
+    ]
+  }
+}

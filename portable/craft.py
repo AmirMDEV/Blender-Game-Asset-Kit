@@ -213,7 +213,7 @@ def knurl(name, left, right, radius, center, mat, teeth=48, rows=6, depth=.19, l
     return obj
 
 
-def ink(name, text, x, y, z, height, mat, lod=0, radius=None, angle=0., rotate=0.):
+def ink(name, text, x, y, z, height, mat, lod=0, radius=None, angle=0., rotate=0., resolution=3):
     """Centred text on a front plane or wrapped round a horizontal shaft. Angles in radians."""
     font=bpy.data.curves.new(name,'FONT')
     font.body=text
@@ -221,7 +221,7 @@ def ink(name, text, x, y, z, height, mat, lod=0, radius=None, angle=0., rotate=0
     font.align_y='CENTER'
     font.size=height*MM
     font.extrude=.007*MM
-    font.resolution_u=3
+    font.resolution_u=resolution
     obj=bpy.data.objects.new(name,font)
     bpy.context.collection.objects.link(obj)
     bpy.context.view_layer.update()

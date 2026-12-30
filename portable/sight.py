@@ -21,14 +21,22 @@ def measure(parts, queries):
         points.extend(part.points.tolist())
         owners.extend([name]*len(part.tris))
     scene = BVHTree.FromPolygons(points,faces,all_triangles=True)
-    span = float(np.ptp(np.asarray(points),axis=0).max()+1)
+    span = float(np.linalg.norm(np.ptp(np.asarray(points),axis=0))+1)
     result = []
     for item in queries:
         names = select_group(parts,item['parts'])
         side = item['from']
-        if side not in ('-X','+X','-Y','+Y','-Z','+Z'):
-            raise ValueError('Supply a signed view axis')
-        axis = np.eye(3)['XYZ'.index(side[-1])]*(-1 if side[0]=='-' else 1)
+        if isinstance(side, list):
+            axis = np.asarray(side, dtype=float)
+            length = np.linalg.norm(axis)
+            if axis.shape != (3,) or not np.isfinite(length) or length <= 0:
+                raise ValueError('Supply a finite nonzero XYZ vector towards the observer')
+            axis /= length
+            side = str(side)
+        elif side in ('-X','+X','-Y','+Y','-Z','+Z'):
+            axis = np.eye(3)['XYZ'.index(side[-1])]*(-1 if side[0]=='-' else 1)
+        else:
+            raise ValueError('Supply a signed axis or an XYZ vector towards the observer')
         threshold = float(item.get('visible_fraction',.5))
         if not 0 < threshold <= 1:
             raise ValueError('Visibility must be positive and at most one')

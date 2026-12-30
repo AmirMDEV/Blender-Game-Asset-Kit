@@ -11,6 +11,12 @@ Start in the repository root. Pick the job before opening the detailed guides. A
 
 ## One assignment, one record
 
+Before reusing a recipe, compare the last unrelated product with this brief. Sketch the load path, operating gesture, openings and characteristic section in grey. Keep features supported by the new references. If the same frame, knob and plaque could switch products unchanged, redesign those interfaces first. A fixed drawing can force repetition. Record that constraint and preserve the drawing in benchmark runs.
+
+For handled equipment issue clean and worn renders from the same camera. Record the contact, damaged layer, exposed material and a nearby sheltered control. [Measure local changes](portable/WEAR.md) at viewing size. Let a separate reviewer judge both the master and reimport with the [independent scorecard](portable/GRADE.md). Send only the review subfolder. Any blocker or score below three reopens that stage. Preserve the failed pack and repeat with fresh files.
+
+For eligible rigid parts, choose [adaptive geometry](portable/ADAPTIVE.md) from the largest screen span at each switch. Name every identity or functional feature that must survive with `--require-parts`. Add `--protect-parts` for exact geometry. Confirm the visual result at both transitions. For a speculative export made during review, withhold acceptance until the separate review passes.
+
 Before writing the mesh, follow [the detail decision guide](portable/DETAIL.md). The artist chooses where to retain geometry, transfer normals and use material channels. Include named comparison cases in the drawing under `decide`, a `middlePx` target, and `protected` for parts whose function requires exact geometry. Save `Choices.json` before the build. Keep the decision record with the proof, then supply `--proposal PATH/Proposal.json` at delivery. Inspect contact-driven wear and transferred highlights on the reimport.
 
 For new hard-surface products, start with [manufacturing operations and the standard studio](portable/CRAFT.md). Read [instrument layout](docs/INSTRUMENT.md) for graduated controls. Use [mesh measurements](portable/FIT.md) for actual gaps and attachment, then [generic game delivery](portable/EXPORT.md) after the master passes. Each tool works independently. The Relay driver remains specific to that design.

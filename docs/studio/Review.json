@@ -1,0 +1,36 @@
+{
+  "pack": "1d3a1c359374f234bc2b51077a13b2d8a555df773a46bef95b171c2c0226d4fa",
+  "reviewer": "desk_game",
+  "criteria": {
+    "identity": {
+      "score": 4,
+      "observation": "Hero carries a tall ribbed grille on a short central hinge and widens into a sloping desk console with a broad push bar. The tiny brass collars on the hinge repeat at the lamp and plug. Baseline hangs horizontal fins in a U-shaped cradle above a round foot. Unrelated uses a similar open frame for a graduated spindle. Neither frame or side knob fits the compact desk controls.",
+      "blocker": ""
+    },
+    "function": {
+      "score": 3,
+      "observation": "Front shows exposed sides to grip when tipping the grille on the horizontal pivot. A finger can hold the raised TALK bar down inside the silver bezel while speaking into the open mesh. The lamp clears the right end. From this low angle the bar hides part of the lamp surround and foreshortens the label, so the action reads most clearly in Hero.",
+      "blocker": ""
+    },
+    "assembly": {
+      "score": 4,
+      "observation": "In Reverse the slots in the four recessed screw heads vary in angle. Two fasten the wide central rib and two flank 9D below the continuous shell joint. The cable bends beyond its ribbed strain relief seated in the rear ring. Clay retains the separate cap lips, deep grille recesses and stepped collars on both ends of the pivot, making the joins legible without paint.",
+      "blocker": ""
+    },
+    "legibility": {
+      "score": 4,
+      "observation": "In Detail the six letters of VESPER track the lower shell seam with a clean gap above each letter. The small gold wing segments cast separate shadows on the teal disc. Fine horizontal grain crosses the V but stops at its cut edges, and the mesh diamonds hold their spacing behind the flared rib ends.",
+      "blocker": ""
+    },
+    "wear": {
+      "score": 3,
+      "observation": "Against Clean, Hero shows a thumb-sized change in sheen just left of the TALK centre and bright chips running along the exposed front edge, especially the left corner. The sheltered foot of the stand keeps its finish. Dirt collects where ribs meet the bottom lip. The two pale oval marks just above the cap seam look more repetitive than the broken edge scuffs.",
+      "blocker": ""
+    },
+    "game": {
+      "score": 3,
+      "observation": "Against Master, LOD0 keeps the Hero switch lettering, Front grille mesh and Reverse screw slots up close, with slightly coarser paint chips. At the 420 px switch, LOD1-Hero retains readable TALK, CH. 07 and LIVE. The first obvious loss is on LOD1-Reverse where 9D and the screw slots disappear. At 190 px all four screw heads vanish on LOD2-Reverse, the clearest visible change. LOD2-Hero drops CH. 07 and LIVE. TALK remains but is too small to read reliably even on Master. LOD2-Front keeps the wing badge, hinge and raised push bar. The lamp, plug, shell seams, brass highlights and worn teal base survive both switches.",
+      "blocker": ""
+    }
+  }
+}

@@ -11,6 +11,8 @@ Read [contact placement](../../../portable/DETAIL.md#locate-use-on-actual-surfac
 
 For a critique, inspect without modifying files. For a repair, retain the original view, material settings and mesh, then change only the first stage that fails. Keep camera, resolution, light rig and colour transform fixed.
 
+For used equipment, compare [matched contact regions](../../../portable/WEAR.md) against the clean material and a protected patch at the intended viewing size. A shader graph alone cannot show whether anyone will see the wear. Compare one unrelated product for repeated construction cues. For acceptance follow [independent grading](../../../portable/GRADE.md) on the actual images. Name the worst counterexample even when passing.
+
 | Observation | Isolate it | Repair when requested |
 | --- | --- | --- |
 | A bright scratch or abrupt dirt stripe | Compare flat base colour with roughness and normal disabled | Follow actual contact direction. Vary abrasion by pressure, end it before protected areas and remove accidental isolated marks. |

@@ -1,0 +1,140 @@
+{
+  "single_assembly": true,
+  "no_self_crossing": [
+    "Line cable",
+    "Cast gooseneck",
+    "Sloping casting",
+    "Lower rolled lip",
+    "Upper rolled lip",
+    "Crown",
+    "Bell",
+    "Flute 00",
+    "Flute 01",
+    "Flute 02",
+    "Flute 03",
+    "Flute 04",
+    "Flute 05",
+    "Flute 06",
+    "Flute 07",
+    "Flute 08",
+    "Flute 09",
+    "Flute 10",
+    "Flute 11",
+    "Flute 12",
+    "Flute 13",
+    "Flute 14",
+    "Flute 15",
+    "Flute 16",
+    "Flute 17",
+    "Flute 18",
+    "Flute 19",
+    "Flute 20",
+    "Flute 21",
+    "Flute 22",
+    "Flute 23"
+  ],
+  "pairs": [
+    {
+      "a": "Pin line",
+      "b": "Case reveal",
+      "axis": "Z",
+      "gap_mm": [
+        -0.01,
+        0.01
+      ]
+    },
+    {
+      "a": "Hinge tongue",
+      "b": "Acoustic break",
+      "axis": "Z",
+      "gap_mm": [
+        -0.01,
+        0.01
+      ]
+    },
+    {
+      "a": "Acoustic break",
+      "b": "Bell",
+      "axis": "Z",
+      "gap_mm": [
+        -0.01,
+        0.01
+      ]
+    },
+    {
+      "a": "Shield",
+      "b": "Separator",
+      "axis": "-Y",
+      "gap_mm": [
+        -0.01,
+        0.01
+      ]
+    },
+    {
+      "a": "Separator",
+      "b": "Tip",
+      "axis": "-Y",
+      "gap_mm": [
+        -0.01,
+        0.01
+      ]
+    }
+  ],
+  "bounds": {
+    "Crown": {
+      "zmax": [
+        190.89,
+        190.91
+      ]
+    },
+    "Screen": {
+      "ymin": [
+        -22.81,
+        -22.79
+      ],
+      "xmax": [
+        34.79,
+        34.81
+      ]
+    },
+    "Flute 12": {
+      "ymin": [
+        -27.01,
+        -26.99
+      ]
+    },
+    "Isolation shoe": {
+      "zmin": [
+        -0.01,
+        0.01
+      ]
+    }
+  },
+  "views": [
+    {
+      "parts": [
+        "Brand",
+        "Flight"
+      ],
+      "from": "-Y",
+      "visible_fraction": 0.97
+    },
+    {
+      "parts": [
+        "Pattern"
+      ],
+      "from": "+Y",
+      "visible_fraction": 0.97
+    },
+    {
+      "parts": [
+        "Action",
+        "Channel",
+        "Right print",
+        "Ruby lens"
+      ],
+      "from": [-0.32, -1, 0.37],
+      "visible_fraction": 0.94
+    }
+  ]
+}

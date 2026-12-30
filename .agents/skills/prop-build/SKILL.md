@@ -5,6 +5,10 @@ description: Use when building a new realistic rigid game prop from references i
 
 # Build a Game Prop
 
+Before modelling, compare the unpainted silhouette against the last unrelated prop. Describe how forces travel through the assembly and the gesture that operates it. A repeated frame, knob and badge require evidence in the reference. Respect locked drawings and report conflicts.
+
+For angled controls, add camera directions such as `"from": [-0.32,-1,0.37]` to the inspection card. Include a protected region and at least two different wear mechanisms. Capture [matched clean and worn views](../../../portable/WEAR.md). A separate reviewer receives the [visual review pack](../../../portable/GRADE.md). Preserve scores for rejected work.
+
 Read [detail decisions and contact wear](../../../portable/DETAIL.md) before authoring. For any drawing with `decide` entries the artist writes `Choices.json` beside the recipe before building. Decide from the projected footprint, cost and function. The reviewer checks those decisions separately.
 
 For an exact one-run test use `python portable/proof.py RECIPE.py CARD.json NEW_FOLDER --detail-mm X Y Z WIDTH` from the kit root. Use trusted local recipes only. Save `Master.blend` next to `__file__`. The last argument is the kit root. Inspect the first output before any edits. Keep failures. Count a second invocation as a retry. Require named sight checks on each exposed working surface, even a knurl inside a larger assembly. Inspect inside bends for compressed highlights.

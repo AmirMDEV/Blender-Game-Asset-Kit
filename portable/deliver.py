@@ -52,12 +52,23 @@ def inspect_level(out, deps, level):
     return summary
 
 
+def check_retained(levels, required):
+    for row in levels:
+        missing=sorted(set(required)-set(row['parts']))
+        if missing:
+            raise ValueError(f"{row['file']} lost required parts: {missing}. Set their game_lod to 2.")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('master',type=Path)
     parser.add_argument('out',type=Path)
     parser.add_argument('--size',type=int,default=2048)
     parser.add_argument('--ratios',type=float,nargs=2,default=[1,1])
+    parser.add_argument('--aspect',type=float,default=1.72)
+    parser.add_argument('--adaptive',type=int,nargs=2,metavar=('MID_PX','FAR_PX'))
+    parser.add_argument('--protect-parts',nargs='+',default=[])
+    parser.add_argument('--require-parts',nargs='+',default=[],help='Names required at every distance')
     parser.add_argument('--profile',action='store_true')
     group=parser.add_mutually_exclusive_group()
     group.add_argument('--proposal',type=Path,help='Verified proof with artist choices')
@@ -65,6 +76,12 @@ def main():
     parser.add_argument('--samples',type=int,default=12)
     parser.add_argument('--width',type=int,default=1440)
     args = parser.parse_args()
+    if not 1 <= args.aspect <= 3:
+        parser.error('Use a square or landscape aspect from 1 to 3')
+    if args.protect_parts and not args.adaptive:
+        parser.error('--protect-parts needs --adaptive')
+    if args.adaptive and not 0 < args.adaptive[1] < args.adaptive[0]:
+        parser.error('Provide descending positive screen spans')
     master = args.master.resolve(strict=True)
     adjacent=master.with_name('Proposal.json')
     if adjacent.exists() and 'decision' in kit.read(adjacent):
@@ -81,21 +98,32 @@ def main():
     out.mkdir(parents=True,exist_ok=False)
     game = out / 'Game'
     kit.run([*blender,ROOT/'portable/export_game.py','--',master,game,'--size',args.size,
-             '--ratios',*args.ratios,*(['--bake-parts',*names] if names else [])],out/'Export.log')
+             '--ratios',*args.ratios,*(['--bake-parts',*names] if names else []),
+             *(['--adaptive',*args.adaptive] if args.adaptive else []),
+             *(['--protect-parts',*args.protect_parts] if args.protect_parts else [])],out/'Export.log')
     export = kit.read(game/'Export.json')
+    check_retained(export['levels'],args.require_parts)
     transfers=export.get('normalTransfers',[])
     if sorted(t['part'] for t in transfers)!=sorted(names) or any(t['changedTexels']<=0 for t in transfers):
         raise ValueError('Missing or empty normal transfer')
     if transfers:
         from verify_transfer import inspect_glb
-        inspected={row['file']:inspect_glb(game/row['file'],row,transfers,i==0)
-                   for i,row in enumerate(export['levels'])}
+        inspected={}
+        for i,row in enumerate(export['levels']):
+            records=export['adaptive'][i-1]['normalTransfers'] if args.adaptive and i else transfers
+            if sorted(r['part'] for r in records)!=sorted(names) or any(r['changedTexels']<=0 for r in records):
+                raise ValueError('Missing transfer on '+row['file'])
+            inspected[row['file']]=inspect_glb(game/row['file'],row,records,i==0)
         kit.save(out/'NormalCheck.json',inspected)
     if export['source_sha256'] != kit.sha(master):
         raise ValueError('Source changed')
     kit.run([*blender,ROOT/'portable/studio.py','--',master,out/'Review','--game',game,
-             '--samples',args.samples,'--width',args.width],out/'Review.log')
+             '--samples',args.samples,'--width',args.width,'--aspect',args.aspect],out/'Review.log')
     report = dict(master=kit.sha(master),warnings=export['warnings'],levels=[],desktop={})
+    if args.adaptive:
+        report['adaptive']=export['adaptive']
+    if args.require_parts:
+        report['requiredParts']=args.require_parts
     if args.proposal:
         report['proposal']=kit.sha(args.proposal)
     if transfers:

@@ -50,7 +50,7 @@ def coordinates(mesh, local):
         mesh.uv_layers.new(name=SOURCE_UV).data.foreach_set("uv", values.ravel())
 
 
-def collect(warnings, sources=None, targets=(), transfers=None):
+def collect(warnings, sources=None, targets=(), transfers=None, adaptive=None):
     scene = bpy.context.scene
     scale = scene.unit_settings.scale_length if scene.unit_settings.system != 'NONE' else 1
     graph = bpy.context.evaluated_depsgraph_get()
@@ -97,6 +97,10 @@ def collect(warnings, sources=None, targets=(), transfers=None):
             mesh, record = bake_grips.proxy(ob,mesh,positions,evaluated.matrix_world)
             record['partIndex'] = len(parts)
             transfers.append(record)
+            positions = array(mesh.vertices, "co", 3)
+        elif adaptive and ob.type == 'MESH' and lod >= adaptive['level']:
+            import adaptive as reducer
+            mesh = reducer.reduce_part(ob.name, mesh, positions, evaluated.matrix_world, adaptive)
             positions = array(mesh.vertices, "co", 3)
         if any(name in mesh.attributes for name in (UV, LOCAL, GENERATED, SOURCE_UV, PART_ID)):
             raise ValueError(f"{ob.name}: reserved game export attribute in use")
@@ -495,10 +499,16 @@ def main():
     parser.add_argument("output", type=Path)
     parser.add_argument("--size", type=int, choices=(256, 512, 1024, 2048, 4096), default=2048)
     parser.add_argument('--bake-parts', nargs='+', default=[], metavar='GRIP')
+    parser.add_argument('--adaptive', nargs=2, type=int, metavar=('MID_PX', 'FAR_PX'))
+    parser.add_argument('--protect-parts', nargs='+', default=[], metavar='PART')
     parser.add_argument("--ratios", nargs=2, type=float, default=(1, 1), metavar=("MID", "FAR"))
     args = parser.parse_args(sys.argv[sys.argv.index("--") + 1:])
     if not 0 < args.ratios[1] <= args.ratios[0] <= 1:
         parser.error("Require 0 < FAR <= MID <= 1")
+    if args.adaptive and not 0 < args.adaptive[1] < args.adaptive[0]:
+        parser.error("Require 0 < FAR_PX < MID_PX")
+    if args.protect_parts and not args.adaptive:
+        parser.error("--protect-parts requires --adaptive")
     source, output = args.source.resolve(), args.output.resolve()
     if not source.is_file() or source.suffix.lower() != '.blend':
         parser.error("Expected a master .blend file")
@@ -509,13 +519,23 @@ def main():
     if bpy.context.mode != 'OBJECT':
         bpy.ops.object.mode_set(mode='OBJECT')
     warnings = []
-    sources = list(bpy.context.scene.objects) if args.bake_parts else None
+    sources = list(bpy.context.scene.objects) if args.bake_parts or args.adaptive else None
     transfers = []
-    if sources:
+    adaptive = []
+    if sources and not args.adaptive:
         distant, _ = collect(warnings,sources,args.bake_parts,transfers)
         if sorted(args.bake_parts) != sorted(r['part'] for r in transfers):
             raise ValueError('Choose distinct visible grips by exact name')
     parts, scale = collect(warnings,sources)
+    if args.adaptive:
+        names = {name for _,name,_,_ in parts}
+        choices = args.bake_parts + args.protect_parts
+        if len(set(choices)) != len(choices) or set(choices)-names:
+            raise ValueError('Choose distinct visible bake and protected parts by exact name')
+        span = float(np.ptp(np.vstack([array(part.data.vertices,"co",3)
+                                      for part,*_ in parts]),axis=0).max())
+        if not span > 0:
+            raise ValueError('Expected a nonzero source extent')
     print('Collected',len(parts),'parts',flush=True)
     ob = atlas(parts, args.size)
     print('Unwrapped',len(ob.data.polygons),'triangles',flush=True)
@@ -525,7 +545,21 @@ def main():
     levels = []
     previous = None
     for level, ratio in enumerate([1, *args.ratios]):
-        if level == 1 and transfers:
+        if level and args.adaptive:
+            previous = None
+            state = dict(level=level, pixels=args.adaptive[level-1], spanUnits=span,
+                         limitPx=.4, protected=args.protect_parts, parts=[])
+            records = []
+            parts,_ = collect(warnings, sources, args.bake_parts, records, state)
+            ob = atlas(parts,args.size)
+            images = bake(ob,args.size,warnings,records)
+            material = runtime_material(images)
+            if level == 1:
+                transfers = records
+            state['normalTransfers'] = records
+            adaptive.append(state)
+            ratio = 1.
+        elif level == 1 and transfers:
             # Never carry a near-level mesh into the separately packed normal atlas.
             previous = None
             parts = distant
@@ -561,6 +595,9 @@ def main():
     if transfers:
         report['normalTransfers'] = transfers
         report['limitations'][1] = 'Near atlas retains relief geometry. Middle and far share a tangent-projected grip atlas. No AO.'
+    if adaptive:
+        report['adaptive'] = adaptive
+        report['limitations'][1] = 'Separate atlases per level. Chord tolerance applies to reduced rings only. No AO.'
     (output / "Export.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
     print("Exported triangles", [item["triangles"] for item in levels], "warnings", report["warnings"])
 

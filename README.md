@@ -1,5 +1,9 @@
 # Blender Game Asset Kit
 
+**[Vesper 9D · clean, worn and game views](docs/STUDIO.md)** · [Rebuild the desk microphone](samples/studio/README.md) · [Adaptive LODs](portable/ADAPTIVE.md) · [Independent grading](portable/GRADE.md)
+
+![Rebuilt Vesper desk microphone](docs/studio/Hero.png)
+
 **[Vesper 9 study](docs/TRANSFER.md)** · [View the comparisons locally](docs/Transfer.html) · [How to decide what to bake](portable/DETAIL.md) · [Browser pacing](docs/PACING.md)
 
 Create a blind assignment with `python exercise.py vesper ../artist`. The artist gets the drawing, instructions and manufacturing tools. The kit checks the artist's written choices against measured geometry and transfers eligible detail only after the master is reviewed.
