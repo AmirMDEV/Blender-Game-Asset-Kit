@@ -1,0 +1,9 @@
+# Housing
+
+`housing.cabinet(name, center, width, height, depth, shell, trim=None, door=True, door_text='SERVICE', lod=2, legend=None)` builds compact manufactured enclosure parts. Import `housing`, with this directory on Blender's Python path. Sizes and placement are millimetres; `center` is `(x,y,z)` in millimetres. Front is `-Y`, rear is `+Y`.
+
+The main shell is lofted through distinct contour stations: seated bottom lip, broad skirt, narrow parting reveal, drawn wall, shoulder and rolled crown. Width and height taper at both ends, with a separate rear profile. `trim` controls the reveal, perimeter frame, door, hinges and latch; omit it to use `shell`. The optional cover is independently selectable on a solid body. Build an actual opening if an interior must be visible. Its paired barrel hinges sit on its left edge and the seated quarter-turn latch is on the right. Relief ribs, screw sockets and centered door legend are included. Pass an empty `door_text` to omit type.
+
+The returned dictionary contains Blender objects (`body`, `reveal`, `frame`, and, when requested, `door`, `hinge1`, `hinge2`, `latch`) plus millimetre metadata: `envelope=(width,height,depth)`, `front_y`, `rear_y` and `door_face_y`. Body front/rear are the envelope limits; the removable service panel seats into the rear and its face is at `center.y + depth/2 + 1.2`. The `-Y` face stays available for controls. `legend` may supply a contrasting type material; the default is `stock.material('ink')`. Returned object geometry is in Blender metres, per `craft.py` convention.
+
+All pieces are independent closed meshes with `game_lod`. The panel is a separate removable assembly part with paired hinge hardware and a seated latch for static use. The panel does not cut an internal cavity. This module supplies generic enclosure construction only, without product-specific control placement.

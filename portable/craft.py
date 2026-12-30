@@ -257,7 +257,24 @@ def ink(name, text, x, y, z, height, mat, lod=0, radius=None, angle=0., rotate=0
     obj['game_lod']=lod
     if radius is None:
         obj['game_ink']=True
+        obj['ink_default_plane']=True
     bpy.context.collection.objects.link(obj)
+    return obj
+
+
+def label(name, text, center, height, mat, face='-Y', lod=0, resolution=2):
+    """Centre type on a measured face. Positive height points up or toward +Y on top."""
+    axes={'-Y':((1,0,0),(0,0,1)), '+Y':((-1,0,0),(0,0,1)),
+          '+X':((0,1,0),(0,0,1)), '-X':((0,-1,0),(0,0,1)),
+          '+Z':((1,0,0),(0,1,0)), '-Z':((1,0,0),(0,-1,0))}
+    right,up=map(Vector,axes[face])
+    outward=right.cross(up)
+    obj=ink(name,text,0,-.009,0,height,mat,lod=lod,resolution=resolution)
+    for v in obj.data.vertices:
+        x,y,z=v.co
+        v.co=Vector(center)*MM+right*x-outward*y+up*z
+    obj.data.update()
+    obj['ink_direction']=face
     return obj
 
 

@@ -5,6 +5,8 @@ description: Use when building a new realistic rigid game prop from references i
 
 # Build a Game Prop
 
+For a Luna-exclusive benchmark, use [the ordered production protocol](../../../portable/STREAK.md). An artist gets only a target and generic kit. Tell the Luna studio reviewer and independent final Luna critic the actual target name. Relay supplies the craft standard only. Never reject a subject for being a different type of product. Keep all results including rejections in declared order and add a reviewed lesson after every one.
+
 If given a target alone, own the entire [target-only workflow](../../../portable/AUTONOMY.md). Start a fresh Luna artist with just the issued folder. It must find references itself. Run through export, use an independent Luna critic, record one reviewed improvement per job, and recheck corrections in new folders. Avoid providing a prepared drawing, answer, examples or source links on this route.
 
 For constant-section sheet assemblies, use the [data plan](../../../portable/PLAN.md). Write the design and treatment decisions, then compile the recipe. The drawing determines which centres may move. Preserve the original plan and issued input list. Inspect all reported movements against function and access.

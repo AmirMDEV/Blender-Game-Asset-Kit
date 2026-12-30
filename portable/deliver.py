@@ -81,6 +81,7 @@ def main():
     group.add_argument('--proposal',type=Path,help='Verified proof with artist choices')
     group.add_argument('--bake-parts',nargs='+',help='Explicit opt-in for legacy masters without a decision record')
     parser.add_argument('--samples',type=int,default=12)
+    parser.add_argument('--product',action='store_true',help='Long lens for matched hero and reverse views')
     parser.add_argument('--width',type=int,default=1440)
     args = parser.parse_args()
     if not 1 <= args.aspect <= 3:
@@ -128,7 +129,7 @@ def main():
     if export['source_sha256'] != kit.sha(master):
         raise ValueError('Source changed')
     kit.run([*blender,ROOT/'portable/studio.py','--',master,out/'Review','--game',game,
-             '--front',args.front,'--ev',args.ev,
+             '--front',args.front,'--ev',args.ev, *(['--product'] if args.product else []),
              '--samples',args.samples,'--width',args.width,'--aspect',args.aspect],out/'Review.log')
     report = dict(master=kit.sha(master),warnings=export['warnings'],levels=[],desktop={})
     report['gameViews']={p.stem:kit.sha(p) for p in sorted((out/'Review').glob('*.png'))}

@@ -54,6 +54,8 @@ def setup(scene, center, scale, samples):
     scene.cycles.use_denoising = True
     scene.cycles.seed = 7
     scene.cycles.device = 'CPU'
+    # Consecutive views share the same meshes, shaders and light tree.
+    scene.render.use_persistent_data = True
     prefs = bpy.context.preferences.addons['cycles'].preferences
     for kind in ('OPTIX', 'CUDA', 'HIP', 'METAL'):
         try:
@@ -63,6 +65,11 @@ def setup(scene, center, scale, samples):
                 for d in prefs.devices:
                     d.use = d.type == kind
                 scene.cycles.device = 'GPU'
+                if kind == 'OPTIX':
+                    try:
+                        scene.cycles.denoiser = 'OPTIX'
+                    except (TypeError, AttributeError):
+                        pass
                 break
         except (TypeError,RuntimeError):
             continue
@@ -128,10 +135,13 @@ def main():
     parser.add_argument('--detail-mm', type=float, nargs=4, metavar=('X','Y','Z','WIDTH'),
                         help='Centre and frame width for an oblique detail in millimetres')
     parser.add_argument('--proof', action='store_true', help='Add a neutral clay master')
+    parser.add_argument('--product', action='store_true', help='Use a long product lens for hero and rear')
     args = parser.parse_args(sys.argv[sys.argv.index('--')+1:])
     out = args.out.resolve()
     if args.front=='XNEG':
         VIEWS.update(Hero=(-.87,-1,.46),Front=(-1,0,0),Reverse=(.66,1,.35),Detail=(-1,-.42,.27))
+    elif args.product:
+        VIEWS.update(Hero=(-.45,-1,.37),Reverse=(.5,1,.32))
     out.mkdir(parents=True, exist_ok=False)
     paths = {'Master':args.master.resolve(strict=True)}
     if args.game:
@@ -166,6 +176,13 @@ def main():
                 mid = (coords.max(0)+coords.min(0))/2
                 target = center + rotation @ Vector((mid[0],mid[1],0))
                 frames[view] = dict(target=list(target), width_m=float(max(span[0],aspect*span[1])*1.12))
+                if args.product and view in ('Hero','Reverse'):
+                    # Exact lens fit including the nearest projected corners. Use
+                    # one master camera pose for every imported game copy.
+                    lens=105.
+                    half=np.maximum(abs(coords[:,0]-mid[0]),aspect*abs(coords[:,1]-mid[1]))
+                    distance=float((coords[:,2]+half*2*1.135*lens/36).max())
+                    frames[view].update(distance=distance,lens=lens)
                 if view == 'Detail':
                     frames[view] = dict(target=[u*.001 for u in args.detail_mm[:3]],
                                         width_m=args.detail_mm[3]*.001)
@@ -176,7 +193,11 @@ def main():
                     bpy.context.view_layer.material_override = clay
             settings = frames[view]
             camera.rotation_euler = rotation.to_euler()
-            camera.location = Vector(settings['target'])+direction*scale*3
+            camera.data.type='PERSP' if 'lens' in settings else 'ORTHO'
+            camera.data.sensor_fit='HORIZONTAL'
+            camera.data.sensor_width=36
+            camera.data.lens=settings.get('lens',50.)
+            camera.location = Vector(settings['target'])+direction*settings.get('distance',scale*3)
             camera.data.ortho_scale = settings['width_m']
             scene.render.resolution_x = args.width
             scene.render.resolution_y = round(args.width/aspect)

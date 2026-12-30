@@ -1,0 +1,59 @@
+"""Run with blender -b -t 4 --factory-startup --python-exit-code 1 -P tests/blender_press.py."""
+import sys
+from pathlib import Path
+sys.path.insert(0,str(Path(__file__).resolve().parents[1]/'portable'))
+import bpy
+import bmesh
+import craft,press,patina,stock,housing,controls,interfaces,fit_probe
+
+craft.reset()
+mat=stock.material('rubber')
+for axis in 'XYZ':
+    for lip in [None,0,.1]:
+        obj=press.frame('Test',(11.,4.,12.),(125,93,9),(113,81,5),3,mat,axis,lip=lip)
+        bpy.context.view_layer.update()
+        expected=[125,93]
+        expected.insert('XYZ'.index(axis),3)
+        assert all(abs(d/craft.MM-w)<.001 for d,w in zip(obj.dimensions,expected))
+        bm=bmesh.new()
+        bm.from_mesh(obj.data)
+        assert bm.calc_volume(signed=True)>0 and all(e.is_manifold and e.is_contiguous for e in bm.edges)
+        assert min(face.calc_area() for face in bm.faces)>1e-13
+        bm.free()
+        if lip is None:
+            assert len(obj.data.polygons)>80
+try:
+    press.frame('Fault',(0,0,0),(25,25,12),(24,24,1),3,mat)
+except ValueError:
+    pass
+else:
+    raise AssertionError('Bore crossed a rounded corner')
+
+craft.reset()
+rubber=stock.material('rubber')
+ink=stock.material('ink')
+metal=stock.material('nickel')
+shell=housing.cabinet('Fixture',(0,0,0),180,120,70,stock.material('coated'),rubber,legend=ink)
+body=shell['body']
+y=stock.plane(body)
+sites=patina.auto(body,'coated')['sites']
+assert len(sites)>=2 and len(set(r for point,r in sites))>1
+controls.push_key('Button',(27,y,4),(30,18,4),(rubber,metal,rubber,ink),'OPEN',ink)
+stock.marked('Type','4A',body,-26,4,6,ink)
+bpy.context.view_layer.update()
+parts,_,_=fit_probe.inventory()
+physical={o.name:parts[o.name] for o in bpy.context.scene.objects if not o.get('game_ink')}
+groups=fit_probe.contacts(physical)['groups']
+assert len(groups)==1,groups
+assert not interfaces.labels(parts),interfaces.labels(parts)
+
+for obj in bpy.context.scene.objects:
+    if obj.name.startswith('Button'):
+        obj.location.y-=.00065
+bpy.context.view_layer.update()
+parts,groups=interfaces.inventory()
+assert len(groups)>1
+offsets=list(interfaces.gaps(parts,groups,3.))
+assert offsets and .1<offsets[0][-1][1]<1.,offsets
+assert interfaces.seat(1.) and len(interfaces.inventory()[1])==1
+print('PASS press profiles, contact wear, assembly and labels')

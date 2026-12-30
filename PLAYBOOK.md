@@ -1,5 +1,7 @@
 # From reference to a playable prop
 
+For a Luna-only production run at the power-station standard, follow [the consecutive trial protocol](portable/STREAK.md). Preserve the requested subject. Relay is the quality reference only. Never transfer its silhouette, controls, colour scheme or surface motifs to an unrelated object. Route artist, studio and final critic work to separate Luna contexts. The controller may change and verify the shared manufacturing tools.
+
 **Given only a prop name, start [target-only production](portable/AUTONOMY.md).** The artist finds the references, chooses the design, records its decisions and triggers local production. Use a fresh Luna critic to inspect actual game files. Preserve rejected work and add one checked rule before the next assignment.
 
 Start in the repository root. Pick the job before opening the detailed guides. Any agent can read the linked skills as Markdown. Codex can discover the same files in `.agents/skills` in this checkout. The kit runs locally without an AI service or Blender MCP.

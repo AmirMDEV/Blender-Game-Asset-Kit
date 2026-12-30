@@ -246,7 +246,7 @@ def raster(patches, size, head=None):
     return pixels, group, counts, samples[first,1]
 
 
-def transfer(ob, parts, images, scale, level, marks, uv_name, part_id, array):
+def transfer(ob, parts, images, scale, level, marks, uv_name, part_id, array, defer=()):
     """Return fresh atlas images and only the removals verified against the new pixels."""
     import bpy
     mesh = ob.data
@@ -273,7 +273,7 @@ def transfer(ob, parts, images, scale, level, marks, uv_name, part_id, array):
         if name not in marks:
             continue
         hint, reason, axis, angle = marks[name]
-        if axis is not None and level<2:
+        if level<2 and (axis is not None or name in defer):
             continue
         try:
             if reason:

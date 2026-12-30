@@ -39,6 +39,10 @@ def prepare(mode, dest):
                                 (".agents/skills","*/agents/openai.yaml"),
                                 ("portable","*.py"),("portable","*.md")):
             paths += [path.relative_to(HOME).as_posix() for path in (HOME / folder).glob(pattern)]
+        # Blind drawing exercises never issue benchmark-specific scripts or
+        # artist briefing sheets. Keep the general manufacturing operations.
+        paths = [name for name in paths if name not in {
+            'portable/LUNA.md','portable/luna.py','portable/PARITY.md','portable/streak.py'}]
     elif mode in {"guided", "compact"}:
         paths += ["kit.py", "inspect_delivery.py", "docs/GUIDED.md", "docs/SCORING.md", "docs/NEW-PROP.md", "samples/budgets.json",
                   "samples/integration.json"]
@@ -63,6 +67,10 @@ def prepare(mode, dest):
                               'Use the separate assignment and inspection card. Only the general '
                               'tools are included. Skip Relay orders and completed examples.\n\n'
                               '## Install\n'+setup+'python playbook.py check\n```\n',encoding='utf8')
+        elif mode == 'unfamiliar' and name == 'portable/STREAK.md':
+            output.write_text('# Separate production benchmark\n\nThe consecutive comparison '
+                              'requires the full kit and is outside this blind exercise. '
+                              'Use the supplied drawing and inspection card.\n',encoding='utf8')
         else:
             copyfile(HOME / name, output)
         hashes[name] = hashlib.sha256(output.read_bytes()).hexdigest()

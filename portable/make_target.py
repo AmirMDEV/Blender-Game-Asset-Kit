@@ -125,6 +125,11 @@ def form(name,mat,lod,op,*args):
         rows=[[Vector(center)+rot@Vector((u,v,h)) for u,v in ((-x,-y),(x,-y),(x,y),(-x,y))] for h in (-z,z)]
     elif op=='plate':
         axis,mid,thick,pairs,bevel=args
+        # An XYZ centre is accepted as a depth datum. The 2D outline already
+        # contains absolute in-plane coordinates, never translate it twice.
+        if isinstance(mid,(tuple,list,Vector)):
+            if len(mid)!=3:raise ValueError('Plate needs an axial coordinate or XYZ centre')
+            mid=mid['XYZ'.index(axis.upper())]
         bevel=min(bevel,.42*thick)
         pairs=outline(pairs)
         rows=[[point(axis,t,u,v) for u,v in pairs] for t in [mid-thick/2,mid+thick/2]]

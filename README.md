@@ -1,5 +1,9 @@
 # Blender Game Asset Kit
 
+**[Luna production goal](portable/STREAK.md)** · [Artist guide](portable/LUNA.md) · [Independent review](portable/PARITY.md)
+
+The new track tests five consecutive GPT‑6 Luna submissions against the approved Relay 04.2 power station. It separates in-run revision, independent final judgement and measured game delivery. The earlier ten trials are a separate benchmark.
+
 **[Start with a prop name alone](portable/AUTONOMY.md)** · [Ten Luna results](docs/TARGETS.md) · [Private release](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/releases/tag/v1.6.0)
 
 ![Ten independent target-only designs](docs/targets/Lineup.png)

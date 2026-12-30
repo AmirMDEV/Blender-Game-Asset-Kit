@@ -12,7 +12,7 @@ from pathlib import Path
 
 import bpy
 import numpy as np
-from mathutils import Matrix
+from mathutils import Matrix, Vector
 
 
 UV = "GameAtlas"
@@ -536,10 +536,25 @@ def main():
         bpy.ops.object.mode_set(mode='OBJECT')
     warnings = []
     marks = {}
+    key_prints = set()
     decal_transfers, decal_skipped = [], []
     if args.decals:
         import decals
         marks = decals.candidates(bpy.context.scene.objects, args.protect_parts)
+        if args.adaptive:
+            # Preserve legible information on a persistent face when atlas
+            # coverage is too small for a reliable stamp. Explicitly tagged
+            # readouts also qualify when the chosen projection is smaller.
+            objs = [o for o in bpy.context.scene.objects if o.visible_get() and
+                    not o.hide_render and o.type=='MESH' and o.get('game_lod',2)>=0]
+            if objs:
+                corners = np.array([[tuple(o.matrix_world @ Vector(v)) for v in o.bound_box] for o in objs])
+                extent = float(np.ptp(corners.reshape(-1,3),axis=0).max())
+                for ob, xyz in zip(objs,corners):
+                    if ob.name in marks and ob.get('game_ink'):
+                        projected = sorted(np.ptp(xyz,axis=0))[1]*args.adaptive[1]/max(extent,1e-9)
+                        if ob.get('keep_readout') or projected >= 3.0:
+                            key_prints.add(ob.name)
     sources = list(bpy.context.scene.objects) if args.bake_parts or args.adaptive else None
     transfers = []
     adaptive = []
@@ -592,9 +607,22 @@ def main():
         runtime = material
         if level and args.decals:
             # Preserve explicitly tagged hardware until its replacement is verified.
-            parts = [(obj,name,2 if name in marks and marks[name][2] is not None else last,faces)
+            parts = [(obj,name,2 if name in key_prints or name in marks and marks[name][2] is not None else last,faces)
                      for obj,name,last,faces in parts]
-            painted, succeeded, skipped = decals.transfer(ob,parts,images,scale,level,marks,UV,PART_ID,array)
+            # A stamp can succeed at 1K but fail at 512. Keep essential type
+            # as geometry until the last level so fallback never adds it back.
+            defer = {name for _,name,last,_ in parts if last==2} if args.adaptive else ()
+            painted, succeeded, skipped = decals.transfer(
+                ob,parts,images,scale,level,marks,UV,PART_ID,array,defer=defer)
+            for record in skipped:
+                if record['mark'] in key_prints:
+                    # No unsupported label should be left floating at distance.
+                    if record['reason']=='support absent at this distance':
+                        key_prints.discard(record['mark'])
+                        parts=[(obj,name,0 if name==record['mark'] else last,faces)
+                               for obj,name,last,faces in parts]
+                    else:
+                        record['retainedGeometry']=True
             decal_transfers.extend(succeeded)
             decal_skipped.extend(skipped)
             if succeeded:

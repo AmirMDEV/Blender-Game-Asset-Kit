@@ -1,0 +1,90 @@
+import unittest
+import tempfile
+from pathlib import Path
+
+from portable import streak, luna
+import kit
+
+
+def example(i, accepted=True):
+    return dict(number=i, target=f'Target {i}', geometry=f'G{i}', submission=f'L{i}',
+                accepted=accepted, gates=[],
+                critic=dict(quality='par' if accepted else 'below',blockers=[],
+                            scores={k:3 for k in streak.CRITERIA},
+                            **{k:'Test observation for rubric validation' for k in
+                               ('comparison','reverse','surface','export','lesson')}))
+
+
+class Consecutive(unittest.TestCase):
+    def test_never_average_or_cherry_pick(self):
+        rows=[example(i,i!=3) for i in range(1,9)]
+        self.assertEqual(streak.consecutive(rows[:7]),4)
+        self.assertEqual(streak.consecutive(rows),5)
+        with self.assertRaises(ValueError):
+            streak.consecutive(rows[:2]+rows[3:])
+        for key in ('target','geometry','submission'):
+            with self.assertRaises(ValueError):
+                streak.consecutive(rows[:1]+[dict(rows[1],**{key:rows[0][key]})])
+
+    def test_blocker_and_low_score_veto(self):
+        card=example(1)['critic']
+        self.assertTrue(streak.verdict(card))
+        self.assertFalse(streak.verdict(dict(card, blockers=['floating fastener'])))
+        self.assertFalse(streak.verdict(dict(card, quality='below')))
+        card['scores']['assembly']=2
+        self.assertFalse(streak.verdict(card))
+        with self.assertRaises(ValueError):
+            streak.consecutive([dict(example(1),critic=card)])
+        with self.assertRaises(ValueError):
+            streak.consecutive([dict(example(1),gates=['invalid LOD'])])
+
+    def test_model_and_web(self):
+        r=dict(models=['gpt-6-luna'],web=3,views=1,completed=True)
+        for fault in (dict(models=[]),dict(models=['other']),dict(web=0),dict(views=0),
+                      dict(completed=False)):
+            with self.assertRaises(ValueError):
+                streak.roles({'series01':dict(r,**fault),'judge01':r},'01')
+        self.assertEqual(streak.roles({'series01':r,'judge01':r},'01'),[r,r])
+
+    def test_cannot_overwrite_or_issue_past_an_open_job(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            targets=[f'Prop {i}' for i in range(5)]
+            streak.start(root,targets)
+            streak.issue(root)
+            with self.assertRaises(FileExistsError):
+                streak.issue(root)
+            with self.assertRaises(ValueError):
+                streak.start(root,targets)
+            r=dict(example(1),target=targets[0],rule='Check the contact seam under the back plate',
+                   previous=kit.sha(root/'Goal.json'))
+            kit.save(root/'01/Result.json',r)
+            streak.issue(root)
+            self.assertIn(r['rule'],(root/'02/Guide.md').read_text(encoding='utf8'))
+            self.assertEqual(streak.load(root)[2],1)
+            (root/'Goal.json').write_text('{}',encoding='utf8')
+            with self.assertRaises((ValueError,KeyError)):
+                streak.load(root)
+
+    def test_order_and_finisher(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp)
+            streak.start(root,[f'Item {i}' for i in range(7)])
+            for i in range(5):
+                streak.issue(root,True)
+                self.assertEqual((root/f'{i+1:02}/Target.txt').read_text(),f'Item {i}')
+            with self.assertRaises(ValueError):
+                streak.issue(root,True)
+        r=dict(models=['gpt-6-luna'],views=1,completed=True)
+        self.assertEqual(streak.studio({'prescreen04':r},'04'),{'prescreen04':r})
+        for f in [dict(models=['different']),dict(views=0),dict(completed=False)]:
+            with self.assertRaises(ValueError):
+                streak.studio({'studio01':dict(r,**f)},'01')
+
+    def test_preflight(self):
+        plan=dict(size=200,critical=['body','handle'])
+        mesh=dict(size=[200,60,40],groups=[['body','handle']],zeroArea=0,retained=['body','handle'])
+        self.assertFalse(luna.gates(plan,mesh))
+        for bad in (dict(size=[10,20,30]),dict(groups=[['body'],['handle']]),dict(zeroArea=2),
+                    dict(retained=['body'])):
+            self.assertTrue(luna.gates(plan,dict(mesh,**bad)))

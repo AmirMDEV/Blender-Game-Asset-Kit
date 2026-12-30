@@ -1,5 +1,11 @@
 # Changes
 
+## In progress · Luna production trials
+
+- Added an ordered Luna-only production goal with sealed submissions, a fixed Relay comparison, independent rubric, delivery rechecks and bounded feedback.
+- Added reusable press forms, precision controls, housing, stock finishes and contact wear. Added checks for occluded functional parts, disjoint assemblies and obstructed print.
+- Kept persistent readouts as geometry until the last atlas can represent them. Added calibrated rolled edges, measured gap offsets and asymmetric contact sizes. Added matching product cameras, persistent rendering and faster GPU denoising. The prior baseline is v1.6.0.
+
 ## 1.6.0
 
 - Added a target-only workflow with independent research, structured designs, fresh Luna art review and an append-only series of checked lessons.
