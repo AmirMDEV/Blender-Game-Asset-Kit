@@ -4,7 +4,13 @@ This kit packages the AI-assisted Relay design, procedural production scripts an
 
 The package contains project code and original render examples. Blender, Blender MCP, third-party skills, system fonts, browser executables, KTX binaries and installed dependency trees are separate. Python and npm dependencies retain their own terms. The generated inspection page embeds the Babylon.js engine and loader, including their notices. Keep those notices with distributed copies of the page.
 
-No public reuse licence has been granted for the project code or artwork in this snapshot. The owner can set terms for code and art separately before publication.
+## What you can use
+
+- **Kit** · The [MIT License](LICENSE) covers the project code, tools, AI skills, playbooks and written guides. Keep the copyright and permission notices with copies or substantial portions of the software.
+- **Included artwork** · All rights reserved. The MIT License excludes the supplied models, meshes, textures, maps, gallery images and renders, including artwork embedded in files or supplied through the benchmark branch or release downloads. These are for review. Contact [Amir Mansaray](https://followamir.com/) for reuse or redistribution permission.
+- **Your creations** · The kit imposes no restrictions on original assets you create with it. You can use them commercially. Rights in any included artwork or third-party material you incorporate still apply.
+
+Public attribution is appreciated and optional. Suggested credit — Blender Game Asset Kit by [Amir Mansaray](https://followamir.com/).
 
 ## Reference trail
 

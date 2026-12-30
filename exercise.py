@@ -52,9 +52,7 @@ def prepare(mode, dest):
     else:
         paths += ["docs/INDEPENDENT.md"] + ["tools/" + name for name in NEUTRAL]
     # Every standalone bundle needs the project's reuse terms and third-party notices.
-    paths.append("NOTICE.md")
-    if (HOME / "LICENSE").exists():
-        paths.append("LICENSE")
+    paths += ["NOTICE.md", "LICENSE"]
     if any((HOME / path).is_symlink() or not (HOME / path).is_file() for path in paths):
         raise ValueError("Incomplete kit or a linked input")
     dest.mkdir(parents=True)

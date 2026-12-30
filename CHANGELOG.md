@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- All seven standalone exercises now include the project notice and any root `LICENSE` file in their verified inputs.
+- Licensed the kit under MIT and reserved rights to the included artwork. Public credit is optional. All seven exercises verify both `LICENSE` and `NOTICE.md`.
 
 ## 1.10.0 · Automatic curved retopology
 
