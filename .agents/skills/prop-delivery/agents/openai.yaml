@@ -1,0 +1,4 @@
+interface:
+  display_name: "Verify Prop Delivery"
+  short_description: "Check game meshes, textures and frame pacing"
+  default_prompt: "Use $prop-delivery to inspect the exported prop and report art, mesh and timing outcomes separately."

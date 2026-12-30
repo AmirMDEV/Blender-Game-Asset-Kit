@@ -1,0 +1,18 @@
+---
+name: prop-surface-review
+description: Use when critiquing a Blender game prop or investigating clipping, baked seams, wear patterns, UV shading or material realism against its master.
+---
+
+# Review Prop Surfaces
+
+For a critique, inspect without modifying files. For a repair, retain the original view, material settings and mesh, then change only the first stage that fails. Keep camera, resolution, light rig and colour transform fixed.
+
+| Observation | Isolate it | Repair when requested |
+| --- | --- | --- |
+| A bright scratch or abrupt dirt stripe | Compare flat base colour with roughness and normal disabled | Follow actual contact direction. Vary abrasion by pressure, end it before protected areas and remove accidental isolated marks. |
+| A highlight steps across a curved guard | Compare clay, wireframe and reimport under a moving strip light | Support the silhouette through its radius changes, split UVs at hard edges and inspect cage hits and tangent handedness after triangulation. |
+| Brushed metal reads like stripes | Turn the product and inspect a close crop plus one mip down | Orient the fine grain along forming or turning direction. Use wider roughness variation for the satin response. Filter noise above texture resolution. |
+| A cutout looks painted or a screw vanishes | Inspect the side, reverse and section. Trace through slot centres and adjacent solid strips | Align openings across the shell. Add backing, seat the hardware and preserve the negative space in the near mesh. |
+| Wear reads as random dirt | Compare high-contact and sheltered patches of the same material | Separate pigment change, polish, soil and physical cuts. Put dirt in recesses and polish on handled crests. |
+
+For every finding name the view, part, visible symptom and confirming test. Explicitly distinguish an untested cause. Check readable legends at intended size, specular width and edge continuity. Report acceptance or rejection with the worst surviving fault. [Relay examples](../../../docs/RESULTS.md) show why similarity alone can hide assembly errors.

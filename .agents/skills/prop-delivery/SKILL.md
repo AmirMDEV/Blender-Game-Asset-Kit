@@ -1,0 +1,13 @@
+---
+name: prop-delivery
+description: Use when converting an approved Blender prop for games or checking its exported GLBs, texel density, shading and browser frame budget.
+---
+
+# Verify Prop Delivery
+
+From the kit root identify the actual master, delivery files, scale, screen sizes and target runtime. For review only, preserve all inputs. Follow [the generic audit commands](../../../docs/NEW-PROP.md#reusable-checks) for supported rigid meshes. For Relay use `python inspect_delivery.py BUILD` and `python kit.py verify BUILD --release` after delivery.
+
+1. Budget the outline, holes and contact shadows first. Bake lesser detail. Lock the exported triangulation and use the same tangent convention for baking and rendering. Assign scale and pivot deliberately. Hard normal transitions require UV cuts. Check overlaps, texel density by sheet, mip padding, normal seams and thin faces separately.
+2. Reimport every GLB into an empty scene. Compare identical hero, grazing and side cameras against the master at intended sizes. Check clipping, missing print, seams, black normals, through holes and distinct LODs. Validate embedded textures and report triangle, primitive, material and byte counts. A lower triangle count alone cannot prove performance.
+3. Profile the actual browser and file under the intended load. Record visible instances, viewport, mean FPS, p95 and worst frame time. Preserve every failed run. Run `python check_pacing.py` for an empty-page control if the host seems limited. Keep the target unchanged. Label a narrow desktop viewport as desktop.
+4. Return separate outcomes for visual acceptance, surface checks, export integrity, and measured runtime. Attach the worst view and list untested platforms. [The measurement example](../../../docs/MEASUREMENTS.md) shows a real release block.

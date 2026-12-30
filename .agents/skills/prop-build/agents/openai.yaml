@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build a Game Prop"
+  short_description: "Build an unfamiliar manufactured Blender prop"
+  default_prompt: "Use $prop-build to create a new rigid prop from my brief and check the master against the references."

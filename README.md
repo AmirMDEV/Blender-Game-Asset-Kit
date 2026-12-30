@@ -1,5 +1,9 @@
 # Blender Game Asset Kit
 
+**[Open the production playbook](PLAYBOOK.md)** · [New prop](.agents/skills/prop-build/SKILL.md) · [Surface review](.agents/skills/prop-surface-review/SKILL.md) · [Delivery](.agents/skills/prop-delivery/SKILL.md) · [Repeat Relay](.agents/skills/relay-order/SKILL.md)
+
+Run `python playbook.py check` with stock Python to verify the four project skills. Open this repository as your workspace for project discovery, or use the Markdown guides with another agent. The private release attachments include the packed Relay example.
+
 Build a detailed Blender prop, inspect it in a fixed studio, then measure what survives the trip into a browser. This repository includes a working procedural example for **Relay 04.2 Field**, a portable power station.
 
 ![Relay 04.2 Field in the reference studio](reference/Hero.png)

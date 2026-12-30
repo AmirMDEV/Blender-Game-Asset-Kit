@@ -1,0 +1,4 @@
+interface:
+  display_name: "Repeat Relay Field"
+  short_description: "Run the calibrated Relay Field production order"
+  default_prompt: "Use $relay-order to rebuild Relay Field with the approved shape and request independent review."

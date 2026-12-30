@@ -1,0 +1,4 @@
+interface:
+  display_name: "Review Prop Surfaces"
+  short_description: "Diagnose prop materials, seams and assembly fit"
+  default_prompt: "Use $prop-surface-review to compare my prop with the reference and locate the first stage that introduced the defect."
