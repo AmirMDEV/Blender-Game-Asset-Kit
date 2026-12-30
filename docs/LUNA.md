@@ -49,6 +49,18 @@ The [near GLB](luna/Near.png) preserves the two knurls, badge text and visible s
 
 Each 2048 atlas has an area-weighted median density of 10,367 texels per metre. The central 90% of the surface area falls between 10,141 and 10,397 texels per metre. The three levels show zero overlapping UV triangle pairs and no hard edges missing a UV split. Review flags remain for thin triangles, faces without a texel centre, flat-surface vertex splits and near-level normal changes. These assets remain demonstration builds.
 
+The [measured delivery](luna/IssueDelivery.json) records no glTF validator errors or warnings and no blocking surface errors. **The 60 FPS target was missed in all five runs.** Each ran for at least 30 seconds after warm-up using Brave WebGL2 on a laptop RTX 3070. The 95th percentile frame interval was 18.1 ms in all five. Similar timing from one near prop to forty far props suggests checking host frame pacing before attributing this to geometry. No hardware phone test was requested.
+
+| Scene | Mean FPS |
+| --- | ---: |
+| One near, 1280 × 720 | 57.05 |
+| Forty near | 56.92 |
+| Forty middle | 57.00 |
+| Forty far | 56.89 |
+| Forty middle, 1266 × 585 desktop viewport | 57.00 |
+
+The [private attachment](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/releases/tag/v1.2.0) holds both editable masters and six game files. Inside `Morrow-No7.zip`, use `Final` for trial 10 and `Drawing` for trial 7.
+
 ## Trial 7 review
 
 [The artist's recipe](../samples/morrow/build.py) and [inspection record](luna/Acceptance.json) correspond to [the seventh submission](luna/Proposal.json). One assembly group, 13 pair tests, 20 sight checks and four self-crossing checks passed. The face gap measured 12.00000 mm. At 0.5 mm pitch this is 24 whole turns with zero residual. Fifty divisions per turn make one division 0.01 mm. Check [the seventh scale](luna/SeventhDetail.png).
