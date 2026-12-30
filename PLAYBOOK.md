@@ -11,6 +11,8 @@ Start in the repository root. Pick the job before opening the detailed guides. A
 
 ## One assignment, one record
 
+Before writing the mesh, follow [the detail decision guide](portable/DETAIL.md). The artist chooses where to retain geometry, transfer normals and use material channels. Include named comparison cases in the drawing under `decide`, a `middlePx` target, and `protected` for parts whose function requires exact geometry. Save `Choices.json` before the build. Keep the decision record with the proof, then supply `--proposal PATH/Proposal.json` at delivery. Inspect contact-driven wear and transferred highlights on the reimport.
+
 For new hard-surface products, start with [manufacturing operations and the standard studio](portable/CRAFT.md). Read [instrument layout](docs/INSTRUMENT.md) for graduated controls. Use [mesh measurements](portable/FIT.md) for actual gaps and attachment, then [generic game delivery](portable/EXPORT.md) after the master passes. Each tool works independently. The Relay driver remains specific to that design.
 
 Use a new directory per attempt. `Brief.md` holds the reference, measurements and acceptance criteria. Preserve the first full render, the exact source and the exported files. For a repeat order, preserve `Settings.json` and the build receipts. Keep the production scripts separate from any benchmark answer.
@@ -22,6 +24,8 @@ Use a new directory per attempt. `Brief.md` holds the reference, measurements an
 5. **Deliver and check.** Reopen every export in an empty scene. Match the cameras and compare the model at each intended display size. Inspect the UV and tangent reports and test actual frame pacing. Report art, export and performance outcomes separately. A timing failure stays visible even if a host control shows the same problem.
 
 ## First-run test
+
+Use `python exercise.py vesper ../artist` for the microphone study. Give a fresh artist only that folder and ask them to follow the brief and local playbook. Withhold all example meshes, recipes, other agents' files and treatment choices. Give each artist an independent copy. Run `python portable/score.py ../artist-A ../artist-B ../artist-C --out study.json` from the full kit after submission. Keep identical input hashes within a batch. A failed first proof stays in the denominator. Compare acceptance, visual quality and profiling independently.
 
 For a strict first build issue one trusted recipe and run `python portable/proof.py artist/build.py Drawing.json proposal --detail-mm 0 0 0 30`. Set the last four values to the centre and width of a critical close-up in millimetres. The recipe receives the kit root as its last argument and must save `Master.blend` beside its own copy. The command reserves a new destination, runs the build, opens the saved file for inspection, and only then renders five views. A failed command counts as an attempt. Preserve its output. A passed command still requires art review.
 

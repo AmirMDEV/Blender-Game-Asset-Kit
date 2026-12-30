@@ -1,5 +1,9 @@
 # Blender Game Asset Kit
 
+**[Vesper 9 study](docs/TRANSFER.md)** · [View the comparisons locally](docs/Transfer.html) · [How to decide what to bake](portable/DETAIL.md) · [Browser pacing](docs/PACING.md)
+
+Create a blind assignment with `python exercise.py vesper ../artist`. The artist gets the drawing, instructions and manufacturing tools. The kit checks the artist's written choices against measured geometry and transfers eligible detail only after the master is reviewed.
+
 **[Open the production playbook](PLAYBOOK.md)** · [New prop](.agents/skills/prop-build/SKILL.md) · [Surface review](.agents/skills/prop-surface-review/SKILL.md) · [Delivery](.agents/skills/prop-delivery/SKILL.md) · [Repeat Relay](.agents/skills/relay-order/SKILL.md)
 
 Run `python playbook.py check` with stock Python to verify the four project skills. Open this repository as your workspace for project discovery, or use the Markdown guides with another agent. The [Relay backup](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/releases/tag/v1.1.0) contains the packed battery. The [Morrow backup](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/releases/tag/v1.2.0) contains editable instruments and their three game levels.

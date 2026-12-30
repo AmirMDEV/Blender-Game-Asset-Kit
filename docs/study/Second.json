@@ -1,0 +1,324 @@
+{
+  "identicalInputs": true,
+  "passed": 2,
+  "attempts": 3,
+  "trials": [
+    {
+      "trial": "D",
+      "passed": false,
+      "stage": "inspection",
+      "inputs": "a2c987e098dccaddd314aeef40c38b8ed5375ab237592da29937e23b2f5f5dd5",
+      "choices": {
+        "Tension": {
+          "action": "normal",
+          "why": "The 0.18 mm diamond relief projects to 0.40213 px at middle view and costs 2,716 triangles; retain the full grip silhouette and near geometry while moving subpixel relief to the normal treatment."
+        },
+        "Yoke": {
+          "action": "mesh",
+          "why": "The forged return bend carries the support silhouette and three visible contact marks, so its continuous formed section must remain real geometry."
+        },
+        "Blade 1": {
+          "action": "mesh",
+          "why": "The first grille blade defines the open acoustic aperture edge and must retain real thickness and parallax."
+        },
+        "Crown": {
+          "action": "mesh",
+          "why": "The rolled crown controls the microphone head silhouette and its broad formed highlight, so its changing profile remains real geometry."
+        }
+      },
+      "master": "f32abb46f42700d82e80a7c8fdb560b455ac7f6a210af7da8f3e6518bde4bb35",
+      "failures": [
+        [
+          "['Foot']",
+          [
+            "gap_mm outside range"
+          ]
+        ],
+        [
+          "['Liner']",
+          [
+            "gap_mm outside range"
+          ]
+        ]
+      ],
+      "triangles": 32212,
+      "groups": 1,
+      "views": {
+        "Blade 1": 1.0,
+        "Blade 9": 1.0,
+        "Maker": 1.0,
+        "Model": 1.0,
+        "Tension": 1.0,
+        "Yoke": 0.99523,
+        "Serial": 1.0
+      },
+      "pairs": 6,
+      "bakeParts": [
+        "Tension"
+      ],
+      "contacts": {
+        "Yoke": [
+          {
+            "event": "polish",
+            "cause": "Repeated palm contact while tilting the microphone has burnished the left front rail.",
+            "side": "-Y",
+            "localMM": [
+              -42.0,
+              -7.0,
+              83.0
+            ],
+            "radii": [
+              4.2,
+              1.15,
+              2.1
+            ]
+          },
+          {
+            "event": "scuff",
+            "cause": "A desk-side cable plug has lightly rubbed the lower right rail during repositioning.",
+            "side": "-Y",
+            "localMM": [
+              42.0,
+              -7.0,
+              74.0
+            ],
+            "radii": [
+              3.3,
+              1.05,
+              1.65
+            ]
+          },
+          {
+            "event": "chip",
+            "cause": "A small edge knock at the exposed bridge corner has broken the enamel to bright metal.",
+            "side": "-Y",
+            "localMM": [
+              -15.0,
+              -7.499999046325684,
+              40.0
+            ],
+            "radii": [
+              2.4,
+              1.15,
+              1.0
+            ]
+          }
+        ]
+      },
+      "events": [
+        "chip",
+        "polish",
+        "scuff"
+      ]
+    },
+    {
+      "trial": "E",
+      "passed": true,
+      "stage": "visual review",
+      "inputs": "a2c987e098dccaddd314aeef40c38b8ed5375ab237592da29937e23b2f5f5dd5",
+      "choices": {
+        "Tension": {
+          "action": "normal",
+          "why": "At 0.40213 px the relief falls below the middle-view threshold, while its 2716 triangles exceed the cost threshold and it survives that LOD. Keep the high master facets for close highlights and reserve the relief for a tangent normal on the middle proxy."
+        },
+        "Yoke": {
+          "action": "mesh",
+          "why": "The forged support carries the microphone and defines the open silhouette. Keep its section and inside-bend reflections as actual geometry."
+        },
+        "Blade 1": {
+          "action": "mesh",
+          "why": "The grille must preserve real air gaps and a crisp open edge around the acoustic fabric."
+        },
+        "Crown": {
+          "action": "mesh",
+          "why": "The rolled crown forms the top silhouette and its broad highlight transition, so retain the full profile."
+        }
+      },
+      "master": "81ca7a724b1d81ed25a06bbb781f98a933111f3c4355290f039fff03e5bd1172",
+      "failures": [],
+      "triangles": 30004,
+      "groups": 1,
+      "views": {
+        "Blade 1": 1.0,
+        "Blade 9": 1.0,
+        "Maker": 1.0,
+        "Model": 1.0,
+        "Tension": 1.0,
+        "Yoke": 0.99523,
+        "Serial": 1.0
+      },
+      "pairs": 6,
+      "bakeParts": [
+        "Tension"
+      ],
+      "contacts": {
+        "Foot": [
+          {
+            "event": "polish",
+            "cause": "The projecting foot rim catches repeated cloth wiping during desk setup.",
+            "side": "-Y",
+            "localMM": [
+              0.0,
+              -49.93333053588867,
+              8.0
+            ],
+            "radii": [
+              13,
+              2.8,
+              1.2
+            ]
+          }
+        ],
+        "Yoke": [
+          {
+            "event": "chip",
+            "cause": "A left arm edge has been knocked against a studio desk during repeated repositioning.",
+            "side": "-Y",
+            "localMM": [
+              -42.0,
+              -7.0,
+              83.0
+            ],
+            "radii": [
+              2.8,
+              5.5,
+              1.7
+            ]
+          },
+          {
+            "event": "polish",
+            "cause": "The right arm is repeatedly grasped while the pivot tension is adjusted.",
+            "side": "-Y",
+            "localMM": [
+              42.0,
+              -7.0,
+              74.0
+            ],
+            "radii": [
+              2.1,
+              6.5,
+              1.5
+            ]
+          },
+          {
+            "event": "scuff",
+            "cause": "The bridge underside has rubbed the pedestal seat under small broadcast-stand vibrations.",
+            "side": "-Y",
+            "localMM": [
+              -15.0,
+              -7.499999046325684,
+              40.0
+            ],
+            "radii": [
+              5.0,
+              1.8,
+              1.4
+            ]
+          }
+        ]
+      },
+      "events": [
+        "chip",
+        "polish",
+        "scuff"
+      ],
+      "proof": "3c898363a1f19228737d3affc497e4dde9a4ee1afd352aa557500fe542b5ebe9"
+    },
+    {
+      "trial": "F",
+      "passed": true,
+      "stage": "visual review",
+      "inputs": "a2c987e098dccaddd314aeef40c38b8ed5375ab237592da29937e23b2f5f5dd5",
+      "choices": {
+        "Tension": {
+          "action": "normal",
+          "why": "Its 0.40213 px middle-distance relief is subpixel and its 2,716-triangle pattern exceeds the 800-triangle cost threshold; retain close facets and move middle-distance relief to a normal."
+        },
+        "Yoke": {
+          "action": "mesh",
+          "why": "The protected forged support carries silhouette, pivot seats and contact wear, so its continuous formed geometry must remain real."
+        },
+        "Blade 1": {
+          "action": "mesh",
+          "why": "The protected first grille blade defines a real through-opening and crisp exposed aperture edge."
+        },
+        "Crown": {
+          "action": "mesh",
+          "why": "Its rolled overhang and top silhouette depend on the changing section and visible highlight."
+        }
+      },
+      "master": "be52d009ac5d916d775621b750c59f233b62e1e35a75b639e02ac3d93efa1416",
+      "failures": [],
+      "triangles": 35612,
+      "groups": 1,
+      "views": {
+        "Blade 1": 1.0,
+        "Blade 9": 1.0,
+        "Maker": 1.0,
+        "Model": 1.0,
+        "Tension": 1.0,
+        "Yoke": 0.99193,
+        "Serial": 1.0
+      },
+      "pairs": 6,
+      "bakeParts": [
+        "Tension"
+      ],
+      "contacts": {
+        "Yoke": [
+          {
+            "event": "polish",
+            "cause": "Repeated thumb and palm contact burnishes the left yoke upright.",
+            "side": "-Y",
+            "localMM": [
+              -42.0,
+              -7.0,
+              83.0
+            ],
+            "radii": [
+              4.2,
+              5.0,
+              1.2
+            ]
+          },
+          {
+            "event": "chip",
+            "cause": "A small hard knock chips the exposed right upright enamel.",
+            "side": "-Y",
+            "localMM": [
+              42.0,
+              -7.0,
+              74.0
+            ],
+            "radii": [
+              2.3,
+              3.0,
+              1.0
+            ]
+          },
+          {
+            "event": "scuff",
+            "cause": "The low bridge catches a hard tabletop during repositioning.",
+            "side": "-Y",
+            "localMM": [
+              -15.0,
+              -7.499999046325684,
+              40.0
+            ],
+            "radii": [
+              5.2,
+              2.2,
+              1.1
+            ]
+          }
+        ]
+      },
+      "events": [
+        "chip",
+        "polish",
+        "scuff"
+      ],
+      "proof": "7f8aefc3bc1e23047042a09b34b2d5662fcf6ae759e06f495b69e54deaa70e6d"
+    }
+  ]
+}

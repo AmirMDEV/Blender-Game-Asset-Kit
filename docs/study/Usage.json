@@ -1,0 +1,44 @@
+{
+  "A": {
+    "model": "gpt-6-luna",
+    "reasoning": "medium",
+    "complete": true,
+    "generated": 12210,
+    "uncached": 68325
+  },
+  "B": {
+    "model": "gpt-6-luna",
+    "reasoning": "medium",
+    "complete": true,
+    "generated": 7388,
+    "uncached": 32873
+  },
+  "C": {
+    "model": "gpt-6-luna",
+    "reasoning": "medium",
+    "complete": true,
+    "generated": 4671,
+    "uncached": 15469
+  },
+  "D": {
+    "model": "gpt-6-luna",
+    "reasoning": "medium",
+    "complete": true,
+    "generated": 10040,
+    "uncached": 30515
+  },
+  "E": {
+    "model": "gpt-6-luna",
+    "reasoning": "medium",
+    "complete": true,
+    "generated": 13461,
+    "uncached": 44149
+  },
+  "F": {
+    "model": "gpt-6-luna",
+    "reasoning": "medium",
+    "complete": true,
+    "generated": 14930,
+    "uncached": 41240
+  }
+}

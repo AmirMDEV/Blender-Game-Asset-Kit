@@ -109,6 +109,14 @@ def _rings(name, rings, material, lod, smooth=True):
 def lathe(name, profile, center, mat, lod=2, segments=64):
     """Turn a closed axial part around +X. profile is ordered (x,radius), center is (y,z)."""
     y,z=center
+    # A repeated end station at r=0 denotes the cap centre in a CAD section.
+    # _rings already closes it. Drop only redundant endpoints, never a cone tip.
+    if len(profile)>2 and profile[0][1]==0 and profile[0][0]==profile[1][0]:
+        profile=profile[1:]
+    if len(profile)>2 and profile[-1][1]==0 and profile[-1][0]==profile[-2][0]:
+        profile=profile[:-1]
+    if len(profile)<2 or profile[-1][0]<=profile[0][0]:
+        raise ValueError('A turned solid needs positive length')
     if any(r<=0 for x,r in profile) or any(a>=b for a,b in zip(profile,profile[1:]) if a[0]!=b[0]):
         raise ValueError('Order lathe sections by increasing X with positive radii')
     rings=[[(x,y-r*cos(i*2*pi/segments),z+r*sin(i*2*pi/segments))
@@ -199,7 +207,10 @@ def knurl(name, left, right, radius, center, mat, teeth=48, rows=6, depth=.19, l
             faces.extend([(a,b,a+n),(b,b+n,a+n)] if (i+j)%2==0
                          else [(a,b,b+n),(a,b+n,a+n)])
     faces.append(tuple(range(rows*2*n,(rows*2+1)*n)))
-    return solid(name,[v for ring in rings for v in ring],faces,mat,lod,False)
+    obj=solid(name,[v for ring in rings for v in ring],faces,mat,lod,False)
+    obj['relief_mm']=float(depth)
+    obj['pattern']='diamond'
+    return obj
 
 
 def ink(name, text, x, y, z, height, mat, lod=0, radius=None, angle=0., rotate=0.):

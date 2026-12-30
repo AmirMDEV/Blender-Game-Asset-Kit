@@ -1,0 +1,114 @@
+{
+  "master": "3f8cdb9739ae102d15b5c036515a61c845c53cf1d3730e87b022206920fbdc14",
+  "warnings": [
+    "LOD2: >1% part boundary drift, kept unsimplified mesh",
+    "LOD2: inherited LOD1 with distance tags applied"
+  ],
+  "levels": [
+    {
+      "file": "LOD0.glb",
+      "sha256": "76b023fd6afa61703e8c0b8f8ab35d2080baa19bf83f8ec794aff896eb97b7c8",
+      "triangles": 27392,
+      "vertices": 55195,
+      "bytes": 8114464,
+      "validationErrors": 0,
+      "validationWarnings": 0,
+      "truncated": false,
+      "surfaceErrors": [],
+      "surfaceReview": [
+        "coplanarNormalBreak",
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "density": {
+        "min": 10050.1735777,
+        "p05": 10141.8014356,
+        "p50": 10367.362923,
+        "p95": 10367.5209347,
+        "p99": 10367.6622324,
+        "max": 10385.0439999,
+        "mean": 10324.5132899
+      },
+      "overlaps": 0,
+      "hardWithoutUVSplit": 0
+    },
+    {
+      "file": "LOD1.glb",
+      "sha256": "c00132671fd9286618b3ccd8149a811f2d06f3ef511b39784ba22b4eedcfbe8a",
+      "triangles": 10260,
+      "vertices": 12152,
+      "bytes": 5080040,
+      "validationErrors": 0,
+      "validationWarnings": 0,
+      "truncated": false,
+      "surfaceErrors": [],
+      "surfaceReview": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "density": {
+        "min": 11323.1919013,
+        "p05": 11796.119214,
+        "p50": 12050.5858541,
+        "p95": 12092.5166146,
+        "p99": 12324.6954241,
+        "max": 12511.248356,
+        "mean": 11996.8015336
+      },
+      "overlaps": 0,
+      "hardWithoutUVSplit": 0
+    },
+    {
+      "file": "LOD2.glb",
+      "sha256": "407f84e5ecae138795b75a5b5493ba41dda64ccb2563a303f0116e2568365808",
+      "triangles": 9696,
+      "vertices": 11385,
+      "bytes": 5039840,
+      "validationErrors": 0,
+      "validationWarnings": 0,
+      "truncated": false,
+      "surfaceErrors": [],
+      "surfaceReview": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "density": {
+        "min": 11323.1919013,
+        "p05": 11796.119214,
+        "p50": 12050.5354649,
+        "p95": 12092.5166146,
+        "p99": 12324.6954241,
+        "max": 12511.248356,
+        "mean": 11996.7869245
+      },
+      "overlaps": 0,
+      "hardWithoutUVSplit": 0
+    }
+  ],
+  "desktop": {},
+  "normalTransfers": [
+    {
+      "part": "Grip",
+      "sourceTriangles": 7100,
+      "proxyTriangles": 188,
+      "extrusionUnits": 0.0001726187432275782,
+      "maxRayUnits": 0.0003452374864551564,
+      "partIndex": 7,
+      "changedTexels": 199503
+    },
+    {
+      "part": "Ratchet",
+      "sourceTriangles": 2428,
+      "proxyTriangles": 188,
+      "extrusionUnits": 0.0001527589680584387,
+      "maxRayUnits": 0.0003055179361168774,
+      "partIndex": 104,
+      "changedTexels": 69377
+    }
+  ],
+  "checksFailed": [],
+  "timing": "unmeasured"
+}

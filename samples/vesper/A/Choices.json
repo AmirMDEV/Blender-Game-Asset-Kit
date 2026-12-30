@@ -1,0 +1,18 @@
+{
+  "Tension": {
+    "action": "normal",
+    "why": "The diamond relief projects below half a pixel at the specified middle span, while its full silhouette and seats remain in the near mesh."
+  },
+  "Yoke": {
+    "action": "mesh",
+    "why": "The continuous forged loop controls the open silhouette, pivot support, and visible contact-worn edges."
+  },
+  "Blade 1": {
+    "action": "mesh",
+    "why": "The open first grille band must preserve a true acoustic gap and catch a crisp formed-metal highlight."
+  },
+  "Crown": {
+    "action": "mesh",
+    "why": "Its rolled overhang defines the top silhouette and the continuous formed transition above the acoustic liner."
+  }
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "file": "LOD0.glb",
+    "grips": {
+      "Grip": {
+        "triangles": 7100
+      },
+      "Ratchet": {
+        "triangles": 2428
+      }
+    },
+    "triangles": 27392
+  },
+  {
+    "file": "LOD1.glb",
+    "grips": {
+      "Grip": {
+        "triangles": 188,
+        "samples": 2688,
+        "reliefFraction": 1.0,
+        "validFraction": 1.0
+      },
+      "Ratchet": {
+        "triangles": 188,
+        "samples": 2688,
+        "reliefFraction": 1.0,
+        "validFraction": 1.0
+      }
+    },
+    "triangles": 10260
+  },
+  {
+    "file": "LOD2.glb",
+    "grips": {
+      "Grip": {
+        "triangles": 188,
+        "samples": 2688,
+        "reliefFraction": 1.0,
+        "validFraction": 1.0
+      },
+      "Ratchet": {
+        "triangles": 188,
+        "samples": 2688,
+        "reliefFraction": 1.0,
+        "validFraction": 1.0
+      }
+    },
+    "triangles": 9696
+  }
+]

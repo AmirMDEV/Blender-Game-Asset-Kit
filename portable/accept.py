@@ -57,6 +57,11 @@ def main():
     bpy.ops.wm.open_mainfile(filepath=str(master),load_ui=False,use_scripts=False)
     parts,scale,warnings=inventory()
     result=verify(parts,rules)
+    result['seatShifts']={ob.name:json.loads(ob['seatShifts']) for ob in bpy.context.scene.objects
+                          if 'seatShifts' in ob}
+    if rules.get('decide'):
+        from decisions import inspect
+        result['detail']=inspect(parts,rules,bpy.context.scene.objects)
     result.update(sha256=hashlib.sha256(master.read_bytes()).hexdigest(),
                   rulesSHA256=hashlib.sha256(args.rules.read_bytes()).hexdigest(),
                   mmPerUnit=scale,warnings=warnings)

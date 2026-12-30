@@ -2,6 +2,10 @@
 
 ## Complete delivery
 
+New drawings follow [the treatment rules](DETAIL.md). Run `python portable/deliver.py Issued/Master.blend Delivery --proposal Issued/Proposal.json --ratios .68 .4 --profile`. An adjacent decision receipt is also detected automatically. Changing the master, recipe, drawing, choices or inspection invalidates that receipt. A legacy master without a decision receipt can request explicit, named transfers with `--bake-parts Grip Ratchet`.
+
+For approved diamond grips Cycles casts from the smooth proxy to one matching high mesh at a time. The close version retains the original geometry. The other two versions use a second atlas with the projected tangent normals. The cap stays flat. This trades an additional atlas for fewer vertices. Measure actual texture bytes and residency, particularly if two distances may appear together. Run `python tests/check_bake.py Delivery/Game` and inspect the gloss at grazing angles. A unique triangle count, a nonempty file or a picture of the normal map alone cannot establish a good transfer.
+
 From the kit root use the Python environment in the [installation guide](../README.md#install). Set `BLENDER_EXE` and `RELAY_BROWSER` or use the documented defaults.
 
 ```sh
@@ -35,7 +39,7 @@ Use a fresh output directory. The script opens the source in memory and never sa
 
 ## Judge the result
 
-The exporter joins the parts, packs projected UV islands, freezes triangulation and bakes a shared set of 8-bit PNGs on the evaluated surfaces. It transfers colour and emission in sRGB, roughness in green, metallic in blue and tangent normals as data. No light or ambient occlusion pass is added. There is no high-to-low ray projection. Removed geometry leaves no baked imprint.
+The exporter joins the parts, packs projected UV islands, freezes triangulation and bakes 8-bit PNGs on the evaluated surfaces. It transfers colour and emission in sRGB, roughness in green, metallic in blue and tangent normals as data. No light or ambient occlusion pass is added. Only declared diamond grips use high-to-low projection. Other removed geometry leaves no baked imprint.
 
 Use `--size 512` for quick trials, then inspect the 2048 or 4096 version. All three levels share the layout. Optional `--ratios 0.7 0.4` attempts further reductions on the interiors of parts with at least 128 faces. The exporter discards a reduction if a part boundary shifts more than 1% of the corresponding axis span, allowing one micrometre for rounding. Check the measured result. The requested ratios cannot guarantee triangle counts or preserve fits.
 

@@ -1,0 +1,18 @@
+{
+  "Tension": {
+    "action": "normal",
+    "why": "At 0.40213 px the relief falls below the middle-view threshold, while its 2716 triangles exceed the cost threshold and it survives that LOD. Keep the high master facets for close highlights and reserve the relief for a tangent normal on the middle proxy."
+  },
+  "Yoke": {
+    "action": "mesh",
+    "why": "The forged support carries the microphone and defines the open silhouette. Keep its section and inside-bend reflections as actual geometry."
+  },
+  "Blade 1": {
+    "action": "mesh",
+    "why": "The grille must preserve real air gaps and a crisp open edge around the acoustic fabric."
+  },
+  "Crown": {
+    "action": "mesh",
+    "why": "The rolled crown forms the top silhouette and its broad highlight transition, so retain the full profile."
+  }
+}

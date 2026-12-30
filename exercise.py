@@ -11,13 +11,14 @@ NEUTRAL = ("studio.py", "surface_audit.py", "prop_record.py", "runtime_probe.js"
 VIEWS = ("Hero", "Controls", "Handle", "Front", "Side", "Rear", "Grazing", "Clay")
 
 
-MODES = ("independent", "guided", "compact", "unfamiliar", "morrow")
+MODES = ("independent", "guided", "compact", "unfamiliar", "morrow", "vesper")
 
 
 def prepare(mode, dest):
     if mode not in MODES:
         raise ValueError("Unknown mode")
-    drawing = mode == "morrow"
+    original=mode
+    drawing = mode in ("morrow","vesper")
     if drawing:
         mode = "unfamiliar"
     if dest.exists():
@@ -70,12 +71,14 @@ def prepare(mode, dest):
     if drawing:
         for src, target in (("Assignment.md","Brief.md"), ("IssueB.json","Drawing.json")):
             f = HOME / "docs/luna" / src
+            if original=="vesper":
+                f=HOME / "docs/study" / target
             if f.is_symlink() or not f.is_file():
                 raise ValueError("Missing drawing input or linked file")
             copyfile(f,dest/target)
             hashes[target]=hashlib.sha256((dest/target).read_bytes()).hexdigest()
         instructions = ["Brief.md", "Drawing.json"]
-    record = {"mode": "morrow" if drawing else mode, "instructions": instructions,
+    record = {"mode": original, "instructions": instructions,
               "sha256": hashes}
     (dest / "Inputs.json").write_text(json.dumps(record, indent=2), encoding="utf-8")
     return record

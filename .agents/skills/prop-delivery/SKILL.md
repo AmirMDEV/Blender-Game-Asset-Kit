@@ -5,6 +5,8 @@ description: Use when converting an approved Blender prop for games or checking 
 
 # Verify Prop Delivery
 
+Read [the artist’s treatment decisions](../../../portable/DETAIL.md). Use the frozen proposal, including `Choices.json`, for a new assignment. Delivery automatically reads an adjacent `Proposal.json` with a decision. Never direct the artist to a particular bake in the assignment prompt. Compare the actual GLB normals, surface checks, silhouette, visible highlights and triangle counts. Keep the closest view unchanged.
+
 For unfamiliar rigid props with opaque Principled materials use [the generic export guide](../../../portable/EXPORT.md). Run `python portable/deliver.py job/Master.blend job/Delivery --ratios .70 .40 --profile` after review. Read `Delivery.json` and inspect `Review/`. Exit 3 preserves a failed export or timing check. The profile flag times the desktop browser. Omit it for visual diagnostics.
 
 From the kit root identify the actual master, delivery files, scale, screen sizes and target runtime. For review only, preserve all inputs. Follow [the generic audit commands](../../../docs/NEW-PROP.md#reusable-checks) for supported rigid meshes. For Relay use `python inspect_delivery.py BUILD` and `python kit.py verify BUILD --release` after delivery.

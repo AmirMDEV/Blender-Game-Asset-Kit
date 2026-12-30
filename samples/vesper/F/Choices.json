@@ -1,0 +1,6 @@
+{
+  "Tension": {"action":"normal", "why":"Its 0.40213 px middle-distance relief is subpixel and its 2,716-triangle pattern exceeds the 800-triangle cost threshold; retain close facets and move middle-distance relief to a normal."},
+  "Yoke": {"action":"mesh", "why":"The protected forged support carries silhouette, pivot seats and contact wear, so its continuous formed geometry must remain real."},
+  "Blade 1": {"action":"mesh", "why":"The protected first grille blade defines a real through-opening and crisp exposed aperture edge."},
+  "Crown": {"action":"mesh", "why":"Its rolled overhang and top silhouette depend on the changing section and visible highlight."}
+}

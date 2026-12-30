@@ -1,0 +1,95 @@
+"""Opt-in normal transfer for closed, constant section craft.knurl solids."""
+import math
+
+import bmesh
+import bpy
+import numpy as np
+
+
+def proxy(ob, mesh, positions, world):
+    """Qualify the local axial ring mesh before substituting a smooth shell."""
+    def reject():
+        raise ValueError(f"{ob.name}: expected one unmodified craft.knurl grip with uniform scale")
+
+    if mesh.uv_layers or len(mesh.materials) != 1 or ob.modifiers:
+        reject()
+    mat = np.asarray(world.to_3x3())
+    scale = np.linalg.norm(mat[:, 0])
+    if scale <= 0 or not np.allclose(mat.T @ mat / scale**2, np.eye(3), atol=1e-5):
+        reject()
+    x, counts = np.unique(positions[:, 0], return_counts=True)
+    n = int(counts[0])
+    if len(x) < 3 or len(x)%2 == 0 or n < 16 or n%2 or np.any(counts != n):
+        reject()
+    rings = positions.astype(float).reshape(len(x), n, 3)
+    cy, cz = center = rings[0, :, 1:].mean(axis=0)
+    r = np.linalg.norm(rings[:, :, 1:] - center, axis=2)
+    valley, tip = r.min(), r.max()
+    pattern = np.indices(r.shape).sum(axis=0)%2 == 0
+    pattern[[0, -1]] = False
+    angle = np.arange(n)*math.tau/n
+    radial = np.column_stack((-np.cos(angle),np.sin(angle)))
+    source_tris = len(mesh.loop_triangles)
+    if (not 0 < tip-valley < valley*.3 or source_tris != 2*n*len(x)-4 or
+            not np.allclose(rings[:,:,0], x[:,None]) or
+            not np.allclose(r, np.where(pattern, tip, valley), atol=tip*1e-5) or
+            not np.allclose(rings[:,:,1:]-center, radial*r[:,:,None],atol=tip*1e-5)):
+        reject()
+
+    # A half-height silhouette limits the radial error. Flat caps remain flat.
+    radius = (tip+valley)/2
+    sides = min(48, n)
+    pts = [(a, cy-radius*math.cos(i*math.tau/sides), cz+radius*math.sin(i*math.tau/sides))
+           for a in (x[0],x[-1]) for i in range(sides)]
+    faces = [(i,i+sides,(i+1)%sides+sides,(i+1)%sides) for i in range(sides)]
+    faces += [tuple(range(sides)), tuple(reversed(range(sides, 2*sides)))]
+    if 4*sides-4 >= source_tris:
+        reject()
+    low = bpy.data.meshes.new("Knurl carrier")
+    low.from_pydata(pts, [], faces)
+    low.materials.append(mesh.materials[0])
+    for f in low.polygons:
+        f.use_smooth = f.index < sides
+    low.update()
+    offset = scale*((tip-valley) + tip*(1-math.cos(math.pi/sides)))*1.25
+    return low, dict(part=ob.name,sourceTriangles=source_tris,proxyTriangles=4*sides-4,
+                     extrusionUnits=float(offset),maxRayUnits=float(offset*2))
+
+
+def transfer(ob, records, image, uv, part_id, margin):
+    """Bake one isolated source at a time, leaving all other atlas regions intact."""
+    pixels = np.empty(len(image.pixels), dtype=np.float32)
+    image.pixels.foreach_get(pixels)
+    for record in records:
+        high = bpy.context.scene.objects[record['part']]
+        low = ob.copy()
+        low.data = ob.data.copy()
+        bpy.context.scene.collection.objects.link(low)
+        bm = bmesh.new()
+        bm.from_mesh(low.data)
+        ids = bm.verts.layers.int[part_id]
+        remove = [v for v in bm.verts if v[ids] != record['partIndex']]
+        bmesh.ops.delete(bm, geom=remove, context='VERTS')
+        bm.to_mesh(low.data)
+        bm.free()
+        low.data.update()
+        if len(low.data.loop_triangles) != record['proxyTriangles']:
+            raise ValueError('Lost the grip carrier during atlas projection')
+        bpy.ops.object.select_all(action='DESELECT')
+        high.select_set(True)
+        low.select_set(True)
+        bpy.context.view_layer.objects.active = low
+        status = bpy.ops.object.bake(type='NORMAL', normal_space='TANGENT', uv_layer=uv,
+                                    use_clear=False, margin_type='EXTEND', margin=margin,
+                                    use_selected_to_active=True, use_cage=True,
+                                    cage_extrusion=record['extrusionUnits'],
+                                    max_ray_distance=record['maxRayUnits'])
+        bpy.data.objects.remove(low, do_unlink=True)
+        after = np.empty_like(pixels)
+        image.pixels.foreach_get(after)
+        xy = after.reshape(-1,4)[:,:2]
+        changed = np.max(np.abs(xy - pixels.reshape(-1,4)[:,:2]), axis=1) > .015
+        record['changedTexels'] = int(changed.sum())
+        if 'FINISHED' not in status or changed.sum() < 16:
+            raise RuntimeError(f"{high.name}: no usable relief reached the normal map")
+        pixels = after

@@ -50,13 +50,14 @@ def coordinates(mesh, local):
         mesh.uv_layers.new(name=SOURCE_UV).data.foreach_set("uv", values.ravel())
 
 
-def collect(warnings):
+def collect(warnings, sources=None, targets=(), transfers=None):
     scene = bpy.context.scene
     scale = scene.unit_settings.scale_length if scene.unit_settings.system != 'NONE' else 1
     graph = bpy.context.evaluated_depsgraph_get()
     parts = []
     fallback = bpy.data.materials.new("Missing material")
-    for ob in sorted(list(scene.objects), key=lambda obj: obj.name):
+    copies = {}
+    for ob in sorted(list(scene.objects) if sources is None else sources, key=lambda obj: obj.name):
         if ob.hide_render or not ob.visible_get():
             continue
         lod = ob.get("game_lod", 2)
@@ -82,7 +83,21 @@ def collect(warnings):
                 # Only link persistent original materials into the new objects.
                 mat = evaluated.material_slots[i].material
                 mesh.materials[i] = mat.original if mat else fallback
+        if sources is not None:
+            # Rewiring the near atlas must not mutate source shaders for later bakes.
+            for i, mat in enumerate(mesh.materials):
+                if mat not in copies:
+                    copies[mat] = mat.copy()
+                mesh.materials[i] = copies[mat]
         positions = array(mesh.vertices, "co", 3)
+        if ob.name in targets:
+            import bake_grips
+            if lod != 2:
+                raise ValueError(f"{ob.name}: grip must survive both distant levels")
+            mesh, record = bake_grips.proxy(ob,mesh,positions,evaluated.matrix_world)
+            record['partIndex'] = len(parts)
+            transfers.append(record)
+            positions = array(mesh.vertices, "co", 3)
         if any(name in mesh.attributes for name in (UV, LOCAL, GENERATED, SOURCE_UV, PART_ID)):
             raise ValueError(f"{ob.name}: reserved game export attribute in use")
         part_id = mesh.attributes.new(PART_ID, 'INT', 'POINT')
@@ -236,7 +251,7 @@ def feed(tree, src, dest):
         dest.default_value = src.default_value
 
 
-def bake(ob, size, warnings):
+def bake(ob, size, warnings, transfers=()):
     scene = bpy.context.scene
     scene.render.engine = 'CYCLES'
     scene.cycles.device = 'CPU'
@@ -246,7 +261,7 @@ def bake(ob, size, warnings):
     scene.render.bake.use_clear = True
     inputs = [material_inputs(mat, warnings) for mat in dict.fromkeys(ob.data.materials)]
     channels = ["Base", "MetalRough"]
-    if any(bsdf.inputs['Normal'].is_linked for _, bsdf, _, _ in inputs):
+    if transfers or any(bsdf.inputs['Normal'].is_linked for _, bsdf, _, _ in inputs):
         channels.insert(0, 'Normal')
     if any(bsdf.inputs['Emission Strength'].is_linked or bsdf.inputs['Emission Strength'].default_value
            for _, bsdf, _, _ in inputs):
@@ -278,6 +293,10 @@ def bake(ob, size, warnings):
                                      margin=max(2, size // 512), use_selected_to_active=False)
         if 'FINISHED' not in result or not image.is_dirty:
             raise RuntimeError(f"Failed {channel} bake")
+        if channel == 'Normal' and transfers:
+            import bake_grips
+            bake_grips.transfer(ob,transfers,image,UV,PART_ID,max(2,size//512))
+            select([ob])
         image.pack()
         images[channel] = image
     return images
@@ -470,10 +489,12 @@ def export(path):
 
 
 def main():
+    sys.path.insert(0,str(Path(__file__).resolve().parent))
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("source", type=Path)
     parser.add_argument("output", type=Path)
     parser.add_argument("--size", type=int, choices=(256, 512, 1024, 2048, 4096), default=2048)
+    parser.add_argument('--bake-parts', nargs='+', default=[], metavar='GRIP')
     parser.add_argument("--ratios", nargs=2, type=float, default=(1, 1), metavar=("MID", "FAR"))
     args = parser.parse_args(sys.argv[sys.argv.index("--") + 1:])
     if not 0 < args.ratios[1] <= args.ratios[0] <= 1:
@@ -488,7 +509,13 @@ def main():
     if bpy.context.mode != 'OBJECT':
         bpy.ops.object.mode_set(mode='OBJECT')
     warnings = []
-    parts, scale = collect(warnings)
+    sources = list(bpy.context.scene.objects) if args.bake_parts else None
+    transfers = []
+    if sources:
+        distant, _ = collect(warnings,sources,args.bake_parts,transfers)
+        if sorted(args.bake_parts) != sorted(r['part'] for r in transfers):
+            raise ValueError('Choose distinct visible grips by exact name')
+    parts, scale = collect(warnings,sources)
     print('Collected',len(parts),'parts',flush=True)
     ob = atlas(parts, args.size)
     print('Unwrapped',len(ob.data.polygons),'triangles',flush=True)
@@ -498,6 +525,13 @@ def main():
     levels = []
     previous = None
     for level, ratio in enumerate([1, *args.ratios]):
+        if level == 1 and transfers:
+            # Never carry a near-level mesh into the separately packed normal atlas.
+            previous = None
+            parts = distant
+            ob = atlas(parts,args.size)
+            images = bake(ob,args.size,warnings,transfers)
+            material = runtime_material(images)
         current = build_level(ob, parts, scale, material, level, ratio, warnings)
         current.data.calc_loop_triangles()
         inherited = bool(previous and len(current.data.loop_triangles) >= levels[-1]['triangles'])
@@ -524,6 +558,9 @@ def main():
                   limitations=["Opaque static geometry at the current frame and viewport modifier settings.",
                                "Single shared 8-bit atlas per channel. HDR values clip. No ray projection or AO.",
                                "Inspect UV seams, small legends, shading and optional simplification at every level."])
+    if transfers:
+        report['normalTransfers'] = transfers
+        report['limitations'][1] = 'Near atlas retains relief geometry. Middle and far share a tangent-projected grip atlas. No AO.'
     (output / "Export.json").write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
     print("Exported triangles", [item["triangles"] for item in levels], "warnings", report["warnings"])
 

@@ -44,6 +44,10 @@ All shape operations return an object. Set the last visible game level using `lo
 
 ## Prevent a false pass
 
+For castings along Z use `import profiles as p` and `p.loft(name,stations,mat,exponent=2,sides=64,lod=2)`. Each section is (height, X radius, Y radius). Use strictly increasing heights. `p.grille(name,z0,z1,rx,ry,mat,count=9,thickness=2.6,lip=.38,exponent=3.3,sides=56)` makes hollow bevelled bands. Give the liner the same exponent and radii 3 mm smaller. The inside lip seats 0.2 mm into the liner.
+
+For parts sharing a horizontal machining plane, declare `"seatPlanes": [{"below":"Foot","above":"Stem","z":14}]` in the drawing. `portable/proof.py` makes the same plane available to both lofts before mesh construction. Only explicit end sections within 0.25 mm can be set this way. Larger discrepancies fail. The independent gap checks remain unchanged. `Acceptance.json` records every changed height in `seatShifts`. Running just the model script outside the proof workflow omits these optional datums.
+
 For calibrated instruments read [the station and marking checks](../docs/INSTRUMENT.md). Give each scale land one owner. Use the scale helper for every mark in that area. For a single assembled prop run the fit command above with `--single-assembly`. Inspect and correct any detached parts before rendering, then keep one frozen proposal. Protect the source of earlier jobs from overwrite.
 
 - For a moving tool, write one equation from the specified reading to the moving face, graduation position and angular phase. For a screw the whole turns give translation in pitches. The fraction of the last turn gives the index. Keep visible markings on the operator side. Treat frame, measuring faces, guide and readout as separate functional zones.

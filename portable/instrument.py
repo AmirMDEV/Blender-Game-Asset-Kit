@@ -107,6 +107,8 @@ def wear(material, center, radii, *, strength=.65, exposed=(.30,.28,.25), rough=
     mask.node.use_clamp=True
     mask=binary('MULTIPLY',mask,strength)
     for parameter,target in [('Base Color',exposed),('Roughness',rough),('Metallic',metal)]:
+        if target is None:
+            continue
         socket=bs.inputs[parameter]
         mix=make('ShaderNodeMixRGB')
         link(mask,mix.inputs[0])

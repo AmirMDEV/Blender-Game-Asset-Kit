@@ -18,6 +18,10 @@ BRIEF = """# {name}
 - Acceptance tests, budget, author, model and outside help
 
 ## Construction
+Record each silhouette, joint, opening and repetitive relief before modelling.
+Follow portable/DETAIL.md. List decide, protected and middlePx in the drawing.
+Write Choices.json with an action and reason per name. Record the estimated and measured relief in pixels.
+
 | Feature | Function | Dimension or gap | How to measure | Result |
 | --- | --- | --- | --- | --- |
 

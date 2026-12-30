@@ -1,0 +1,105 @@
+{
+  "master": "be52d009ac5d916d775621b750c59f233b62e1e35a75b639e02ac3d93efa1416",
+  "warnings": [
+    "LOD1: UV distortion, kept tagged geometry",
+    "LOD2: >1% part boundary drift, kept unsimplified mesh"
+  ],
+  "levels": [
+    {
+      "file": "LOD0.glb",
+      "sha256": "a4026053c3c177c56724c68a8985f9300f9d435c03041e1619d4bfb4aa9f7f8e",
+      "triangles": 35612,
+      "vertices": 42894,
+      "bytes": 5247160,
+      "validationErrors": 0,
+      "validationWarnings": 0,
+      "truncated": false,
+      "surfaceErrors": [],
+      "surfaceReview": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "density": {
+        "min": 3115.1557546,
+        "p05": 3137.8953586,
+        "p50": 3213.1214432,
+        "p95": 3213.1646996,
+        "p99": 3213.1946229,
+        "max": 3224.3614783,
+        "mean": 3199.4970782
+      },
+      "overlaps": 0,
+      "hardWithoutUVSplit": 0
+    },
+    {
+      "file": "LOD1.glb",
+      "sha256": "3d41072459584d8f84725a10e4467dcd5f0fb261b620436e192fed0aff2b24b7",
+      "triangles": 31116,
+      "vertices": 31706,
+      "bytes": 4596232,
+      "validationErrors": 0,
+      "validationWarnings": 0,
+      "truncated": false,
+      "surfaceErrors": [],
+      "surfaceReview": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "density": {
+        "min": 3188.1549777,
+        "p05": 3211.3159015,
+        "p50": 3288.2993841,
+        "p95": 3288.3427438,
+        "p99": 3288.370574,
+        "max": 3293.4519152,
+        "mean": 3274.141016
+      },
+      "overlaps": 0,
+      "hardWithoutUVSplit": 0
+    },
+    {
+      "file": "LOD2.glb",
+      "sha256": "e790e9f184958a02e7441c53f7d9d63acb0cd7e39f6c51308106ce9bd8ca4a74",
+      "triangles": 30564,
+      "vertices": 30921,
+      "bytes": 4555240,
+      "validationErrors": 0,
+      "validationWarnings": 0,
+      "truncated": false,
+      "surfaceErrors": [],
+      "surfaceReview": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "density": {
+        "min": 3188.1549777,
+        "p05": 3211.3159015,
+        "p50": 3288.2993841,
+        "p95": 3288.3427022,
+        "p99": 3288.3705657,
+        "max": 3292.2331338,
+        "mean": 3274.1415118
+      },
+      "overlaps": 0,
+      "hardWithoutUVSplit": 0
+    }
+  ],
+  "desktop": {},
+  "proposal": "7f8aefc3bc1e23047042a09b34b2d5662fcf6ae759e06f495b69e54deaa70e6d",
+  "normalTransfers": [
+    {
+      "part": "Tension",
+      "sourceTriangles": 2716,
+      "proxyTriangles": 188,
+      "extrusionUnits": 0.0002557910535786107,
+      "maxRayUnits": 0.0005115821071572214,
+      "partIndex": 28,
+      "changedTexels": 15994
+    }
+  ],
+  "checksFailed": [],
+  "timing": "unmeasured"
+}

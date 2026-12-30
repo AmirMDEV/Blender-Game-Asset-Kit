@@ -1,0 +1,436 @@
+{
+  "pairs": [
+    {
+      "spec": {
+        "a": "Left cap",
+        "b": "Left collar",
+        "axis": "X",
+        "gap_mm": [
+          -0.015,
+          0.015
+        ],
+        "max_offset_mm": 0.02
+      },
+      "a": [
+        "Left cap"
+      ],
+      "b": [
+        "Left collar"
+      ],
+      "gap_mm": 0.0,
+      "offset_mm": 0.0,
+      "transverse_delta_xyz_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "errors": []
+    },
+    {
+      "spec": {
+        "a": "Right collar",
+        "b": "Tension",
+        "axis": "X",
+        "gap_mm": [
+          -0.015,
+          0.015
+        ],
+        "max_offset_mm": 0.02
+      },
+      "a": [
+        "Right collar"
+      ],
+      "b": [
+        "Tension"
+      ],
+      "gap_mm": 0.0,
+      "offset_mm": 3.725290298461914e-06,
+      "transverse_delta_xyz_mm": [
+        0.0,
+        0.0,
+        -3.725290298461914e-06
+      ],
+      "errors": []
+    },
+    {
+      "spec": {
+        "a": "Foot",
+        "b": "Stem",
+        "axis": "Z",
+        "gap_mm": [
+          -0.016,
+          0.016
+        ],
+        "max_offset_mm": 0.06
+      },
+      "a": [
+        "Foot"
+      ],
+      "b": [
+        "Stem"
+      ],
+      "gap_mm": 0.0,
+      "offset_mm": 0.0,
+      "transverse_delta_xyz_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "errors": []
+    },
+    {
+      "spec": {
+        "a": "Shell",
+        "b": "Liner",
+        "axis": "Z",
+        "gap_mm": [
+          -0.016,
+          0.016
+        ],
+        "max_offset_mm": 0.06
+      },
+      "a": [
+        "Shell"
+      ],
+      "b": [
+        "Liner"
+      ],
+      "gap_mm": 0.0,
+      "offset_mm": 0.0,
+      "transverse_delta_xyz_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "errors": []
+    },
+    {
+      "spec": {
+        "a": "Liner",
+        "b": "Crown",
+        "axis": "Z",
+        "gap_mm": [
+          -0.016,
+          0.016
+        ],
+        "max_offset_mm": 0.06
+      },
+      "a": [
+        "Liner"
+      ],
+      "b": [
+        "Crown"
+      ],
+      "gap_mm": 0.0,
+      "offset_mm": 0.0,
+      "transverse_delta_xyz_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "errors": []
+    },
+    {
+      "spec": {
+        "a": "Tension",
+        "b": "Cap",
+        "axis": "X",
+        "gap_mm": [
+          -0.016,
+          0.016
+        ],
+        "max_offset_mm": 0.06
+      },
+      "a": [
+        "Tension"
+      ],
+      "b": [
+        "Cap"
+      ],
+      "gap_mm": 0.0,
+      "offset_mm": 0.0,
+      "transverse_delta_xyz_mm": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "errors": []
+    }
+  ],
+  "bounds": {
+    "Foot": {
+      "xmin": -51.5,
+      "ymin": -51.5,
+      "zmin": 0.0,
+      "xmax": 51.5,
+      "ymax": 51.5,
+      "zmax": 14.0
+    },
+    "Stem": {
+      "xmin": -18.0,
+      "ymin": -18.0,
+      "zmin": 14.0,
+      "xmax": 18.0,
+      "ymax": 18.0,
+      "zmax": 36.0
+    },
+    "Yoke": {
+      "xmin": -46.0,
+      "ymin": -7.5,
+      "zmin": 35.5,
+      "xmax": 46.0,
+      "ymax": 7.5,
+      "zmax": 123.0
+    },
+    "Shell": {
+      "xmin": -29.0,
+      "ymin": -25.0,
+      "zmin": 74.0,
+      "xmax": 29.0,
+      "ymax": 25.0,
+      "zmax": 134.0
+    },
+    "Liner": {
+      "xmin": -26.0,
+      "ymin": -22.0,
+      "zmin": 134.0,
+      "xmax": 26.0,
+      "ymax": 22.0,
+      "zmax": 180.00001
+    },
+    "Crown": {
+      "xmin": -29.1,
+      "ymin": -24.9,
+      "zmin": 180.00001,
+      "xmax": 29.1,
+      "ymax": 24.9,
+      "zmax": 187.99999
+    },
+    "Tension": {
+      "xmin": 46.0,
+      "ymin": -11.5,
+      "zmin": 111.5,
+      "xmax": 57.0,
+      "ymax": 11.5,
+      "zmax": 134.5
+    },
+    "Blade *": {
+      "xmin": -29.0,
+      "ymin": -25.0,
+      "zmin": 135.00001,
+      "xmax": 29.0,
+      "ymax": 25.0,
+      "zmax": 179.00001
+    }
+  },
+  "selfCrossings": {
+    "Yoke": 0,
+    "Shell": 0,
+    "Tension": 0
+  },
+  "views": [
+    {
+      "part": "Blade 1",
+      "view": "-Y",
+      "rays": 2180,
+      "visible": 1.0,
+      "minimum": 0.65,
+      "occluders": [],
+      "passed": true
+    },
+    {
+      "part": "Blade 9",
+      "view": "-Y",
+      "rays": 2180,
+      "visible": 1.0,
+      "minimum": 0.65,
+      "occluders": [],
+      "passed": true
+    },
+    {
+      "part": "Maker",
+      "view": "-Y",
+      "rays": 2024,
+      "visible": 1.0,
+      "minimum": 0.65,
+      "occluders": [],
+      "passed": true
+    },
+    {
+      "part": "Model",
+      "view": "-Y",
+      "rays": 2032,
+      "visible": 1.0,
+      "minimum": 0.65,
+      "occluders": [],
+      "passed": true
+    },
+    {
+      "part": "Tension",
+      "view": "-Y",
+      "rays": 3860,
+      "visible": 1.0,
+      "minimum": 0.65,
+      "occluders": [],
+      "passed": true
+    },
+    {
+      "part": "Yoke",
+      "view": "-Y",
+      "rays": 3324,
+      "visible": 0.99523,
+      "minimum": 0.65,
+      "occluders": [
+        "Stem"
+      ],
+      "passed": true
+    },
+    {
+      "part": "Serial",
+      "view": "+Y",
+      "rays": 2134,
+      "visible": 1.0,
+      "minimum": 0.9,
+      "occluders": [],
+      "passed": true
+    }
+  ],
+  "groups": [
+    [
+      "Back",
+      "Badge",
+      "Badge rivet L",
+      "Badge rivet R",
+      "Blade 1",
+      "Blade 2",
+      "Blade 3",
+      "Blade 4",
+      "Blade 5",
+      "Blade 6",
+      "Blade 7",
+      "Blade 8",
+      "Blade 9",
+      "Cap",
+      "Crown",
+      "Foot",
+      "Foot brass reveal",
+      "Left cap",
+      "Left collar",
+      "Left spindle",
+      "Liner",
+      "Maker",
+      "Model",
+      "Right collar",
+      "Right spindle",
+      "Serial",
+      "Shell",
+      "Stem",
+      "Tension",
+      "Yoke"
+    ]
+  ],
+  "failures": [],
+  "passed": true,
+  "triangles": 32212,
+  "seatShifts": {
+    "Stem": [
+      {
+        "z": 14.0,
+        "shiftMM": 0.2
+      }
+    ],
+    "Crown": [
+      {
+        "z": 180.0,
+        "shiftMM": 0.2
+      }
+    ]
+  },
+  "detail": {
+    "spanMM": 187.99999356269836,
+    "middlePx": 420,
+    "protected": [
+      "Yoke",
+      "Blade 1"
+    ],
+    "parts": {
+      "Tension": {
+        "triangles": 2716,
+        "lastLevel": 2,
+        "pattern": "diamond",
+        "reliefMM": 0.18001049369147815
+      },
+      "Yoke": {
+        "triangles": 3836,
+        "lastLevel": 2,
+        "pattern": null,
+        "reliefMM": null
+      },
+      "Blade 1": {
+        "triangles": 672,
+        "lastLevel": 2,
+        "pattern": null,
+        "reliefMM": null
+      },
+      "Crown": {
+        "triangles": 1916,
+        "lastLevel": 2,
+        "pattern": null,
+        "reliefMM": null
+      }
+    },
+    "contacts": {
+      "Yoke": [
+        {
+          "event": "polish",
+          "cause": "Repeated palm contact while tilting the microphone has burnished the left front rail.",
+          "side": "-Y",
+          "localMM": [
+            -42.0,
+            -7.0,
+            83.0
+          ],
+          "radii": [
+            4.2,
+            1.15,
+            2.1
+          ]
+        },
+        {
+          "event": "scuff",
+          "cause": "A desk-side cable plug has lightly rubbed the lower right rail during repositioning.",
+          "side": "-Y",
+          "localMM": [
+            42.0,
+            -7.0,
+            74.0
+          ],
+          "radii": [
+            3.3,
+            1.05,
+            1.65
+          ]
+        },
+        {
+          "event": "chip",
+          "cause": "A small edge knock at the exposed bridge corner has broken the enamel to bright metal.",
+          "side": "-Y",
+          "localMM": [
+            -15.0,
+            -7.499999046325684,
+            40.0
+          ],
+          "radii": [
+            2.4,
+            1.15,
+            1.0
+          ]
+        }
+      ]
+    }
+  },
+  "sha256": "8bc8492f406fc34276cf5e8948b4785078bc2cf0f4c904655e7b36a663b9f801",
+  "rulesSHA256": "6307d82cfa20a4925ce8ec22feca223488082ecd33968caa608b837f863487b5",
+  "mmPerUnit": 1000.0,
+  "warnings": []
+}

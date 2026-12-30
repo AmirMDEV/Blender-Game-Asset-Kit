@@ -1,0 +1,207 @@
+{
+  "far": {
+    "gpu": {
+      "vendor": "Google Inc. (NVIDIA)",
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3070 Laptop GPU (0x000024DD) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+    },
+    "resolution": [
+      1280,
+      720
+    ],
+    "count": 40,
+    "minActiveProps": 40,
+    "browser": "brave.exe",
+    "version": "159.0.8154.113",
+    "measuredSeconds": 30.000199999999996,
+    "sha256": "7df919697f010101b6d3b7b67ea30c47510dae11b6279cba3ae60c92e8b82ab5",
+    "scope": "Headless desktop browser callback pacing. Both profiles use the host GPU.",
+    "summary": {
+      "p50_ms": 16.7,
+      "p95_ms": 16.8,
+      "p99_ms": 16.9,
+      "mean_fps": 60.0,
+      "worst_ms": 18.7,
+      "over_1_5_periods": 0,
+      "samples": 1800
+    },
+    "cpu_submit_ms_stats": {
+      "p50_ms": 0.6,
+      "p95_ms": 0.9,
+      "p99_ms": 1.1,
+      "worst_ms": 2.5,
+      "samples": 1800
+    },
+    "gpu_ms_stats": {
+      "p50_ms": 2.818,
+      "p95_ms": 7.039,
+      "p99_ms": 17.094,
+      "worst_ms": 22.463,
+      "samples": 1800
+    }
+  },
+  "hero": {
+    "gpu": {
+      "vendor": "Google Inc. (NVIDIA)",
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3070 Laptop GPU (0x000024DD) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+    },
+    "resolution": [
+      1280,
+      720
+    ],
+    "count": 1,
+    "minActiveProps": 1,
+    "browser": "brave.exe",
+    "version": "159.0.8154.113",
+    "measuredSeconds": 30.0002,
+    "sha256": "bc032d4db8a2fb66ba06461f7c7cbb9cf0d8533ccf7da13378f4413c7cb33bdc",
+    "scope": "Headless desktop browser callback pacing. Both profiles use the host GPU.",
+    "summary": {
+      "p50_ms": 16.7,
+      "p95_ms": 16.8,
+      "p99_ms": 17.1,
+      "mean_fps": 60.0,
+      "worst_ms": 17.3,
+      "over_1_5_periods": 0,
+      "samples": 1800
+    },
+    "cpu_submit_ms_stats": {
+      "p50_ms": 0.4,
+      "p95_ms": 0.8,
+      "p99_ms": 1.3,
+      "worst_ms": 2.8,
+      "samples": 1800
+    },
+    "gpu_ms_stats": {
+      "p50_ms": 0.358,
+      "p95_ms": 1.862,
+      "p99_ms": 3.453,
+      "worst_ms": 6.092,
+      "samples": 1800
+    }
+  },
+  "mid": {
+    "gpu": {
+      "vendor": "Google Inc. (NVIDIA)",
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3070 Laptop GPU (0x000024DD) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+    },
+    "resolution": [
+      1280,
+      720
+    ],
+    "count": 40,
+    "minActiveProps": 40,
+    "browser": "brave.exe",
+    "version": "159.0.8154.113",
+    "measuredSeconds": 30.0001,
+    "sha256": "d682575532fb9543568222a4b011f061b838aadbddb97471017cc3468944ea99",
+    "scope": "Headless desktop browser callback pacing. Both profiles use the host GPU.",
+    "summary": {
+      "p50_ms": 16.7,
+      "p95_ms": 16.8,
+      "p99_ms": 17,
+      "mean_fps": 60.0,
+      "worst_ms": 18.3,
+      "over_1_5_periods": 0,
+      "samples": 1800
+    },
+    "cpu_submit_ms_stats": {
+      "p50_ms": 0.5,
+      "p95_ms": 0.8,
+      "p99_ms": 1,
+      "worst_ms": 1.6,
+      "samples": 1800
+    },
+    "gpu_ms_stats": {
+      "p50_ms": 2.329,
+      "p95_ms": 5.749,
+      "p99_ms": 8.278,
+      "worst_ms": 11.299,
+      "samples": 1800
+    }
+  },
+  "mobile": {
+    "gpu": {
+      "vendor": "Google Inc. (NVIDIA)",
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3070 Laptop GPU (0x000024DD) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+    },
+    "resolution": [
+      1266,
+      585
+    ],
+    "count": 40,
+    "minActiveProps": 40,
+    "browser": "brave.exe",
+    "version": "159.0.8154.113",
+    "measuredSeconds": 30.000199999999996,
+    "sha256": "d682575532fb9543568222a4b011f061b838aadbddb97471017cc3468944ea99",
+    "scope": "Headless desktop browser callback pacing. Both profiles use the host GPU.",
+    "summary": {
+      "p50_ms": 16.7,
+      "p95_ms": 16.8,
+      "p99_ms": 16.9,
+      "mean_fps": 60.0,
+      "worst_ms": 18.7,
+      "over_1_5_periods": 0,
+      "samples": 1800
+    },
+    "cpu_submit_ms_stats": {
+      "p50_ms": 0.6,
+      "p95_ms": 1,
+      "p99_ms": 1.2,
+      "worst_ms": 3.9,
+      "samples": 1800
+    },
+    "gpu_ms_stats": {
+      "p50_ms": 2.425,
+      "p95_ms": 4.667,
+      "p99_ms": 16.304,
+      "worst_ms": 22.062,
+      "samples": 1800
+    }
+  },
+  "near": {
+    "gpu": {
+      "vendor": "Google Inc. (NVIDIA)",
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3070 Laptop GPU (0x000024DD) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+    },
+    "resolution": [
+      1280,
+      720
+    ],
+    "count": 40,
+    "minActiveProps": 40,
+    "browser": "brave.exe",
+    "version": "159.0.8154.113",
+    "measuredSeconds": 30.000200000000003,
+    "sha256": "bc032d4db8a2fb66ba06461f7c7cbb9cf0d8533ccf7da13378f4413c7cb33bdc",
+    "scope": "Headless desktop browser callback pacing. Both profiles use the host GPU.",
+    "summary": {
+      "p50_ms": 16.7,
+      "p95_ms": 16.8,
+      "p99_ms": 17,
+      "mean_fps": 60.0,
+      "worst_ms": 18.1,
+      "over_1_5_periods": 0,
+      "samples": 1800
+    },
+    "cpu_submit_ms_stats": {
+      "p50_ms": 0.5,
+      "p95_ms": 0.7,
+      "p99_ms": 0.9,
+      "worst_ms": 1.3,
+      "samples": 1800
+    },
+    "gpu_ms_stats": {
+      "p50_ms": 3.592,
+      "p95_ms": 5.914,
+      "p99_ms": 8.625,
+      "worst_ms": 12.497,
+      "samples": 1800
+    }
+  }
+}

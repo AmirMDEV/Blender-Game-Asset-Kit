@@ -1,0 +1,151 @@
+{
+  "single_assembly": true,
+  "pairs": [
+    {
+      "a": "Foot",
+      "b": "Stem",
+      "axis": "Z",
+      "gap_mm": [
+        -0.016,
+        0.016
+      ],
+      "max_offset_mm": 0.06
+    },
+    {
+      "a": "Shell",
+      "b": "Liner",
+      "axis": "Z",
+      "gap_mm": [
+        -0.016,
+        0.016
+      ],
+      "max_offset_mm": 0.06
+    },
+    {
+      "a": "Liner",
+      "b": "Crown",
+      "axis": "Z",
+      "gap_mm": [
+        -0.016,
+        0.016
+      ],
+      "max_offset_mm": 0.06
+    },
+    {
+      "a": "Tension",
+      "b": "Cap",
+      "axis": "X",
+      "gap_mm": [
+        -0.016,
+        0.016
+      ],
+      "max_offset_mm": 0.06
+    }
+  ],
+  "bounds": {
+    "Foot": {
+      "zmin": [
+        -0.01,
+        0.01
+      ],
+      "xmax": [
+        46,
+        54
+      ]
+    },
+    "Stem": {
+      "zmax": [
+        35.9,
+        36.2
+      ]
+    },
+    "Yoke": {
+      "zmax": [
+        122.98,
+        123.02
+      ]
+    },
+    "Shell": {
+      "zmin": [
+        73.98,
+        74.02
+      ],
+      "zmax": [
+        133.98,
+        134.02
+      ]
+    },
+    "Liner": {
+      "zmin": [
+        133.98,
+        134.02
+      ],
+      "zmax": [
+        179.98,
+        180.02
+      ]
+    },
+    "Crown": {
+      "zmax": [
+        185,
+        192
+      ]
+    },
+    "Tension": {
+      "xmin": [
+        45.98,
+        46.02
+      ],
+      "xmax": [
+        56.98,
+        57.02
+      ]
+    },
+    "Blade *": {
+      "zmin": [
+        134.95,
+        135.05
+      ],
+      "zmax": [
+        178.95,
+        179.05
+      ]
+    }
+  },
+  "views": [
+    {
+      "from": "-Y",
+      "parts": [
+        "Maker",
+        "Model",
+        "Blade 1",
+        "Blade 9",
+        "Yoke",
+        "Tension"
+      ],
+      "visible_fraction": 0.65
+    },
+    {
+      "from": "+Y",
+      "parts": "Serial",
+      "visible_fraction": 0.9
+    }
+  ],
+  "no_self_crossing": [
+    "Yoke",
+    "Shell",
+    "Tension"
+  ],
+  "middlePx": 420,
+  "decide": [
+    "Tension",
+    "Yoke",
+    "Blade 1",
+    "Crown"
+  ],
+  "protected": [
+    "Yoke",
+    "Blade 1"
+  ],
+  "minEvents": 3
+}

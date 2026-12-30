@@ -7,6 +7,8 @@ For a turned control or forged rail, [place wear and text on a real face](../../
 
 # Review Prop Surfaces
 
+Read [contact placement](../../../portable/DETAIL.md#locate-use-on-actual-surfaces). Compare the contact events in the saved inspection with both sides of the product. A projection onto a single mesh may land underneath another part. Confirm the exposed substrate, roughness and visible cause for each event. Review the normal bake on reimport, including a grazing light and a neighbouring unbaked area.
+
 For a critique, inspect without modifying files. For a repair, retain the original view, material settings and mesh, then change only the first stage that fails. Keep camera, resolution, light rig and colour transform fixed.
 
 | Observation | Isolate it | Repair when requested |

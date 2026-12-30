@@ -1,0 +1,146 @@
+[
+  {
+    "engine": "9.40.0",
+    "gpu": {
+      "vendor": "Google Inc. (NVIDIA)",
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3070 Laptop GPU (0x000024DD) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+    },
+    "api": "WebGL2",
+    "resolution": [
+      1280,
+      720
+    ],
+    "warmupSeconds": 2.5,
+    "count": 1,
+    "minActive": 3,
+    "minActiveProps": 1,
+    "minIndices": 164358,
+    "minDraws": 3,
+    "maxDraws": 3,
+    "dimensionsXYZ": [
+      0.1210159994661808,
+      0.04794999910518527,
+      0.016899999231100082
+    ],
+    "basePassPropTriangles": 27392,
+    "counterScope": "Babylon active indices and draws include the ground and shadow pass",
+    "vertices": 55195,
+    "triangles": 27392,
+    "scene": "Original procedural HDR environment, opaque floor, two directional lights, 1024 PCF shadow",
+    "msaaSamples": 4,
+    "shadowMapWidth": 1024,
+    "cpuScope": "JS render submission elapsed time, excludes zero-resolution samples",
+    "gpuScope": "Asynchronous EXT_disjoint_timer_query_webgl2 samples",
+    "browser": "brave.exe",
+    "version": "159.0.8154.113",
+    "file": "LOD0.glb",
+    "environmentSha256": "324c5c2a1f51defc4f24c4f1fc356051f765566b1763d07f07ff523ec6e64008",
+    "measuredSeconds": 30.0106,
+    "requestedSeconds": 30,
+    "bytes": 8114464,
+    "sha256": "3d295af3d1e5c946a33e8be3f5ef2e4730c55187c52f148d1ee8ddccc0b7e5cd",
+    "profile": "desktop",
+    "viewport_css": [
+      1280,
+      720
+    ],
+    "dpr": 1,
+    "scope": "Headless desktop browser callback pacing. Both profiles use the host GPU.",
+    "summary": {
+      "p50_ms": 17.5,
+      "p95_ms": 18.1,
+      "p99_ms": 18.4,
+      "mean_fps": 57.05,
+      "worst_ms": 18.9,
+      "over_1_5_periods": 0,
+      "samples": 1712
+    },
+    "cpu_submit_ms_stats": {
+      "p50_ms": 0.4,
+      "p95_ms": 0.6,
+      "p99_ms": 1,
+      "worst_ms": 2.6,
+      "samples": 1712
+    },
+    "gpu_ms_stats": {
+      "p50_ms": 1.954,
+      "p95_ms": 5.872,
+      "p99_ms": 7.568,
+      "worst_ms": 8.135,
+      "samples": 1712
+    }
+  },
+  {
+    "engine": "9.40.0",
+    "gpu": {
+      "vendor": "Google Inc. (NVIDIA)",
+      "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3070 Laptop GPU (0x000024DD) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+      "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+    },
+    "api": "WebGL2",
+    "resolution": [
+      1280,
+      720
+    ],
+    "warmupSeconds": 2.5,
+    "count": 40,
+    "minActive": 42,
+    "minActiveProps": 40,
+    "minIndices": 6574086,
+    "minDraws": 3,
+    "maxDraws": 3,
+    "dimensionsXYZ": [
+      0.1210159994661808,
+      0.04794999910518527,
+      0.016899999231100082
+    ],
+    "basePassPropTriangles": 1095680,
+    "counterScope": "Babylon active indices and draws include the ground and shadow pass",
+    "vertices": 55195,
+    "triangles": 27392,
+    "scene": "Original procedural HDR environment, opaque floor, two directional lights, 1024 PCF shadow",
+    "msaaSamples": 4,
+    "shadowMapWidth": 1024,
+    "cpuScope": "JS render submission elapsed time, excludes zero-resolution samples",
+    "gpuScope": "Asynchronous EXT_disjoint_timer_query_webgl2 samples",
+    "browser": "brave.exe",
+    "version": "159.0.8154.113",
+    "file": "LOD0.glb",
+    "environmentSha256": "324c5c2a1f51defc4f24c4f1fc356051f765566b1763d07f07ff523ec6e64008",
+    "measuredSeconds": 30.0076,
+    "requestedSeconds": 30,
+    "bytes": 8114464,
+    "sha256": "3d295af3d1e5c946a33e8be3f5ef2e4730c55187c52f148d1ee8ddccc0b7e5cd",
+    "profile": "desktop",
+    "viewport_css": [
+      1280,
+      720
+    ],
+    "dpr": 1,
+    "scope": "Headless desktop browser callback pacing. Both profiles use the host GPU.",
+    "summary": {
+      "p50_ms": 17.5,
+      "p95_ms": 18.1,
+      "p99_ms": 18.5,
+      "mean_fps": 56.92,
+      "worst_ms": 18.8,
+      "over_1_5_periods": 0,
+      "samples": 1708
+    },
+    "cpu_submit_ms_stats": {
+      "p50_ms": 0.5,
+      "p95_ms": 0.8,
+      "p99_ms": 1,
+      "worst_ms": 1.9,
+      "samples": 1708
+    },
+    "gpu_ms_stats": {
+      "p50_ms": 5.14,
+      "p95_ms": 7.375,
+      "p99_ms": 7.661,
+      "worst_ms": 10.023,
+      "samples": 1708
+    }
+  }
+]

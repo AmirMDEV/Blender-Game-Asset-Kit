@@ -1,5 +1,12 @@
 # Changes
 
+## 1.3.0
+
+- Added a blind broadcast microphone task, six recorded Luna trials and hash-checked decisions about geometry, normal transfer and material wear.
+- Added isolated Cycles tangent bakes for supported diamond grips, preserving the near geometry. Added GLB normal sampling checks.
+- Added contact-driven surface effects, rounded vertical lofts, open grille bands and shared machining planes with recorded corrections.
+- Added a repeatable desktop timing comparison across two browsers and a review of the original frame ceiling.
+
 ## 1.2.0
 
 - Added a new-prop exercise that withholds example assets and product recipes. Added measured drawing cards and a fresh GPT-6 Luna micrometer study with preserved attempts.

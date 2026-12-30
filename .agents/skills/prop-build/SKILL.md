@@ -5,6 +5,8 @@ description: Use when building a new realistic rigid game prop from references i
 
 # Build a Game Prop
 
+Read [detail decisions and contact wear](../../../portable/DETAIL.md) before authoring. For any drawing with `decide` entries the artist writes `Choices.json` beside the recipe before building. Decide from the projected footprint, cost and function. The reviewer checks those decisions separately.
+
 For an exact one-run test use `python portable/proof.py RECIPE.py CARD.json NEW_FOLDER --detail-mm X Y Z WIDTH` from the kit root. Use trusted local recipes only. Save `Master.blend` next to `__file__`. The last argument is the kit root. Inspect the first output before any edits. Keep failures. Count a second invocation as a retry. Require named sight checks on each exposed working surface, even a knurl inside a larger assembly. Inspect inside bends for compressed highlights.
 
 If the brief includes a drawing or inspection card, keep its tolerances fixed and run [the inspection card](../../../portable/FIT.md#drawing-inspection-card) before rendering. Require visibility witnesses for the operator-facing marks and controls. Use the given names. A hidden control or inscription can pass a distance check. For a new design, record the intended surface and direction alongside each label.

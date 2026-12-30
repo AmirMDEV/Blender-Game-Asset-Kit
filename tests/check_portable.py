@@ -40,7 +40,10 @@ def test():
         data=kit.read(root/'reject.json')
         assert not data['passed'] and len(data['failures'])>1
         kit.run([sys.executable,'-B',ROOT/'portable/deliver.py',master,root/'delivery',
-                 '--width',890,'--size',2048,'--samples',2,'--ratios',.7,.4],root/'delivery.log')
+                 '--width',890,'--size',2048,'--samples',2,'--ratios',.7,.4,
+                 '--bake-parts','Grip'],root/'delivery.log')
+        verified=kit.read(root/'delivery/NormalCheck.json')
+        assert verified['LOD2.glb']['Grip']['validFraction']>.95
         summary=kit.read(root/'delivery/Delivery.json')
         levels=summary['levels']
         assert original==kit.sha(master)==summary['master']
