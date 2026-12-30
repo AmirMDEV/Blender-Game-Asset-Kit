@@ -1,0 +1,1016 @@
+{
+  "input": "LOD0.glb",
+  "inputSHA256": "a2b0b3474b3f4568e6f084a2fee7619ac14abecacb13aa873cad7a50dc4af81e",
+  "output": "LOD0.ktx2.glb",
+  "outputSHA256": "8eddab95ecf86e7cb4a0e94623d1d042d6467ed05460348ff7298c88db2ee25f",
+  "inputBytes": 2872404,
+  "outputBytes": 3321136,
+  "deltaBytes": 448732,
+  "codec": "UASTC LDR quality 2, Zstd 15, full box-filtered mip chain",
+  "ktx": "4.4.2",
+  "textures": [
+    {
+      "index": 0,
+      "name": "L0_Emission",
+      "roles": [
+        "emissive"
+      ],
+      "transfer": "sRGB",
+      "sourceBytes": 47800,
+      "ktx2Bytes": 23565,
+      "ktx2SHA256": "9c242ab13b71b372b425b5563fee3e65d2a56ce4f0c1f175c1c5e5a5c020379f",
+      "mipLevels": [
+        {
+          "width": 2048,
+          "height": 2048,
+          "payloadBytes": 13941,
+          "blockBytes": 4194304,
+          "decodedBytes": 16777216,
+          "decodedSHA256": "e105a9e4d5506165d43db8522800fecaa6f5c00e95ea40035828cfab63fc5ab7"
+        },
+        {
+          "width": 1024,
+          "height": 1024,
+          "payloadBytes": 5223,
+          "blockBytes": 1048576,
+          "decodedBytes": 4194304,
+          "decodedSHA256": "40ba358b2218366d273bf1f01a37592eec56ae0673eff12764007777dd4e0fc2"
+        },
+        {
+          "width": 512,
+          "height": 512,
+          "payloadBytes": 2078,
+          "blockBytes": 262144,
+          "decodedBytes": 1048576,
+          "decodedSHA256": "861a37dc77df7f415a1372bb52910a192fede865a95fabce7580a29cfcf94ae2"
+        },
+        {
+          "width": 256,
+          "height": 256,
+          "payloadBytes": 863,
+          "blockBytes": 65536,
+          "decodedBytes": 262144,
+          "decodedSHA256": "bed48b680ba45023fc085dc39c96dc4feb822e5ac6fc1d56e0836cc51411b42c"
+        },
+        {
+          "width": 128,
+          "height": 128,
+          "payloadBytes": 404,
+          "blockBytes": 16384,
+          "decodedBytes": 65536,
+          "decodedSHA256": "b698eb012e20c6ca8fb2bf7956eb697b0469f54a2954073cf4f1e5924d492cbf"
+        },
+        {
+          "width": 64,
+          "height": 64,
+          "payloadBytes": 201,
+          "blockBytes": 4096,
+          "decodedBytes": 16384,
+          "decodedSHA256": "7ae94635848828478f88d6c6a9a34515588a183bdad26b79ae5d67e8740dfdd4"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "payloadBytes": 131,
+          "blockBytes": 1024,
+          "decodedBytes": 4096,
+          "decodedSHA256": "62c4ad8af6273a0c93070cce0d5aab48e50636163680a39f929fb5a5275f4242"
+        },
+        {
+          "width": 16,
+          "height": 16,
+          "payloadBytes": 73,
+          "blockBytes": 256,
+          "decodedBytes": 1024,
+          "decodedSHA256": "b64c040ed4f2f49b4859953dafd7c5d3cc05a975374c905c694301a3debc9683"
+        },
+        {
+          "width": 8,
+          "height": 8,
+          "payloadBytes": 55,
+          "blockBytes": 64,
+          "decodedBytes": 256,
+          "decodedSHA256": "6b65475fb49d04b2fc629fc4d69ab18924a3c4d72294c10c56f446a77c0d752f"
+        },
+        {
+          "width": 4,
+          "height": 4,
+          "payloadBytes": 25,
+          "blockBytes": 16,
+          "decodedBytes": 64,
+          "decodedSHA256": "f799d135bd88c386c3bdf2353a923c6e5d5b75fa3da07506047c2a7b54400254"
+        },
+        {
+          "width": 2,
+          "height": 2,
+          "payloadBytes": 25,
+          "blockBytes": 16,
+          "decodedBytes": 16,
+          "decodedSHA256": "acbc5c8449130257267bd4672c89447ebfd7dc1ba3d9c13d98e80840b3a97954"
+        },
+        {
+          "width": 1,
+          "height": 1,
+          "payloadBytes": 22,
+          "blockBytes": 16,
+          "decodedBytes": 4,
+          "decodedSHA256": "3d53ba3586b5384dd4afcfdd077fb8f3f604669c2a9b5f87eaaf892905e80490"
+        }
+      ],
+      "astc4x4Bytes": 5592432,
+      "bc7Bytes": 5592432,
+      "rgba8MipBytes": 22369620,
+      "quality": {
+        "channels": "RGB",
+        "meanAbsoluteError8bit": [
+          0.0042,
+          0.0056,
+          0.0051
+        ],
+        "exact": false,
+        "psnrDb": 65.489
+      },
+      "validated": true
+    },
+    {
+      "index": 1,
+      "name": "L0_Normal",
+      "roles": [
+        "normal"
+      ],
+      "transfer": "linear",
+      "sourceBytes": 557244,
+      "ktx2Bytes": 601764,
+      "ktx2SHA256": "cb9b5d91bdb2ed3853c51c9edbc3617022301a2841602ac9a8e753c34ec7d467",
+      "mipLevels": [
+        {
+          "width": 2048,
+          "height": 2048,
+          "payloadBytes": 383320,
+          "blockBytes": 4194304,
+          "decodedBytes": 16777216,
+          "decodedSHA256": "f876c9ba522984fcf23d1eff80d2f7fc0995d8079e9023303a7127ef8c98577b"
+        },
+        {
+          "width": 1024,
+          "height": 1024,
+          "payloadBytes": 141338,
+          "blockBytes": 1048576,
+          "decodedBytes": 4194304,
+          "decodedSHA256": "5b9500b5ba9c1d8934ebdc9558c63d0b58ffe236930ee12aa9a31cb83a66f5f8"
+        },
+        {
+          "width": 512,
+          "height": 512,
+          "payloadBytes": 49090,
+          "blockBytes": 262144,
+          "decodedBytes": 1048576,
+          "decodedSHA256": "4ebe23e91af9c36e5dae70c94d7a09f81613dd4bc1eaca0ce13fac81cac7ff0b"
+        },
+        {
+          "width": 256,
+          "height": 256,
+          "payloadBytes": 17968,
+          "blockBytes": 65536,
+          "decodedBytes": 262144,
+          "decodedSHA256": "7ffda4dd249f5b87db42c6a294f72d0b20e0334a11fc86ab3f9125a26c057b01"
+        },
+        {
+          "width": 128,
+          "height": 128,
+          "payloadBytes": 6290,
+          "blockBytes": 16384,
+          "decodedBytes": 65536,
+          "decodedSHA256": "c3a23562797e12d9dacee437a07e98677bf8c316f397e492a53d46d24970ab4c"
+        },
+        {
+          "width": 64,
+          "height": 64,
+          "payloadBytes": 2154,
+          "blockBytes": 4096,
+          "decodedBytes": 16384,
+          "decodedSHA256": "391da38ffca9513497ba6d54b3ff47e2c245b5201344f58e90e21d8814fa6e86"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "payloadBytes": 702,
+          "blockBytes": 1024,
+          "decodedBytes": 4096,
+          "decodedSHA256": "51bc9534a6e575ebc3e088f5ac41b26c44a70182269226ed7acb067df30681ba"
+        },
+        {
+          "width": 16,
+          "height": 16,
+          "payloadBytes": 230,
+          "blockBytes": 256,
+          "decodedBytes": 1024,
+          "decodedSHA256": "d315de562189829a1b440e64f0d3e0e39cd85275d41cea6b60e8e0d8fd2d4034"
+        },
+        {
+          "width": 8,
+          "height": 8,
+          "payloadBytes": 73,
+          "blockBytes": 64,
+          "decodedBytes": 256,
+          "decodedSHA256": "c9785a25c740f96c2d56626a1e7e5235d84f7ae5af3bed9740e208ac0a63b72e"
+        },
+        {
+          "width": 4,
+          "height": 4,
+          "payloadBytes": 25,
+          "blockBytes": 16,
+          "decodedBytes": 64,
+          "decodedSHA256": "fde2c9b7c63ae211591cc0516e043232c4aee1961bdaa696dfb4b98a8b25d6e4"
+        },
+        {
+          "width": 2,
+          "height": 2,
+          "payloadBytes": 25,
+          "blockBytes": 16,
+          "decodedBytes": 16,
+          "decodedSHA256": "c41e6ac743b7160ee996ff5d516f546e2a0252d6b49c49cd7a592f2ca556b0f5"
+        },
+        {
+          "width": 1,
+          "height": 1,
+          "payloadBytes": 25,
+          "blockBytes": 16,
+          "decodedBytes": 4,
+          "decodedSHA256": "dec6a00c8a0f1ea8e362448cb322174dc26b47dd462287c4b7b5961e067ddb7f"
+        }
+      ],
+      "astc4x4Bytes": 5592432,
+      "bc7Bytes": 5592432,
+      "rgba8MipBytes": 22369620,
+      "quality": {
+        "channels": "RGB",
+        "meanAbsoluteError8bit": [
+          0.1397,
+          0.1474,
+          0.1272
+        ],
+        "exact": false,
+        "psnrDb": 51.36,
+        "normalAngularErrorDegrees": {
+          "mean": 0.1198,
+          "p95": 0.6355,
+          "maximum": 13.6954
+        }
+      },
+      "validated": true
+    },
+    {
+      "index": 2,
+      "name": "L0_ORM",
+      "roles": [
+        "metallicRoughness",
+        "occlusion"
+      ],
+      "transfer": "linear",
+      "sourceBytes": 574055,
+      "ktx2Bytes": 979596,
+      "ktx2SHA256": "9f52223ea7e67001f74bf3ad342eb7f0e23996237f16c3ad62afc5724498b9e3",
+      "mipLevels": [
+        {
+          "width": 2048,
+          "height": 2048,
+          "payloadBytes": 619437,
+          "blockBytes": 4194304,
+          "decodedBytes": 16777216,
+          "decodedSHA256": "fcf108a09eaded9168f62757efd97ee8ece5ed3492aa551d38014626f3b9dc47"
+        },
+        {
+          "width": 1024,
+          "height": 1024,
+          "payloadBytes": 240527,
+          "blockBytes": 1048576,
+          "decodedBytes": 4194304,
+          "decodedSHA256": "dae9244d40f4cd7491fd3a10229090d978cb3dbab1f01abf452c7be81ba39253"
+        },
+        {
+          "width": 512,
+          "height": 512,
+          "payloadBytes": 79516,
+          "blockBytes": 262144,
+          "decodedBytes": 1048576,
+          "decodedSHA256": "ad1157316e78b6dc7b8f665eb6b65f5f4593c7e2aaebd5f3805e003488e6b4e0"
+        },
+        {
+          "width": 256,
+          "height": 256,
+          "payloadBytes": 26512,
+          "blockBytes": 65536,
+          "decodedBytes": 262144,
+          "decodedSHA256": "08f793dc577de804e4fadf1a33a2da3409c03da4349a68e33b8dc18c7cedba4c"
+        },
+        {
+          "width": 128,
+          "height": 128,
+          "payloadBytes": 8810,
+          "blockBytes": 16384,
+          "decodedBytes": 65536,
+          "decodedSHA256": "3d2c25c7c7fc054a8e22513b2a494a5acdee11e86b9e79095556383b01258b14"
+        },
+        {
+          "width": 64,
+          "height": 64,
+          "payloadBytes": 2972,
+          "blockBytes": 4096,
+          "decodedBytes": 16384,
+          "decodedSHA256": "74cfe06d8edb0053ce04c2a46655d3722a8ef812a1f151fa6c6adfdb52a1d6e8"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "payloadBytes": 884,
+          "blockBytes": 1024,
+          "decodedBytes": 4096,
+          "decodedSHA256": "b2c65449df87ef993738679aa84c4a4fe1d3ca30ae99597621d1900bd3df3e9f"
+        },
+        {
+          "width": 16,
+          "height": 16,
+          "payloadBytes": 266,
+          "blockBytes": 256,
+          "decodedBytes": 1024,
+          "decodedSHA256": "7042c74524b3c0a059f70e2d2d5a30455c1e8a0bb2f75eb88692bb0c5497ba18"
+        },
+        {
+          "width": 8,
+          "height": 8,
+          "payloadBytes": 73,
+          "blockBytes": 64,
+          "decodedBytes": 256,
+          "decodedSHA256": "92bfd1cfe974cba87ccfb6e8107ff7d91b9377100824fc35483178cbdc6082fa"
+        },
+        {
+          "width": 4,
+          "height": 4,
+          "payloadBytes": 25,
+          "blockBytes": 16,
+          "decodedBytes": 64,
+          "decodedSHA256": "670a6918c787f5f49a55bd8f3d1f8cbb43c28ff06ad7e043da722e5e28e818c9"
+        },
+        {
+          "width": 2,
+          "height": 2,
+          "payloadBytes": 25,
+          "blockBytes": 16,
+          "decodedBytes": 16,
+          "decodedSHA256": "c35e5b3f358beeac3fbc4ffe9b366864f3c22251ff86e395227d948f0a7b1173"
+        },
+        {
+          "width": 1,
+          "height": 1,
+          "payloadBytes": 25,
+          "blockBytes": 16,
+          "decodedBytes": 4,
+          "decodedSHA256": "6e65b8b50e28e009125967c9eed23c462e0bd2626d80b66d82a4a97721f122be"
+        }
+      ],
+      "astc4x4Bytes": 5592432,
+      "bc7Bytes": 5592432,
+      "rgba8MipBytes": 22369620,
+      "quality": {
+        "channels": "RGB",
+        "meanAbsoluteError8bit": [
+          0.1113,
+          0.1721,
+          0.0115
+        ],
+        "exact": false,
+        "psnrDb": 53.183
+      },
+      "validated": true
+    },
+    {
+      "index": 3,
+      "name": "L0_Base",
+      "roles": [
+        "base"
+      ],
+      "transfer": "sRGB",
+      "sourceBytes": 1079748,
+      "ktx2Bytes": 1102410,
+      "ktx2SHA256": "c5cd73666df3555cf8804d9f7e37f1ad17d89c3f61210ae9058b846a9558786c",
+      "mipLevels": [
+        {
+          "width": 2048,
+          "height": 2048,
+          "payloadBytes": 757263,
+          "blockBytes": 4194304,
+          "decodedBytes": 16777216,
+          "decodedSHA256": "8e3726d925e877226d03e42f42b7c8b09ddd66a1bf52a5ba6eb3a12a8cd5a7a9"
+        },
+        {
+          "width": 1024,
+          "height": 1024,
+          "payloadBytes": 231057,
+          "blockBytes": 1048576,
+          "decodedBytes": 4194304,
+          "decodedSHA256": "8ba1511cfeb16e9cfbba4cc2435082e8d18cadcee0e67c9f5cd1de9d61e535a6"
+        },
+        {
+          "width": 512,
+          "height": 512,
+          "payloadBytes": 74674,
+          "blockBytes": 262144,
+          "decodedBytes": 1048576,
+          "decodedSHA256": "c96d65ab91af9a04592580b4204ad959d4075fab0efc0f0b4b226ee31d72432b"
+        },
+        {
+          "width": 256,
+          "height": 256,
+          "payloadBytes": 25566,
+          "blockBytes": 65536,
+          "decodedBytes": 262144,
+          "decodedSHA256": "56a93181ad6a0cd0d57a83a46a1ed758936ae6b8717547e0125473394c25c7a5"
+        },
+        {
+          "width": 128,
+          "height": 128,
+          "payloadBytes": 8986,
+          "blockBytes": 16384,
+          "decodedBytes": 65536,
+          "decodedSHA256": "b5dd420eef406936ba9c8c1c6956d9464625cfb06e7c82559103ff45ada7c195"
+        },
+        {
+          "width": 64,
+          "height": 64,
+          "payloadBytes": 3033,
+          "blockBytes": 4096,
+          "decodedBytes": 16384,
+          "decodedSHA256": "fd9636403c445672c5ae75fdc74d31c1a51fa68d60e9cf379b98aabee60cd29d"
+        },
+        {
+          "width": 32,
+          "height": 32,
+          "payloadBytes": 893,
+          "blockBytes": 1024,
+          "decodedBytes": 4096,
+          "decodedSHA256": "0b7a79290ef1c0ecc570f4d1963d53d13195e14d651cb9357be588104e6292a7"
+        },
+        {
+          "width": 16,
+          "height": 16,
+          "payloadBytes": 266,
+          "blockBytes": 256,
+          "decodedBytes": 1024,
+          "decodedSHA256": "b0a6aa1bb733cc35a6f0a2cae5a7e915b4884861ab10a4134e29957d2424ff5a"
+        },
+        {
+          "width": 8,
+          "height": 8,
+          "payloadBytes": 73,
+          "blockBytes": 64,
+          "decodedBytes": 256,
+          "decodedSHA256": "7678bff27b25c338a15ca2cb1107a37805c33a1a15ff2671f441df6443e56710"
+        },
+        {
+          "width": 4,
+          "height": 4,
+          "payloadBytes": 25,
+          "blockBytes": 16,
+          "decodedBytes": 64,
+          "decodedSHA256": "08024ff2e4f5a6fd9540bf1e9d93c3ea2fb0495485cb6348d5989afdc459ac3f"
+        },
+        {
+          "width": 2,
+          "height": 2,
+          "payloadBytes": 25,
+          "blockBytes": 16,
+          "decodedBytes": 16,
+          "decodedSHA256": "04ccb44ddfe9eeed630c65624c3a70d112734f6965c0de35b5aff7c4fc3a62d0"
+        },
+        {
+          "width": 1,
+          "height": 1,
+          "payloadBytes": 25,
+          "blockBytes": 16,
+          "decodedBytes": 4,
+          "decodedSHA256": "e0f16856fc991e249d29dfef083d472920e7cc4ebd496a6f0f70e4c6f7780fde"
+        }
+      ],
+      "astc4x4Bytes": 5592432,
+      "bc7Bytes": 5592432,
+      "rgba8MipBytes": 22369620,
+      "quality": {
+        "channels": "RGB",
+        "meanAbsoluteError8bit": [
+          0.0875,
+          0.083,
+          0.0804
+        ],
+        "exact": false,
+        "psnrDb": 55.871
+      },
+      "validated": true
+    }
+  ],
+  "totals": {
+    "rgba8MipBytes": 89478480,
+    "astc4x4Bytes": 22369728,
+    "bc7Bytes": 22369728
+  },
+  "nativeScope": "Block payloads after actual offline transcodes. No driver overhead.",
+  "qualityScope": "Top mip from UASTC decoded to RGBA8 vs source PNG. Errors use stored 8-bit channel values.",
+  "gltfValidator": {
+    "numErrors": 0,
+    "numWarnings": 8,
+    "numInfos": 5,
+    "numHints": 0,
+    "messages": [
+      {
+        "code": "UNSUPPORTED_EXTENSION",
+        "message": "Cannot validate an extension as it is not supported by the validator: 'KHR_texture_basisu'.",
+        "severity": 2,
+        "pointer": "/extensionsUsed/0"
+      },
+      {
+        "code": "VALUE_NOT_IN_LIST",
+        "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+        "severity": 1,
+        "pointer": "/images/0/mimeType"
+      },
+      {
+        "code": "VALUE_NOT_IN_LIST",
+        "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+        "severity": 1,
+        "pointer": "/images/1/mimeType"
+      },
+      {
+        "code": "VALUE_NOT_IN_LIST",
+        "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+        "severity": 1,
+        "pointer": "/images/2/mimeType"
+      },
+      {
+        "code": "VALUE_NOT_IN_LIST",
+        "message": "Invalid value 'image/ktx2'. Valid values are ('image/jpeg', 'image/png').",
+        "severity": 1,
+        "pointer": "/images/3/mimeType"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/images/0"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/images/1"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/images/2"
+      },
+      {
+        "code": "UNUSED_OBJECT",
+        "message": "This object may be unused.",
+        "severity": 2,
+        "pointer": "/images/3"
+      },
+      {
+        "code": "IMAGE_UNRECOGNIZED_FORMAT",
+        "message": "Image format not recognized.",
+        "severity": 1,
+        "pointer": "/images/0"
+      },
+      {
+        "code": "IMAGE_UNRECOGNIZED_FORMAT",
+        "message": "Image format not recognized.",
+        "severity": 1,
+        "pointer": "/images/1"
+      },
+      {
+        "code": "IMAGE_UNRECOGNIZED_FORMAT",
+        "message": "Image format not recognized.",
+        "severity": 1,
+        "pointer": "/images/2"
+      },
+      {
+        "code": "IMAGE_UNRECOGNIZED_FORMAT",
+        "message": "Image format not recognized.",
+        "severity": 1,
+        "pointer": "/images/3"
+      }
+    ],
+    "truncated": false
+  },
+  "browser": {
+    "engine": "9.40.0",
+    "uploads": [
+      {
+        "level": 0,
+        "format": 36492,
+        "width": 2048,
+        "height": 2048,
+        "codec": "BC7",
+        "transfer": "linear"
+      },
+      {
+        "level": 1,
+        "format": 36492,
+        "width": 1024,
+        "height": 1024,
+        "codec": "BC7",
+        "transfer": "linear"
+      },
+      {
+        "level": 2,
+        "format": 36492,
+        "width": 512,
+        "height": 512,
+        "codec": "BC7",
+        "transfer": "linear"
+      },
+      {
+        "level": 3,
+        "format": 36492,
+        "width": 256,
+        "height": 256,
+        "codec": "BC7",
+        "transfer": "linear"
+      },
+      {
+        "level": 4,
+        "format": 36492,
+        "width": 128,
+        "height": 128,
+        "codec": "BC7",
+        "transfer": "linear"
+      },
+      {
+        "level": 5,
+        "format": 36492,
+        "width": 64,
+        "height": 64,
+        "codec": "BC7",
+        "transfer": "linear"
+      },
+      {
+        "level": 6,
+        "format": 36492,
+        "width": 32,
+        "height": 32,
+        "codec": "BC7",
+        "transfer": "linear"
+      },
+      {
+        "level": 7,
+        "format": 36492,
+        "width": 16,
+        "height": 16,
+        "codec": "BC7",
+        "transfer": "linear"
+      },
+      {
+        "level": 8,
+        "format": 36492,
+        "width": 8,
+        "height": 8,
+        "codec": "BC7",
+        "transfer": "linear"
+      },
+      {
+        "level": 9,
+        "format": 36492,
+        "width": 4,
+        "height": 4,
+        "codec": "BC7",
+        "transfer": "linear"
+      },
+      {
+        "level": 10,
+        "format": 36492,
+        "width": 2,
+        "height": 2,
+        "codec": "BC7",
+        "transfer": "linear"
+      },
+      {
+        "level": 11,
+        "format": 36492,
+        "width": 1,
+        "height": 1,
+        "codec": "BC7",
+        "transfer": "linear"
+      },
+      {
+        "level": 0,
+        "format": 36492,
+        "width": 2048,
+        "height": 2048,
+        "codec": "BC7",
+        "transfer": "linear"
+      },
+      {
+        "level": 1,
+        "format": 36492,
+        "width": 1024,
+        "height": 1024,
+        "codec": "BC7",
+        "transfer": "linear"
+      },
+      {
+        "level": 2,
+        "format": 36492,
+        "width": 512,
+        "height": 512,
+        "codec": "BC7",
+        "transfer": "linear"
+      },
+      {
+        "level": 3,
+        "format": 36492,
+        "width": 256,
+        "height": 256,
+        "codec": "BC7",
+        "transfer": "linear"
+      },
+      {
+        "level": 4,
+        "format": 36492,
+        "width": 128,
+        "height": 128,
+        "codec": "BC7",
+        "transfer": "linear"
+      },
+      {
+        "level": 5,
+        "format": 36492,
+        "width": 64,
+        "height": 64,
+        "codec": "BC7",
+        "transfer": "linear"
+      },
+      {
+        "level": 6,
+        "format": 36492,
+        "width": 32,
+        "height": 32,
+        "codec": "BC7",
+        "transfer": "linear"
+      },
+      {
+        "level": 7,
+        "format": 36492,
+        "width": 16,
+        "height": 16,
+        "codec": "BC7",
+        "transfer": "linear"
+      },
+      {
+        "level": 8,
+        "format": 36492,
+        "width": 8,
+        "height": 8,
+        "codec": "BC7",
+        "transfer": "linear"
+      },
+      {
+        "level": 9,
+        "format": 36492,
+        "width": 4,
+        "height": 4,
+        "codec": "BC7",
+        "transfer": "linear"
+      },
+      {
+        "level": 10,
+        "format": 36492,
+        "width": 2,
+        "height": 2,
+        "codec": "BC7",
+        "transfer": "linear"
+      },
+      {
+        "level": 11,
+        "format": 36492,
+        "width": 1,
+        "height": 1,
+        "codec": "BC7",
+        "transfer": "linear"
+      },
+      {
+        "level": 0,
+        "format": 36493,
+        "width": 2048,
+        "height": 2048,
+        "codec": "BC7",
+        "transfer": "sRGB"
+      },
+      {
+        "level": 1,
+        "format": 36493,
+        "width": 1024,
+        "height": 1024,
+        "codec": "BC7",
+        "transfer": "sRGB"
+      },
+      {
+        "level": 2,
+        "format": 36493,
+        "width": 512,
+        "height": 512,
+        "codec": "BC7",
+        "transfer": "sRGB"
+      },
+      {
+        "level": 3,
+        "format": 36493,
+        "width": 256,
+        "height": 256,
+        "codec": "BC7",
+        "transfer": "sRGB"
+      },
+      {
+        "level": 4,
+        "format": 36493,
+        "width": 128,
+        "height": 128,
+        "codec": "BC7",
+        "transfer": "sRGB"
+      },
+      {
+        "level": 5,
+        "format": 36493,
+        "width": 64,
+        "height": 64,
+        "codec": "BC7",
+        "transfer": "sRGB"
+      },
+      {
+        "level": 6,
+        "format": 36493,
+        "width": 32,
+        "height": 32,
+        "codec": "BC7",
+        "transfer": "sRGB"
+      },
+      {
+        "level": 7,
+        "format": 36493,
+        "width": 16,
+        "height": 16,
+        "codec": "BC7",
+        "transfer": "sRGB"
+      },
+      {
+        "level": 8,
+        "format": 36493,
+        "width": 8,
+        "height": 8,
+        "codec": "BC7",
+        "transfer": "sRGB"
+      },
+      {
+        "level": 9,
+        "format": 36493,
+        "width": 4,
+        "height": 4,
+        "codec": "BC7",
+        "transfer": "sRGB"
+      },
+      {
+        "level": 10,
+        "format": 36493,
+        "width": 2,
+        "height": 2,
+        "codec": "BC7",
+        "transfer": "sRGB"
+      },
+      {
+        "level": 11,
+        "format": 36493,
+        "width": 1,
+        "height": 1,
+        "codec": "BC7",
+        "transfer": "sRGB"
+      },
+      {
+        "level": 0,
+        "format": 36493,
+        "width": 2048,
+        "height": 2048,
+        "codec": "BC7",
+        "transfer": "sRGB"
+      },
+      {
+        "level": 1,
+        "format": 36493,
+        "width": 1024,
+        "height": 1024,
+        "codec": "BC7",
+        "transfer": "sRGB"
+      },
+      {
+        "level": 2,
+        "format": 36493,
+        "width": 512,
+        "height": 512,
+        "codec": "BC7",
+        "transfer": "sRGB"
+      },
+      {
+        "level": 3,
+        "format": 36493,
+        "width": 256,
+        "height": 256,
+        "codec": "BC7",
+        "transfer": "sRGB"
+      },
+      {
+        "level": 4,
+        "format": 36493,
+        "width": 128,
+        "height": 128,
+        "codec": "BC7",
+        "transfer": "sRGB"
+      },
+      {
+        "level": 5,
+        "format": 36493,
+        "width": 64,
+        "height": 64,
+        "codec": "BC7",
+        "transfer": "sRGB"
+      },
+      {
+        "level": 6,
+        "format": 36493,
+        "width": 32,
+        "height": 32,
+        "codec": "BC7",
+        "transfer": "sRGB"
+      },
+      {
+        "level": 7,
+        "format": 36493,
+        "width": 16,
+        "height": 16,
+        "codec": "BC7",
+        "transfer": "sRGB"
+      },
+      {
+        "level": 8,
+        "format": 36493,
+        "width": 8,
+        "height": 8,
+        "codec": "BC7",
+        "transfer": "sRGB"
+      },
+      {
+        "level": 9,
+        "format": 36493,
+        "width": 4,
+        "height": 4,
+        "codec": "BC7",
+        "transfer": "sRGB"
+      },
+      {
+        "level": 10,
+        "format": 36493,
+        "width": 2,
+        "height": 2,
+        "codec": "BC7",
+        "transfer": "sRGB"
+      },
+      {
+        "level": 11,
+        "format": 36493,
+        "width": 1,
+        "height": 1,
+        "codec": "BC7",
+        "transfer": "sRGB"
+      }
+    ],
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3070 Laptop GPU (0x000024DD) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "compressedFormats": [
+      36492,
+      36493,
+      36494,
+      36495,
+      33776,
+      33777,
+      33778,
+      33779,
+      35916,
+      35917,
+      35918,
+      35919
+    ],
+    "error": 0,
+    "lost": false,
+    "browser": "brave.exe",
+    "version": "159.0.8154.113",
+    "verified": true,
+    "uploadCount": 48,
+    "scope": "Headless desktop WebGL2 import and compressed uploads only"
+  }
+}

@@ -11,7 +11,7 @@ HERE=Path(__file__).resolve().parent
 ROOT=HERE.parent
 sys.path.insert(0,str(ROOT))
 import kit
-from portable import texture_budget, panel, receipt
+from portable import texture_budget, panel, receipt, material_policy
 
 CRITERIA=('identity','construction','wear','game')
 SPANS=(640,304,142)
@@ -65,17 +65,18 @@ def blender(script,log,*args):
              '--disable-autoexec','--threads','6','--python-exit-code','1','--python',HERE/script,'--',*args],log)
 
 
-def build(job,run,profile=False,wear=False,fit=False):
+def build(job,run,profile=False,wear=False,fit=False,normal_map='on'):
     d=validate(job)
     run.mkdir(exist_ok=False,parents=True)
     kit.save(run/'Source.json',dict(design=kit.sha(job/'Design.json'),guide=kit.sha(job/'Guide.md'),
-             generator=kit.sha(HERE/'make_target.py'),spans=SPANS))
+             generator=kit.sha(HERE/'make_target.py'),spans=SPANS,normalMap=normal_map))
     if wear or fit:
         blender('service.py',run/'Build.log',job,run,*(['--wear'] if wear else []),*(['--fit'] if fit else []))
     else:
         blender('make_target.py',run/'Build.log',job,run)
     sizes=texture_budget.sizes(SPANS,len(d['parts']),any(p[3]=='ink' for p in d['parts']))
     cmd=[sys.executable,'-B',HERE/'deliver.py',run/'Master.blend',run/'Delivery','--adaptive',*SPANS[1:],
+         '--normal-map',normal_map,
          '--size',sizes[0],'--atlas-sizes',*sizes,'--width',544,'--aspect',1.12,'--ev',-.55,'--samples',3,
          '--require-parts',*d['critical'],'--decals','auto']
     if profile:cmd.append('--profile')
@@ -95,6 +96,9 @@ def inspect(job,run):
     path=run/'Delivery'
     delivery=kit.read(path/'Delivery.json')
     export=kit.read(path/'Game/Export.json')
+    if (delivery.get('normalMap') != export.get('normalMap') or
+            stamp.exists() and records.get('normalMap') != export.get('normalMap')):
+        raise ValueError('Changed normal-map policy')
     if kit.sha(run/'Master.blend')!=delivery['master'] or delivery['master']!=export['source_sha256']:
         raise ValueError('Mismatched master')
     gates=[]
@@ -167,9 +171,12 @@ def main():
     p.add_argument('--card',type=Path)
     p.add_argument('--rule')
     p.add_argument('--profile',action='store_true')
+    p.add_argument('--normal-map',choices=material_policy.MODES)
     p.add_argument('--wear',action='store_true')
     p.add_argument('--fit',action='store_true')
     a=p.parse_args()
+    if a.normal_map and a.action!='build':
+        p.error('--normal-map applies to build only')
     job=a.job.resolve()
     run=job/a.run
     if run.resolve().parent!=job:p.error('Use a new child folder')
@@ -178,7 +185,7 @@ def main():
         if not a.name:p.error('--name required')
         issue(job,a.name,ledger)
         return
-    if a.action=='build':record=build(job,run,a.profile,a.wear,a.fit)
+    if a.action=='build':record=build(job,run,a.profile,a.wear,a.fit,a.normal_map or 'on')
     elif a.action=='inspect':record=inspect(job,run)
     else:record=close(job,run,a.card or job/'Critic.json',a.rule,ledger)
     if a.action!='close':

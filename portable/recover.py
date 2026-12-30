@@ -35,6 +35,9 @@ def audit(run):
     result=dict(master=master,levels=levels,warnings=exp['warnings'],desktop={},timing='unmeasured',
         gameViews=views,adaptive=exp['adaptive'],decalTransfers=exp['decalTransfers'],requiredParts=parts,
         decalSkipped=exp['decalSkipped'],checksFailed=errors,recovered=True)
+    if 'normalMap' in exp:
+        deliver.material_policy.check_mode(exp,exp['normalMap'],[])
+        result.update(normalMap=exp['normalMap'],normalGeometry=exp['normalGeometry'])
     kit.save(out/'Delivery.json',result)
     if errors:raise ValueError('Review '+str(errors))
 

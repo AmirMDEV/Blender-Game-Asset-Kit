@@ -8,6 +8,7 @@ import sys
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 import kit
+from portable import material_policy
 from budgets import run, VALIDATE
 from decisions import decide
 
@@ -38,6 +39,8 @@ def inspect_level(out, deps, level):
     kit.save(out / (path.stem+'-validator.json'),report)
     issues = report['issues']
     summary = {key: level[key] for key in ('file','sha256','triangles','vertices','bytes')}
+    if 'channels' in level:
+        summary['materialCheck'] = material_policy.readback(path,level)
     summary.update(validationErrors=issues['numErrors'],validationWarnings=issues['numWarnings'],
                    truncated=issues['truncated'])
     qa = out / (path.stem+'-uv.json')
@@ -67,6 +70,7 @@ def main():
     parser.add_argument('master',type=Path)
     parser.add_argument('out',type=Path)
     parser.add_argument('--size',type=int,default=2048)
+    parser.add_argument('--normal-map',choices=material_policy.MODES,default='on')
     parser.add_argument('--atlas-sizes',type=int,nargs=3)
     parser.add_argument('--ratios',type=float,nargs=2,default=[1,1])
     parser.add_argument('--aspect',type=float,default=1.72)
@@ -106,12 +110,18 @@ def main():
     out.mkdir(parents=True,exist_ok=False)
     game = out / 'Game'
     kit.run([*blender,ROOT/'portable/export_game.py','--',master,game,'--size',args.size,
+             '--normal-map',args.normal_map,
              *(['--atlas-sizes',*args.atlas_sizes] if args.atlas_sizes else []),
              *(['--decals',args.decals] if args.decals else []),
              '--ratios',*args.ratios,*(['--bake-parts',*names] if names else []),
              *(['--adaptive',*args.adaptive] if args.adaptive else []),
              *(['--protect-parts',*args.protect_parts] if args.protect_parts else [])],out/'Export.log')
     export = kit.read(game/'Export.json')
+    material_policy.check_mode(export,args.normal_map,names)
+    if args.normal_map == 'off':
+        if names:
+            material_policy.check_geometry(game,export['levels'],names)
+        names = []
     decals=export.get('decalTransfers',[])
     check_retained(export['levels'],args.require_parts,decals)
     transfers=export.get('normalTransfers',[])
@@ -131,7 +141,8 @@ def main():
     kit.run([*blender,ROOT/'portable/studio.py','--',master,out/'Review','--game',game,
              '--front',args.front,'--ev',args.ev, *(['--product'] if args.product else []),
              '--samples',args.samples,'--width',args.width,'--aspect',args.aspect],out/'Review.log')
-    report = dict(master=kit.sha(master),warnings=export['warnings'],levels=[],desktop={})
+    report = dict(master=kit.sha(master),warnings=export['warnings'],levels=[],desktop={},
+                  normalMap=args.normal_map,normalGeometry=export['normalGeometry'])
     report['gameViews']={p.stem:kit.sha(p) for p in sorted((out/'Review').glob('*.png'))}
     if args.decals:
         report.update(decalTransfers=decals,decalSkipped=export.get('decalSkipped',[]))

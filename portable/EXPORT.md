@@ -1,5 +1,28 @@
 # Export a rigid prop
 
+## Choose the material maps
+
+Export with `--normal-map on` (the default) for a tangent-space, +Y normal map on each level. A smooth material can legitimately produce a neutral normal. Every mode keeps mesh normals, base colour and the packed roughness (green) and metallic (blue) channels. Data maps use Non-Color. Red marks bake coverage and carries no ambient occlusion.
+
+If the user requests no normal map, pass `--normal-map off`. This omits the texture and its glTF binding. The exporter keeps the full mesh for grips named by the approved proposal or `--bake-parts`, checks their triangle counts at every distance and records them in `normalGeometry`. Expect higher triangle counts. Fine shader-only bumps disappear. The source master remains unchanged.
+
+Use `--normal-map auto` to bake normals only for an atlas with linked normal inputs or projected grips. This matches the earlier selection rule.
+
+The same option works on `export_game.py`, `deliver.py`, `luna.py export` and `target.py build`. For `produce.py`, set `"normalMap": "off"` in the production card or pass the same override at build, review and verify.
+
+```sh
+python portable/deliver.py job/Master.blend job/NoNormals --normal-map off
+python portable/luna.py export job --normal-map off
+```
+
+Choose one route and a fresh destination. The second command expects a submitted target-only job without a Delivery folder.
+
+## Check the bake
+
+Each level in `Game/Export.json` records `channels` and `bakeChecks`. The exporter samples pixel centres inside UV triangles. It checks finite channel values, red coverage in the packed data and the direction and length of tangent normals. On a failed bake it tries once more on a fresh image at four Cycles samples. A retry of an isolated grip projection also increases the cage and ray reach by 25%. A second failure stops export. Check warnings and the attempt counts before approving the result.
+
+The exporter checks glTF texture bindings, factors, dimensions and tangents. Full delivery also decodes the embedded PNGs and samples them again using each exported mesh. See `materialCheck` in `Delivery.json`. A sampled check can miss a local seam, a subpixel face or a valid but unintended uniform finish. Inspect all three levels under grazing light. Treat partial output without a completed report as failed.
+
 ## Complete delivery
 
 For measured distance switches, run `python portable/deliver.py job/Master.blend job/Delivery --adaptive 420 190 --require-parts Logo Key --protect-parts Socket --profile` with the actual spans and object names. See [adaptive geometry](ADAPTIVE.md). Required parts must survive the distance tags. Protection keeps a part's section unchanged if present. Do both for a fit-critical socket. Use `--aspect 1` for square proof and delivery frames. All commands use fresh output folders.
@@ -8,7 +31,7 @@ Supply `--game job/Delivery/Review` during [review preparation](GRADE.md) and re
 
 New drawings follow [the treatment rules](DETAIL.md). Run `python portable/deliver.py Issued/Master.blend Delivery --proposal Issued/Proposal.json --ratios .68 .4 --profile`. An adjacent decision receipt is also detected automatically. Changing the master, recipe, drawing, choices or inspection invalidates that receipt. A legacy master without a decision receipt can request explicit, named transfers with `--bake-parts Grip Ratchet`.
 
-For approved diamond grips Cycles casts from the smooth proxy to one matching high mesh at a time. The close version retains the original geometry. The other two versions use a second atlas with the projected tangent normals. The cap stays flat. This trades an additional atlas for fewer vertices. Measure actual texture bytes and residency, particularly if two distances may appear together. Run `python tests/check_bake.py Delivery/Game` and inspect the gloss at grazing angles. A unique triangle count, a nonempty file or a picture of the normal map alone cannot establish a good transfer.
+With normal maps enabled, Cycles projects each approved diamond grip from one matching high mesh to a smooth proxy. The close version retains the original geometry. The other two versions use projected tangent normals. The cap stays flat. This trades an additional atlas for fewer vertices. Measure actual texture bytes and residency, particularly if two distances may appear together. Run `python tests/check_bake.py Delivery/Game` and inspect the gloss at grazing angles. A unique triangle count, a nonempty file or a picture of the normal map alone cannot establish a good transfer.
 
 From the kit root use the Python environment in the [installation guide](../README.md#install). Set `BLENDER_EXE` and `RELAY_BROWSER` or use the documented defaults.
 

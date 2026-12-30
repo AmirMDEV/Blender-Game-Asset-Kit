@@ -11,7 +11,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parent
 sys.path.insert(0, str(ROOT))
 import kit
-from portable import target, receipt
+from portable import target, receipt, material_policy
 
 
 def check(condition, message):
@@ -144,9 +144,10 @@ def sealed(job):
     return dest,d,e
 
 
-def export(job):
+def export(job,normal_map='on'):
     dest,d,_=sealed(job)
     kit.run([sys.executable,'-B',HERE/'deliver.py',dest/'Master.blend',job/'Delivery',
+             '--normal-map',normal_map,
              '--adaptive',320,150,'--size',2048,'--atlas-sizes',2048,1024,512,
              '--width',1280,'--aspect',1.15,'--ev',-.35,'--samples',10,'--product',
              '--require-parts',*d['critical'],'--decals','auto'],job/'Convert.log')
@@ -158,6 +159,7 @@ def inspect(job):
     out=job/'Delivery'
     records=kit.read(out/'Delivery.json')
     game=kit.read(out/'Game/Export.json')
+    check(records.get('normalMap')==game.get('normalMap'),'Different normal-map policy')
     check(kit.sha(dest/'Master.blend')==records['master']==game['source_sha256'],'Incorrect master')
     check(len(records['levels'])==len(game['levels'])==3 and not records['checksFailed'],'Incomplete delivery')
     receipt.retained(out,game,d['critical'],[])
@@ -186,10 +188,15 @@ if __name__=='__main__':
     p.add_argument('action',choices=('issue','draft','submit','export','inspect'))
     p.add_argument('job',type=Path)
     p.add_argument('name',nargs='?')
+    p.add_argument('--normal-map',choices=material_policy.MODES)
     a=p.parse_args()
+    if a.normal_map and a.action!='export':
+        p.error('--normal-map applies to export only')
     folder=a.job.resolve()
     if a.action=='issue':
         issue(folder,a.name)
+    elif a.action=='export':
+        export(folder,a.normal_map or 'on')
     else:
         if a.action in ('draft','submit'):
             check(not (folder/'Submitted.json').exists(),'Already submitted')

@@ -8,7 +8,7 @@ import sys
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
 import kit
-from portable import grade, receipt, wear_check, plan
+from portable import grade, receipt, wear_check, plan, material_policy
 
 
 def validate_job(job):
@@ -36,6 +36,8 @@ def validate_job(job):
 
 
 def deliver(job,output,config,profile):
+    if config.get('normalMap','on') not in material_policy.MODES:
+        raise ValueError('Invalid normalMap in production card')
     card=validate_job(job)
     if card['triangles']>config['maxTriangles']:
         raise ValueError('Near mesh exceeded the assigned budget')
@@ -47,6 +49,7 @@ def deliver(job,output,config,profile):
     if not worn['visible']:
         raise ValueError('Insufficient visibility at a named wear region')
     cmd=[sys.executable,'-B',ROOT/'portable/deliver.py',job/'Master.blend',target,
+         '--normal-map',config.get('normalMap','on'),
          '--proposal',job/'Proposal.json','--width',config['width'],'--aspect',config['aspect'],
          '--samples',config['samples'],'--front',config['front'],'--size',config['atlas'],
          '--adaptive',*config['switchPx'],'--require-parts',*config['required'],'--decals','auto',
@@ -83,9 +86,12 @@ def verify(job,output,config,profile):
         raise ValueError('Different studio settings for master and delivery')
     report=kit.read(d/'Delivery.json')
     exp=kit.read(d/'Game/Export.json')
+    protected = list(dict.fromkeys(config.get('preserve',[])+exp.get('normalGeometry',[])))
+    if ('normalMap' in config or 'normalMap' in exp) and exp.get('normalMap')!=config.get('normalMap','on'):
+        raise ValueError('Delivery normal maps differ from the production card')
     if (report['requiredParts']!=config['required'] or exp['atlas_size']!=config['atlas']
         or [a['pixels'] for a in exp['adaptive']]!=config['switchPx']
-        or any(a['protected']!=config.get('preserve',[]) for a in exp['adaptive'])
+        or any(a['protected']!=protected for a in exp['adaptive'])
         or card['triangles']>config['maxTriangles']):
         raise ValueError('Delivery does not match the assigned budget or layout')
     for level in (1,2):
@@ -117,12 +123,15 @@ if __name__=='__main__':
     p.add_argument('output',type=Path)
     p.add_argument('policy',type=Path)
     p.add_argument('--profile',action='store_true')
+    p.add_argument('--normal-map',choices=material_policy.MODES)
     p.add_argument('--baseline',type=Path)
     p.add_argument('--other',type=Path)
     p.add_argument('--maker')
     a=p.parse_args()
     job,output=a.job.resolve(),a.output.resolve()
     config=json.loads(a.policy.read_bytes())
+    if a.normal_map:
+        config['normalMap']=a.normal_map
     if a.stage=='build':
         sys.exit(deliver(job,output,config,a.profile))
     if a.stage=='review':

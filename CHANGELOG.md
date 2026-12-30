@@ -1,5 +1,12 @@
 # Changes
 
+## 1.8.0 · PBR and lighter meshes
+
+- Added an offline PBR viewer, normal switch, LOD comparison slider and map grids.
+- Added normal-map policy, bake validation, automatic retry and a geometry fallback for named grips.
+- Compared two baked props against their original game meshes. Published the [measurements](docs/relief/README.md) and separate model packs.
+- Added a compact UV audit summary and a reproducible token comparison.
+
 ## 1.7.0 · Interactive gallery
 
 - Added offline 3D, UV maps and three levels of detail for every gallery entry.

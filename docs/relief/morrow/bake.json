@@ -1,0 +1,39 @@
+{
+  "source": {
+    "sha256": "118ce30eaa2b9f366c3071ade730338aa5c2dd9216e2b2f04d63779c119447ea",
+    "triangles": 27392,
+    "vertices": 55195,
+    "bytes": 8114464
+  },
+  "reduced": {
+    "file": "LOD0.glb",
+    "triangles": 25856,
+    "vertices": 48363,
+    "bytes": 6366304,
+    "sha256": "372d80cdc9c204dbfb78b34c8c0d4d4b2118c78f03530b80089bd84725c0e494"
+  },
+  "transfer": {
+    "gripTexels": 44002,
+    "missingGripSamples": 0,
+    "normalErrorDegreesP99": 0.3053,
+    "correctedBackFacing": 0,
+    "subpixelFaces": 0
+  },
+  "grips": [
+    {
+      "before": 1728,
+      "after": 576,
+      "reliefMM": 0.0744,
+      "pixelsPerMetre": 10367,
+      "tiles": 2
+    },
+    {
+      "before": 768,
+      "after": 384,
+      "reliefMM": 0.0682,
+      "pixelsPerMetre": 10367,
+      "tiles": 2
+    }
+  ],
+  "repacked": false
+}

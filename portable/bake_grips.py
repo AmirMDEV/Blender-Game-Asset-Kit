@@ -79,12 +79,15 @@ def transfer(ob, records, image, uv, part_id, margin):
         high.select_set(True)
         low.select_set(True)
         bpy.context.view_layer.objects.active = low
-        status = bpy.ops.object.bake(type='NORMAL', normal_space='TANGENT', uv_layer=uv,
-                                    use_clear=False, margin_type='EXTEND', margin=margin,
-                                    use_selected_to_active=True, use_cage=True,
-                                    cage_extrusion=record['extrusionUnits'],
-                                    max_ray_distance=record['maxRayUnits'])
-        bpy.data.objects.remove(low, do_unlink=True)
+        try:
+            status = bpy.ops.object.bake(type='NORMAL', normal_space='TANGENT', uv_layer=uv,
+                                        normal_r='POS_X', normal_g='POS_Y', normal_b='POS_Z',
+                                        use_clear=False, margin_type='EXTEND', margin=margin,
+                                        use_selected_to_active=True, use_cage=True,
+                                        cage_extrusion=record['extrusionUnits'],
+                                        max_ray_distance=record['maxRayUnits'])
+        finally:
+            bpy.data.objects.remove(low, do_unlink=True)
         after = np.empty_like(pixels)
         image.pixels.foreach_get(after)
         xy = after.reshape(-1,4)[:,:2]

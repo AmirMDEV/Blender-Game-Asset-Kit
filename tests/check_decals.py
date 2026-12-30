@@ -30,13 +30,14 @@ def textures(path):
     return texture('baseColorTexture'), texture('metallicRoughnessTexture')
 
 
-def check_texture(path, transfer, near):
+def check_texture(path, parts, stamped):
     pos, uv, _, _, triangles, _, sha = surface_audit.load(path)
     groups = kit.read(path.with_suffix('.groups.json'))
     assert sha == groups['sha256']
     ids = np.array(groups['groups'])
-    assert (ids == transfer['markIndex']).sum() == (transfer['removedTriangles'] if near else 0)
-    host = triangles[ids == transfer['hostIndex']]
+    for mark, count in [('Patch',12), ('Side',44)]:
+        assert (ids == parts.index(mark)).sum() == (0 if stamped else count)
+    host = triangles[ids == parts.index('Receiver')]
     assert len(host) == 12
     base, data = textures(path)
     # glTF +Z is Blender -Y. Probe the middle of the patch, outside its edge,
@@ -48,7 +49,7 @@ def check_texture(path, transfer, near):
             w = np.linalg.solve(np.vstack((pos[face,:2].T*1000,np.ones(3))),[x,0,1])
             if w.min() >= -1e-6:
                 i,j = ((w @ uv[face])*base.shape[0]).astype(int)
-                if not near and x==0 and z==10:
+                if stamped and x==0 and z==10:
                     assert base[j,i,0]>210 and data[j,i,1]<60 and data[j,i,2]>250
                 else:
                     assert base[j,i,0]<50 and data[j,i,1]>195 and data[j,i,2]<5
@@ -69,27 +70,40 @@ def test():
         assert 'decalTransfers' not in original
         assert all({'Patch','Side'}<=set(r['parts']) for r in original['levels'])
         assert 'Square head' not in original['levels'][2]['parts']
-        for name, options in [('shared',()),('rebuilt',('--adaptive',420,190))]:
+        # Adaptive exports defer persistent type until LOD2. At a far span of
+        # 190 px these marks remain legible geometry. At 12 px both can stamp.
+        cases = [('shared',(),{1,2}), ('landmarks',('--adaptive',420,190),set()),
+                 ('rebuilt',('--adaptive',420,12),{2})]
+        marks = {'Patch','Side'}
+        for name, options, stamped_levels in cases:
             folder = root/name
             run_blender('portable/export_game.py',master,folder,'--size',512,'--decals','auto',*options)
             report = kit.read(folder/'Export.json')
             assert before == kit.sha(master) == report['source_sha256']
             assert report['levels'][0]['sha256']==original['levels'][0]['sha256']
+            parts = report['levels'][0]['parts']
             for level, row in enumerate(report['levels']):
                 records = [r for r in report['decalTransfers'] if r['level']==level]
-                skips = [r['mark'] for r in report['decalSkipped'] if r['level']==level]
-                assert set(skips)==(expected if level else set()) | ({'Square head'} if level==2 else set())
+                skips = {r['mark']:r for r in report['decalSkipped'] if r['level']==level}
+                rejected = expected if level==2 or (level==1 and name=='shared') else set()
+                if level==2:
+                    rejected = rejected | {'Square head'}
+                    if name=='landmarks':
+                        rejected |= marks
+                        assert all(skips[m]['retainedGeometry'] and
+                                   skips[m]['reason']=='landmark lettering kept sharp as geometry' for m in marks)
+                assert set(skips)==rejected
                 assert 'Square head' in row['parts']
                 assert expected.union({'Untagged','Receiver','Neighbor'}) <= set(row['parts'])
-                if level:
-                    assert {r['mark'] for r in records}=={'Patch','Side'}
+                if level in stamped_levels:
+                    assert {r['mark'] for r in records}==marks
                     assert all(r['host']=='Receiver' and r['changedTexels']>=8 and
+                               r['markIndex']==parts.index(r['mark']) and r['hostIndex']==parts.index('Receiver') and
                                r['mark'] not in row['parts'] for r in records)
                     assert sum(r['removedTriangles'] for r in records)==report['levels'][0]['triangles']-row['triangles']
                 else:
-                    assert not records and {'Patch','Side'}<=set(row['parts'])
-                patch = next(r for r in report['decalTransfers'] if r['mark']=='Patch' and r['level']==max(1,level))
-                check_texture(folder/row['file'], patch, level==0)
+                    assert not records and marks<=set(row['parts'])
+                check_texture(folder/row['file'], parts, level in stamped_levels)
             print(name, [r['triangles'] for r in report['levels']], 'PBR, isolation, 6 rejection cases passed')
 
 

@@ -1,45 +1,121 @@
-/* Offline inspection. Only the selected model and LOD enter GPU memory. */
+/* Offline inspection. The GPU holds only the displayed mesh or comparison pair. */
 'use strict';
 (function(){
 const $=id=>document.getElementById(id);
-const canvas=$('orbit'), atlas=$('uv'), stage=$('stage'), root='docs/inspect/';
+const canvas=$('orbit'), atlas=$('uv'), stage=$('stage'), split=$('split'), root='docs/inspect/';
 const mode=()=>stage.dataset.mode;
-let job, lod=0, version=0, active, gl, program, buffer, texture, total=0;
-let yaw=.54, pitch=.33, zoom=1, panX=0, panY=0, magnify=1, spin=false, edges=false, frame=0;
 const clamp=(x,a,b)=>Math.min(b,Math.max(a,x));
+const pressed=(el,on)=>el.setAttribute('aria-pressed',String(on));
+const meshes=new Map();
+let job, lod=0, version=0, gl, program, uniforms, active=[], comparing=false, cut=50;
+let yaw=.54, pitch=.33, zoom=1, panX=0, panY=0, magnify=1, spin=false, edges=false, normals=true, frame=0;
+let map='uv';
 const vertex=`#version 300 es
 layout(location=0) in vec3 position;
 layout(location=1) in vec3 normal;
 layout(location=2) in vec3 colour;
+layout(location=3) in vec4 tangent;
 uniform mat3 rotation;
+uniform vec3 centre;
+uniform float gain;
 uniform vec2 scale;
-out vec3 N;
-out vec3 C;
-out vec3 bary;
+out vec3 N, C, P, bary;
+out vec4 T;
 void main(){
-  vec3 p=rotation*position;
-  N=rotation*normal; C=colour;
+  P=rotation*((position-centre)*gain);
+  N=rotation*normal;
+  T=vec4(rotation*tangent.xyz,tangent.w);
+  C=colour;
   bary=vec3(gl_VertexID%3==0,gl_VertexID%3==1,gl_VertexID%3==2);
-  gl_Position=vec4(p.xy*scale,-p.z*.46,1.);
+  gl_Position=vec4(P.xy*scale,-P.z*.46,1.-P.z/5.);
 }`;
 const fragment=`#version 300 es
 precision highp float;
-in vec3 N;
-in vec3 C;
-in vec3 bary;
-uniform sampler2D paint;
-uniform bool textured;
-uniform bool edges;
+in vec3 N, C, P, bary;
+in vec4 T;
+uniform sampler2D paint, orm, normalMap, emission;
+uniform bool textured, edges, useNormal, useAO;
+uniform float normalScale;
+uniform vec2 factors;
 out vec4 outColour;
+const float PI=3.14159265;
+vec3 fresnel(vec3 f0,float cosine){
+  return f0+(1.-f0)*pow(1.-clamp(cosine,0.,1.),5.);
+}
+
+// Cook-Torrance BRDF with GGX distribution and height-correlated Smith visibility.
+vec3 direct(vec3 n,vec3 v,vec3 l,vec3 f0,vec3 diffuse,float rough){
+  vec3 h=normalize(v+l);
+  float nl=max(dot(n,l),0.),nv=max(dot(n,v),.001),nh=max(dot(n,h),0.);
+  float a2=rough*rough*rough*rough;
+  float d=nh*nh*(a2-1.)+1.;
+  float D=a2/(PI*d*d);
+  float visibility=.5/max(nl*sqrt(nv*nv*(1.-a2)+a2)+nv*sqrt(nl*nl*(1.-a2)+a2),.0001);
+  vec3 F=fresnel(f0,dot(v,h));
+  return ((1.-F)*diffuse/PI+F*D*visibility)*nl;
+}
+
+// An analytic studio environment. Broaden the reflected panels with roughness
+// while reducing their peak radiance in proportion to the enlarged footprint.
+float panel(vec3 ray,vec3 axis,vec2 size,float blur){
+  vec3 right=normalize(cross(vec3(0,1,0),axis));
+  float facing=dot(ray,axis);
+  vec2 uv=abs(vec2(dot(ray,right),dot(ray,cross(axis,right))))/max(.001,facing);
+  vec2 extent=sqrt(size*size+blur*blur);
+  vec2 box=1.-smoothstep(extent-blur,extent+blur,uv);
+  return box.x*box.y*size.x*size.y/(extent.x*extent.y)*smoothstep(0.,.3,facing);
+}
+vec3 studio(vec3 r,float rough){
+  float blur=.015+rough*rough*1.7;
+  vec3 wall=mix(vec3(.12,.11,.10),vec3(.52,.57,.65),smoothstep(-.25,.9,r.y));
+  wall*=1.-.72*exp(-abs(r.y+.12)/(.07+blur));
+  wall+=vec3(6.8,6.5,6.)*panel(r,normalize(vec3(-.85,.75,.6)),vec2(.52,.32),blur);
+  wall+=vec3(4.2,4.6,5.2)*panel(r,normalize(vec3(.88,.22,-.54)),vec2(.14,.92),blur);
+  wall+=vec3(3.7)*panel(r,normalize(vec3(.1,1.,-.7)),vec2(.98,.24),blur);
+  wall+=vec3(1.4)*panel(r,normalize(vec3(-.65,-.09,-1.)),vec2(.23,.78),blur);
+  return wall;
+}
+vec3 material(vec3 n){
+  vec3 v=normalize(vec3(0.,0.,5.)-P);
+  if(useNormal){
+    vec3 t=T.xyz-n*dot(n,T.xyz);
+    vec3 detail=texture(normalMap,C.xy).xyz*2.-1.;
+    if(dot(t,t)>.0001){
+      t=normalize(t);
+      vec3 b=cross(n,t)*sign(T.w);
+      n=normalize(mat3(t,b,n)*vec3(detail.xy*normalScale,detail.z));
+    }
+  }
+  vec3 base=texture(paint,C.xy).rgb;
+  vec3 packedMap=texture(orm,C.xy).rgb;
+  float ao=useAO?packedMap.r:1.;
+  float rough=clamp(packedMap.g*factors.x,.065,1.);
+  float metal=clamp(packedMap.b*factors.y,0.,1.);
+  vec3 f0=mix(vec3(.04),base,metal);
+  vec3 diffuse=base*(1.-metal);
+  vec3 lit=vec3(2.8,2.65,2.45)*direct(n,v,normalize(vec3(-.62,.81,.67)),f0,diffuse,rough);
+  lit+=vec3(.64,.74,.89)*direct(n,v,normalize(vec3(.9,.23,.54)),f0,diffuse,rough);
+  lit+=vec3(1.55,1.62,1.75)*direct(n,v,normalize(vec3(.32,.65,-.94)),f0,diffuse,rough);
+  float grazing=pow(1.-clamp(dot(n,v),0.,1.),5.);
+  vec3 F=mix(f0,max(vec3(1.-rough),f0),grazing);
+  vec3 irradiance=mix(vec3(.20,.19,.18),vec3(.61,.66,.74),.5+.5*n.y);
+  vec3 reflected=studio(reflect(-v,n),rough);
+  lit+=ao*((1.-F)*diffuse*irradiance+F*reflected*(1.-.42*rough));
+  lit+=texture(emission,C.xy).rgb;
+  // A soft shoulder keeps bright metal highlights visible above diffuse white.
+  float peak=max(lit.r,max(lit.g,lit.b));
+  if(peak>.55)lit*=(1.-.45*.45/(peak-.1))/peak;
+  return mix(12.92*lit,1.055*pow(lit,vec3(1./2.4))-.055,step(vec3(.0031308),lit));
+}
 void main(){
   vec3 n=normalize(N);
-  vec3 base=textured?texture(paint,C.xy).rgb:C;
-  vec3 light=normalize(vec3(-.54,.78,.65));
-  float key=max(0.,dot(n,light));
-  float fill=max(0.,dot(n,normalize(vec3(.85,.42,.25))));
-  float rim=pow(1.-abs(n.z),3.);
-  float reflection=pow(max(0.,dot(n,normalize(light+vec3(0,0,1)))),36.);
-  vec3 shaded=base*(.58+.49*key+.19*fill+.08*n.y)+vec3(.06,.07,.08)*rim+.105*reflection;
+  vec3 shaded;
+  if(textured)shaded=material(n);
+  else{
+    float key=max(0.,dot(n,normalize(vec3(-.54,.78,.65))));
+    float fill=max(0.,dot(n,normalize(vec3(.85,.42,.25))));
+    shaded=C*(.58+.49*key+.19*fill+.08*n.y);
+  }
   if(edges){
     vec3 d=smoothstep(vec3(0.),fwidth(bary)*.82,bary);
     shaded=mix(vec3(.86),shaded*.52,min(d.x,min(d.y,d.z)));
@@ -49,7 +125,7 @@ void main(){
 
 function init(){
   gl=canvas.getContext('webgl2',{alpha:false,antialias:true});
-  if(!gl)throw Error('3D needs WebGL 2. The UV map and still views are available.');
+  if(!gl)throw Error('3D needs WebGL 2. Maps and still views are available.');
   const compile=(type,src)=>{
     const s=gl.createShader(type);gl.shaderSource(s,src);gl.compileShader(s);
     if(!gl.getShaderParameter(s,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(s));
@@ -59,18 +135,19 @@ function init(){
   compile(gl.VERTEX_SHADER,vertex);compile(gl.FRAGMENT_SHADER,fragment);gl.linkProgram(program);
   if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(program));
   gl.useProgram(program);
-  buffer=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,buffer);
-  for(let i=0;i<3;i++){
-    gl.enableVertexAttribArray(i);
-    gl.vertexAttribPointer(i,3,gl.FLOAT,false,36,i*12);
+  uniforms={};
+  for(let i=0;i<gl.getProgramParameter(program,gl.ACTIVE_UNIFORMS);i++){
+    const name=gl.getActiveUniform(program,i).name;
+    uniforms[name]=gl.getUniformLocation(program,name);
   }
-  texture=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,texture);
-  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);
-  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+  ['paint','orm','normalMap','emission'].forEach((name,unit)=>gl.uniform1i(uniforms[name],unit));
+  gl.pixelStorei(gl.UNPACK_COLORSPACE_CONVERSION_WEBGL,gl.NONE);
   gl.enable(gl.DEPTH_TEST);gl.clearColor(.145,.145,.145,1);
 }
 
 function render(){
+  const percent=Math.round((mode()==='uv'?magnify:zoom)*100)+'%';
+  if($('zoom').value!==percent)$('zoom').value=percent;
   if(mode()==='uv'){
     const max=(magnify-1)*atlas.clientHeight/2;
     panX=clamp(panX,-max,max);panY=clamp(panY,-max,max);
@@ -81,13 +158,31 @@ function render(){
   const w=Math.max(1,Math.round(canvas.clientWidth*px)), h=Math.max(1,Math.round(canvas.clientHeight*px));
   if(canvas.width!==w||canvas.height!==h){canvas.width=w;canvas.height=h}
   gl.viewport(0,0,w,h);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
-  if(!total)return;
+  if(!active.length)return;
   const c=Math.cos(yaw),s=Math.sin(yaw),a=Math.cos(pitch),b=Math.sin(pitch);
-  const uniform=k=>gl.getUniformLocation(program,k);
-  gl.uniformMatrix3fv(uniform('rotation'),false,[c,-s*b,s*a,s,c*b,-c*a,0,a,b]);
-  gl.uniform2f(uniform('scale'),zoom*h/w,zoom);
-  gl.uniform1i(uniform('edges'),edges);
-  gl.drawArrays(gl.TRIANGLES,0,total);
+  const u=uniforms, reference=active[0];
+  gl.uniformMatrix3fv(u.rotation,false,[c,-s*b,s*a,s,c*b,-c*a,0,a,b]);
+  gl.uniform2f(u.scale,zoom*h/w,zoom);
+  gl.uniform1i(u.edges,edges);
+  gl.uniform3fv(u.centre,reference.centre);
+  gl.uniform1f(u.gain,reference.gain);
+  // Both halves share the original mesh's centre, units, projection and lighting.
+  const x=active.length===2?Math.round(w*cut/100):w;
+  gl.enable(gl.SCISSOR_TEST);
+  active.forEach((m,i)=>{
+    gl.scissor(i?x:0,0,i?w-x:x,h);
+    gl.bindVertexArray(m.vao);
+    m.textures.forEach((tex,j)=>{
+      gl.activeTexture(gl.TEXTURE0+j);gl.bindTexture(gl.TEXTURE_2D,tex);
+    });
+    gl.uniform1i(u.textured,m.textured);
+    gl.uniform1i(u.useNormal,normals&&m.hasNormal);
+    gl.uniform1i(u.useAO,m.ao);
+    gl.uniform1f(u.normalScale,m.scale);
+    gl.uniform2fv(u.factors,m.factor);
+    gl.drawArrays(gl.TRIANGLES,0,m.total);
+  });
+  gl.disable(gl.SCISSOR_TEST);
 }
 
 async function unpack(code,count,cols){
@@ -107,61 +202,128 @@ async function unpack(code,count,cols){
   return result;
 }
 
+// A classic script may load a sibling file from file://. Associate responses
+// with their requesting script so rapid model or level changes cannot mix data.
+window.showGeometry=window.showPBR=data=>{document.currentScript.payload=data};
+function read(key,level,suffix){
+  return new Promise((resolve,reject)=>{
+    const script=document.createElement('script');
+    script.src=root+key+'/'+level+suffix+'.js';
+    script.onload=script.onerror=()=>{
+      const data=script.payload;
+      script.remove();
+      if(data?.id===key&&data.level===level)resolve(data);
+      else reject(Error('Missing '+(suffix?'material':'mesh')+'. Unzip the full gallery.'));
+    };
+    document.head.append(script);
+  });
+}
+async function image(src){
+  if(!src)return null;
+  const img=new Image();img.src='data:image/webp;base64,'+src;
+  await img.decode();
+  return img;
+}
+function texture(img,srgb){
+  const tex=gl.createTexture();gl.bindTexture(gl.TEXTURE_2D,tex);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);
+  gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);
+  if(img)gl.texImage2D(gl.TEXTURE_2D,0,srgb?gl.SRGB8_ALPHA8:gl.RGBA8,gl.RGBA,gl.UNSIGNED_BYTE,img);
+  else gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,1,1,0,gl.RGBA,gl.UNSIGNED_BYTE,new Uint8Array(4));
+  gl.generateMipmap(gl.TEXTURE_2D);
+  return tex;
+}
+function dropUnused(keys){
+  for(const [key,m] of meshes){
+    if(keys.includes(key))continue;
+    gl.deleteVertexArray(m.vao);gl.deleteBuffer(m.buffer);
+    for(const tex of m.textures)gl.deleteTexture(tex);
+    meshes.delete(key);
+  }
+}
+async function load(key,level,game,token){
+  const id=key+'-'+level;
+  if(meshes.has(id))return meshes.get(id);
+  const [d,p]=await Promise.all([read(key,level,''),game?read(key,level,'-pbr'):{}]);
+  if(token!==version)return;
+  const [v,f,n,uv,col,t,base,orm,normal,emission]=await Promise.all([
+    unpack(d.v,d.vertices,3),unpack(d.f,d.faces,3),d.norm&&unpack(d.norm,d.vertices,3),
+    d.uv&&unpack(d.uv,d.vertices,2),d.colour&&unpack(d.colour,d.faces,3),
+    p.tangent&&unpack(p.tangent,d.vertices,4),image(d.pixels),image(p.orm),image(p.normal),image(p.emissive)
+  ]);
+  if(token!==version)return;
+  const centre=d.lo.map((x,i)=>x+.5*d.span[i]);
+  const pos=new Float32Array(v.length), stride=new Float32Array(f.length*13);
+  let radius=0;
+  for(let i=0;i<v.length;i+=3){
+    for(let k=0;k<3;k++)pos[i+k]=d.lo[k]+v[i+k]/65535*d.span[k];
+    radius=Math.max(radius,Math.hypot(pos[i]-centre[0],pos[i+1]-centre[1],pos[i+2]-centre[2]));
+  }
+  for(let j=0;j<f.length;j+=3){
+    let nx,ny,nz;
+    if(!n){
+      const a=f[j]*3,b=f[j+1]*3,c=f[j+2]*3;
+      const x=pos[b]-pos[a],y=pos[b+1]-pos[a+1],z=pos[b+2]-pos[a+2];
+      const u=pos[c]-pos[a],v=pos[c+1]-pos[a+1],w=pos[c+2]-pos[a+2];
+      nx=y*w-z*v;ny=z*u-x*w;nz=x*v-y*u;
+      const size=Math.hypot(nx,ny,nz)||1;nx/=size;ny/=size;nz/=size;
+    }
+    for(let k=j;k<j+3;k++){
+      const src=f[k]*3,h=k*13;
+      for(let r=0;r<3;r++)stride[h+r]=pos[src+r];
+      stride[h+3]=n?n[src]:nx;stride[h+4]=n?n[src+1]:ny;stride[h+5]=n?n[src+2]:nz;
+      if(uv){
+        stride[h+6]=uv[f[k]*2]/65535;stride[h+7]=uv[f[k]*2+1]/65535;
+        if(t)for(let r=0;r<4;r++)stride[h+9+r]=t[f[k]*4+r]/511;
+      }else for(let r=0;r<3;r++)stride[h+6+r]=col[j+r]/255;
+    }
+  }
+  const vao=gl.createVertexArray(),buffer=gl.createBuffer();
+  gl.bindVertexArray(vao);gl.bindBuffer(gl.ARRAY_BUFFER,buffer);
+  gl.bufferData(gl.ARRAY_BUFFER,stride,gl.STATIC_DRAW);
+  for(let i=0;i<4;i++){
+    gl.enableVertexAttribArray(i);
+    gl.vertexAttribPointer(i,i===3?4:3,gl.FLOAT,false,52,i*12);
+  }
+  const textures=[texture(base,true),texture(orm,false),texture(normal,false),texture(emission,true)];
+  const mesh={vao,buffer,textures,total:f.length,centre,gain:.97/Math.max(radius,1e-9),
+    textured:!!uv,hasNormal:!!(normal&&t),ao:!!p.ao,scale:p.scale??1,factor:p.factor||[1,1]};
+  meshes.set(id,mesh);
+  return mesh;
+}
 function failed(e){
   $('caption').textContent=e.message||'Could not load 3D. Unzip the whole gallery first.';
+  split.hidden=$('sides').hidden=true;
   canvas.dataset.state='error';stop();
 }
-window.showGeometry=async d=>{
-  if(job.id!==d.id||lod!==d.level||mode()!=='orbit')return;
-  const token=version;
-  const image=new Image();
-  if(d.uv)image.src='data:image/webp;base64,'+d.pixels;
-  try{
-    const [v,f,n,uv,col]=await Promise.all([unpack(d.v,d.vertices,3),unpack(d.f,d.faces,3),
-      d.norm&&unpack(d.norm,d.vertices,3),d.uv&&unpack(d.uv,d.vertices,2),
-      d.colour&&unpack(d.colour,d.faces,3),d.uv&&image.decode()]);
-    if(token!==version)return;
-    if(!gl)init();
-    const pos=new Float32Array(v.length), stride=new Float32Array(f.length*9);
-    let radius=0;
-    for(let i=0;i<v.length;i+=3){
-      for(let k=0;k<3;k++)pos[i+k]=(v[i+k]/65535-.5)*d.span[k];
-      radius=Math.max(radius,Math.hypot(pos[i],pos[i+1],pos[i+2]));
-    }
-    const gain=.94/Math.max(radius,1e-9);
-    for(let j=0;j<f.length;j+=3){
-      let nx,ny,nz;
-      if(!n){
-        const a=f[j]*3,b=f[j+1]*3,c=f[j+2]*3;
-        const x=pos[b]-pos[a],y=pos[b+1]-pos[a+1],z=pos[b+2]-pos[a+2];
-        const u=pos[c]-pos[a],v=pos[c+1]-pos[a+1],w=pos[c+2]-pos[a+2];
-        nx=y*w-z*v;ny=z*u-x*w;nz=x*v-y*u;
-        const size=Math.hypot(nx,ny,nz)||1;nx/=size;ny/=size;nz/=size;
-      }
-      for(let k=j;k<j+3;k++){
-        const t=f[k]*3,h=k*9;
-        for(let r=0;r<3;r++)stride[h+r]=pos[t+r]*gain;
-        stride[h+3]=n?n[t]:nx;stride[h+4]=n?n[t+1]:ny;stride[h+5]=n?n[t+2]:nz;
-        if(uv){
-          stride[h+6]=uv[f[k]*2]/65535;stride[h+7]=uv[f[k]*2+1]/65535;
-        }else for(let r=0;r<3;r++)stride[h+6+r]=col[j+r]/255;
-      }
-    }
-    gl.bufferData(gl.ARRAY_BUFFER,stride,gl.STATIC_DRAW);
-    if(uv)gl.texImage2D(gl.TEXTURE_2D,0,gl.RGB,gl.RGB,gl.UNSIGNED_BYTE,image);
-    else gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,1,1,0,gl.RGBA,gl.UNSIGNED_BYTE,new Uint8Array([255,255,255,255]));
-    gl.generateMipmap(gl.TEXTURE_2D);
-    gl.uniform1i(gl.getUniformLocation(program,'textured'),!!uv);
-    total=f.length;render();
-    canvas.dataset.state=d.id+'-'+d.level;
-    $('caption').textContent='Drag to rotate. Scroll to zoom.';
-  }catch(e){if(token===version)failed(e)}
+function setSplit(value){
+  cut=clamp(Math.round(value),0,100);
+  split.setAttribute('aria-valuenow',cut);
+  split.setAttribute('aria-valuetext',cut+'% original, '+(100-cut)+'% comparison');
+  split.style.setProperty('--split',cut+'%');
+  const x=stage.clientWidth*cut/100;
+  split.style.setProperty('--line-x',(x-clamp(x,22,stage.clientWidth-22)+22)+'px');
+  render();
+}
+split.onpointerdown=e=>{split.setPointerCapture(e.pointerId);e.preventDefault()};
+split.onpointermove=e=>{
+  if(!split.hasPointerCapture(e.pointerId))return;
+  const r=stage.getBoundingClientRect();setSplit((e.clientX-r.left)/r.width*100);
+};
+split.onkeydown=e=>{
+  const target={ArrowLeft:cut-2,ArrowRight:cut+2,ArrowUp:cut+2,ArrowDown:cut-2,Home:0,End:100}[e.key];
+  if(target!==undefined){e.preventDefault();setSplit(target)}
 };
 function stop(){
   cancelAnimationFrame(frame);spin=false;$('spin').textContent='Spin';$('spin').setAttribute('aria-pressed','false');
 }
+window.setInspectionCamera=(azimuth,elevation,distance=1)=>{
+  stop();yaw=azimuth;pitch=clamp(elevation,-1.56,1.56);zoom=clamp(distance,.45,5);render();
+};
 function reset(){
-  stop();pitch=.33;yaw=job.id==='sol-02'?-.48:.54;zoom=1;panX=panY=0;magnify=1;render();
+  panX=panY=0;magnify=1;
+  if(mode()==='orbit'&&comparing)setSplit(50);
+  window.setInspectionCamera(job.id==='sol-02'?-.48:.54,.33);
 }
 $('spin').onclick=()=>{
   if(spin)return stop();
@@ -174,6 +336,7 @@ $('spin').onclick=()=>{
   frame=requestAnimationFrame(move);
 };
 $('edges').onclick=()=>{edges=!edges;$('edges').setAttribute('aria-pressed',String(edges));render()};
+$('normals').onclick=()=>{normals=!normals;pressed($('normals'),normals);render()};
 $('reset').onclick=reset;
 function resize(factor){
   if(mode()==='uv')magnify=clamp(magnify*factor,1,8);
@@ -205,9 +368,12 @@ for(const el of [canvas,atlas]){
     e.preventDefault();
   };
 }
-new ResizeObserver(render).observe(stage);
-canvas.onwebglcontextlost=e=>{e.preventDefault();stop();gl=null;total=0};
-canvas.onwebglcontextrestored=()=>window.inspectModel(job,false);
+new ResizeObserver(()=>setSplit(cut)).observe(stage);
+canvas.addEventListener('webglcontextlost',e=>{
+  e.preventDefault();++version;gl=null;meshes.clear();active=[];
+  if(mode()==='orbit')failed(Error('3D paused. Waiting for WebGL to restart.'));
+});
+canvas.addEventListener('webglcontextrestored',()=>window.inspectModel(job,false));
 function metrics(r){
   const list=$('metrics');list.replaceChildren();
   function add(title,text){
@@ -232,37 +398,99 @@ function metrics(r){
     if(a.errors?.length)add('Failed',a.errors.map(s=>names[s]||s).join(', '));
     if(a.warnings.length)add('Review',a.warnings.map(s=>names[s]||s).join(', '));
   }else add('Overlap, gaps and hard edges','No verified report');
-  if(lod && r.triangles>=window.inspections[job.id][lod-1].triangles)add('LOD warning','No triangle reduction');
+  if(lod>0 && lod<3 && r.triangles>=window.inspections[job.id][lod-1].triangles)add('LOD warning','No triangle reduction');
 }
-window.inspectModel=(item,changed)=>{
-  if(!item)return;
-  job=item;const token=++version;
-  if(active)active.remove();
-  total=0;
-  if(changed){canvas.dataset.state='idle';reset()}
-  const orbit=mode()==='orbit',uv=mode()==='uv',data=window.inspections[job.id][lod];
-  if(!orbit)stop();
-  for(const button of document.querySelectorAll('[data-lod]'))button.setAttribute('aria-pressed',String((orbit||uv)&&+button.dataset.lod===lod));
-  $('tools').hidden=!(orbit||uv);$('spin').hidden=$('edges').hidden=!orbit;
-  $('glb').hidden=!data.file;
-  if(data.file)$('glb').href=address('blob',data.file);
-  $('info').textContent=orbit||uv?('LOD '+lod+' · '+data.triangles.toLocaleString('en-GB')+' triangles · '+(data.file?(uv?'Game UVs':'Game mesh · preview lighting'):'Preview only · auto unwrap')):'';
-  $('qa').querySelector('summary').textContent='Mesh and UV checks · LOD '+lod;
-  metrics(data);
-  if(uv){
-    atlas.src=root+job.id+'/'+lod+'-uv.webp';render();
-    $('caption').textContent='UV layout · Zoom in and drag to inspect the seams.';
-  }else if(orbit){
-    render();canvas.dataset.state='loading';$('caption').textContent='Loading 3D…';
-    active=document.createElement('script');
-    active.src=root+job.id+'/'+lod+'.js';
-    active.onerror=()=>{if(token===version)failed(new Error('Missing mesh. Unzip the full gallery.'))};
-    document.head.append(active);
+const record=level=>level===3?window.optimized?.[job.id]:window.inspections[job.id][level];
+const label=level=>level===3?'Optimised LOD 0':'LOD '+level;
+const count=n=>n.toLocaleString('en-GB');
+const titles={uv:'UV layout',normal:'Normal',metallic:'Metallic',roughness:'Roughness'};
+const mapButtons=[...document.querySelectorAll('#maps button')];
+function showMaps(data,uv){
+  const path=root+job.id+'/'+lod+'-';
+  if(!data.file||(map==='normal'&&!data.hasNormal))map='uv';
+  $('maps').hidden=!data.file;
+  if(data.file){
+    $('unmapped').hidden=!!data.hasNormal;
+    for(const btn of mapButtons){
+      const key=btn.dataset.map,img=btn.querySelector('img');
+      btn.disabled=img.hidden=key==='normal'&&!data.hasNormal;
+      if(!img.hidden)img.src=path+key+'.webp';
+      pressed(btn,uv&&key===map);
+    }
   }
+  if(uv){
+    atlas.alt=titles[map]+'. Scroll or use plus and minus to zoom, then drag to pan.';
+    atlas.src=path+map+'.webp';
+    $('caption').textContent=titles[map]+' · Zoom in and drag to inspect.';
+    render();
+  }
+}
+async function show3D(levels,token){
+  canvas.dataset.state='loading';$('caption').textContent='Loading 3D…';
+  try{
+    if(!gl)init();
+    render();
+    const loaded=await Promise.all(levels.map(level=>load(job.id,level,!!record(level).file,token)));
+    if(token!==version)return;
+    active=loaded;
+    split.hidden=$('sides').hidden=!comparing;
+    setSplit(cut);
+    canvas.dataset.state=job.id+'-'+lod;
+    $('caption').textContent=comparing?'Drag the line to compare. Drag the model to rotate.':'Drag to rotate. Scroll to zoom.';
+  }catch(e){if(token===version)failed(e)}
+}
+window.inspectModel=(item,changed,selectedMap=map)=>{
+  if(!item)return;
+  job=item;map=selectedMap;const token=++version;
+  active=[];split.hidden=$('sides').hidden=true;
+  if(lod===3&&!record(3)){lod=0;comparing=false}
+  if(changed){canvas.dataset.state='idle';reset()}
+  const orbit=mode()==='orbit',uv=mode()==='uv',data=record(lod),game=!!data.file;
+  const compare=orbit&&comparing,levels=compare?[0,lod]:[lod];
+  dropUnused(orbit?levels.map(i=>job.id+'-'+i):[]);
+  if(!orbit)stop();
+  for(const button of document.querySelectorAll('[data-lod]'))pressed(button,(orbit||uv)&&+button.dataset.lod===lod);
+  $('optimized').hidden=!record(3);
+  pressed($('optimized'),(orbit||uv)&&lod===3);
+  pressed($('compare'),compare);
+  $('pbrLabel').hidden=$('mapsLabel').hidden=!game;
+  $('tools').hidden=!(orbit||uv);
+  $('shading').hidden=$('spin').hidden=$('edges').hidden=!orbit;
+  $('normals').hidden=!orbit||!levels.some(i=>record(i).hasNormal);
+  $('glb').hidden=!game;
+  if(game)$('glb').href=data.url||address('blob',data.file);
+  const type=game?(uv?'Game UVs':'PBR studio'):'Draft · automatic UVs · no PBR maps';
+  let info=label(lod)+' · '+count(data.triangles)+' triangles · '+type;
+  if(compare){
+    const original=record(0).triangles;
+    const delta=(data.triangles/original-1)*100;
+    $('before').textContent=lod===3?'Original':'LOD 0';
+    $('after').textContent=lod===3?'Optimised':label(lod);
+    info=count(original)+' → '+count(data.triangles)+' triangles ('+(delta>0?'+':'')+delta.toFixed(1)+'%) · '+type;
+  }
+  $('info').textContent=orbit||uv?info:'';
+  $('qa').querySelector('summary').textContent='Mesh and UV checks · '+label(lod);
+  metrics(data);
+  $('maps').hidden=true;
+  if(orbit||uv)showMaps(data,uv);
+  if(orbit)show3D(levels,token);
 };
 for(const btn of document.querySelectorAll('[data-lod]'))btn.onclick=()=>{
   lod=+btn.dataset.lod;
-  if(mode()!=='orbit'&&mode()!=='uv')document.querySelector('button[data-mode="orbit"]').click();
-  else window.inspectModel(job,false);
+  if(!lod)comparing=false;
+  displayMode(mode()==='uv'?'uv':'orbit');
+};
+$('compare').onclick=()=>{
+  comparing=!(mode()==='orbit'&&comparing);
+  if(!lod)lod=1;
+  cut=50;
+  displayMode('orbit');
+};
+$('optimized').onclick=()=>{
+  lod=3;comparing=true;cut=50;displayMode('orbit');
+};
+for(const btn of mapButtons)btn.onclick=()=>{
+  displayMode('uv',btn.dataset.map);
+  stage.scrollIntoView({block:'nearest'});
 };
 })();

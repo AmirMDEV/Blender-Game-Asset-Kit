@@ -1,0 +1,273 @@
+{
+  "triangles": {
+    "original": 10912,
+    "optimized": 8416,
+    "flat": 8416
+  },
+  "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3070 Laptop GPU (0x000024DD) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+  "babylon": "9.40.0",
+  "browser": "brave.exe",
+  "version": "159.0.8154.113",
+  "studio_sha256": "324c5c2a1f51defc4f24c4f1fc356051f765566b1763d07f07ff523ec6e64008",
+  "model": "relay-03",
+  "calibration": false,
+  "control": {
+    "normal_size": [
+      1024,
+      1024
+    ],
+    "neutralised_texels": 54207
+  },
+  "sha256": {
+    "original": "9086382e8eaf2353f0fb1256795b8c71c52ffe426452ebba0d3784829500142e",
+    "optimized": "15d28f3f85b9330235347742f6030957f463e30ebf95941be8a4a6749db64167",
+    "flat": "a1c6df9d5ee3bc982b9076cc6b0f6d53d196554eba22736f6fc0bc0798a9cbae"
+  },
+  "width": 1024,
+  "limits": {
+    "whole": {
+      "min_ssim": 0.98,
+      "min_iou": 0.995,
+      "max_rgb_mae": 4
+    },
+    "macro": {
+      "min_ssim": 0.9,
+      "min_iou": 0.97,
+      "max_rgb_mae": 10
+    }
+  },
+  "views": [
+    {
+      "camera": {
+        "name": "Front",
+        "center": [
+          0,
+          0.162,
+          0.0026
+        ],
+        "eye": [
+          0,
+          0,
+          1
+        ],
+        "width": 0.414,
+        "height": 896,
+        "kind": "whole",
+        "key": [
+          0.74,
+          -1,
+          -0.91
+        ],
+        "intensity": 3.1
+      },
+      "original_vs_optimized": {
+        "ssim": 0.9682739,
+        "silhouette_iou": 0.9995429,
+        "rgb_mae": 1.299201,
+        "pixels_over_8_pct": 4.9261,
+        "foreground_pixels": 555470
+      },
+      "passed": false,
+      "original_vs_flat": {
+        "ssim": 0.9608016,
+        "silhouette_iou": 0.9995429,
+        "rgb_mae": 1.520566,
+        "pixels_over_8_pct": 5.89285,
+        "foreground_pixels": 555470
+      },
+      "optimized_vs_flat": {
+        "ssim": 0.992996,
+        "silhouette_iou": 1.0,
+        "rgb_mae": 0.232812,
+        "pixels_over_8_pct": 0.88904,
+        "foreground_pixels": 555546
+      }
+    },
+    {
+      "camera": {
+        "name": "Three-quarter",
+        "center": [
+          0,
+          0.162,
+          0.0026
+        ],
+        "eye": [
+          0.62,
+          0.35,
+          1
+        ],
+        "width": 0.5,
+        "height": 952,
+        "kind": "whole",
+        "key": [
+          0.74,
+          -1,
+          -0.91
+        ],
+        "intensity": 3.1
+      },
+      "original_vs_optimized": {
+        "ssim": 0.9740971,
+        "silhouette_iou": 0.9997169,
+        "rgb_mae": 1.259745,
+        "pixels_over_8_pct": 4.44037,
+        "foreground_pixels": 462642
+      },
+      "passed": false,
+      "original_vs_flat": {
+        "ssim": 0.96299,
+        "silhouette_iou": 0.9997169,
+        "rgb_mae": 1.538436,
+        "pixels_over_8_pct": 5.57342,
+        "foreground_pixels": 462642
+      },
+      "optimized_vs_flat": {
+        "ssim": 0.9894859,
+        "silhouette_iou": 1.0,
+        "rgb_mae": 0.312747,
+        "pixels_over_8_pct": 1.17561,
+        "foreground_pixels": 462653
+      }
+    },
+    {
+      "camera": {
+        "name": "Rear",
+        "center": [
+          0,
+          0.162,
+          0.0026
+        ],
+        "eye": [
+          0,
+          0,
+          -1
+        ],
+        "width": 0.414,
+        "height": 896,
+        "kind": "whole",
+        "key": [
+          0.74,
+          -1,
+          -0.91
+        ],
+        "intensity": 3.1
+      },
+      "original_vs_optimized": {
+        "ssim": 0.9897736,
+        "silhouette_iou": 0.9995609,
+        "rgb_mae": 0.663241,
+        "pixels_over_8_pct": 1.67821,
+        "foreground_pixels": 555474
+      },
+      "passed": true,
+      "original_vs_flat": {
+        "ssim": 0.9866298,
+        "silhouette_iou": 0.9995609,
+        "rgb_mae": 0.803354,
+        "pixels_over_8_pct": 2.07444,
+        "foreground_pixels": 555474
+      },
+      "optimized_vs_flat": {
+        "ssim": 0.9969885,
+        "silhouette_iou": 1.0,
+        "rgb_mae": 0.155242,
+        "pixels_over_8_pct": 0.39115,
+        "foreground_pixels": 555546
+      }
+    },
+    {
+      "camera": {
+        "name": "Grip",
+        "center": [
+          0,
+          0.308,
+          0
+        ],
+        "eye": [
+          0,
+          0.23,
+          1
+        ],
+        "width": 0.182,
+        "height": 250,
+        "kind": "macro",
+        "key": [
+          0.74,
+          -1,
+          -0.91
+        ],
+        "intensity": 3.1
+      },
+      "original_vs_optimized": {
+        "ssim": 0.9947724,
+        "silhouette_iou": 0.9917269,
+        "rgb_mae": 0.351419,
+        "pixels_over_8_pct": 0.13077,
+        "foreground_pixels": 177414
+      },
+      "passed": true,
+      "original_vs_flat": {
+        "ssim": 0.9528925,
+        "silhouette_iou": 0.9917269,
+        "rgb_mae": 4.116603,
+        "pixels_over_8_pct": 14.42727,
+        "foreground_pixels": 177414
+      },
+      "optimized_vs_flat": {
+        "ssim": 0.9593593,
+        "silhouette_iou": 1.0,
+        "rgb_mae": 3.94166,
+        "pixels_over_8_pct": 13.80451,
+        "foreground_pixels": 177797
+      }
+    },
+    {
+      "camera": {
+        "name": "Grip in grazing light",
+        "center": [
+          0,
+          0.308,
+          0
+        ],
+        "eye": [
+          0.51,
+          0.25,
+          1
+        ],
+        "width": 0.083,
+        "height": 524,
+        "kind": "macro",
+        "key": [
+          -0.98,
+          -0.16,
+          -0.14
+        ],
+        "intensity": 4.6
+      },
+      "original_vs_optimized": {
+        "ssim": 0.987581,
+        "silhouette_iou": 0.990758,
+        "rgb_mae": 1.060638,
+        "pixels_over_8_pct": 1.38476,
+        "foreground_pixels": 411335
+      },
+      "passed": true,
+      "original_vs_flat": {
+        "ssim": 0.9484828,
+        "silhouette_iou": 0.990758,
+        "rgb_mae": 4.803421,
+        "pixels_over_8_pct": 19.00641,
+        "foreground_pixels": 411335
+      },
+      "optimized_vs_flat": {
+        "ssim": 0.9547939,
+        "silhouette_iou": 1.0,
+        "rgb_mae": 4.271355,
+        "pixels_over_8_pct": 16.7377,
+        "foreground_pixels": 411335
+      }
+    }
+  ],
+  "passed": false,
+  "measurement": "SSIM and RGB errors use shared foreground at alpha >= 128. IoU uses silhouette union. Only original vs optimized is scored."
+}

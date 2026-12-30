@@ -1,16 +1,17 @@
 # Inspect a prop
 
-[Models](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/releases/tag/models-1) · [Kit and gallery](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/releases/tag/v1.7.0) · [Benchmark records](BENCHMARKS.md)
+[Models](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/releases/tag/models-1) · [Kit and gallery](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/releases/tag/v1.8.0) · [Bake tests](relief/README.md) · [Benchmark records](BENCHMARKS.md)
 
-On GitHub, click a spinning example or **Rotate in 3D**. Drag the unpainted mesh and scroll to zoom.
+On GitHub, click a spinning example or **3D**. Drag the unpainted mesh and scroll to zoom.
 
 For textures and UVs, unzip the kit and open **Gallery.html** in a current WebGL 2 browser.
 
 | Control | What it shows |
 |---|---|
 | Layers | Compare the finished Blender render, grey shape and wireframe. |
-| 3D | Drag to rotate. Use Spin, Edges or Reset. Arrow keys rotate, + and − zoom, Home resets. |
-| UV | See the flattened triangles that tell the game where to put the texture. Zoom and drag to inspect. |
+| 3D PBR | Rotate under studio lights. Metallic controls metal reflections, roughness sets their sharpness and a normal map makes small relief catch light. Toggle the normal map to isolate its contribution. |
+| Compare | Drag the split to compare near and middle or far meshes. Relay 03 and Morrow also have **Optimised** for the new bake beside the original. |
+| UV & maps | Click the UV, normal, metallic or roughness image. Zoom and drag for details. A legacy export without a normal map shows it as unavailable. |
 | LOD 0, 1, 2 | Switch between the near, middle and far versions. The camera angle stays fixed. |
 | Mesh and UV checks | Inspect the selected LOD. The art critic and technical checks give separate verdicts. |
 

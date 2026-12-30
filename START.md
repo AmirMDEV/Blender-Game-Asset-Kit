@@ -43,7 +43,9 @@ python portable/luna.py inspect work/radio
 python portable/streak.py review work/radio
 ```
 
-Check the three exported models in `Delivery/Game` and their reimported views. Inspect texture seams, pixel density, shading breaks and thin triangles. Check the bake decisions in the export report. Keep failed conversions with their logs. A replacement design gets a new folder.
+Export normal, roughness and metallic maps by default. If the user asks for no normals, add `--normal-map off` to the export command. Preserve visible relief in geometry. For the automatic choice use `--normal-map auto`. See [map settings](portable/EXPORT.md).
+
+Run `python portable/audit_brief.py work/radio/Delivery` for a short check of all three exports. Keep full reports and open them for every failure or warning. Inspect reimported views for seams, shading breaks and lost detail. For repeated shallow grip details, run the [relief comparison](docs/relief/README.md#try-another-prop) unless normals are off. Keep approved candidates separate from the sealed submission.
 
 ## 5. Ask for an independent review
 

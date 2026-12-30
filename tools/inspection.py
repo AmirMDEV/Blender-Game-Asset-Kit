@@ -5,7 +5,7 @@ import numpy as np
 from PIL import Image
 import cv2
 
-def glb(path):
+def read_mesh(path):
     data=path.read_bytes()
     assert data[:4]==b'glTF'
     end=20+struct.unpack_from('<I',data,12)[0]
@@ -21,10 +21,15 @@ def glb(path):
         return memoryview(data)[start:start+info['byteLength']]
     def attr(index):
         a=doc['accessors'][index]
-        dim={'SCALAR':1,'VEC2':2,'VEC3':3}[a['type']]
+        dim={'SCALAR':1,'VEC2':2,'VEC3':3,'VEC4':4}[a['type']]
         dtype=np.dtype({5126:'<f4',5125:'<u4',5123:'<u2',5121:'u1'}[a['componentType']])
         step=doc['bufferViews'][a['bufferView']].get('byteStride',dim*dtype.itemsize)
         return np.ndarray((a['count'],dim),dtype,view(a['bufferView']),a.get('byteOffset',0),strides=(step,dtype.itemsize))
+    return data,doc,mesh,attr,view
+
+
+def glb(path):
+    data,doc,mesh,attr,view=read_mesh(path)
     def xyz(key):
         x=attr(mesh['attributes'][key])
         return x[:,[0,2,1]]*np.array([1,-1,1],np.float32)

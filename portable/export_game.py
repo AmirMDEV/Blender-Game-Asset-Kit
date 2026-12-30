@@ -295,7 +295,8 @@ def feed(tree, src, dest):
         dest.default_value = src.default_value
 
 
-def bake(ob, size, warnings, transfers=()):
+def bake(ob, size, warnings, transfers=(), normal_map='on', checks=None):
+    import material_policy
     scene = bpy.context.scene
     scene.render.engine = 'CYCLES'
     scene.cycles.device = 'CPU'
@@ -305,18 +306,16 @@ def bake(ob, size, warnings, transfers=()):
     scene.render.bake.use_clear = True
     inputs = [material_inputs(mat, warnings) for mat in dict.fromkeys(ob.data.materials)]
     channels = ["Base", "MetalRough"]
-    if transfers or any(bsdf.inputs['Normal'].is_linked for _, bsdf, _, _ in inputs):
+    linked = any(bsdf.inputs['Normal'].is_linked for _, bsdf, _, _ in inputs)
+    if material_policy.normal_enabled(normal_map, linked, transfers):
         channels.insert(0, 'Normal')
     if any(bsdf.inputs['Emission Strength'].is_linked or bsdf.inputs['Emission Strength'].default_value
            for _, bsdf, _, _ in inputs):
         channels.append('Emission')
     images = {}
+    pixels = material_policy.samples(array(ob.data.uv_layers[UV].data,'uv',2),size)
     for channel in channels:
-        image = bpy.data.images.new(channel, width=size, height=size, alpha=False)
-        if channel in {'MetalRough', 'Normal'}:
-            image.colorspace_settings.name = 'Non-Color'
         for tree, bsdf, surface, target in inputs:
-            target.image = image
             if channel != 'Normal':
                 emit = tree.nodes.new("ShaderNodeEmission")
                 if channel == 'MetalRough':
@@ -331,18 +330,45 @@ def bake(ob, size, warnings, transfers=()):
                     feed(tree, bsdf.inputs['Emission Color'], emit.inputs[0])
                     feed(tree, bsdf.inputs['Emission Strength'], emit.inputs[1])
                 tree.links.new(emit.outputs[0], surface)
-            tree.nodes.active = target
-        mode = 'NORMAL' if channel == 'Normal' else 'EMIT'
-        result = bpy.ops.object.bake(type=mode, uv_layer=UV, use_clear=True, margin_type='EXTEND',
-                                     margin=max(2, size // 512), use_selected_to_active=False)
-        if 'FINISHED' not in result or not image.is_dirty:
-            raise RuntimeError(f"Failed {channel} bake")
-        if channel == 'Normal' and transfers:
-            import bake_grips
-            bake_grips.transfer(ob,transfers,image,UV,PART_ID,max(2,size//512))
+
+        def attempt(retry):
             select([ob])
-        image.pack()
-        images[channel] = image
+            scene.cycles.samples = 4 if retry else 1
+            image = bpy.data.images.new(channel, width=size, height=size, alpha=False)
+            if channel in {'MetalRough', 'Normal'}:
+                image.colorspace_settings.name = 'Non-Color'
+            for tree, _, _, target in inputs:
+                target.image = image
+                tree.nodes.active = target
+            try:
+                mode = 'NORMAL' if channel == 'Normal' else 'EMIT'
+                result = bpy.ops.object.bake(type=mode, uv_layer=UV, use_clear=True, margin_type='EXTEND',
+                        normal_space='TANGENT', normal_r='POS_X', normal_g='POS_Y', normal_b='POS_Z',
+                        margin=max(2, size // 512), use_selected_to_active=False)
+                if 'FINISHED' not in result or not image.is_dirty:
+                    raise RuntimeError(f"Failed {channel} bake")
+                if channel == 'Normal' and transfers:
+                    import bake_grips
+                    if retry:
+                        # Only the matching source is selected, so a modestly
+                        # longer projection cannot pick up neighbouring parts.
+                        for record in transfers:
+                            record['extrusionUnits'] *= 1.25
+                            record['maxRayUnits'] *= 1.25
+                    bake_grips.transfer(ob,transfers,image,UV,PART_ID,max(2,size//512))
+                    select([ob])
+                buf = np.empty(len(image.pixels), dtype=np.float32)
+                image.pixels.foreach_get(buf)
+                stats = material_policy.check_samples(channel,buf.reshape(-1,4)[pixels,:3])
+                if checks is not None:
+                    checks[channel] = dict(**stats,attempts=1+int(retry))
+                image.pack()
+                return image
+            except RuntimeError:
+                bpy.data.images.remove(image,do_unlink=True)
+                raise
+
+        images[channel] = material_policy.checked_bake(channel,attempt,warnings)
     return images
 
 
@@ -510,7 +536,7 @@ def save_groups(path, raw, gltf, primitive, mesh, digest):
         json.dump(dict(sha256=digest,groups=mapped),stream,separators=(',',':'))
 
 
-def export(path,pack=False):
+def export(path,pack=False,channels=None,size=None):
     status = bpy.ops.export_scene.gltf(filepath=str(path), export_format='GLB',
                                         use_selection=True, export_animations=False,
                                         export_tangents=True, export_vertex_color='NONE')
@@ -529,6 +555,9 @@ def export(path,pack=False):
     pbr = gltf['materials'][primitive['material']]['pbrMetallicRoughness']
     if not {'baseColorTexture', 'metallicRoughnessTexture'} <= pbr.keys():
         raise RuntimeError("Missing PBR textures")
+    if channels is not None:
+        import material_policy
+        material_policy.textures(raw,gltf,channels,size)
     position = gltf['accessors'][primitive['attributes']['POSITION']]
     save_groups(path,raw,gltf,primitive,bpy.context.view_layer.objects.active.data,
                 hashlib.sha256(raw).hexdigest())
@@ -539,11 +568,13 @@ def export(path,pack=False):
 
 def main():
     sys.path.insert(0,str(Path(__file__).resolve().parent))
+    import material_policy
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("source", type=Path)
     parser.add_argument("output", type=Path)
     parser.add_argument("--size", type=int, choices=(256, 512, 1024, 2048, 4096), default=2048)
     parser.add_argument('--bake-parts', nargs='+', default=[], metavar='GRIP')
+    parser.add_argument('--normal-map', choices=material_policy.MODES, default='on')
     parser.add_argument('--decals', choices=['auto'], help='Bake tagged ink at LOD1/2 and tagged fasteners at LOD2')
     parser.add_argument('--adaptive', nargs=2, type=int, metavar=('MID_PX', 'FAR_PX'))
     parser.add_argument('--atlas-sizes',type=int,nargs=3,choices=(256,512,1024,2048,4096))
@@ -569,12 +600,17 @@ def main():
     if bpy.context.mode != 'OBJECT':
         bpy.ops.object.mode_set(mode='OBJECT')
     warnings = []
+    retained = args.bake_parts if args.normal_map == 'off' else []
+    if retained:
+        args.bake_parts = []
     marks = {}
     key_prints = set()
     decal_transfers, decal_skipped = [], []
     if args.decals:
         import decals
         marks = decals.candidates(bpy.context.scene.objects, args.protect_parts)
+        for name in retained:
+            marks.pop(name,None)
         if args.adaptive:
             # Preserve legible information on a persistent face when atlas
             # coverage is too small for a reliable stamp. Explicitly tagged
@@ -597,6 +633,8 @@ def main():
         if sorted(args.bake_parts) != sorted(r['part'] for r in transfers):
             raise ValueError('Choose distinct visible grips by exact name')
     parts, scale = collect(warnings,sources)
+    if retained and sorted(retained) != sorted(name for _,name,lod,_ in parts if lod==2 and name in retained):
+        raise ValueError('Choose distinct visible grips that survive both distant levels')
     if args.adaptive:
         names = {name for _,name,_,_ in parts}
         choices = args.bake_parts + args.protect_parts
@@ -609,7 +647,8 @@ def main():
     print('Collected',len(parts),'parts',flush=True)
     ob = atlas(parts, args.size)
     print('Unwrapped',len(ob.data.polygons),'triangles',flush=True)
-    images = bake(ob, args.size, warnings)
+    checks = {}
+    images = bake(ob, args.size, warnings,normal_map=args.normal_map,checks=checks)
     material = runtime_material(images)
     output.mkdir(parents=True, exist_ok=True)
     levels = []
@@ -619,12 +658,13 @@ def main():
         if level and args.adaptive:
             previous = None
             state = dict(level=level, pixels=args.adaptive[level-1], spanUnits=span,
-                         limitPx=.4, protected=args.protect_parts, parts=[])
+                         limitPx=.4, protected=list(dict.fromkeys(args.protect_parts+retained)), parts=[])
             records = []
             parts,_ = collect(warnings, sources, args.bake_parts, records, state, marks)
             ob = atlas(parts,sizes[level],sizes[level-1])
             sizes[level]=ob['packed_size']
-            images = bake(ob,sizes[level],warnings,records)
+            checks = {}
+            images = bake(ob,sizes[level],warnings,records,args.normal_map,checks)
             material = runtime_material(images)
             if level == 1:
                 transfers = records
@@ -636,7 +676,8 @@ def main():
             previous = None
             parts = distant
             ob = atlas(parts,args.size)
-            images = bake(ob,args.size,warnings,transfers)
+            checks = {}
+            images = bake(ob,args.size,warnings,transfers,args.normal_map,checks)
             material = runtime_material(images)
         removed, locked = set(), set()
         runtime = material
@@ -666,7 +707,7 @@ def main():
                 locked = {row['hostIndex'] for row in succeeded}
             if prior_removed-removed:
                 previous = None  # Never inherit a mesh missing an unverified mark.
-        keep_shape = locked | {i for i,(_,name,_,_) in enumerate(parts) if name in marks}
+        keep_shape = locked | {i for i,(_,name,_,_) in enumerate(parts) if name in marks or name in retained}
         current = build_level(ob, parts, scale, runtime, level, ratio, warnings, removed, keep_shape)
         current.data.calc_loop_triangles()
         inherited = bool(previous and len(current.data.loop_triangles) >= levels[-1]['triangles'])
@@ -682,7 +723,8 @@ def main():
             current.data.attributes[PART_ID].data.foreach_get('value',present)
             if removed.intersection(present) or not locked.issubset(present):
                 raise RuntimeError(f'LOD{level}: failed to replace ink geometry on its host')
-        report = export(output / f"LOD{level}.glb",bool(args.atlas_sizes))
+        report = export(output / f"LOD{level}.glb",bool(args.atlas_sizes),images,sizes[level])
+        report.update(channels=list(images),bakeChecks=checks)
         report['atlasSize']=sizes[level]
         report['inherited'] = inherited
         if levels and report['triangles'] > levels[-1]['triangles']:
@@ -698,9 +740,12 @@ def main():
     report = dict(source=source.name, source_sha256=hashlib.sha256(source.read_bytes()).hexdigest(),
                   blender=bpy.app.version_string, metres_per_unit=scale, axes="glTF Y-up",
                   levels=levels, atlas_size=args.size, channels=list(images), warnings=sorted(set(warnings)),
+                  normalMap=args.normal_map, normalGeometry=retained,
                   limitations=["Opaque static geometry at the current frame and viewport modifier settings.",
                                "Single shared 8-bit atlas per channel. HDR values clip. No ray projection or AO.",
                                "Inspect UV seams, small legends, shading and optional simplification at every level."])
+    if retained:
+        material_policy.check_geometry(output,levels,retained)
     if transfers:
         report['normalTransfers'] = transfers
         report['limitations'][1] = 'Near atlas retains relief geometry. Middle and far share a tangent-projected grip atlas. No AO.'

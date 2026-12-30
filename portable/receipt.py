@@ -110,6 +110,9 @@ def level_check(out, i, level, summary, parts):
     ids = set(groups['groups'])
     kit.check(all(type(k) is int and 0 <= k < len(parts) for k in ids)
               and [parts[k] for k in sorted(ids)] == level['parts'], stem + ' wrong face groups')
+    if 'channels' in level or 'materialCheck' in summary:
+        from portable import material_policy
+        kit.check(material_policy.readback(path,level) == summary['materialCheck'], stem + ' changed material')
     return dict(sha256=digest, triangles=level['triangles'], vertices=level['vertices'], bytes=level['bytes'],
                 validatorSHA256=summary['validatorSHA256'], uvSHA256=summary['uvSHA256'],
                 groupsSHA256=kit.sha(path.with_suffix('.groups.json')),
@@ -118,6 +121,12 @@ def level_check(out, i, level, summary, parts):
 
 def retained(out, export, required, bake):
     levels = export['levels']
+    if 'normalMap' in export:
+        from portable import material_policy
+        material_policy.check_mode(export,export['normalMap'],bake)
+        if export['normalMap'] == 'off' and bake:
+            material_policy.check_geometry(out/'Game',levels,bake)
+            bake = []
     parts = levels[0]['parts']
     kit.check(parts == sorted(set(parts)) and required and all(isinstance(p, str) and p for p in required),
               'Missing required parts or invalid part order')
@@ -179,7 +188,7 @@ def verify(job, out, pack, require_profile=False):
               and report['proposal'] == kit.sha(job / 'Proposal.json'), 'Stale delivery')
     kit.check(len(report['levels']) == len(export['levels']) == 3 and report['checksFailed'] == [],
               'Missing levels or failed checks')
-    for key in ('warnings', 'adaptive', 'normalTransfers', 'decalTransfers', 'decalSkipped'):
+    for key in ('warnings', 'adaptive', 'normalTransfers', 'normalMap', 'normalGeometry', 'decalTransfers', 'decalSkipped'):
         kit.check(report.get(key) == export.get(key), 'Mismatched ' + key)
     parts = export['levels'][0]['parts']
     levels = [level_check(out, i, row, report['levels'][i], parts) for i, row in enumerate(export['levels'])]

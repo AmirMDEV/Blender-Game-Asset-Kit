@@ -1,0 +1,54 @@
+{
+  "source": "118ce30eaa2b9f366c3071ade730338aa5c2dd9216e2b2f04d63779c119447ea",
+  "decision": "Candidate ready for art review",
+  "trials": [
+    {
+      "folder": "trial-1",
+      "fraction": 1.0,
+      "profile": "native",
+      "repacked": false,
+      "reasons": [
+        "View mismatch"
+      ],
+      "review": [
+        "coplanarNormalBreak",
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "validatorWarnings": 0
+    },
+    {
+      "folder": "trial-2",
+      "fraction": 0.3,
+      "profile": "native",
+      "repacked": false,
+      "reasons": [
+        "Automatic camera mismatch"
+      ],
+      "review": [
+        "coplanarNormalBreak",
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "validatorWarnings": 0
+    },
+    {
+      "folder": "trial-3",
+      "fraction": 0.25,
+      "profile": "native",
+      "repacked": false,
+      "reasons": [],
+      "review": [
+        "coplanarNormalBreak",
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "validatorWarnings": 0
+    }
+  ],
+  "candidate": "trial-3/LOD0.glb",
+  "sha256": "372d80cdc9c204dbfb78b34c8c0d4d4b2118c78f03530b80089bd84725c0e494"
+}
