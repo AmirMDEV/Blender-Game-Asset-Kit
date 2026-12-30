@@ -1,0 +1,36 @@
+{
+  "target": "Vintage mechanical taxi meter",
+  "references": [
+    {
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co26113/taximeter-or-taxi-fare-indicator",
+      "observation": "Science Museum Gruner meter, 1895-1909: compact enclosed metal instrument, red upright status flag, two activation keys; fare, journey and distance recording are integrated."
+    },
+    {
+      "url": "https://collection.powerhouse.com.au/object/211604",
+      "observation": "Powerhouse Kienzle Argo collection record: metal and glass meter, 160 mm high and 100 mm wide, useful compact mid-century scale reference."
+    },
+    {
+      "url": "https://citycollection.melbourne.vic.gov.au/austral-argo-taximeter/",
+      "observation": "City of Melbourne Austral Argo record: 1930s mechanical meter with side-wind flag that rotates; flag up signals off/free and stowed signals an active fare."
+    },
+    {
+      "url": "https://www.tradingantiques.co.uk/product-page/vintage-halda-taxi-meter",
+      "observation": "Photo-search result showed a deep rectangular cast case, red FOR HIRE status sign, front fare and extras windows, and small maker/instruction lettering."
+    },
+    {
+      "url": "https://www.ricardo.ch/de/a/taxameter-halda-1249517928/",
+      "observation": "Photo-search result showed a compact silver mechanical meter with an upright yellow FREI status sign, front odometer windows, a fare area, and aged metal surfaces."
+    }
+  ],
+  "estimates": "Overall 278 mm wide x 375 mm high x 169 mm deep; inferred for a dashboard-mounted hero prop from photographed examples. Main casting about 190 mm wide x 245 mm high x 116 mm deep; front panel, window, and control proportions are artist estimates. Internal drum diameters, screw sizes, mounting bracket dimensions, and hidden mechanical clearances are artist estimates.",
+  "history": "Original mid-century inspired service instrument, imagined as a 1950s-60s European fleet meter kept in daily use. Hand-polished bezels and the selector show repeated contact; chipped blue-green enamel exposes darker steel at exposed edges; protected rear label and interior seams stay comparatively clean. Custom fictional maker and serial markings avoid copied branding.",
+  "treatment": "Housing, stepped seams, true apertures, bezel bores, individual counter drums, selector, status flag, cable boss, mounting yoke, hinge, latch, screws, and feet are real geometry. Fine mottling, brushing, localized edge rub, grime, and shallow tool traces are procedural material variation on single-Principled meshes and bake to base/normal/roughness; no geometry or image texture is baked. Flat operational lettering is mesh ink seated on its substrate. Smooth machined edges use bevelled geometry and weighted normals where press tooling supplies them; cast and enamel surfaces retain subtle procedural micro-relief.",
+  "size": 375,
+  "critical": [
+    "Main cast housing",
+    "Fare window machined bezel",
+    "Upright status flag"
+  ],
+  "detail": [0, -10, 44, 218],
+  "autoSeat": true
+}

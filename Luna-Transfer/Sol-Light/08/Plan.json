@@ -1,0 +1,32 @@
+{
+  "target": "Vintage aviation artificial horizon indicator",
+  "references": [
+    {
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8636232/artificial-horizon-serial-no-l159",
+      "observation": "Sperry L159 museum catalogue gives 110 × 110 × 80 mm overall."
+    },
+    {
+      "url": "https://aeroantique.com/ja/products/gyro-horizon-indicator-an-5736-1-sperry",
+      "observation": "AN-5736-1 photograph shows a yellow horizon bar and calibration marks."
+    },
+    {
+      "url": "https://www.historyhoard.com/products/wwii-aircraft-instrument-gyro-horizon-indicator-an-5736-1-1940s-world-war-ii",
+      "observation": "Wartime gauge photo shows faded orange ticks, round black housing and worn knob."
+    }
+  ],
+  "estimates": "Original 80 mm can, 68 mm aperture and 149 mm assembled depth. Port and scale dimensions estimated.",
+  "history": "Frequent trim adjustment and removal from a training aircraft polished the lower grip and rubbed the flange. Recessed enamel stayed clean.",
+  "treatment": "Rings, fittings, flutes, pointer and scales use geometry for parallax. Fine grain, chips and score relief bake into normal, colour and roughness maps. Printed text uses atlas ink.",
+  "size": 149,
+  "critical": [
+    "Gyroscope can",
+    "Rolled bezel",
+    "Pitch grip"
+  ],
+  "detail": [
+    -22,
+    -10,
+    -18,
+    65
+  ]
+}

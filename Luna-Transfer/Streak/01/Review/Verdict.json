@@ -1,0 +1,20 @@
+{
+  "quality": "below",
+  "scores": {
+    "form": 3,
+    "assembly": 2,
+    "finish": 2,
+    "detail": 3,
+    "game": 3
+  },
+  "comparison": "At the same apparent size, the receiver has a coherent portable-radio silhouette and a readable speaker/display/control hierarchy. Relay feels more fully engineered: its handle mounts, protective corners, seams, vents and panel fasteners form a convincing assembly on every visible side. The receiver is visibly cheaper in finish and rear construction; the simple smooth carry handle and broad uninterrupted rear area do not reach Relay's density of purposeful part breaks.",
+  "reverse": "The rear has a large inset rectangular cover with four corner screws, a low horizontal bar with two bright end pieces and a release label, plus a row of small dark slots. The cover reads as a mostly blank plate rather than a clearly assembled battery/service door; the side grips and antenna mount are visible, but the rear lacks Relay's convincing vent ribs, service label and robust panel integration.",
+  "surface": "The close view gives the display bezel and knobs a mottled brushed-metal look, but the bright metal is blotchy and the face panel remains very smooth. The body has little visible grain or handling wear, while Relay shows believable scuffing concentrated on its lower bumper and more varied material response across its panels. No strong wear pattern or convincing edge-use evidence appears on the receiver.",
+  "export": "LOD0 is a credible visual match to the master: silhouette, antenna, handle, speaker, display and controls stay aligned. At the 320-pixel view, LOD1 keeps the shape and control layout but its display and small labels blur noticeably. At 150 pixels, LOD2 preserves the silhouette, speaker and control grouping, but the display becomes a blank cyan rectangle and the knobs lose their finer definition; the hierarchy survives, though the apparent dead screen weakens the product read.",
+  "blockers": [
+    "The reverse cover reads as a broad unfinished blank plate, with weak service-door and ventilation construction compared with the reference.",
+    "The receiver's smooth body and lightly varied materials lack the reference's convincing wear, grain and edge-use evidence.",
+    "The far game view renders the display blank, making a key interface element look inactive."
+  ],
+  "lesson": "Check every side at portfolio scale: require the rear panel to show purposeful functional breaks and the distant display to retain a visible active read."
+}

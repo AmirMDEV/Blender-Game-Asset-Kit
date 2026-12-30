@@ -1,0 +1,19 @@
+{
+  "quality": "below",
+  "scores": {
+    "form": 3,
+    "assembly": 2,
+    "finish": 2,
+    "detail": 3,
+    "game": 3
+  },
+  "comparison": "The grounded silhouette, nested screen bezel and clear selector markings hold up beside Relay. Finish is weakest. Relay's fine grain and abrasion along the base give its surfaces weight. The meter's smooth shell and isolated smudges read as molded toy plastic at equal size.",
+  "reverse": "Side ribs bridge parallel shell grooves. The back has a pinned folding stand, paired probe clips and four pads. Both lower case screw heads disappear partly behind the battery cover corners, unlike Relay's cleanly spaced panel fasteners.",
+  "surface": "The close view shows a brown mark at the lower end of the dial grip and a pale scuff by the first button. Broad clean highlights run across the bumper and grip ribs with little visible grain or abrasion on their exposed crowns. The metal socket rims contrast clearly with the dark wells.",
+  "export": "Near matches the master closely down to the dial teeth and socket rims. Middle retains the screen, key row, selector and four ports with softer wear. Far facets the bezel and socket bores but keeps the protective outline, display contrast, dial and jack grouping distinct. The supplied views share a large framing, so the 320 and 150 pixel checks are estimates.",
+  "blockers": [
+    "Battery cover corners obscure the lower case fasteners.",
+    "Sparse blotches and uniformly smooth grip surfaces fall short of the reference finish."
+  ],
+  "lesson": "At matched display size, check that each screw head has a visible clearance gap around its full circumference."
+}

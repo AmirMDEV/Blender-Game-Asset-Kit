@@ -1,0 +1,20 @@
+{
+  "quality": "below",
+  "scores": {
+    "form": 3,
+    "assembly": 2,
+    "finish": 2,
+    "detail": 2,
+    "game": 2
+  },
+  "comparison": "The candidate reads clearly as a compact bench instrument, with a readable CRT and grouped controls, but it feels much less resolved and convincing than the reference power station. Its weakest area is assembly: three pale controls visibly hang below the front-panel edge, while the reference consistently seats its ports, guards, and fasteners into coherent housings.",
+  "reverse": "The side has a row of diagonal vents, but the rear is a broad, nearly featureless inset rectangle with no connectors, service detail, or useful construction cues. The top carry handle is present, though its mounting and the casing transitions are much simpler than the reference's substantial handle feet and layered panels.",
+  "surface": "The body has a cloudy, noisy mottling across broad areas that reads more like a repeated texture than material-specific wear; the close view shows the same noise on the bezel and controls, with little convincing edge polish or localized hand wear. The green screen grid is crisp in the close view, but the small knobs look flat and speckled, and the lower controls lack convincing depth and mounting.",
+  "export": "LOD0 preserves the master silhouette, screen, and control groups at near distance, but drops the model badge and small front labels. LOD1 keeps the major hierarchy at middle distance while losing most labeling and the grille detail. LOD2 remains recognizable at far distance, but its screen grid disappears and the housing texture becomes coarse and blotchy; the silhouette survives, while material breaks and control definition weaken.",
+  "blockers": [
+    "Three lower front controls protrude below the panel edge and appear detached or incorrectly mounted.",
+    "The rear panel is largely blank and unfinished compared with the carefully constructed front.",
+    "Broad, uniform-looking surface mottling and flat, speckled controls make the finish look materially cheaper than the reference."
+  ],
+  "lesson": "Seat every control within a defined panel or bezel, then check a straight-on render for any part crossing the panel boundary."
+}

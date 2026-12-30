@@ -1,0 +1,138 @@
+{
+  "number": 3,
+  "target": "Analogue bench oscilloscope",
+  "artist": {
+    "models": [
+      "gpt-6-luna"
+    ],
+    "web": 6,
+    "views": 1,
+    "uncached": 42983,
+    "output": 8034,
+    "completed": true
+  },
+  "judge": {
+    "models": [
+      "gpt-6-luna"
+    ],
+    "web": 0,
+    "views": 4,
+    "uncached": 17094,
+    "output": 1626,
+    "completed": true
+  },
+  "critic": {
+    "quality": "below",
+    "scores": {
+      "form": 3,
+      "assembly": 2,
+      "finish": 2,
+      "detail": 2,
+      "game": 2
+    },
+    "comparison": "The candidate reads clearly as a compact bench instrument, with a readable CRT and grouped controls, but it feels much less resolved and convincing than the reference power station. Its weakest area is assembly: three pale controls visibly hang below the front-panel edge, while the reference consistently seats its ports, guards, and fasteners into coherent housings.",
+    "reverse": "The side has a row of diagonal vents, but the rear is a broad, nearly featureless inset rectangle with no connectors, service detail, or useful construction cues. The top carry handle is present, though its mounting and the casing transitions are much simpler than the reference's substantial handle feet and layered panels.",
+    "surface": "The body has a cloudy, noisy mottling across broad areas that reads more like a repeated texture than material-specific wear; the close view shows the same noise on the bezel and controls, with little convincing edge polish or localized hand wear. The green screen grid is crisp in the close view, but the small knobs look flat and speckled, and the lower controls lack convincing depth and mounting.",
+    "export": "LOD0 preserves the master silhouette, screen, and control groups at near distance, but drops the model badge and small front labels. LOD1 keeps the major hierarchy at middle distance while losing most labeling and the grille detail. LOD2 remains recognizable at far distance, but its screen grid disappears and the housing texture becomes coarse and blotchy; the silhouette survives, while material breaks and control definition weaken.",
+    "blockers": [
+      "Three lower front controls protrude below the panel edge and appear detached or incorrectly mounted.",
+      "The rear panel is largely blank and unfinished compared with the carefully constructed front.",
+      "Broad, uniform-looking surface mottling and flat, speckled controls make the finish look materially cheaper than the reference."
+    ],
+    "lesson": "Seat every control within a defined panel or bezel, then check a straight-on render for any part crossing the panel boundary."
+  },
+  "rule": "Measure each control from the real face with stock.plane and check its full outline in the straight-on render. Reject controls crossing the panel edge, obstructing a display, floating below the chassis or overlapping lettering. Resolve the reverse with functional details. Use the calibrated finishes to avoid flat, mottled hardware.",
+  "accepted": false,
+  "gates": [],
+  "previous": "9c34911fbaf2dd3f037a347bb474e9e7e41b9b604d68b22fc92f5d0d882b41d8",
+  "geometry": "950c78aa6dfc2a93ca994867e6bfebb77684d7cee43e79803c0f2e0bddbc0191",
+  "levels": [
+    {
+      "sha256": "8993f76bc59307d0f0b10a64e6f6135f4b6292c037bf0a11bef2366d3e2b5141",
+      "triangles": 35732,
+      "vertices": 55650,
+      "bytes": 6216520,
+      "validatorSHA256": "f9b3fc559d541b3d8f56d8185b659ad0574d136996ed2686be7800f8e1e5a0a9",
+      "uvSHA256": "fc8aa307415840a5a22909a8a1dd17516be3542b101f4e6783bce5a43a5488ec",
+      "groupsSHA256": "83b5b428edb8a2b1894c790e2d771f85bb690d2a17c0e120118288c270094ec5",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 1444.9100985,
+        "p05": 1492.0356597,
+        "p50": 1492.0455697,
+        "p95": 1492.0504801,
+        "p99": 1492.0846389,
+        "max": 1500.5976538,
+        "mean": 1491.8283742
+      },
+      "atlas": 2048,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    },
+    {
+      "sha256": "d019f56b794a8fb91c5bd55f879448be3b40faae3a7ab986f679ff81be64180e",
+      "triangles": 16196,
+      "vertices": 27103,
+      "bytes": 2238972,
+      "validatorSHA256": "701382edd20e3c7776d39e2b25394cb8c1880daa866fcb8a9b58ff481b2e4c0f",
+      "uvSHA256": "522cf8d446fc2900a7b7f5a50a52f8ba488b2304a6bb820dd07181054a74a6b8",
+      "groupsSHA256": "c87417df4bed98696834216239b9f68031d546d957b66679b8d1413409790b15",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 632.8393604,
+        "p05": 651.7740769,
+        "p50": 651.778666,
+        "p95": 651.7814038,
+        "p99": 651.795739,
+        "max": 655.1179007,
+        "mean": 651.7056704
+      },
+      "atlas": 1024,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    },
+    {
+      "sha256": "755e7591019d117d1a078950b3a6c3fe4a1528890994f53f54018b5fba5829e0",
+      "triangles": 7468,
+      "vertices": 13489,
+      "bytes": 929752,
+      "validatorSHA256": "0cce9433f29f04531a51630641ad607dc8ef574b52d82f14f0f9dd9a480ce17e",
+      "uvSHA256": "d85eee135ce72e77af457a42620ad845168d1c5a1bb0e6846dc1c575baf91903",
+      "groupsSHA256": "e9c013b3936f10f413151a82f7ac2d3fc30dda33537b69467ceefafe7190ab8c",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 177.7257537,
+        "p05": 183.0913548,
+        "p50": 183.0925106,
+        "p95": 183.0929731,
+        "p99": 183.0968615,
+        "max": 184.8113375,
+        "mean": 183.0759427
+      },
+      "atlas": 512,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    }
+  ],
+  "submission": "f2188d1ac733715834702ea93436ada0329642e2ffac463a0f1277ad73b65f37",
+  "report": "080de4e1c6741fdebf2751d8f4f700ed25b9a88ed2fdb64085c397364bd0fb06",
+  "detail": "d24cce3fdac09d423da3b4ba49d3b3b5907f196560de1bf758a35275e4010b64"
+}

@@ -1,0 +1,10 @@
+{
+  "quality": "below",
+  "scores": {"form": 3, "assembly": 3, "finish": 2, "detail": 3, "game": 3},
+  "comparison": "The bowed pull bar, clipped stylus and aligned register give the machine a clear silhouette and hierarchy. The bottom edge meets the ground shadow convincingly. The weakest area is finish. At equal size Relay shows directional brushing on the handle, fine housing grain and abrasion along the base. Here the broad painted panels look flat and the scattered chips read as isolated spots. The difference is visible at portfolio scale.",
+  "reverse": "The rounded rear cover has four corner fasteners and a separate raised instruction plate with its own four fixings. A narrow metal layer shows between the shells along the side. Two clips hold the stylus clear of the base.",
+  "surface": "The rear plate shows horizontal grain and the brown stylus has a soft sheen between brass bands. In close view the steel tracks show fine striations and bright punched rims. A small chip below a brass stop contrasts with nearly pristine guide edges and uniform dark hole interiors. The top bar and grip show little localized polishing.",
+  "export": "Near retains the master's digits, red markers, clips and panel seams. At 320 pixels the secondary legends soften and the register rims become angular, but the readout and tracks remain distinct. At 150 pixels the openings simplify to diamonds and the lower trim disappears. The bar, stylus, pale register and alternating metal and painted strips still separate clearly.",
+  "blockers": ["Sparse isolated chips and uniformly smooth contact edges leave the painted housing and handled parts visibly less convincing than the benchmark."],
+  "lesson": "Check the hero view at portfolio size and make sure edge abrasion and grip polishing visibly follow contact points."
+}

@@ -1,0 +1,10 @@
+{
+  "quality": "below",
+  "scores": {"form": 3, "assembly": 3, "finish": 2, "detail": 3, "game": 3},
+  "comparison": "The stepped antenna, deep grille and aligned keypad hold up beside Relay's handle and recessed controls. The feet cast convincing contact shadows. Finish is weakest. At comparable size Relay's brushed metal, textured mouldings and rubbed grip distinguish surfaces even in broad highlights. The receiver's case and keys look uniformly smooth and its bright hardware has little machining definition.",
+  "reverse": "A folded stand spans the hinged battery door, with a slotted catch and four alternating polarity marks. A screwed frequency chart sits above it. Three banks of side vents follow the shell seam. The opposite side has three ringed sockets and a ribbed wheel.",
+  "surface": "Broken scuffs follow the bottom lip and gather at the lower left corner. The close view shows faint grain on the dial and two isolated abrasion patches. The raised finger grip, key edges and antenna clip look pristine. The broad case highlights and smooth silver screw heads lack the fine variation visible on Relay.",
+  "export": "Near closely matches the master including the dial ticks, key legends and grille depth, with softer base scuffs. At 320 pixels the smaller legends and badge fasteners drop away and the dial becomes faceted. At 150 pixels the badge lettering blurs, but the antenna outline, bright grille surround, dark display, keypad and orange dial still separate clearly.",
+  "blockers": ["The smooth shell and untouched handling surfaces against conspicuous dirt at the base give the receiver a cheaper, less convincing finish than Relay."],
+  "lesson": "Check a broad highlight at portfolio size for visible grain and a change in sheen where fingers repeatedly touch the surface."
+}

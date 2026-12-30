@@ -1,0 +1,24 @@
+{
+  "target": "Portable two-way maritime radio",
+  "references": [
+    {
+      "url": "https://www.icomamerica.com/lineup/products/IC-M94D/",
+      "observation": "Maker product photos and feature page show a dark, rounded handheld with top antenna and paired rotary controls, a central LCD and navigation cluster, a large lower speaker field, side controls, and a protected distress control on the rear. The maker lists a 60.9 × 145.8 × 43.8 mm body envelope excluding projections, a 6 W transmitter, built-in AIS/DSC, floating recovery flash, and IPX7 protection."
+    },
+    {
+      "url": "https://www.westmarine.com/icom-m94d-handheld-vhf-dsc-ais-transceiver-20212023.html",
+      "observation": "Retail product-photo gallery independently confirms the compact upright handheld layout and the rear emergency control; product details identify polycarbonate housing over a die-cast chassis and a GPS distress function."
+    },
+    {
+      "url": "https://icomuk.co.uk/files/icom/PDF/productManual/IC-M94D_M94DE_ENG_IM_2.pdf",
+      "observation": "Manual cover photo shows the front face with antenna, two top knobs, channel display, navigation and soft keys, lower speaker grille, and model identity; operating pages identify speaker-mic and antenna positions at the top and show the rear distress access."
+    }
+  ],
+  "estimates": "Reference envelope is published by Icom; Luna R26 shell, depths, corner radii, control spacing, antenna and accessory projections are artist estimates scaled to that proportion. LCD layout, switch travel, clip geometry, battery seam and relief dimensions are visual estimates, not manufacturer drawings.",
+  "history": "A hard-used harbour launch radio: ochre grip guards retain salt-scuffed thumb and palm edges, the coated body has localized rub at hand contacts and heel, and the steel belt clip is polished at attachment points. Display, sealed controls and sheltered labels remain clean and readable.",
+  "treatment": "All silhouette, shell profiles, bezel openings, gaskets, controls, speaker slots, antenna, clip, screws and distress guard are real mesh geometry. Surface finish variation, fine scratches, edge chips and trapped grime are baked from material nodes and localized patina fields; no external textures are used. Flat markings and LCD characters are seated text geometry; the channel uses stock.marked with essential persistence. Normals come from craft mesh construction and the restrained fine relief in process materials, not painted highlight maps.",
+  "size": 182,
+  "critical": ["R26 pressure shell", "Primary channel 16", "Belt clip spring bow"],
+  "detail": [0, -22, 103, 44],
+  "autoSeat": true
+}

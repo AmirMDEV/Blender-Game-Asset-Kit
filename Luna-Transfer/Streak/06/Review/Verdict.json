@@ -1,0 +1,20 @@
+{
+  "quality": "below",
+  "scores": {
+    "form": 2,
+    "assembly": 2,
+    "finish": 2,
+    "detail": 2,
+    "game": 2
+  },
+  "comparison": "At the same apparent size, Relay has convincing mass, carefully layered housings, refined functional controls, and much stronger material variation. This recorder reads clearly as a tabletop reel machine, but its broad smooth casing, simple handle, and toy-like controls look substantially less crafted. Weakest area is assembly and tape-path integration.",
+  "reverse": "The back has a large shallow service plate, four visible fasteners, a few vents, and a label; the side is mostly an uninterrupted rounded shell with only a thin seam and sparse wear. It is present and recognizable, but lacks the layered paneling, substantial edge construction, and convincing depth visible on Relay's rear and side.",
+  "surface": "The casing is mostly uniformly smooth and clean, with faint grime at a few edges and small scuffs on the reverse. The close view shows metallic-looking heads and a textured dark faceplate, but the broad brown tape is a flat strip that visibly crosses in front of the head blocks; the buttons and panel edges also have soft, simplified forms. Wear and machining cues are much weaker than Relay's varied, controlled surface treatment.",
+  "export": "LOD0 closely matches the master. LOD1 keeps the same silhouette and controls with only modest detail loss. LOD2 removes reel spokes and speaker perforations and simplifies the knobs; at the intended far view the overall hierarchy remains, but the large blank speaker and faceted reels make it look noticeably cheaper. The near export is a credible match to its source, while the source itself falls short of Relay's craft standard.",
+  "blockers": [
+    "The tape visibly runs across the front of the head blocks as a flat strip, weakening the machine's mechanical credibility.",
+    "The casing, handle, and controls have broad soft forms and sparse material variation that make the asset look toy-like beside the benchmark.",
+    "At the far game level, reel spokes and speaker perforations disappear, leaving conspicuously blank simplified forms."
+  ],
+  "lesson": "Thread moving parts through visible guides and test the path in a close front view; reject it if the strip crosses the faces of the mechanisms instead of sitting in a coherent channel."
+}

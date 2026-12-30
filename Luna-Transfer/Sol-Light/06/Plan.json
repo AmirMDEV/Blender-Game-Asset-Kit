@@ -1,0 +1,33 @@
+{
+  "target": "Vintage tabletop reel-to-reel tape recorder",
+  "references": [
+    {
+      "url": "https://reel-reel.com/tape-recorder/akai-4000ds/",
+      "observation": "Lists 7 inch reels, quarter-track stereo and 314 x 406 x 194 mm."
+    },
+    {
+      "url": "https://mullardantiques.co.uk/products/1970s-akai-4000ds-open-reel-to-reel-tape-recorder-with-original-box",
+      "observation": "DSC00990 shows dark spindle tables with bright rings, silver deck, black head cover and twin meters between level knobs."
+    },
+    {
+      "url": "https://revox.com/en-ch/pages/uber-uns",
+      "observation": "Maker identifies Studer as founder and describes early broadcast tape recorders."
+    }
+  ],
+  "estimates": "406 mm case width, 340 mm height, 150 mm cabinet depth, 176 mm flanges, 6.35 mm tape. All layouts and component measurements estimated.",
+  "history": "Domestic stereo deck used for recording radio sessions. Worn transport keys, rubbed front edges and scuffed feet.",
+  "treatment": "Physical reel windows, tape, roller shoulders, screw recesses and meter surrounds resolve silhouettes. Printed scales and fine grain, contact polish and scores bake to colour, roughness and normals.",
+  "size": 406,
+  "critical": [
+    "Supply flange",
+    "Takeup flange",
+    "Head bridge",
+    "Meter L"
+  ],
+  "detail": [
+    0,
+    -98,
+    133,
+    228
+  ]
+}

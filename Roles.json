@@ -1,0 +1,1806 @@
+{
+  "Diagnostics": {
+    "folder": "Diagnostics",
+    "subject": "Technical fixtures and replay images",
+    "artist": "Unverified",
+    "studio": "Deterministic replay",
+    "critic": "No final review",
+    "notes": "Unscored",
+    "evidence": "Includes inspection jigs, control tests, render settings and pattern-preservation replays."
+  },
+  "Diagnostics/digits05": {
+    "folder": "Diagnostics/digits05",
+    "subject": "Multimeter readout",
+    "artist": "gpt-6-luna / medium",
+    "studio": "Deterministic replay",
+    "critic": "No final review",
+    "notes": "Unscored",
+    "evidence": "Derived from the frozen Luna series. Only the original submitted version was judged."
+  },
+  "Diagnostics/readout": {
+    "folder": "Diagnostics/readout",
+    "subject": "Receiver readout",
+    "artist": "gpt-6-luna / medium",
+    "studio": "Deterministic replay",
+    "critic": "No final review",
+    "notes": "Unscored",
+    "evidence": "Derived from the frozen Luna series. Only the original submitted version was judged."
+  },
+  "Diagnostics/PatternViews": {
+    "folder": "Diagnostics/PatternViews",
+    "subject": "Tape recorder pattern test",
+    "artist": "gpt-6-luna / medium",
+    "studio": "Deterministic replay",
+    "critic": "No final review",
+    "notes": "Unscored",
+    "evidence": "Derived from the frozen Luna series. Only the original submitted version was judged."
+  },
+  "Relay-01": {
+    "folder": "Relay-01",
+    "subject": "Power station",
+    "artist": "gpt-6.3-astra / xhigh",
+    "studio": "Unverified",
+    "critic": "Unverified",
+    "notes": "Development study",
+    "evidence": "Primary session during source generation. Independent art review verified for Field only."
+  },
+  "Relay-02": {
+    "folder": "Relay-02",
+    "subject": "Power station",
+    "artist": "gpt-6.3-astra / xhigh",
+    "studio": "Unverified",
+    "critic": "Unverified",
+    "notes": "Development study",
+    "evidence": "Primary session during source generation. Independent art review verified for Field only."
+  },
+  "Relay-03": {
+    "folder": "Relay-03",
+    "subject": "Power station",
+    "artist": "gpt-6.3-astra / xhigh",
+    "studio": "Unverified",
+    "critic": "Unverified",
+    "notes": "Development study",
+    "evidence": "Primary session during source generation. Independent art review verified for Field only."
+  },
+  "Relay-04": {
+    "folder": "Relay-04",
+    "subject": "Power station",
+    "artist": "gpt-6.3-astra / xhigh",
+    "studio": "Unverified",
+    "critic": "Unverified",
+    "notes": "Development study",
+    "evidence": "Primary session during source generation. Independent art review verified for Field only."
+  },
+  "Relay-04 Material Study": {
+    "folder": "Relay-04 Material Study",
+    "subject": "Power station",
+    "artist": "gpt-6.3-astra / xhigh",
+    "studio": "Unverified",
+    "critic": "Unverified",
+    "notes": "Development study",
+    "evidence": "Primary session during source generation. Independent art review verified for Field only."
+  },
+  "Relay-04 Field": {
+    "folder": "Relay-04 Field",
+    "subject": "Power station",
+    "artist": "gpt-6.3-astra / xhigh",
+    "studio": "Unverified",
+    "critic": "gpt-6.3-astra / xhigh",
+    "notes": "Approved benchmark",
+    "evidence": "Primary session during source generation. Independent art review verified for Field only."
+  },
+  "Relay-Sol-Lab": {
+    "folder": "Relay-Sol-Lab",
+    "subject": "Power station reconstruction",
+    "artist": "gpt-6.2-sol / medium",
+    "studio": "Unverified",
+    "critic": "gpt-6.3-astra / xhigh",
+    "notes": "Independent, guided and production trials",
+    "evidence": "docs/RESULTS.md and the independent evaluator session. Reviewer listed for the series."
+  },
+  "Luna-Micrometer": {
+    "folder": "Luna-Micrometer",
+    "subject": "Morrow No. 7 micrometer",
+    "artist": "gpt-6-luna / medium",
+    "studio": "Unverified",
+    "critic": "Unverified",
+    "notes": "Development trials and final test",
+    "evidence": "docs/LUNA.md. No separately verified visual critic per draft."
+  },
+  "Luna-Transfer/Morrow": {
+    "folder": "Luna-Transfer/Morrow",
+    "subject": "Micrometer export",
+    "artist": "gpt-6-luna / medium",
+    "studio": "Unverified",
+    "critic": "Unverified",
+    "notes": "Export study",
+    "evidence": "docs/LUNA.md"
+  },
+  "Luna-Transfer/Kit-views": {
+    "folder": "Luna-Transfer/Kit-views",
+    "subject": "Vesper comparison renders",
+    "artist": "gpt-6-luna / medium",
+    "studio": "Unverified",
+    "critic": "Unverified",
+    "notes": "Published study",
+    "evidence": "docs/TRANSFER.md. Some images compare deterministic replays."
+  },
+  "Luna-Transfer/A": {
+    "folder": "Luna-Transfer/A",
+    "subject": "Vesper 9 microphone",
+    "artist": "gpt-6-luna / medium",
+    "studio": "Unverified",
+    "critic": "Unverified",
+    "notes": "Transfer trial A",
+    "evidence": "docs/TRANSFER.md. Mechanical checks do not identify a separate visual critic."
+  },
+  "Luna-Transfer/B": {
+    "folder": "Luna-Transfer/B",
+    "subject": "Vesper 9 microphone",
+    "artist": "gpt-6-luna / medium",
+    "studio": "Unverified",
+    "critic": "Unverified",
+    "notes": "Transfer trial B",
+    "evidence": "docs/TRANSFER.md. Mechanical checks do not identify a separate visual critic."
+  },
+  "Luna-Transfer/C": {
+    "folder": "Luna-Transfer/C",
+    "subject": "Vesper 9 microphone",
+    "artist": "gpt-6-luna / medium",
+    "studio": "Unverified",
+    "critic": "Unverified",
+    "notes": "Transfer trial C",
+    "evidence": "docs/TRANSFER.md. Mechanical checks do not identify a separate visual critic."
+  },
+  "Luna-Transfer/D": {
+    "folder": "Luna-Transfer/D",
+    "subject": "Vesper 9 microphone",
+    "artist": "gpt-6-luna / medium",
+    "studio": "Unverified",
+    "critic": "Unverified",
+    "notes": "Transfer trial D",
+    "evidence": "docs/TRANSFER.md. Mechanical checks do not identify a separate visual critic."
+  },
+  "Luna-Transfer/E": {
+    "folder": "Luna-Transfer/E",
+    "subject": "Vesper 9 microphone",
+    "artist": "gpt-6-luna / medium",
+    "studio": "Unverified",
+    "critic": "Unverified",
+    "notes": "Transfer trial E",
+    "evidence": "docs/TRANSFER.md. Mechanical checks do not identify a separate visual critic."
+  },
+  "Luna-Transfer/F": {
+    "folder": "Luna-Transfer/F",
+    "subject": "Vesper 9 microphone",
+    "artist": "gpt-6-luna / medium",
+    "studio": "Unverified",
+    "critic": "Unverified",
+    "notes": "Transfer trial F",
+    "evidence": "docs/TRANSFER.md. Mechanical checks do not identify a separate visual critic."
+  },
+  "Luna-Transfer/SeatReplay": {
+    "folder": "Luna-Transfer/SeatReplay",
+    "subject": "Vesper 9 seat correction",
+    "artist": "gpt-6-luna / medium",
+    "studio": "Deterministic replay",
+    "critic": "Unverified",
+    "notes": "Replay",
+    "evidence": "docs/TRANSFER.md"
+  },
+  "Luna-Transfer/Studio": {
+    "folder": "Luna-Transfer/Studio",
+    "subject": "Vesper 9D microphone",
+    "artist": "gpt-6.3-astra / xhigh",
+    "studio": "gpt-6.3-astra / xhigh",
+    "critic": "gpt-6.3-astra / xhigh",
+    "notes": "Art-directed study",
+    "evidence": "Primary session and independent desk_art / desk_game reviews. See docs/STUDIO.md."
+  },
+  "Luna-Transfer/Forge": {
+    "folder": "Luna-Transfer/Forge",
+    "subject": "Sheet-metal trials",
+    "artist": "gpt-6-luna / medium",
+    "studio": "Mixed development",
+    "critic": "gpt-6.3-astra / xhigh",
+    "notes": "Blind trials and studio comparisons",
+    "evidence": "docs/ROUTE.md. Blind trials by Luna. Separate route_grade and final_grade reviewers for the series. Studio prototypes and replays are controls."
+  },
+  "Luna-Transfer/TargetOnly": {
+    "folder": "Luna-Transfer/TargetOnly",
+    "subject": "Ten-target evidence",
+    "artist": "gpt-6-luna / medium",
+    "studio": "Unverified",
+    "critic": "gpt-6-luna / medium",
+    "notes": "Full study",
+    "evidence": "docs/TARGETS.md and independent critic sessions."
+  },
+  "Luna-Transfer/TargetOnly/Job01": {
+    "folder": "Luna-Transfer/TargetOnly/Job01",
+    "subject": "Vintage brass fire hose nozzle",
+    "artist": "gpt-6-luna / medium",
+    "studio": "Unverified",
+    "critic": "gpt-6-luna / medium",
+    "notes": "Target-only trial",
+    "evidence": "docs/targets/Results.json and recorded critic sessions. Includes any revisions."
+  },
+  "Luna-Transfer/TargetOnly/Job02": {
+    "folder": "Luna-Transfer/TargetOnly/Job02",
+    "subject": "Cast iron bench vise",
+    "artist": "gpt-6-luna / medium",
+    "studio": "Unverified",
+    "critic": "gpt-6-luna / medium",
+    "notes": "Target-only trial",
+    "evidence": "docs/targets/Results.json and recorded critic sessions. Includes any revisions."
+  },
+  "Luna-Transfer/TargetOnly/Job03": {
+    "folder": "Luna-Transfer/TargetOnly/Job03",
+    "subject": "Railroad conductor's signal lantern",
+    "artist": "gpt-6-luna / medium",
+    "studio": "Unverified",
+    "critic": "gpt-6-luna / medium",
+    "notes": "Target-only trial",
+    "evidence": "docs/targets/Results.json and recorded critic sessions. Includes any revisions."
+  },
+  "Luna-Transfer/TargetOnly/Job04": {
+    "folder": "Luna-Transfer/TargetOnly/Job04",
+    "subject": "Vintage carpenter's wooden hand plane",
+    "artist": "gpt-6-luna / medium",
+    "studio": "Unverified",
+    "critic": "gpt-6-luna / medium",
+    "notes": "Target-only trial",
+    "evidence": "docs/targets/Results.json and recorded critic sessions. Includes any revisions."
+  },
+  "Luna-Transfer/TargetOnly/Job05": {
+    "folder": "Luna-Transfer/TargetOnly/Job05",
+    "subject": "Portable red dry powder fire extinguisher",
+    "artist": "gpt-6-luna / medium",
+    "studio": "Unverified",
+    "critic": "gpt-6-luna / medium",
+    "notes": "Target-only trial",
+    "evidence": "docs/targets/Results.json and recorded critic sessions. Includes any revisions."
+  },
+  "Luna-Transfer/TargetOnly/Job06": {
+    "folder": "Luna-Transfer/TargetOnly/Job06",
+    "subject": "Vintage mechanical kitchen scale",
+    "artist": "gpt-6-luna / medium",
+    "studio": "Unverified",
+    "critic": "gpt-6-luna / medium",
+    "notes": "Target-only trial",
+    "evidence": "docs/targets/Results.json and recorded critic sessions. Includes any revisions."
+  },
+  "Luna-Transfer/TargetOnly/Job07": {
+    "folder": "Luna-Transfer/TargetOnly/Job07",
+    "subject": "Steel claw hammer",
+    "artist": "gpt-6-luna / medium",
+    "studio": "Unverified",
+    "critic": "gpt-6-luna / medium",
+    "notes": "Target-only trial",
+    "evidence": "docs/targets/Results.json and recorded critic sessions. Includes any revisions."
+  },
+  "Luna-Transfer/TargetOnly/Job08": {
+    "folder": "Luna-Transfer/TargetOnly/Job08",
+    "subject": "Industrial pressure gauge",
+    "artist": "gpt-6-luna / medium",
+    "studio": "Unverified",
+    "critic": "gpt-6-luna / medium",
+    "notes": "Target-only trial",
+    "evidence": "docs/targets/Results.json and recorded critic sessions. Includes any revisions."
+  },
+  "Luna-Transfer/TargetOnly/Job09": {
+    "folder": "Luna-Transfer/TargetOnly/Job09",
+    "subject": "Enamel stovetop kettle",
+    "artist": "gpt-6-luna / medium",
+    "studio": "Unverified",
+    "critic": "gpt-6-luna / medium",
+    "notes": "Target-only trial",
+    "evidence": "docs/targets/Results.json and recorded critic sessions. Includes any revisions."
+  },
+  "Luna-Transfer/TargetOnly/Job10": {
+    "folder": "Luna-Transfer/TargetOnly/Job10",
+    "subject": "Bolt-action bicycle floor pump",
+    "artist": "gpt-6-luna / medium",
+    "studio": "Unverified",
+    "critic": "gpt-6-luna / medium",
+    "notes": "Target-only trial",
+    "evidence": "docs/targets/Results.json and recorded critic sessions. Includes any revisions."
+  },
+  "Luna-Transfer/Streak": {
+    "folder": "Luna-Transfer/Streak",
+    "subject": "Five-in-a-row series",
+    "artist": "gpt-6-luna / medium",
+    "studio": "gpt-6-luna / medium",
+    "critic": "gpt-6-luna / medium",
+    "notes": "Series evidence",
+    "evidence": "See numbered rows for exact role coverage."
+  },
+  "Luna-Transfer/Streak/01": {
+    "folder": "Luna-Transfer/Streak/01",
+    "subject": "Portable shortwave world receiver",
+    "artist": "gpt-6-luna / medium",
+    "studio": "gpt-6-luna / medium",
+    "critic": "gpt-6-luna / medium",
+    "notes": "Below / Draft005",
+    "evidence": "Independent host role records. The verdict applies only to the submitted draft. The analyst and kit maintenance are excluded.",
+    "preflight": "None",
+    "usage": {
+      "series01": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "web": 5,
+        "views": 11,
+        "uncached": 91288,
+        "output": 35738,
+        "completed": true
+      },
+      "prescreen01": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "web": 0,
+        "views": 1,
+        "uncached": 6902,
+        "output": 727,
+        "completed": true
+      },
+      "judge01": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "web": 0,
+        "views": 8,
+        "uncached": 17346,
+        "output": 2243,
+        "completed": true
+      }
+    },
+    "sessions": {
+      "artist": "series01",
+      "finishing review": "prescreen01",
+      "final critic": "judge01"
+    },
+    "drafts": 5,
+    "submitted": "Draft005",
+    "scores": {
+      "form": 3,
+      "assembly": 2,
+      "finish": 2,
+      "detail": 3,
+      "game": 3
+    },
+    "blockers": [
+      "The reverse cover reads as a broad unfinished blank plate, with weak service-door and ventilation construction compared with the reference.",
+      "The receiver's smooth body and lightly varied materials lack the reference's convincing wear, grain and edge-use evidence.",
+      "The far game view renders the display blank, making a key interface element look inactive."
+    ],
+    "lesson": "Give the reverse a working closure, hinges or catches and a purpose for every opening. Verify contrasting wear and edge polish at hero scale. Keep essential dial marks, active display digits and pointers at lod=2 so they survive even when automatic decal transfer fails.",
+    "triangles": [
+      36064,
+      18452,
+      16436
+    ],
+    "atlases": [
+      2048,
+      1024,
+      512
+    ]
+  },
+  "Luna-Transfer/Streak/02": {
+    "folder": "Luna-Transfer/Streak/02",
+    "subject": "Twin-lens reflex film camera",
+    "artist": "gpt-6-luna / medium",
+    "studio": "gpt-6-luna / medium",
+    "critic": "gpt-6-luna / medium",
+    "notes": "Below / Draft007",
+    "evidence": "Independent host role records. The verdict applies only to the submitted draft. The analyst and kit maintenance are excluded.",
+    "preflight": "None",
+    "usage": {
+      "series02": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "web": 10,
+        "views": 8,
+        "uncached": 140520,
+        "output": 70455,
+        "completed": true
+      },
+      "prescreen02": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "web": 0,
+        "views": 1,
+        "uncached": 7644,
+        "output": 1175,
+        "completed": true
+      },
+      "judge02": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "web": 0,
+        "views": 8,
+        "uncached": 20750,
+        "output": 2160,
+        "completed": true
+      }
+    },
+    "sessions": {
+      "artist": "series02",
+      "finishing review": "prescreen02",
+      "final critic": "judge02"
+    },
+    "drafts": 7,
+    "submitted": "Draft007",
+    "scores": {
+      "form": 3,
+      "assembly": 3,
+      "finish": 2,
+      "detail": 2,
+      "game": 3
+    },
+    "blockers": [
+      "The two front lens assemblies meet in a crowded, pinched junction; their overlapping bright rings and index dots make the central construction look fused rather than cleanly mounted.",
+      "The prominent silver trim and finder hood have conspicuously cloudy, noisy surface variation that reads as a material artifact instead of intentional machining or localized wear."
+    ],
+    "lesson": "Keep separate rings separated at their widest outer diameters. Trace a ray through every open housing. Inspect a close view for machining direction and use the restrained stock metal finishes. Put abrasion at exposed contacts, away from sheltered trim.",
+    "triangles": [
+      40652,
+      29372,
+      23380
+    ],
+    "atlases": [
+      2048,
+      1024,
+      512
+    ]
+  },
+  "Luna-Transfer/Streak/03": {
+    "folder": "Luna-Transfer/Streak/03",
+    "subject": "Analogue bench oscilloscope",
+    "artist": "gpt-6-luna / medium",
+    "studio": "gpt-6-luna / medium",
+    "critic": "gpt-6-luna / medium",
+    "notes": "Below / Draft004",
+    "evidence": "Independent host role records. The verdict applies only to the submitted draft. The analyst and kit maintenance are excluded.",
+    "preflight": "None",
+    "usage": {
+      "series03": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "web": 6,
+        "views": 1,
+        "uncached": 42983,
+        "output": 8034,
+        "completed": true
+      },
+      "prescreen03": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "web": 0,
+        "views": 1,
+        "uncached": 6521,
+        "output": 773,
+        "completed": true
+      },
+      "judge03": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "web": 0,
+        "views": 4,
+        "uncached": 17094,
+        "output": 1626,
+        "completed": true
+      }
+    },
+    "sessions": {
+      "artist": "series03",
+      "finishing review": "prescreen03",
+      "final critic": "judge03"
+    },
+    "drafts": 4,
+    "submitted": "Draft004",
+    "scores": {
+      "form": 3,
+      "assembly": 2,
+      "finish": 2,
+      "detail": 2,
+      "game": 2
+    },
+    "blockers": [
+      "Three lower front controls protrude below the panel edge and appear detached or incorrectly mounted.",
+      "The rear panel is largely blank and unfinished compared with the carefully constructed front.",
+      "Broad, uniform-looking surface mottling and flat, speckled controls make the finish look materially cheaper than the reference."
+    ],
+    "lesson": "Measure each control from the real face with stock.plane and check its full outline in the straight-on render. Reject controls crossing the panel edge, obstructing a display, floating below the chassis or overlapping lettering. Resolve the reverse with functional details. Use the calibrated finishes to avoid flat, mottled hardware.",
+    "triangles": [
+      35732,
+      16196,
+      7468
+    ],
+    "atlases": [
+      2048,
+      1024,
+      512
+    ]
+  },
+  "Luna-Transfer/Streak/04": {
+    "folder": "Luna-Transfer/Streak/04",
+    "subject": "Vintage mechanical taxi meter",
+    "artist": "gpt-6-luna / medium",
+    "studio": "gpt-6-luna / medium",
+    "critic": "gpt-6-luna / medium",
+    "notes": "Below / Draft006",
+    "evidence": "Independent host role records. The verdict applies only to the submitted draft. The analyst and kit maintenance are excluded.",
+    "preflight": "None",
+    "usage": {
+      "series04": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "web": 4,
+        "views": 3,
+        "uncached": 80611,
+        "output": 26497,
+        "completed": true
+      },
+      "prescreen04": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "web": 0,
+        "views": 3,
+        "uncached": 31823,
+        "output": 6821,
+        "completed": true
+      },
+      "judge04": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "web": 0,
+        "views": 8,
+        "uncached": 20026,
+        "output": 1897,
+        "completed": true
+      }
+    },
+    "sessions": {
+      "artist": "series04",
+      "finishing review": "prescreen04",
+      "final critic": "judge04"
+    },
+    "drafts": 6,
+    "submitted": "Draft006",
+    "scores": {
+      "form": 3,
+      "assembly": 3,
+      "finish": 2,
+      "detail": 3,
+      "game": 3
+    },
+    "blockers": [
+      "The broad face plate's coarse cloudy grain and the lower casing's soft, broad corrosion make the finish visibly less controlled and less convincing than the reference."
+    ],
+    "lesson": "Match metal grain to the manufacturing process in a close crop. Break lower wear into small high-contrast contact patches. Reject soft corrosion clouds across the full width.",
+    "triangles": [
+      32444,
+      23956,
+      22260
+    ],
+    "atlases": [
+      2048,
+      1024,
+      512
+    ]
+  },
+  "Luna-Transfer/Streak/05": {
+    "folder": "Luna-Transfer/Streak/05",
+    "subject": "Industrial handheld digital multimeter",
+    "artist": "gpt-6-luna / medium",
+    "studio": "gpt-6-luna / medium",
+    "critic": "gpt-6-luna / medium",
+    "notes": "Pass / Draft006",
+    "evidence": "Independent host role records. The verdict applies only to the submitted draft. The analyst and kit maintenance are excluded.",
+    "preflight": "None",
+    "usage": {
+      "series05": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "web": 14,
+        "views": 5,
+        "uncached": 111175,
+        "output": 35540,
+        "completed": true
+      },
+      "prescreen05": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "web": 0,
+        "views": 1,
+        "uncached": 15533,
+        "output": 1834,
+        "completed": true
+      },
+      "judge05": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "web": 0,
+        "views": 3,
+        "uncached": 19922,
+        "output": 1779,
+        "completed": true
+      }
+    },
+    "sessions": {
+      "artist": "series05",
+      "finishing review": "prescreen05",
+      "final critic": "judge05"
+    },
+    "drafts": 6,
+    "submitted": "Draft006",
+    "scores": {
+      "form": 3,
+      "assembly": 3,
+      "finish": 3,
+      "detail": 3,
+      "game": 3
+    },
+    "blockers": [],
+    "lesson": "Test the primary indication at 150 pixels. Give it a contrasting persistent surface, preserve semantic characters and verify button hierarchy through all three levels.",
+    "triangles": [
+      19840,
+      11284,
+      7348
+    ],
+    "atlases": [
+      2048,
+      1024,
+      512
+    ]
+  },
+  "Luna-Transfer/Streak/06": {
+    "folder": "Luna-Transfer/Streak/06",
+    "subject": "Vintage tabletop reel-to-reel tape recorder",
+    "artist": "gpt-6-luna / medium",
+    "studio": "gpt-6-luna / medium",
+    "critic": "gpt-6-luna / medium",
+    "notes": "Below / Draft011",
+    "evidence": "Independent host role records. The verdict applies only to the submitted draft. The analyst and kit maintenance are excluded.",
+    "preflight": "None",
+    "usage": {
+      "series06": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "web": 6,
+        "views": 4,
+        "uncached": 85854,
+        "output": 31094,
+        "completed": true
+      },
+      "prescreen06": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "web": 0,
+        "views": 6,
+        "uncached": 55510,
+        "output": 14071,
+        "completed": true
+      },
+      "judge06": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "web": 0,
+        "views": 8,
+        "uncached": 20131,
+        "output": 1947,
+        "completed": true
+      }
+    },
+    "sessions": {
+      "artist": "series06",
+      "finishing review": "prescreen06",
+      "final critic": "judge06"
+    },
+    "drafts": 11,
+    "submitted": "Draft011",
+    "scores": {
+      "form": 2,
+      "assembly": 2,
+      "finish": 2,
+      "detail": 2,
+      "game": 2
+    },
+    "blockers": [
+      "The tape visibly runs across the front of the head blocks as a flat strip, weakening the machine's mechanical credibility.",
+      "The casing, handle, and controls have broad soft forms and sparse material variation that make the asset look toy-like beside the benchmark.",
+      "At the far game level, reel spokes and speaker perforations disappear, leaving conspicuously blank simplified forms."
+    ],
+    "lesson": "Trace moving parts through real contact points and inspect the front close-up. Reject paths across solid faces. Retain repeated functional patterns at distance where their loss would leave a blank surface.",
+    "triangles": [
+      57708,
+      37624,
+      21616
+    ],
+    "atlases": [
+      2048,
+      1024,
+      512
+    ]
+  },
+  "Luna-Transfer/Streak/07": {
+    "folder": "Luna-Transfer/Streak/07",
+    "subject": "Mechanical adding machine",
+    "artist": "gpt-6-luna / medium",
+    "studio": "gpt-6-luna / medium",
+    "critic": "No final review",
+    "notes": "Unfinished at switch",
+    "evidence": "Independent host role records. The verdict applies only to the submitted draft. The analyst and kit maintenance are excluded.",
+    "preflight": "None",
+    "usage": {
+      "series07": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "web": 11,
+        "views": 7,
+        "uncached": 121166,
+        "output": 47269,
+        "completed": true
+      },
+      "prescreen07": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "web": 0,
+        "views": 1,
+        "uncached": 14822,
+        "output": 1017,
+        "completed": false
+      }
+    },
+    "sessions": {
+      "artist": "series07",
+      "finishing review": "prescreen07"
+    },
+    "drafts": 8,
+    "submitted": null
+  },
+  "Luna-Transfer/Streak/08": {
+    "folder": "Luna-Transfer/Streak/08",
+    "subject": "Vintage aviation artificial horizon indicator",
+    "artist": "gpt-6-luna / medium",
+    "studio": "gpt-6-luna / medium",
+    "critic": "No final review",
+    "notes": "Unfinished at switch",
+    "evidence": "Independent host role records. The verdict applies only to the submitted draft. The analyst and kit maintenance are excluded.",
+    "preflight": "None",
+    "usage": {
+      "series08": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "web": 4,
+        "views": 3,
+        "uncached": 87464,
+        "output": 35133,
+        "completed": true
+      },
+      "prescreen08": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "web": 0,
+        "views": 0,
+        "uncached": 284,
+        "output": 274,
+        "completed": false
+      }
+    },
+    "sessions": {
+      "artist": "series08",
+      "finishing review": "prescreen08"
+    },
+    "drafts": 4,
+    "submitted": null
+  },
+  "Luna-Transfer/Streak/09": {
+    "folder": "Luna-Transfer/Streak/09",
+    "subject": "Portable two-way maritime radio",
+    "artist": "gpt-6-luna / medium",
+    "studio": "No studio pass",
+    "critic": "No final review",
+    "notes": "Unfinished at switch",
+    "evidence": "Independent host role records. The verdict applies only to the submitted draft. The analyst and kit maintenance are excluded.",
+    "preflight": "None",
+    "usage": {
+      "series09": {
+        "models": [
+          "gpt-6-luna"
+        ],
+        "web": 7,
+        "views": 0,
+        "uncached": 34826,
+        "output": 7830,
+        "completed": false
+      }
+    },
+    "sessions": {
+      "artist": "series09"
+    },
+    "drafts": 2,
+    "submitted": null
+  },
+  "Luna-Transfer/Sol-Light": {
+    "folder": "Luna-Transfer/Sol-Light",
+    "subject": "Five-in-a-row series",
+    "artist": "gpt-6.2-sol / low",
+    "studio": "gpt-6.2-sol / low",
+    "critic": "gpt-6.2-sol / low",
+    "notes": "Series evidence",
+    "evidence": "See numbered rows for exact role coverage."
+  },
+  "Luna-Transfer/Sol-Light/01": {
+    "folder": "Luna-Transfer/Sol-Light/01",
+    "subject": "Portable shortwave world receiver",
+    "artist": "gpt-6.2-sol / low",
+    "studio": "gpt-6.2-sol / low",
+    "critic": "gpt-6.2-sol / low",
+    "notes": "Below / Draft006",
+    "evidence": "Independent host role records. The verdict applies only to the submitted draft. The analyst and kit maintenance are excluded.",
+    "preflight": "None",
+    "usage": {
+      "series01": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 9,
+        "views": 1,
+        "uncached": 42543,
+        "output": 6757,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "studio01": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 2,
+        "uncached": 25491,
+        "output": 4311,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "judge01": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 4,
+        "uncached": 18279,
+        "output": 869,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      }
+    },
+    "sessions": {
+      "artist": "series01",
+      "studio": "studio01",
+      "final critic": "judge01"
+    },
+    "drafts": 6,
+    "submitted": "Draft006",
+    "scores": {
+      "form": 3,
+      "assembly": 3,
+      "finish": 2,
+      "detail": 3,
+      "game": 3
+    },
+    "blockers": [
+      "The smooth shell and untouched handling surfaces against conspicuous dirt at the base give the receiver a cheaper, less convincing finish than Relay."
+    ],
+    "lesson": "Check a broad highlight under the same light as the reference. Break up surface sheen on the grip and hand paths before adding dirt to the base. Look for subtle grain across the larger clean surfaces.",
+    "triangles": [
+      65120,
+      46152,
+      41372
+    ],
+    "atlases": [
+      2048,
+      1024,
+      1024
+    ]
+  },
+  "Luna-Transfer/Sol-Light/02": {
+    "folder": "Luna-Transfer/Sol-Light/02",
+    "subject": "Twin-lens reflex film camera",
+    "artist": "gpt-6.2-sol / low",
+    "studio": "gpt-6.2-sol / low",
+    "critic": "gpt-6.2-sol / low",
+    "notes": "Pass / Draft005",
+    "evidence": "Independent host role records. The verdict applies only to the submitted draft. The analyst and kit maintenance are excluded.",
+    "preflight": "None",
+    "usage": {
+      "series02": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 14,
+        "views": 1,
+        "uncached": 28854,
+        "output": 6791,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "studio02": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 1,
+        "uncached": 21140,
+        "output": 2296,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "judge02": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 2,
+        "uncached": 18258,
+        "output": 861,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      }
+    },
+    "sessions": {
+      "artist": "series02",
+      "studio": "studio02",
+      "final critic": "judge02"
+    },
+    "drafts": 5,
+    "submitted": "Draft005",
+    "scores": {
+      "form": 3,
+      "assembly": 3,
+      "finish": 3,
+      "detail": 3,
+      "game": 3
+    },
+    "blockers": [],
+    "lesson": "Inspect the closest view in the grazing highlight. The operator's contact edges should read as polished while sheltered corners retain their original grain and slight deposits.",
+    "triangles": [
+      71080,
+      60336,
+      50428
+    ],
+    "atlases": [
+      2048,
+      1024,
+      1024
+    ]
+  },
+  "Luna-Transfer/Sol-Light/03": {
+    "folder": "Luna-Transfer/Sol-Light/03",
+    "subject": "Analogue bench oscilloscope",
+    "artist": "gpt-6.2-sol / low",
+    "studio": "gpt-6.2-sol / low",
+    "critic": "gpt-6.2-sol / low",
+    "notes": "Below / Draft005",
+    "evidence": "Independent host role records. The verdict applies only to the submitted draft. The analyst and kit maintenance are excluded.",
+    "preflight": "None",
+    "usage": {
+      "series03": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 3,
+        "views": 1,
+        "uncached": 38240,
+        "output": 10454,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "studio03": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 1,
+        "uncached": 23168,
+        "output": 2032,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "judge03": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 2,
+        "uncached": 18460,
+        "output": 901,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      }
+    },
+    "sessions": {
+      "artist": "series03",
+      "studio": "studio03",
+      "final critic": "judge03"
+    },
+    "drafts": 5,
+    "submitted": "Draft005",
+    "scores": {
+      "form": 3,
+      "assembly": 3,
+      "finish": 2,
+      "detail": 2,
+      "game": 3
+    },
+    "blockers": [
+      "Diffuse stains on smooth, intact edges fall short of Relay's localized abrasion and material texture.",
+      "The lower knobs hide parts of their legends in the hero view. The close view also shows visibly polygonal numerals on the model badge."
+    ],
+    "lesson": "Check the hero projection for obscured type behind tall controls. Keep letterforms smooth in the closest crop. Use interrupted worn-through edges and hand polish over a fine-grain substrate instead of broad diffuse stains.",
+    "triangles": [
+      99472,
+      70548,
+      62396
+    ],
+    "atlases": [
+      2048,
+      1024,
+      1024
+    ]
+  },
+  "Luna-Transfer/Sol-Light/04": {
+    "folder": "Luna-Transfer/Sol-Light/04",
+    "subject": "Vintage mechanical taxi meter",
+    "artist": "gpt-6.2-sol / low",
+    "studio": "gpt-6.2-sol / low",
+    "critic": "gpt-6.2-sol / low",
+    "notes": "Below / Draft006",
+    "evidence": "Independent host role records. The verdict applies only to the submitted draft. The analyst and kit maintenance are excluded.",
+    "preflight": "None",
+    "usage": {
+      "series04": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 8,
+        "views": 1,
+        "uncached": 40049,
+        "output": 7316,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "studio04": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 1,
+        "uncached": 18528,
+        "output": 1743,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "judge04": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 2,
+        "uncached": 18244,
+        "output": 850,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      }
+    },
+    "sessions": {
+      "artist": "series04",
+      "studio": "studio04",
+      "final critic": "judge04"
+    },
+    "drafts": 6,
+    "submitted": "Draft006",
+    "scores": {
+      "form": 3,
+      "assembly": 3,
+      "finish": 3,
+      "detail": 2,
+      "game": 3
+    },
+    "blockers": [
+      "Coarse polygonal curves dominate the hero numerals and lettering at portfolio size.",
+      "The primary counter lacks visible curvature or other cues of a rotating mechanism."
+    ],
+    "lesson": "Raise curve resolution for prominent text at the final camera. With labels hidden, a working mechanism should still show the shape of its moving elements, the path and physical supports.",
+    "triangles": [
+      33356,
+      28632,
+      21700
+    ],
+    "atlases": [
+      2048,
+      1024,
+      512
+    ]
+  },
+  "Luna-Transfer/Sol-Light/05": {
+    "folder": "Luna-Transfer/Sol-Light/05",
+    "subject": "Industrial handheld digital multimeter",
+    "artist": "gpt-6.2-sol / low",
+    "studio": "gpt-6.2-sol / low",
+    "critic": "gpt-6.2-sol / low",
+    "notes": "Below / Draft006",
+    "evidence": "Independent host role records. The verdict applies only to the submitted draft. The analyst and kit maintenance are excluded.",
+    "preflight": "None",
+    "usage": {
+      "series05": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 5,
+        "views": 1,
+        "uncached": 28676,
+        "output": 6821,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "studio05": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 1,
+        "uncached": 29079,
+        "output": 4583,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "judge05": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 2,
+        "uncached": 18158,
+        "output": 789,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      }
+    },
+    "sessions": {
+      "artist": "series05",
+      "studio": "studio05",
+      "final critic": "judge05"
+    },
+    "drafts": 6,
+    "submitted": "Draft006",
+    "scores": {
+      "form": 3,
+      "assembly": 2,
+      "finish": 2,
+      "detail": 3,
+      "game": 3
+    },
+    "blockers": [
+      "Battery cover corners obscure the lower case fasteners.",
+      "Sparse blotches and uniformly smooth grip surfaces fall short of the reference finish."
+    ],
+    "lesson": "Trace every visible fastener and seam from two directions. A cover must seat inside its own outline, leave space for fastener tools and stop short of the next joint.",
+    "triangles": [
+      43616,
+      32560,
+      28904
+    ],
+    "atlases": [
+      2048,
+      1024,
+      512
+    ]
+  },
+  "Luna-Transfer/Sol-Light/06": {
+    "folder": "Luna-Transfer/Sol-Light/06",
+    "subject": "Vintage tabletop reel-to-reel tape recorder",
+    "artist": "gpt-6.2-sol / low",
+    "studio": "gpt-6.2-sol / low",
+    "critic": "gpt-6.2-sol / low",
+    "notes": "Below / Draft006",
+    "evidence": "Independent host role records. The verdict applies only to the submitted draft. The analyst and kit maintenance are excluded.",
+    "preflight": "None",
+    "usage": {
+      "series06": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 2,
+        "views": 1,
+        "uncached": 25674,
+        "output": 5858,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "studio06": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 2,
+        "uncached": 27244,
+        "output": 2804,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "judge06": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 2,
+        "uncached": 18415,
+        "output": 924,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      }
+    },
+    "sessions": {
+      "artist": "series06",
+      "studio": "studio06",
+      "final critic": "judge06"
+    },
+    "drafts": 6,
+    "submitted": "Draft006",
+    "scores": {
+      "form": 3,
+      "assembly": 2,
+      "finish": 2,
+      "detail": 3,
+      "game": 3
+    },
+    "blockers": [
+      "The close view shows the tape skimming the bottom edges of all three heads, leaving their central gaps exposed above the tape. The visible path misses the working faces.",
+      "The large uninterrupted case and grip look uniformly polished beside the scattered deck stains. The finish lacks Relay’s localized edge and contact wear."
+    ],
+    "lesson": "Trace each moving belt, tape, pointer or slider through its entire path. Verify in the close view that the active strip crosses the centre of every working gap, with free travel and contact on the correct side.",
+    "triangles": [
+      60816,
+      42600,
+      34412
+    ],
+    "atlases": [
+      2048,
+      1024,
+      1024
+    ]
+  },
+  "Luna-Transfer/Sol-Light/07": {
+    "folder": "Luna-Transfer/Sol-Light/07",
+    "subject": "Mechanical adding machine",
+    "artist": "gpt-6.2-sol / low",
+    "studio": "gpt-6.2-sol / low",
+    "critic": "gpt-6.2-sol / low",
+    "notes": "Below / Draft006",
+    "evidence": "Independent host role records. The verdict applies only to the submitted draft. The analyst and kit maintenance are excluded.",
+    "preflight": "gpt-6.2-sol / low",
+    "usage": {
+      "series07": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 7,
+        "views": 1,
+        "uncached": 35056,
+        "output": 8984,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "studio07": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 1,
+        "uncached": 29042,
+        "output": 3579,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "quality07": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 2,
+        "uncached": 15724,
+        "output": 773,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "judge07": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 2,
+        "uncached": 18133,
+        "output": 882,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      }
+    },
+    "sessions": {
+      "artist": "series07",
+      "studio": "studio07",
+      "preflight": "quality07",
+      "final critic": "judge07"
+    },
+    "drafts": 6,
+    "submitted": "Draft006",
+    "scores": {
+      "form": 3,
+      "assembly": 3,
+      "finish": 2,
+      "detail": 3,
+      "game": 3
+    },
+    "blockers": [
+      "Sparse isolated chips and uniformly smooth contact edges leave the painted housing and handled parts visibly less convincing than the benchmark."
+    ],
+    "lesson": "From hero distance compare a frequently handled edge and a protected recess of the same material. Follow the hand path across the ridge with broken polish, directional fine scoring and pressure-dependent abrasion. Isolated chips on a smooth case do not establish use.",
+    "triangles": [
+      69160,
+      58796,
+      51708
+    ],
+    "atlases": [
+      2048,
+      1024,
+      1024
+    ]
+  },
+  "Luna-Transfer/Sol-Light/08": {
+    "folder": "Luna-Transfer/Sol-Light/08",
+    "subject": "Vintage aviation artificial horizon indicator",
+    "artist": "gpt-6.2-sol / low",
+    "studio": "gpt-6.2-sol / low",
+    "critic": "gpt-6.2-sol / low",
+    "notes": "Below / Draft009",
+    "evidence": "Independent host role records. The verdict applies only to the submitted draft. The analyst and kit maintenance are excluded.",
+    "preflight": "gpt-6.2-sol / low",
+    "usage": {
+      "series08": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 6,
+        "views": 1,
+        "uncached": 29623,
+        "output": 5861,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "studio08": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 2,
+        "uncached": 26758,
+        "output": 2888,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "quality08": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 2,
+        "uncached": 21267,
+        "output": 1805,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "judge08": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 2,
+        "uncached": 18249,
+        "output": 809,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      }
+    },
+    "sessions": {
+      "artist": "series08",
+      "studio": "studio08",
+      "preflight": "quality08",
+      "final critic": "judge08"
+    },
+    "drafts": 9,
+    "submitted": "Draft009",
+    "scores": {
+      "form": 3,
+      "assembly": 3,
+      "finish": 2,
+      "detail": 3,
+      "game": 3
+    },
+    "blockers": [
+      "Repeated spot-like wear on the barrel and bezel lacks corresponding abrasion at exposed edges and the grip, making the finish less convincing than Relay's."
+    ],
+    "lesson": "Avoid repeating spot-like stains across housings and bezels. Match wear to reach, material and edge direction. At presentation size the control ridges must show more use than the adjacent sheltered recess.",
+    "triangles": [
+      30232,
+      21764,
+      18364
+    ],
+    "atlases": [
+      2048,
+      1024,
+      512
+    ]
+  },
+  "Luna-Transfer/Sol-Light/09": {
+    "folder": "Luna-Transfer/Sol-Light/09",
+    "subject": "Portable two-way maritime radio",
+    "artist": "gpt-6.2-sol / low",
+    "studio": "gpt-6.2-sol / low",
+    "critic": "gpt-6.2-sol / low",
+    "notes": "Below / Draft004",
+    "evidence": "Independent host role records. The verdict applies only to the submitted draft. The analyst and kit maintenance are excluded.",
+    "referenceLimit": "The artist found product specifications and photo descriptions. Direct inspection of the manufacturer images was unavailable.",
+    "technicalReview": {
+      "model": "gpt-6.2-sol / low",
+      "scope": "Post-verdict material diagnosis only. Excluded from trial cost and scoring."
+    },
+    "preflight": "gpt-6.2-sol / low",
+    "usage": {
+      "series09": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 21,
+        "views": 1,
+        "uncached": 30219,
+        "output": 6823,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "studio09": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 3,
+        "views": 1,
+        "uncached": 31084,
+        "output": 5770,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "quality09": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 1,
+        "uncached": 23552,
+        "output": 1491,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "judge09": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 3,
+        "uncached": 18377,
+        "output": 916,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      }
+    },
+    "sessions": {
+      "artist": "series09",
+      "studio": "studio09",
+      "preflight": "quality09",
+      "final critic": "judge09"
+    },
+    "drafts": 4,
+    "submitted": "Draft004",
+    "scores": {
+      "form": 3,
+      "assembly": 3,
+      "finish": 2,
+      "detail": 3,
+      "game": 3
+    },
+    "blockers": [
+      "The smooth, nearly uniform finish across the grip, keys and clip leaves the handling surfaces visibly cheaper than Relay at portfolio scale."
+    ],
+    "lesson": "Inspect actual contact on the raised keys, clip and grip crests in the hero view. Preserve the difference between rough sheltered grain and broken directional rubbing where fingers slide. A material assigned to the backing alone will not reach the ribs.",
+    "triangles": [
+      41832,
+      23072,
+      20188
+    ],
+    "atlases": [
+      2048,
+      1024,
+      512
+    ]
+  },
+  "Luna-Transfer/Sol-Light/10": {
+    "folder": "Luna-Transfer/Sol-Light/10",
+    "subject": "Valve guitar amplifier head",
+    "artist": "gpt-6.2-sol / low",
+    "studio": "gpt-6.2-sol / low",
+    "critic": "gpt-6.2-sol / low",
+    "notes": "Below / Draft011",
+    "evidence": "Independent host role records. The verdict applies only to the submitted draft. The analyst and kit maintenance are excluded.",
+    "preflight": "gpt-6.2-sol / low",
+    "usage": {
+      "series10": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 6,
+        "views": 5,
+        "uncached": 31997,
+        "output": 7341,
+        "completed": true,
+        "efforts": [
+          "low"
+        ],
+        "viewEvidence": "Image-bearing tool results including reference or draft boards"
+      },
+      "studio10": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 1,
+        "uncached": 26239,
+        "output": 3845,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "quality10": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 3,
+        "uncached": 36100,
+        "output": 4307,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "judge10": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 2,
+        "uncached": 18521,
+        "output": 935,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      }
+    },
+    "sessions": {
+      "artist": "series10",
+      "studio": "studio10",
+      "preflight": "quality10",
+      "final critic": "judge10"
+    },
+    "drafts": 11,
+    "submitted": "Draft011",
+    "scores": {
+      "form": 3,
+      "assembly": 2,
+      "finish": 2,
+      "detail": 3,
+      "game": 3
+    },
+    "blockers": [
+      "Open corner joints and projecting tabs interrupt the cabinet outline on both faces.",
+      "Uniform mottling and sparse contact wear leave the broad surfaces looking less convincingly finished than the reference."
+    ],
+    "lesson": "Trace each corner joint on both oblique views. Use one continuous folded guard with depth, return and mount detail. Eliminate daylight and abrupt stops at hardware interfaces.",
+    "triangles": [
+      63688,
+      44080,
+      27432
+    ],
+    "atlases": [
+      2048,
+      1024,
+      1024
+    ]
+  },
+  "Luna-Transfer/Sol-Light/11": {
+    "folder": "Luna-Transfer/Sol-Light/11",
+    "subject": "Portable light meter",
+    "artist": "gpt-6.2-sol / low",
+    "studio": "gpt-6.2-sol / low",
+    "critic": "gpt-6.2-sol / low",
+    "notes": "Below / Draft007",
+    "evidence": "Independent host role records. The verdict applies only to the submitted draft. The analyst and kit maintenance are excluded.",
+    "technicalReview": {
+      "model": "gpt-6.2-sol / low",
+      "scope": "Post-verdict material diagnosis only. Excluded from trial cost and scoring."
+    },
+    "preflight": "gpt-6.2-sol / low",
+    "usage": {
+      "series11": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 7,
+        "views": 1,
+        "uncached": 23324,
+        "output": 5371,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "studio11": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 2,
+        "uncached": 28359,
+        "output": 2845,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "quality11": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 2,
+        "uncached": 29922,
+        "output": 3527,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      },
+      "judge11": {
+        "models": [
+          "gpt-6.2-sol"
+        ],
+        "web": 0,
+        "views": 2,
+        "uncached": 18255,
+        "output": 933,
+        "completed": true,
+        "efforts": [
+          "low"
+        ]
+      }
+    },
+    "sessions": {
+      "artist": "series11",
+      "studio": "studio11",
+      "preflight": "quality11",
+      "final critic": "judge11"
+    },
+    "drafts": 7,
+    "submitted": "Draft007",
+    "scores": {
+      "form": 3,
+      "assembly": 3,
+      "finish": 2,
+      "detail": 3,
+      "game": 3
+    },
+    "blockers": [
+      "Repeated cloudy wear and straight edge scratches read as applied marks rather than contact abrasion. The featureless display surface reinforces the flat printed appearance at portfolio size."
+    ],
+    "lesson": "Use a distinct direction, pressure and extent for neighbouring control wear. Thin display optics need a rim, a readable substrate and a restrained reflection that differs from the surrounding case.",
+    "triangles": [
+      27504,
+      23992,
+      20356
+    ],
+    "atlases": [
+      2048,
+      1024,
+      512
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "quality": "below",
+  "scores": {
+    "form": 3,
+    "assembly": 2,
+    "finish": 2,
+    "detail": 3,
+    "game": 3
+  },
+  "comparison": "The offset reel spokes, paired meters and grounded feet give the recorder the same clear silhouette and weight as Relay. The dial scales rival Relay’s display for clarity. Finish is weakest. Relay’s grip, brushed handle and abraded base each respond differently to light and use. The recorder’s smooth grip and case share a broad plastic sheen, and its bright domed fasteners lack the recessed drives visible on Relay.",
+  "reverse": "Two framed banks of louvers sit above a separate jack plate with recessed mains pins and paired RCA sockets. The back panel sits inside a rounded cabinet lip. The side is a continuous plain wrap meeting a narrow metal front trim.",
+  "surface": "The close view shows fine horizontal grain on the deck, cloudy metal on the hubs and small marks on the cream keys. Isolated soft grey spots on the deck and spoke look like stains. The grip and lower cabinet edges show little comparable handling wear.",
+  "export": "Near closely matches the master in shadows, tape path, lettering and needle positions. At 320 pixels the smaller captions drop out but the transport keys, dial ticks and meters remain distinct. At 150 pixels the hubs and guides become angular and the dial ticks disappear. The handle, twin reels, red key and separate dark control panel still read clearly.",
+  "blockers": [
+    "The close view shows the tape skimming the bottom edges of all three heads, leaving their central gaps exposed above the tape. The visible path misses the working faces.",
+    "The large uninterrupted case and grip look uniformly polished beside the scattered deck stains. The finish lacks Relay’s localized edge and contact wear."
+  ],
+  "lesson": "Trace the moving strip in a close view and verify that it overlaps every working gap."
+}

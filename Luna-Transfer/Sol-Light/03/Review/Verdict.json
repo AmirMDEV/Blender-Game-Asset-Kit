@@ -1,0 +1,19 @@
+{
+  "quality": "below",
+  "scores": {
+    "form": 3,
+    "assembly": 3,
+    "finish": 2,
+    "detail": 2,
+    "game": 3
+  },
+  "comparison": "The recessed screen, layered dials and grounded stance hold up beside Relay. Finish is weakest. Relay's finely textured shell and rubbed bumper edges give it physical weight. Here the smooth cabinet and isolated brown spots look painted on. The straight front view reveals labels that the knobs obscure in the hero view.",
+  "reverse": "The rear plate carries a framed louvered grille, pinned mains inlet, fuse cap and two coaxial sockets. The side grip has stepped pivots and metal end clips. The top and side vents read as raised strips on solid paint.",
+  "surface": "The close view separates brass contacts, silver collars and dark ribbed grips. The bezel has cloudy mottling, but the broad paint fields lack grain and the identical dial faces show little handling polish. Soft brown patches cross pristine lower corner edges.",
+  "export": "Near matches the master closely. At middle distance the screws and fine legends drop out while the grid and control groups remain. At far distance the grid loses its vertical lines and the grip loses some ribs. The stepped rim, paired traces, orange controls and dark side handle still read clearly.",
+  "blockers": [
+    "Diffuse stains on smooth, intact edges fall short of Relay's localized abrasion and material texture.",
+    "The lower knobs hide parts of their legends in the hero view. The close view also shows visibly polygonal numerals on the model badge."
+  ],
+  "lesson": "Check the main three-quarter view at delivery size and move each legend until every letter clears the projected control silhouette."
+}

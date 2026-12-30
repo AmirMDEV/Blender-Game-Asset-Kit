@@ -1,0 +1,171 @@
+{
+  "number": 11,
+  "target": "Portable light meter",
+  "artist": {
+    "models": [
+      "gpt-6.2-sol"
+    ],
+    "web": 7,
+    "views": 1,
+    "uncached": 23324,
+    "output": 5371,
+    "completed": true,
+    "efforts": [
+      "low"
+    ]
+  },
+  "judge": {
+    "models": [
+      "gpt-6.2-sol"
+    ],
+    "web": 0,
+    "views": 2,
+    "uncached": 18255,
+    "output": 933,
+    "completed": true,
+    "efforts": [
+      "low"
+    ]
+  },
+  "critic": {
+    "quality": "below",
+    "scores": {
+      "form": 3,
+      "assembly": 3,
+      "finish": 2,
+      "detail": 3,
+      "game": 3
+    },
+    "comparison": "The balanced dome and dial, clear reading and stepped button surrounds hold up beside Relay's control panel. Both objects sit convincingly on their contact shadows. Finish is the weakest area. At equal height Relay's brushed handle, fine case grain and irregular base abrasion give each material a distinct response to light. The meter's broad cloudy patches and flat display make it look materially cheaper.",
+    "reverse": "Four bright crosshead screws seat in dark collars around a raised battery cover with a perimeter lip, polarity marks and three thumb ribs. The side grip splits neatly along the shell seam. The orange switch sits on a dark pad across that seam.",
+    "surface": "The close view shows a satin metal collar around the matte dome and fine scratches on the left of the dial. The screen has an almost uniform mint surface right up to the bezel. Both dark keys show very similar pale thumb patches. Long straight scratches and diffuse pale smears repeat along the lower front and rear edges, with little fine grain between them.",
+    "export": "Near matches the master closely, including the dial ticks, legible legends and shell seam. At 320 pixels the collar becomes slightly angular and the case grain coarsens. At 150 pixels the ticks disappear and the rings become polygonal, but the dome, dark dial, bright display, three keys and orange side switch remain distinct within the rounded silhouette.",
+    "blockers": [
+      "Repeated cloudy wear and straight edge scratches read as applied marks rather than contact abrasion. The featureless display surface reinforces the flat printed appearance at portfolio size."
+    ],
+    "lesson": "Check adjacent touch surfaces at presentation size and vary the wear until each contact patch has a distinct outline."
+  },
+  "studio": {
+    "studio11": {
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "web": 0,
+      "views": 2,
+      "uncached": 28359,
+      "output": 2845,
+      "completed": true,
+      "efforts": [
+        "low"
+      ]
+    },
+    "quality11": {
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "web": 0,
+      "views": 2,
+      "uncached": 29922,
+      "output": 3527,
+      "completed": true,
+      "efforts": [
+        "low"
+      ]
+    }
+  },
+  "drafts": 7,
+  "rule": "Use a distinct direction, pressure and extent for neighbouring control wear. Thin display optics need a rim, a readable substrate and a restrained reflection that differs from the surrounding case.",
+  "accepted": false,
+  "gates": [],
+  "previous": "89fa9126a91ea1973cb8fa9a4ca0a8e47431de7753ea6d3d0635634d6dcefc13",
+  "geometry": "6ffdfa337b4377b0c67bfd0fc6a15288096b1940aaadd7e354077f24d08accc9",
+  "levels": [
+    {
+      "sha256": "c757dbea1800d75ac3253899123815b3e83a0a7d7e64c96e7b4bd214237b9d58",
+      "triangles": 27504,
+      "vertices": 39629,
+      "bytes": 9317660,
+      "validatorSHA256": "987f1e6cab0e383c8698160ae09aa7cb965df1e40a97df9e6acef1bda89bae50",
+      "uvSHA256": "158514ffbdef3bf2a1abab3e436694fbd44223dded3f7bbbc773d0fb54caf489",
+      "groupsSHA256": "ff6a599e2731eab8fbf5e7cd48ad9847a4e9cbe2190770b9858d96b25c3eb8f1",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 5224.0401726,
+        "p05": 5363.0470913,
+        "p50": 5386.1145049,
+        "p95": 5386.1256195,
+        "p99": 5386.1864515,
+        "max": 5395.9587737,
+        "mean": 5382.1293296
+      },
+      "atlas": 2048,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    },
+    {
+      "sha256": "928dce5fd6c7c217d34359719ede99c62a598e04625005bcdfa78f35d99ae0d4",
+      "triangles": 23992,
+      "vertices": 36427,
+      "bytes": 3738720,
+      "validatorSHA256": "eef1690f837ff5f9858b6d576bcd24444b61ded2e5f67ec48d33fcf03c39e892",
+      "uvSHA256": "494ed520501f7e16fe0126bd3abd6b1fe1eb4ed1358d61f417848caa79d7463d",
+      "groupsSHA256": "864eee0d23da1763dfc1c5dbee82ddfb586ccb7fd3843d8a8e64ff15657ad160",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 2294.5229717,
+        "p05": 2356.4091665,
+        "p50": 2366.5414474,
+        "p95": 2366.5469095,
+        "p99": 2366.5714459,
+        "max": 2370.5971677,
+        "mean": 2364.7665608
+      },
+      "atlas": 1024,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    },
+    {
+      "sha256": "1351339cb4033f9ffe95a48a6328361c17361d3ebde783408ded3bf0986dc583",
+      "triangles": 20356,
+      "vertices": 32340,
+      "bytes": 2144432,
+      "validatorSHA256": "e507dc9d4d9b4a10401f49558400af09e51f2ddbff6fadc64eca96ee51e18f65",
+      "uvSHA256": "b589b6081dc7fddb29ab93e1a2f178df179416c00a03c96bf96c354ce8cd1e11",
+      "groupsSHA256": "92db3c673096c351544e90befc4db9719071cfe4cc13f5c59fd226197512e5c3",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 715.7111457,
+        "p05": 737.9793715,
+        "p50": 738.0018817,
+        "p95": 738.004673,
+        "p99": 738.0139474,
+        "max": 740.0339544,
+        "mean": 737.5537079
+      },
+      "atlas": 512,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    }
+  ],
+  "submission": "5838ff6be4355b1b87de2b49a7c8ce47abc86f7ca4f83016f1653105fb82d09a",
+  "report": "db5193d1c5247ad50623e9f37b660d789fbd209efe28468041391d9c495a8153",
+  "detail": "f9b6d672e242cee15748a7cbb1e8aebf790e8d4d779c76001454398399760565"
+}

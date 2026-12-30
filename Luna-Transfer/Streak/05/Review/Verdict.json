@@ -1,0 +1,16 @@
+{
+  "quality": "par",
+  "scores": {
+    "form": 3,
+    "assembly": 3,
+    "finish": 3,
+    "detail": 3,
+    "game": 3
+  },
+  "comparison": "At the same apparent size, the multimeter holds its own as a believable, well-shaped handheld tool. Its clean bezel, inset face, selector and four sockets read clearly. Relay has richer layered construction, more convincing fasteners and more small-scale material variation; the multimeter's broad, mostly uninterrupted rear panel and simpler side treatment make it less richly worked. Weakest area is detail density and assembly evidence on the rear, though the kickstand and battery cover give it useful construction cues.",
+  "reverse": "The rear has a recessed battery door with a visible perimeter seam and four corner fasteners, plus a hinged wire kickstand with a top crossbar and two long legs reaching a lower crossbar. The broad shell bumper wraps around the back and the side ribs remain visible. The stand reads as a functional support, though its narrow exposed legs are much less substantial than Relay's layered rear panel, venting and secured label.",
+  "surface": "The close view shows a brushed, slightly mottled metallic display surround, glossy dark screen, teal molded face, dark selector with a warm ring, and individually seated metal-rimmed probe sockets. Scratched and chipped wear is concentrated along the outer bumper and lower face, with smaller scuffs near controls; it gives the object use without obscuring its layout. Grain and roughness are restrained and consistent. Some small legends are soft, but the screen and main labels remain legible at close range.",
+  "export": "LOD0 closely matches the master hero in silhouette, bezel, selector, buttons, four sockets and wear placement. LOD1 keeps the same layout and material breaks, but the top branding and several legends soften noticeably. LOD2 drops small labels and button lettering and blurs the display readout, while preserving the case silhouette, screen block, selector and socket row at the intended far span. Distance hierarchy survives; the display is the clearest loss.",
+  "blockers": [],
+  "lesson": "At every reduced level, keep the display's main readout crisp while simplifying secondary legends; compare the readout at the intended far pixel span before export."
+}

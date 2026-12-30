@@ -1,0 +1,29 @@
+{
+  "target": "Vintage tabletop reel-to-reel tape recorder",
+  "references": [
+    {
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co117593/philips-el3585-all-transistor-reel-to-reel-tape-recorder-with-mains-adaptor-and-transformer-cover-missing",
+      "observation": "Science Museum Group documents a 1960 battery-powered, half-track mono recorder with 4-inch reel capacity and 1 7/8 ips transport. Its transparent cover protected tape while leaving controls accessible. Those facts inform the scale and open, inspectable transport; the object design here is original."
+    },
+    {
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co117433/grundig-reel-to-reel-portable-tape-recorder-model-tk-23l",
+      "observation": "Science Museum Group dates the Grundig TK 23L to 1963–1967 and records a 350 x 170 x 170 mm recorder with a detachable lid. The viewed collection photos show a horizontal tabletop case and two exposed reel positions. The Luna uses a larger estimated 340 x 246 x 142 mm chassis to expose its own 4-inch transport and control layout."
+    },
+    {
+      "url": "https://museu.rtp.pt/en/tv-radio-collection/radio-objects/1015/philips-el358500",
+      "observation": "The RTP Virtual Museum photograph search preview showed a cream portable recorder with a clear protective hood over two reels, a red folding carry handle, and front speaker grille. These are visual cues only; the Luna substitutes a stowed red arch, dark open reel webs, and a separate punched speaker field."
+    }
+  ],
+  "estimates": "The target names no maker, date, exact model, or measured dimensions; those remain design choices. The 340 mm width, 246 mm body height, and 142 mm case depth are estimates scaled around two 4-inch-class reels and a compact tabletop footprint. Reel radius, head spacing, speaker aperture, selector spacing, service-door geometry, and stowed handle are estimated from period portable recorder proportions and the selected operator layout. The power marking and 1 7/8 ips mono configuration are plausible period operating data, not claims about a specific surviving model.",
+  "history": "A small-batch 1960s field transcription recorder used for speech interviews and location notes. Its all-metal transport was repeatedly threaded; polished head poles, rubbed reel hubs, thumb-worn transport and gain controls, and lifted enamel at the carry contacts record that use. The meter, tape path, DIN microphone socket, four-inch reels, battery instruction, cooling paths, and latched rear service panel make the intended workflow legible. Sheltered lettering and the service plate remain comparatively clean. The fictional Luna ST-06 identity avoids copying a maker's badge.",
+  "treatment": "All case profiles, open reel flanges, actual bores, stepped hubs, spokes, selector hardware, head shoes, guide eyelets, meter bezel, pointer, sockets, speaker perforation rings, screws, rubber supports, cooling slots, and service closure are geometry. Flat ink and small serial/operating legends are baked on their actual substrates because they carry no silhouette or mechanical function. The tape strip is a thin surface mesh following the real threading path between guides and heads. Refined steel uses restrained directional grain; dielectric enamel and rubber stay nonmetallic. Patina is localized to carry contacts and hand controls, with protected label seats. Surface normals are recalculated by the kit solid/press operations; rounded hard transitions keep bevel normals smooth while broad casting planes stay planar. No third-party texture, logo, or imported geometry is used.",
+  "size": 335,
+  "critical": [
+    "Luna ST-06 die-cast cabinet | drawn housing",
+    "Threaded oxide tape",
+    "Record head shoe",
+    "Playback head shoe"
+  ],
+  "detail": [0, -88, 119, 68],
+  "autoSeat": true
+}

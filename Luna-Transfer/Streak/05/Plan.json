@@ -1,0 +1,23 @@
+{
+  "target": "Industrial handheld digital multimeter",
+  "references": [
+    {
+      "url": "https://www.fluke.com/en-us/product/electrical-testing/digital-multimeters/fluke-87v",
+      "observation": "Maker product page and photographed 87V: tall hand-held meter with a protective perimeter holster, large upper LCD, single central rotary selector and four bottom probe sockets. Published size with holster is 201 x 98 x 52 mm."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Fluke_CNX3000_Multimeter_Teardown_(8426626360).jpg",
+      "observation": "Independent teardown photograph of an opened industrial meter: a removable rear battery compartment, a dense circuit board seated inside the case, and separate terminal hardware at the lower edge."
+    }
+  ],
+  "estimates": "The target specifies no model or dimensions. Overall body 188 x 94 x 52 mm with its stand folded; deployed stand adds to about 82 mm depth. Display, control, jack, bezel, grip and rear-door proportions are artist estimates guided by the maker's 201 x 98 x 52 mm reference. Internal board and terminals are not visible in the assembled product; only recessed external jack contacts and a serviceable battery door are represented.",
+  "history": "Original Luna instrument design for a plant electrician's bench and motor-room kit. The petrol enamel shell has years of clipped-belt handling: rubber corners are polished at hand and bench contacts, lower seams carry trapped dust, and sheltered print stays clean. Four plated safety terminals and the replaceable battery door remain serviceable.",
+  "treatment": "All silhouette, soft bumper, shell profile, returned screen bezel and well, physical LCD backing, rotary selector, keys, four hollow input sockets and contacts, rear battery door, foot, fasteners and side grip channels are modeled geometry. LCD digits, legends and safety markings are flat ink seated on actual substrates; they carry no depth or false highlights. Procedural brushed, cast and rubber grain plus restrained localized edge wear and grime use node materials and bake to base/roughness/normal for the game asset. Hard outlines and socket bores remain geometric rather than painted.",
+  "size": 188,
+  "critical": [
+    "LCD bezel and recessed window",
+    "Function selector wheel cap"
+  ],
+  "detail": [0, -24, 34, 115],
+  "autoSeat": true
+}

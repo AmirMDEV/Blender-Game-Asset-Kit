@@ -1,0 +1,19 @@
+{
+  "quality": "below",
+  "scores": {
+    "form": 3,
+    "assembly": 3,
+    "finish": 3,
+    "detail": 2,
+    "game": 3
+  },
+  "comparison": "The grounded feet, stepped pivot and recessed bezels match Relay’s convincing hardware. The weakest area is the primary readout. Relay’s display has crisp curves and precise spacing. Here the large zero, two and five have conspicuous straight facets, repeated in the sign lettering. The flat, square number faces read as separate keys rather than rolling counters.",
+  "reverse": "A screwed brass serial plate sits on a ribbed service cover. The drive and clock fittings have stepped collars and square centres. The lower right cover tab crowds the clock collar. A brass bush supports the fluted side knob.",
+  "surface": "The close view shows fine vertical brushing on the silver bezel and a dark inner lip around smooth ivory faces. Paint loss clusters along the bottom edge and at the sign corner. The knob and pivot show little local handling wear.",
+  "export": "Near retains the master’s pivot, decimal marker and chipped edges. At 320 pixels the wear softens but the four windows stay distinct. At 150 pixels the sign and front screws disappear while the flag silhouette, side knob, bright trim and dominant pale fare window survive.",
+  "blockers": [
+    "Coarse polygonal curves dominate the hero numerals and lettering at portfolio size.",
+    "The primary counter lacks visible curvature or other cues of a rotating mechanism."
+  ],
+  "lesson": "Check the main interface at presentation size and confirm that its moving parts read clearly with the labels hidden."
+}

@@ -1,0 +1,24 @@
+{
+  "target": "Mechanical adding machine",
+  "references": [
+    {
+      "url": "https://utsic.utoronto.ca/wpm_instrument/ohnder-pinwheel-mechanical-calculator/",
+      "observation": "The photographed 1946 instrument has a die-cast base, cover and front carriage; oval number registers sit above ten columns of preset digits, with a large winding handle on the right. Its setting levers, back-transfer lever and carriage controls show how the operator moves from input to running total."
+    },
+    {
+      "url": "https://www.si.edu/object/original-odhner-calculating-machine:nmah_690753",
+      "observation": "The Smithsonian record describes a black-painted metal frame, eight pinwheels, a front carriage with separate revolution and result windows, left-right carriage buttons and a right-side crank. The input wheels and crank direction provide clear mechanical cues for a compact desktop calculator."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Original-Odhner_LUSID_mechanical_calculator.jpg",
+      "observation": "The actual photograph shows a low, long black machine with bright worn trim, closely spaced numbered settings, a separate horizontal register carriage and a right-side hand crank. The gold-toned operating scales sit on dark metal and appear polished from handling, with chipped edges and scratches across the base."
+    }
+  ],
+  "estimates": "No dimensioned drawing was available. Overall 315 x 190 x 205 mm is an original compact proportion estimate, informed by the University of Toronto example listed at 300 x 150 x 140 mm. The eight input selectors, paired eight-digit registers, 4 mm register spacing, individual part thicknesses, crank throw and internal mechanism proportions are original design estimates rather than measurements from either reference. Exact historic digit-wheel internals are not reproduced. Visible wheels, rails, carriage stops, shafts and crank form a coherent mechanical operating path without claiming a working calculator.",
+  "history": "Luna M8 is an original late-1940s office prototype built for a bookkeeper who repeatedly presets figures, turns the right-hand crank, and slides the register carriage to read a running total. The black enamel casting carries old edge chips at desk and hand contacts; protected register surrounds remain cleaner. Finger-polished selector rims and a bright crank grip contrast with trapped carbon dust and oily dirt along the carriage rail and lower seam. One access cover was removed and refitted for service, leaving burnished screw seats. A paper serial plate and small calibration legend record its workshop identity.",
+  "treatment": "All shells, rims, teeth, fasteners, register windows, selectors, shafts, crank, stops and feet are real closed or open geometry. Register numerals and aligned operating legends are flat ink seated on their own faces. Finish variation, brushed direction, edge wear, fine scratches and seam grime are baked from procedural material detail into export maps; they do not replace a physical joint, opening or moving part. Smooth faces use weighted normals for broad cast transitions, while small turned details keep controlled radial highlights and machined faces stay crisp.",
+  "size": 315,
+  "critical": ["Main die-cast casing", "Eight-place result carriage", "Crank hand grip"],
+  "detail": [0, -38, 105, 92],
+  "autoSeat": true
+}

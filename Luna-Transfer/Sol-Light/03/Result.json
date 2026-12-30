@@ -1,0 +1,159 @@
+{
+  "number": 3,
+  "target": "Analogue bench oscilloscope",
+  "artist": {
+    "models": [
+      "gpt-6.2-sol"
+    ],
+    "web": 3,
+    "views": 1,
+    "uncached": 38240,
+    "output": 10454,
+    "completed": true,
+    "efforts": [
+      "low"
+    ]
+  },
+  "judge": {
+    "models": [
+      "gpt-6.2-sol"
+    ],
+    "web": 0,
+    "views": 2,
+    "uncached": 18460,
+    "output": 901,
+    "completed": true,
+    "efforts": [
+      "low"
+    ]
+  },
+  "critic": {
+    "quality": "below",
+    "scores": {
+      "form": 3,
+      "assembly": 3,
+      "finish": 2,
+      "detail": 2,
+      "game": 3
+    },
+    "comparison": "The recessed screen, layered dials and grounded stance hold up beside Relay. Finish is weakest. Relay's finely textured shell and rubbed bumper edges give it physical weight. Here the smooth cabinet and isolated brown spots look painted on. The straight front view reveals labels that the knobs obscure in the hero view.",
+    "reverse": "The rear plate carries a framed louvered grille, pinned mains inlet, fuse cap and two coaxial sockets. The side grip has stepped pivots and metal end clips. The top and side vents read as raised strips on solid paint.",
+    "surface": "The close view separates brass contacts, silver collars and dark ribbed grips. The bezel has cloudy mottling, but the broad paint fields lack grain and the identical dial faces show little handling polish. Soft brown patches cross pristine lower corner edges.",
+    "export": "Near matches the master closely. At middle distance the screws and fine legends drop out while the grid and control groups remain. At far distance the grid loses its vertical lines and the grip loses some ribs. The stepped rim, paired traces, orange controls and dark side handle still read clearly.",
+    "blockers": [
+      "Diffuse stains on smooth, intact edges fall short of Relay's localized abrasion and material texture.",
+      "The lower knobs hide parts of their legends in the hero view. The close view also shows visibly polygonal numerals on the model badge."
+    ],
+    "lesson": "Check the main three-quarter view at delivery size and move each legend until every letter clears the projected control silhouette."
+  },
+  "studio": {
+    "studio03": {
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "web": 0,
+      "views": 1,
+      "uncached": 23168,
+      "output": 2032,
+      "completed": true,
+      "efforts": [
+        "low"
+      ]
+    }
+  },
+  "drafts": 5,
+  "rule": "Check the hero projection for obscured type behind tall controls. Keep letterforms smooth in the closest crop. Use interrupted worn-through edges and hand polish over a fine-grain substrate instead of broad diffuse stains.",
+  "accepted": false,
+  "gates": [],
+  "previous": "0ddc40546346f17081b2982fbd7afe90e454fc42728d38fdd04d06fbd9908c74",
+  "geometry": "c32fd3af6ed0853eeff72c6f87e4d54ddae9b22e3cf8e0973058c268336f438e",
+  "levels": [
+    {
+      "sha256": "390cbea9374e89f2c855e25a61d9899bf54c209b2245db5bf5a1db82acceacf1",
+      "triangles": 99472,
+      "vertices": 169736,
+      "bytes": 12992948,
+      "validatorSHA256": "8934780d1961b2dbfb645674c94610dae382c5403c6a645b2757b434d3bf1d3a",
+      "uvSHA256": "e78fc2cc3e9d26d7ee91d499f061c3e5db5f6751cdc8fc05d7becf19b72041b7",
+      "groupsSHA256": "30a7150ee417239a25c02a3c20c15f1c8a8d2cf3bf943c1b6707eb0c1df4df8e",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 699.0310974,
+        "p05": 719.5992476,
+        "p50": 725.619824,
+        "p95": 725.6278814,
+        "p99": 725.6757739,
+        "max": 732.3189156,
+        "mean": 725.0211914
+      },
+      "atlas": 2048,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    },
+    {
+      "sha256": "9347c72c559be678f21817df67ff54b8d51ac2da7f6764d9624f7f14f1e0ae46",
+      "triangles": 70548,
+      "vertices": 125789,
+      "bytes": 7818044,
+      "validatorSHA256": "64bd1b4e83a145c16dd26c577ceb43bdb8c87fb61c2a628af3da2397703b3820",
+      "uvSHA256": "e933bb2a78160ff0a621d8afb1970821c76acc24d4f548986bade3453ea39873",
+      "groupsSHA256": "4c7a1aac99bae6e98358bd7cc750d9c851bac24678e3114c30587381cdbb2226",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 195.3540968,
+        "p05": 202.1198907,
+        "p50": 202.1517727,
+        "p95": 202.1551546,
+        "p99": 202.1804122,
+        "max": 205.6230747,
+        "mean": 202.0106071
+      },
+      "atlas": 1024,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    },
+    {
+      "sha256": "5b488c20a00bf12935c287807642d1429d21eb6712c8602abae83f50e94885c3",
+      "triangles": 62396,
+      "vertices": 114890,
+      "bytes": 7169876,
+      "validatorSHA256": "74d8bc484ef0d768ae57cdb0ee3f276a09427f07914bc880c6f71f4d3e374646",
+      "uvSHA256": "b692a9d272924903ee2c2214af8fc34e5c3a77610cbbf9b78d83d0bfe8b59006",
+      "groupsSHA256": "3ea9b573ba8f631bb7541ad52dac99aeb9fa37aaf3bbf632f191ad47255ea193",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 196.1092476,
+        "p05": 203.6513655,
+        "p50": 203.6715613,
+        "p95": 203.6761638,
+        "p99": 203.6952556,
+        "max": 206.4291082,
+        "mean": 203.5397745
+      },
+      "atlas": 1024,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    }
+  ],
+  "submission": "a4a617ebcbad8a2bacb45cab0438bb6e2595bb8e4fc6c06a77c57a4588291156",
+  "report": "c9c6fb503a04557483a964aab75f95e91dd5267e01c7ef1130e06680e675bb3d",
+  "detail": "f61fb4433349a23d2fba57ac09a1741a763d1f9100c0ff0c5630576f70b98f9c"
+}

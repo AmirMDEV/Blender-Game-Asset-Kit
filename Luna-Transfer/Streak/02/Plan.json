@@ -1,0 +1,46 @@
+{
+  "target": "Twin-lens reflex film camera",
+  "references": [
+    {
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co15453/rolleiflex-twin-lens-reflex-camera",
+      "observation": "Inspected the museum's front, rear and three-quarter photographs of its 1948 metal Rolleiflex: compact upright rectangular body with rounded corner breaks, a vertical pair of concentric lens cells, prominent side focus and film-advance hardware, a shallow top finder hood and a closed removable rear door. The catalog gives 210 x 115 x 125 mm overall open, glass, leather, leatherette, metal, steel and unidentified plastic, plus Tessar 75 mm f/3.5 and Compur rapid shutter."
+    },
+    {
+      "url": "https://www.rolleianalog.com/ueber-uns/?lang=en",
+      "observation": "Manufacturer history dates the twin-lens Rolleiflex public presentation to 1928, places the founders' precision-mechanics and optics workshop in Braunschweig in 1920, and records the Rolleicord as a lower-cost model in 1933. This design uses period 6x6 roll-film operation as its use context."
+    },
+    {
+      "url": "https://www.cameramuseum.ch/en/discover/permanent-exhibition/the-century-of-the-film/rolleiflex/",
+      "observation": "Museum account explains the upper lens/mirror/ground-glass viewing path and lower taking lens, 6x6 cm image format, quiet continuous viewing while exposing, and reportage use."
+    }
+  ],
+  "estimates": [
+    "The specific represented camera is an original fictional 1960s professional 120-film 6x6 TLR, not a one-to-one copy of a cataloged model.",
+    "Closed body envelope is about 93 mm wide, 78 mm deep and 113 mm high; hood open adds about 18 mm. These are proportions estimated from the 1948 museum object and its published open dimensions.",
+    "The lens-ring diameters, knob sizes, hinge placements, film-door hardware, surface aging and exact control legends are artist estimates; no model-specific dimension source was available.",
+    "Overall assembled longest span is 129.1 mm from recipe geometry bounds and includes the crank and hood.",
+    "Main structural casting and leatherette-wrapped envelope use an estimated rounded rectangular cross-section.",
+    "Upper viewing and lower taking lenses share an estimated 75 mm focal length, consistent with the referenced 1948 lens listing.",
+    "The upper finder barrel is slightly smaller than the lower taking barrel by an estimated 1.4 mm radius.",
+    "Lens-cell thread depths and retaining-rim setbacks are estimated for visible nested steps, not derived from production drawings.",
+    "Body-to-door seam, panel thickness and pressure plate placement are estimated from visible reference proportions.",
+    "The finder hood is shown open in a low profile; flap positions are interpreted from the front and top silhouette.",
+    "Knurled flute count and spacing are artistic estimates based on visible machined control rims.",
+    "Focus distances and film-counter legends are custom readable operator information, not claimed historical wording.",
+    "Tripod socket thread is represented as a dark recessed bore; no thread pitch is claimed.",
+    "The 12-exposure indication represents typical 120 film in square 6x6 format.",
+    "Patina contact locations are estimated from likely hand paths, corners, and camera support points.",
+    "Surface colours represent black vulcanite, dark enamel, nickel, and aged brass rather than measured spectral values."
+  ],
+  "history": "A fictional, well-used mid-century precision camera intended for quiet waist-level reportage and portrait work on 120 roll film. Repeated thumb turns polished the focus and advance controls; handling rubbed the lower enamel edges and finder lip, while the sealed lens seats and back-door interfaces stayed relatively clean. The paired lenses and ground-glass hood remain central to its way of working.",
+  "treatment": "The camera shell, beveled bezel, complete two-cell lens stacks, aperture stops, hood panels, screen, side focus wheel and scale, folding advance crank, counter, removable door, pressure plate, hinges, locks and tripod socket are real geometry. Fine coating glints, grain, shallow scores, restrained enamel chips and localized handling polish are baked surface/normal detail from patina passes because they should enrich close renders without becoming noisy silhouette geometry. Lens elements use opaque layered reflective surfaces, not transparent glass. Printed legends are flat ink on their actual panels; no floating graphics or imported textures.",
+  "size": 129.1,
+  "critical": [
+    "Vulcanite wrapped camera body",
+    "Taking lens 75mm coated lens element",
+    "Removable film door",
+    "Focus wheel grip crown"
+  ],
+  "detail": [0, -46, 64, 92],
+  "autoSeat": true
+}

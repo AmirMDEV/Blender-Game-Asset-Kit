@@ -1,0 +1,407 @@
+{
+  "size": [
+    223.99999317713082,
+    163.94399851560593,
+    374.53100440325215
+  ],
+  "geometry": "4bf905d7335534761f72ee86e60367bcb99da84c47e9ab0e82e3d06d5990fd6a",
+  "warnings": [],
+  "groups": [
+    [
+      "Counter glass 0",
+      "Counter glass 1",
+      "Counter glass 2",
+      "Counter glass 3",
+      "Counter rim 0",
+      "Counter rim 1",
+      "Counter rim 2",
+      "Counter rim 3",
+      "Counter well 0",
+      "Counter well 1",
+      "Counter well 2",
+      "Counter well 3",
+      "Dash foot bolt -65",
+      "Dash foot bolt 65",
+      "Dash mounting foot",
+      "Fare counter chamber",
+      "Fare release key LED",
+      "Fare release key key highlight",
+      "Fare release key key housing",
+      "Fare release key recess",
+      "Fare roller 1",
+      "Fare roller 2",
+      "Fare roller 3",
+      "Fare roller 4",
+      "Fare roller divider left",
+      "Fare roller divider right",
+      "Fare window gasket",
+      "Fare window machined bezel",
+      "Flag axle",
+      "Flag edge brightwork",
+      "Flag pivot boss",
+      "Flag pivot foot",
+      "Flag plate screw -41",
+      "Flag plate screw 41",
+      "Front gasket reveal",
+      "Front instrument plate",
+      "Front plate screw -68 -88",
+      "Front plate screw -68 88",
+      "Front plate screw 68 -88",
+      "Front plate screw 68 88",
+      "Keeper lock slot -48",
+      "Keeper lock slot 48",
+      "Main cast housing",
+      "Mount collar",
+      "Mount neck",
+      "Rear boot exit ferrule",
+      "Rear cable boot",
+      "Rear cable connector",
+      "Rear connector gland",
+      "Rear hinge leaf -60",
+      "Rear hinge leaf 0",
+      "Rear hinge leaf 60",
+      "Rear hinge pin -60",
+      "Rear hinge pin 0",
+      "Rear hinge pin 60",
+      "Rear service cover",
+      "Rear service gasket",
+      "Service cover screw -59 -70",
+      "Service cover screw -59 72",
+      "Service cover screw 59 -70",
+      "Service cover screw 59 72",
+      "Service keeper bridge -48",
+      "Service keeper bridge 48",
+      "Service keeper cam -48",
+      "Service keeper cam 48",
+      "Service keeper seat -48",
+      "Service keeper seat 48",
+      "Side access slotted plug",
+      "Side tariff access boss",
+      "Speed cable gland",
+      "Speedometer cable ferrule",
+      "Tariff selector accent line",
+      "Tariff selector cap",
+      "Tariff selector gasket",
+      "Tariff selector grip core",
+      "Tariff selector reeded grip",
+      "Tariff selector returned bezel",
+      "Upright status flag",
+      "Wind lever arm",
+      "Wind lever grip collar",
+      "Wind lever handgrip",
+      "Wind lever side boss",
+      "Wind lever spindle"
+    ]
+  ],
+  "repaired": 0,
+  "seats": [
+    {
+      "part": "Service cover screw -59 -70",
+      "host": "Rear service cover",
+      "cluster": [
+        "Service cover screw -59 -70"
+      ],
+      "mm": [
+        -1.6987323760986328e-06,
+        -0.2000008523464203,
+        2.980232238769531e-07
+      ],
+      "gap": 0.20000076293945312
+    },
+    {
+      "part": "Service cover screw -59 72",
+      "host": "Rear service cover",
+      "cluster": [
+        "Service cover screw -59 72"
+      ],
+      "mm": [
+        -1.6987323760986328e-06,
+        -0.2000008523464203,
+        -4.5299530029296875e-06
+      ],
+      "gap": 0.20000076293945312
+    },
+    {
+      "part": "Service cover screw 59 -70",
+      "host": "Rear service cover",
+      "cluster": [
+        "Service cover screw 59 -70"
+      ],
+      "mm": [
+        -1.004338264465332e-05,
+        -0.2000008523464203,
+        2.980232238769531e-07
+      ],
+      "gap": 0.20000076293945312
+    },
+    {
+      "part": "Service cover screw 59 72",
+      "host": "Rear service cover",
+      "cluster": [
+        "Service cover screw 59 72"
+      ],
+      "mm": [
+        9.03010368347168e-06,
+        -0.2000008523464203,
+        1.0728836059570312e-05
+      ],
+      "gap": 0.20000076293945312
+    },
+    {
+      "part": "Rear hinge pin -60",
+      "host": "Main cast housing",
+      "cluster": [
+        "Rear hinge leaf -60",
+        "Rear hinge pin -60"
+      ],
+      "mm": [
+        -0.09556847810745239,
+        -0.48042359948158264,
+        -1.0728836059570312e-06
+      ],
+      "gap": 0.4898357391357422
+    },
+    {
+      "part": "Rear hinge pin 0",
+      "host": "Main cast housing",
+      "cluster": [
+        "Rear hinge leaf 0",
+        "Rear hinge pin 0"
+      ],
+      "mm": [
+        -0.09545403718948364,
+        -0.4804464876651764,
+        -0.00019863247871398926
+      ],
+      "gap": 0.4898359179496765
+    },
+    {
+      "part": "Rear hinge pin 60",
+      "host": "Main cast housing",
+      "cluster": [
+        "Rear hinge leaf 60",
+        "Rear hinge pin 60"
+      ],
+      "mm": [
+        -0.09556084871292114,
+        -0.48042741417884827,
+        3.921985626220703e-05
+      ],
+      "gap": 0.48983797430992126
+    },
+    {
+      "part": "Upright status flag",
+      "host": "Flag pivot boss",
+      "cluster": [
+        "Flag edge brightwork",
+        "Flag plate screw -41",
+        "Flag plate screw 41",
+        "Upright status flag"
+      ],
+      "mm": [
+        6.705522537231445e-07,
+        0.46899645403027534,
+        -0.4689955711364746
+      ],
+      "gap": 0.6632595658302307
+    },
+    {
+      "part": "Service keeper seat -48",
+      "host": "Rear service gasket",
+      "cluster": [
+        "Keeper lock slot -48",
+        "Service keeper bridge -48",
+        "Service keeper cam -48",
+        "Service keeper seat -48"
+      ],
+      "mm": [
+        -1.1920928955078125e-06,
+        -0.7500007748603821,
+        -4.351139068603516e-06
+      ],
+      "gap": 0.75
+    },
+    {
+      "part": "Service keeper seat 48",
+      "host": "Rear service gasket",
+      "cluster": [
+        "Keeper lock slot 48",
+        "Service keeper bridge 48",
+        "Service keeper cam 48",
+        "Service keeper seat 48"
+      ],
+      "mm": [
+        -1.1920928955078125e-06,
+        -0.7500007748603821,
+        6.258487701416016e-06
+      ],
+      "gap": 0.75
+    },
+    {
+      "part": "Side tariff access boss",
+      "host": "Main cast housing",
+      "cluster": [
+        "Side access slotted plug",
+        "Side tariff access boss"
+      ],
+      "mm": [
+        -1.0000008344650269,
+        2.60770320892334e-06,
+        -1.0728836059570312e-05
+      ],
+      "gap": 1.0
+    },
+    {
+      "part": "Wind lever side boss",
+      "host": "Main cast housing",
+      "cluster": [
+        "Wind lever arm",
+        "Wind lever grip collar",
+        "Wind lever handgrip",
+        "Wind lever side boss",
+        "Wind lever spindle"
+      ],
+      "mm": [
+        -1.0000008344650269,
+        2.8908252716064453e-06,
+        -5.602836608886719e-06
+      ],
+      "gap": 1.0
+    },
+    {
+      "part": "Front plate screw -68 -88",
+      "host": "Front instrument plate",
+      "cluster": [
+        "Front plate screw -68 -88"
+      ],
+      "mm": [
+        -1.9073486328125e-06,
+        1.0999984741210938,
+        7.152557373046875e-06
+      ],
+      "gap": 1.0999984741210938
+    },
+    {
+      "part": "Front plate screw 68 -88",
+      "host": "Front instrument plate",
+      "cluster": [
+        "Front plate screw 68 -88"
+      ],
+      "mm": [
+        -1.8477439880371094e-06,
+        1.0999984741210938,
+        -4.76837158203125e-07
+      ],
+      "gap": 1.0999984741210938
+    },
+    {
+      "part": "Front plate screw 68 88",
+      "host": "Front instrument plate",
+      "cluster": [
+        "Front plate screw 68 88"
+      ],
+      "mm": [
+        -1.8477439880371094e-06,
+        1.0999984741210938,
+        4.76837158203125e-07
+      ],
+      "gap": 1.0999984741210938
+    }
+  ],
+  "labelReview": [],
+  "hidden": [
+    "Tariff selector grip core"
+  ],
+  "topology": {},
+  "vertices": 11272,
+  "faces": 9582,
+  "triangles": 22236,
+  "zeroArea": 0,
+  "belowQuality": 3113,
+  "area": 0.5825907715122943,
+  "printed": 37,
+  "materials": 14,
+  "retained": [
+    "Main cast housing",
+    "Front gasket reveal",
+    "Front instrument plate",
+    "Fare counter chamber",
+    "Fare window gasket",
+    "Fare window machined bezel",
+    "Fare roller 1",
+    "Fare roller 2",
+    "Fare roller 3",
+    "Fare roller 4",
+    "Counter well 0",
+    "Counter glass 0",
+    "Counter rim 0",
+    "Counter well 1",
+    "Counter glass 1",
+    "Counter rim 1",
+    "Counter well 2",
+    "Counter glass 2",
+    "Counter rim 2",
+    "Counter well 3",
+    "Counter glass 3",
+    "Counter rim 3",
+    "Tariff selector gasket",
+    "Tariff selector returned bezel",
+    "Tariff selector grip core",
+    "Tariff selector reeded grip",
+    "Tariff selector cap",
+    "Tariff selector accent line",
+    "Fare release key recess",
+    "Fare release key key housing",
+    "Fare release key key highlight",
+    "Fare release key LED",
+    "Flag pivot foot",
+    "Flag pivot boss",
+    "Flag axle",
+    "Upright status flag",
+    "Flag edge brightwork",
+    "Flag plate screw -41",
+    "Flag plate screw 41",
+    "Wind lever side boss",
+    "Wind lever spindle",
+    "Wind lever arm",
+    "Wind lever grip collar",
+    "Wind lever handgrip",
+    "Side tariff access boss",
+    "Side access slotted plug",
+    "Mount neck",
+    "Mount collar",
+    "Dash mounting foot",
+    "Dash foot bolt -65",
+    "Dash foot bolt 65",
+    "Speed cable gland",
+    "Speedometer cable ferrule",
+    "Rear service gasket",
+    "Rear service cover",
+    "Service cover screw -59 -70",
+    "Service cover screw 59 -70",
+    "Service cover screw -59 72",
+    "Service cover screw 59 72",
+    "Rear cable connector",
+    "Rear connector gland",
+    "Service keeper seat -48",
+    "Service keeper bridge -48",
+    "Service keeper cam -48",
+    "Keeper lock slot -48",
+    "Service keeper seat 48",
+    "Service keeper bridge 48",
+    "Service keeper cam 48",
+    "Keeper lock slot 48",
+    "Rear cable boot",
+    "Rear boot exit ferrule",
+    "Rear hinge leaf -60",
+    "Rear hinge pin -60",
+    "Rear hinge leaf 0",
+    "Rear hinge pin 0",
+    "Rear hinge leaf 60",
+    "Rear hinge pin 60",
+    "Front plate screw -68 -88",
+    "Front plate screw -68 88",
+    "Front plate screw 68 -88",
+    "Front plate screw 68 88"
+  ]
+}

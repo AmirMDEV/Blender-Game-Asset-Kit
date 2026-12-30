@@ -1,0 +1,19 @@
+{
+  "quality": "below",
+  "scores": {
+    "form": 3,
+    "assembly": 3,
+    "finish": 2,
+    "detail": 2,
+    "game": 3
+  },
+  "comparison": "At matched presentation size the camera has a readable, deliberate silhouette and a more restrained control layout than the reference, but Relay's seams, material transitions, and wear feel more convincingly manufactured. The camera's weakest area is finish: its metal surfaces read as irregular mottling rather than controlled machining and use wear.",
+  "reverse": "The rear has a framed film door with two visible hinge barrels, a small release/latch, a frame indicator, and a side crank on a raised hub. These parts make the back feel considered, though the door and side shell remain broad, plain panels without the reference's convincing layered construction and edge wear.",
+  "surface": "The body is mostly smooth dark coating with little visible handling wear. The close view shows bright, blotchy grain across the silver lens rings and trim; the finder hood has similarly cloudy, uneven metal. Small brass index dots and screws add material contrast, but the wear does not follow plausible contact edges as it does on the reference's rubbed lower bumper.",
+  "export": "LOD0 is a credible visual match to the master. LOD1 keeps the silhouette and paired-lens/control hierarchy, with side trim and small markings softened. LOD2 preserves the main shape and lens pair, while the side wheel loses its center detail and the lower side plate becomes much simpler. Across the 320- and 150-pixel views the primary hierarchy survives; fine legends appropriately disappear, though some small control detail is lost early.",
+  "blockers": [
+    "The two front lens assemblies meet in a crowded, pinched junction; their overlapping bright rings and index dots make the central construction look fused rather than cleanly mounted.",
+    "The prominent silver trim and finder hood have conspicuously cloudy, noisy surface variation that reads as a material artifact instead of intentional machining or localized wear."
+  ],
+  "lesson": "Keep wear tied to contact and machining direction: inspect a close crop and confirm that metal grain follows the part while abrasion concentrates on exposed edges."
+}

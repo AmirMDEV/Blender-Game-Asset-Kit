@@ -1,0 +1,138 @@
+{
+  "number": 1,
+  "target": "Portable shortwave world receiver",
+  "artist": {
+    "models": [
+      "gpt-6-luna"
+    ],
+    "web": 5,
+    "views": 11,
+    "uncached": 91288,
+    "output": 35738,
+    "completed": true
+  },
+  "judge": {
+    "models": [
+      "gpt-6-luna"
+    ],
+    "web": 0,
+    "views": 8,
+    "uncached": 17346,
+    "output": 2243,
+    "completed": true
+  },
+  "critic": {
+    "quality": "below",
+    "scores": {
+      "form": 3,
+      "assembly": 2,
+      "finish": 2,
+      "detail": 3,
+      "game": 3
+    },
+    "comparison": "At the same apparent size, the receiver has a coherent portable-radio silhouette and a readable speaker/display/control hierarchy. Relay feels more fully engineered: its handle mounts, protective corners, seams, vents and panel fasteners form a convincing assembly on every visible side. The receiver is visibly cheaper in finish and rear construction; the simple smooth carry handle and broad uninterrupted rear area do not reach Relay's density of purposeful part breaks.",
+    "reverse": "The rear has a large inset rectangular cover with four corner screws, a low horizontal bar with two bright end pieces and a release label, plus a row of small dark slots. The cover reads as a mostly blank plate rather than a clearly assembled battery/service door; the side grips and antenna mount are visible, but the rear lacks Relay's convincing vent ribs, service label and robust panel integration.",
+    "surface": "The close view gives the display bezel and knobs a mottled brushed-metal look, but the bright metal is blotchy and the face panel remains very smooth. The body has little visible grain or handling wear, while Relay shows believable scuffing concentrated on its lower bumper and more varied material response across its panels. No strong wear pattern or convincing edge-use evidence appears on the receiver.",
+    "export": "LOD0 is a credible visual match to the master: silhouette, antenna, handle, speaker, display and controls stay aligned. At the 320-pixel view, LOD1 keeps the shape and control layout but its display and small labels blur noticeably. At 150 pixels, LOD2 preserves the silhouette, speaker and control grouping, but the display becomes a blank cyan rectangle and the knobs lose their finer definition; the hierarchy survives, though the apparent dead screen weakens the product read.",
+    "blockers": [
+      "The reverse cover reads as a broad unfinished blank plate, with weak service-door and ventilation construction compared with the reference.",
+      "The receiver's smooth body and lightly varied materials lack the reference's convincing wear, grain and edge-use evidence.",
+      "The far game view renders the display blank, making a key interface element look inactive."
+    ],
+    "lesson": "Check every side at portfolio scale: require the rear panel to show purposeful functional breaks and the distant display to retain a visible active read."
+  },
+  "rule": "Give the reverse a working closure, hinges or catches and a purpose for every opening. Verify contrasting wear and edge polish at hero scale. Keep essential dial marks, active display digits and pointers at lod=2 so they survive even when automatic decal transfer fails.",
+  "accepted": false,
+  "gates": [],
+  "previous": "8394d0e205bbfa6b3d2bef97d34bafcba8c6c73db16daff214e948b675bec59f",
+  "geometry": "939c2d25589fbd11b5a7d7f79a1a130c8848f24b030f21c63ad52f5d1c049ec3",
+  "levels": [
+    {
+      "sha256": "a3b49b4df7b80226c5206486e640799aec16167b7987de6cd18c7aa43ff86f74",
+      "triangles": 36064,
+      "vertices": 54027,
+      "bytes": 6039376,
+      "validatorSHA256": "310bd067dbd1086b8959e24f24cff570f12d429ad1bef7daef92de17b7262df3",
+      "uvSHA256": "72256bdf265b5373e148fccba207c099f9ddb2545dbd9c8d9961f482a07d45fe",
+      "groupsSHA256": "982e4525c3f8d89889fcf24a477edd37e1c7936e86d5e7dda01a68c03532e54b",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 2013.5663865,
+        "p05": 2065.098472,
+        "p50": 2077.8748158,
+        "p95": 2077.8811887,
+        "p99": 2077.9555554,
+        "max": 2088.8594474,
+        "mean": 2076.0120108
+      },
+      "atlas": 2048,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    },
+    {
+      "sha256": "16d0120962d59ea463a98f6f976872d392f922779befc268fc27f915c82e0aa4",
+      "triangles": 18452,
+      "vertices": 27250,
+      "bytes": 2347512,
+      "validatorSHA256": "a41928273f0b7c684c6efa96429e478d8bb2a3ad8ab901547e2c3534629e6085",
+      "uvSHA256": "5e7592ee3eae1804252aaa302d06f4b2701f1ccd53c9afb8a19a2ee5a9a23681",
+      "groupsSHA256": "674dca7461012e37c39cff2883e3413e7a0b0d93559eff41ea7e58dd064601aa",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 880.8759931,
+        "p05": 906.3390214,
+        "p50": 908.4150395,
+        "p95": 908.4179817,
+        "p99": 908.4403877,
+        "max": 909.4695497,
+        "mean": 907.6930329
+      },
+      "atlas": 1024,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    },
+    {
+      "sha256": "9a44df878fd741e12f6235ecc464bfc9590ac014850cccb7341118b7a7e6ac55",
+      "triangles": 16436,
+      "vertices": 24943,
+      "bytes": 1602752,
+      "validatorSHA256": "63b22d12a368364053367d4c8905e2a3652b87f7714d52a8c74cf39d87cb703f",
+      "uvSHA256": "23f3808109f12e32adbf6a7b7472ea2ef28f0e926aa33241f2d01f1cc9ea9436",
+      "groupsSHA256": "60b38f516cc6959161cd1787085612b7b563fe71bc4806f928764dbad4f95014",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 204.6915495,
+        "p05": 211.0502633,
+        "p50": 211.1350814,
+        "p95": 211.1363307,
+        "p99": 211.1469919,
+        "max": 211.5893751,
+        "mean": 210.9721862
+      },
+      "atlas": 512,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    }
+  ],
+  "submission": "57fe45114f98f5f6c66233ba3b1061bc7158b2963f8a30184df701674e25acf5",
+  "report": "fdf3cbbe41a6d9012db8203781b4d73023c597bfe4bf0847ce2a6deccc478a2b",
+  "detail": "d8307d6d63642192a82b51b3764cd4e92837232bfea14f4026a9169dae469d51"
+}

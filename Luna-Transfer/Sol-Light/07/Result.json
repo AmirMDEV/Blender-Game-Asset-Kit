@@ -1,0 +1,171 @@
+{
+  "number": 7,
+  "target": "Mechanical adding machine",
+  "artist": {
+    "models": [
+      "gpt-6.2-sol"
+    ],
+    "web": 7,
+    "views": 1,
+    "uncached": 35056,
+    "output": 8984,
+    "completed": true,
+    "efforts": [
+      "low"
+    ]
+  },
+  "judge": {
+    "models": [
+      "gpt-6.2-sol"
+    ],
+    "web": 0,
+    "views": 2,
+    "uncached": 18133,
+    "output": 882,
+    "completed": true,
+    "efforts": [
+      "low"
+    ]
+  },
+  "critic": {
+    "quality": "below",
+    "scores": {
+      "form": 3,
+      "assembly": 3,
+      "finish": 2,
+      "detail": 3,
+      "game": 3
+    },
+    "comparison": "The bowed pull bar, clipped stylus and aligned register give the machine a clear silhouette and hierarchy. The bottom edge meets the ground shadow convincingly. The weakest area is finish. At equal size Relay shows directional brushing on the handle, fine housing grain and abrasion along the base. Here the broad painted panels look flat and the scattered chips read as isolated spots. The difference is visible at portfolio scale.",
+    "reverse": "The rounded rear cover has four corner fasteners and a separate raised instruction plate with its own four fixings. A narrow metal layer shows between the shells along the side. Two clips hold the stylus clear of the base.",
+    "surface": "The rear plate shows horizontal grain and the brown stylus has a soft sheen between brass bands. In close view the steel tracks show fine striations and bright punched rims. A small chip below a brass stop contrasts with nearly pristine guide edges and uniform dark hole interiors. The top bar and grip show little localized polishing.",
+    "export": "Near retains the master's digits, red markers, clips and panel seams. At 320 pixels the secondary legends soften and the register rims become angular, but the readout and tracks remain distinct. At 150 pixels the openings simplify to diamonds and the lower trim disappears. The bar, stylus, pale register and alternating metal and painted strips still separate clearly.",
+    "blockers": [
+      "Sparse isolated chips and uniformly smooth contact edges leave the painted housing and handled parts visibly less convincing than the benchmark."
+    ],
+    "lesson": "Check the hero view at portfolio size and make sure edge abrasion and grip polishing visibly follow contact points."
+  },
+  "studio": {
+    "studio07": {
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "web": 0,
+      "views": 1,
+      "uncached": 29042,
+      "output": 3579,
+      "completed": true,
+      "efforts": [
+        "low"
+      ]
+    },
+    "quality07": {
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "web": 0,
+      "views": 2,
+      "uncached": 15724,
+      "output": 773,
+      "completed": true,
+      "efforts": [
+        "low"
+      ]
+    }
+  },
+  "drafts": 6,
+  "rule": "From hero distance compare a frequently handled edge and a protected recess of the same material. Follow the hand path across the ridge with broken polish, directional fine scoring and pressure-dependent abrasion. Isolated chips on a smooth case do not establish use.",
+  "accepted": false,
+  "gates": [],
+  "previous": "f3b6c05646d0cf9e48f171c519dbe5e2a356874de2371f10f6a67507469113e8",
+  "geometry": "d5424f27d8cc991d01e721dae04a5a445683f20d36cd90658a402dc60e4b5ec7",
+  "levels": [
+    {
+      "sha256": "d928e3f964f84b71672720f2dbd05ae80a163f19b4f488cb672e248d3b3585c9",
+      "triangles": 69160,
+      "vertices": 102310,
+      "bytes": 9775816,
+      "validatorSHA256": "52a4c9ef93be65f155f11dec686e403edd5fb81b452dbd0aeafe67ef470c9781",
+      "uvSHA256": "2e0bbf01b87971c8960b78d9cd681bc6c05d4e542dd7013793b41cb68a4cb8ac",
+      "groupsSHA256": "669055dd124cacbb59755b7288cbec0d45052984bbd7a74a570eb170d70ce182",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 1743.3790121,
+        "p05": 1799.8086691,
+        "p50": 1799.8468506,
+        "p95": 1799.864112,
+        "p99": 1800.0041862,
+        "max": 1807.116552,
+        "mean": 1799.3740797
+      },
+      "atlas": 2048,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    },
+    {
+      "sha256": "cf8e7eac194291a6bc4292cb9482328520b09053913ac052fa6df81e18e3544a",
+      "triangles": 58796,
+      "vertices": 89645,
+      "bytes": 6098352,
+      "validatorSHA256": "a877900e43165ab9d657eee28e8fc4ceac6a84dc1ceaf24b81a375b08fe5b811",
+      "uvSHA256": "5c306c43b0615220d27658808dc0fc4cdca2a55e30e9e6ffe0df5e90dc88ae5f",
+      "groupsSHA256": "b39a5dc62c524d84a080f3685bf9453a1d17de7194c442abc9ab415a1a8c7b70",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 632.8926268,
+        "p05": 654.1908251,
+        "p50": 654.2067169,
+        "p95": 654.213434,
+        "p99": 654.2609758,
+        "max": 656.4384171,
+        "mean": 654.1422067
+      },
+      "atlas": 1024,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    },
+    {
+      "sha256": "d10eed91744af6d13bfcac73c469d8ea4f5999df40ba6bc981dbd14869bd959a",
+      "triangles": 51708,
+      "vertices": 81082,
+      "bytes": 5596016,
+      "validatorSHA256": "3f69654618d2a58a9610a3a10c0a9d20326f334ba07ed5ad063d253fba5ac413",
+      "uvSHA256": "73444423f944952e8cf9fc9fcb4e8b06064729198bdf321493e2c3bd381cfe1c",
+      "groupsSHA256": "987ab8b8d0343b3820d7bb197aa8c161e353921ce209a433bd053e6b072e3bb7",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 653.1172146,
+        "p05": 674.5705178,
+        "p50": 674.5808956,
+        "p95": 674.5883828,
+        "p99": 674.6183469,
+        "max": 677.8353454,
+        "mean": 674.5293661
+      },
+      "atlas": 1024,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    }
+  ],
+  "submission": "9750cece5edeac4ccf90465d9bc77b363fa3646b99ad360011fe7a320f26d570",
+  "report": "65bbb2855bc9ab7ba0bf7fec053adae323d91c89248c354df90e080a1dc3b0af",
+  "detail": "7a2f3c69339dfe2bd46e82767dae942095845ba35a1523db845eeb0f6b9e7bc5"
+}

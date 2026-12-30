@@ -1,0 +1,171 @@
+{
+  "number": 9,
+  "target": "Portable two-way maritime radio",
+  "artist": {
+    "models": [
+      "gpt-6.2-sol"
+    ],
+    "web": 21,
+    "views": 1,
+    "uncached": 30219,
+    "output": 6823,
+    "completed": true,
+    "efforts": [
+      "low"
+    ]
+  },
+  "judge": {
+    "models": [
+      "gpt-6.2-sol"
+    ],
+    "web": 0,
+    "views": 3,
+    "uncached": 18377,
+    "output": 916,
+    "completed": true,
+    "efforts": [
+      "low"
+    ]
+  },
+  "critic": {
+    "quality": "below",
+    "scores": {
+      "form": 3,
+      "assembly": 3,
+      "finish": 2,
+      "detail": 3,
+      "game": 3
+    },
+    "comparison": "The tapered aerial, stepped collar and nested display bezel hold up alongside Relay's handle mounts and instrument surrounds. The feet sit convincingly in the contact shadow. Finish is weakest. At equal height Relay still shows brushed metal, grained panels and abrasion along the lower bumper. The radio reads as smooth molded plastic across nearly every surface, especially the broad clip and keypad.",
+    "reverse": "Four bright fasteners frame a separate dark back panel. The clip pivots between two lugs on a visible pin and flares outward between paired rib banks. A small specification plate sits below it. The side seam runs past a raised microphone cover and a ribbed grip.",
+    "surface": "The close view shows faint mottling above the screen and a small scuff beside the orange key. The metal collar catches a sharper highlight than the rubber aerial. The key faces, grip ridges and shell corners remain uniformly clean, with little visible grain or localized hand polish. A small bright patch on the clip bend is the main wear cue on the back.",
+    "export": "Near closely matches the master including the screen layout, key legends and grille supports. At 320 pixels the secondary lettering softens and the plus and minus marks disappear, but the channel number and priority key still lead. At 150 pixels the display retains only the number and the keys lose their legends. The aerial, knob, contrasting side switch, two key rows and dark speaker block retain their hierarchy.",
+    "blockers": [
+      "The smooth, nearly uniform finish across the grip, keys and clip leaves the handling surfaces visibly cheaper than Relay at portfolio scale."
+    ],
+    "lesson": "Check the hero view at delivery size and require visible changes in sheen between frequently touched ridges and sheltered recesses."
+  },
+  "studio": {
+    "studio09": {
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "web": 3,
+      "views": 1,
+      "uncached": 31084,
+      "output": 5770,
+      "completed": true,
+      "efforts": [
+        "low"
+      ]
+    },
+    "quality09": {
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "web": 0,
+      "views": 1,
+      "uncached": 23552,
+      "output": 1491,
+      "completed": true,
+      "efforts": [
+        "low"
+      ]
+    }
+  },
+  "drafts": 4,
+  "rule": "Inspect actual contact on the raised keys, clip and grip crests in the hero view. Preserve the difference between rough sheltered grain and broken directional rubbing where fingers slide. A material assigned to the backing alone will not reach the ribs.",
+  "accepted": false,
+  "gates": [],
+  "previous": "cc4ec4d79eb749e51f62f097c0b041515a557d1b48e346454b99e16e08098a7b",
+  "geometry": "eef6abc90a95047c553b81a53fbeb69bb2abc6a6ca8f6b440103f3c5ce02ef32",
+  "levels": [
+    {
+      "sha256": "d21c3a44b352c936ccf40cc113d9294ba4b9ccd41afe953c4b98c43aef60fdf0",
+      "triangles": 41832,
+      "vertices": 58377,
+      "bytes": 7233096,
+      "validatorSHA256": "5d57b555175308b154e9c2786cc47499717a18d9c1be93bf07cc9bac88365603",
+      "uvSHA256": "3dbbac9860821bec93c799fb3481edeb6befc96d65443354b7a964881a4cb97e",
+      "groupsSHA256": "28e25b99585889adc3c640e0ee1dbb570ca2ec412fccd5c3bca88d21738ddafe",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 3216.0511536,
+        "p05": 3294.3646754,
+        "p50": 3319.6471242,
+        "p95": 3319.6686823,
+        "p99": 3319.7834391,
+        "max": 3336.1400995,
+        "mean": 3316.7281576
+      },
+      "atlas": 2048,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    },
+    {
+      "sha256": "225c0b8742bf6a447bc800d71c2abb53a8bc388d5bf82fe245a6661a0ac0c4d0",
+      "triangles": 23072,
+      "vertices": 33829,
+      "bytes": 2921444,
+      "validatorSHA256": "d44cb218a5f3818b641ed0630b50851df696fbc1cd2cc627958db3bd62b07509",
+      "uvSHA256": "c26a0598bd2f8a04d3b75bfa78daa278b1342d34c3e50b9f8536c85e43eca5ed",
+      "groupsSHA256": "605b01b56f29f2158bcfcd102b1c0175c4cec18a6de1e57f3e177ccd229c0769",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 1340.0069582,
+        "p05": 1382.0270553,
+        "p50": 1382.1078734,
+        "p95": 1382.1185457,
+        "p99": 1382.1557335,
+        "max": 1384.4134367,
+        "mean": 1381.2037617
+      },
+      "atlas": 1024,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    },
+    {
+      "sha256": "5999211a253bc1f0cd3b20a8007ce8743ae474449f9972f6c686a4ae6740ae14",
+      "triangles": 20188,
+      "vertices": 30801,
+      "bytes": 1922480,
+      "validatorSHA256": "031fa136a29c8c0dc19522827c4b9d8262c318bf9f4b53aa6196790a5790cf1b",
+      "uvSHA256": "6f6e439e72ded7d3b80bf105920a496e756659a8bb9f392c957eadf4980d8ca6",
+      "groupsSHA256": "124a752d547e7ec26185f11d0dcd44b959d6c32fc11bb22b16a2e41ff4d8c2e8",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 262.7302467,
+        "p05": 271.6131937,
+        "p50": 271.6380524,
+        "p95": 271.6424568,
+        "p99": 271.6617844,
+        "max": 272.2629865,
+        "mean": 271.4766507
+      },
+      "atlas": 512,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    }
+  ],
+  "submission": "d40d6f409147295d0ad2bba4955220c60ec6ed5c330e4db32e61d1b6a47e4ed5",
+  "report": "b9684131da1ed7a1c4c92ee2e78c46cb3adde0abec21dae635e317e760372fbd",
+  "detail": "c5f0ceda91f9d2e9dd9d96f57eec19359d176e46b9e9a71ddfbf683547d1747f"
+}

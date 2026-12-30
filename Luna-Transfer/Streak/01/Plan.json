@@ -1,0 +1,34 @@
+{
+  "target": "Portable shortwave world receiver",
+  "references": [
+    {
+      "url": "https://www.tecsun-radios.com/product/pl880-radio-receiver/",
+      "observation": "Manufacturer page shows the PL-880 as a compact 192 x 113 x 33 mm world-band receiver with a display, dense but organized controls, external antenna connection, earphone and line outputs, and removable 18650 power. I used these practical layout cues while designing a distinct rugged field instrument."
+    },
+    {
+      "url": "https://www.radiomuseum.org/r/panasonic_cougar_2200_rf_2200.html",
+      "observation": "The museum record describes and photographs a broad, deep portable receiver with a large dynamic speaker, calibrated analog readout, many dedicated controls, and a rotatable broadcast antenna; listed size is 320 x 225 x 100 mm. I used the clearly separated speaker and operator zones as proportion and use references, not its identity."
+    },
+    {
+      "url": "https://www.universal-radio.com/catalog/portable/RF2200.html",
+      "observation": "The receiver dealer page describes the RF-2200's S-meter, BFO, RF gain, dial lighting, external antenna terminals, and battery operation. Those details informed the original control hierarchy and useful port/label choices."
+    }
+  ],
+  "estimates": "The target brief gives no model, dimensions, era, or feature list. Overall envelope is an original field-prop estimate: 216 mm wide, 148 mm tall at the case, 58 mm deep; the three telescoping antenna sections bring assembled height to about 253 mm. Speaker aperture, display, controls, side grips, and rear battery hatch are proportioned from product photographs; all those dimensions are estimates. The receiver is an original fictional LUNA SW-7 design, not a measured replica.",
+  "history": "Fictional late-1990s expedition receiver rebuilt as a current serviceable field unit: dense charcoal polymer shell, aged satin alloy controls, bright wear at hand paths and feet, protected screen and battery seal, and a selectively dulled rear cover. It supports listening in MW / SW / FM, fine tune, bandwidth and antenna gain, and gives the operator a readable frequency, battery, signal, charging, headphone and external antenna interface.",
+  "treatment": "Housing profiles, bezel returns, speaker grille bars, rotary shafts and shoulders, sockets, knobs, buttons, antenna stages, fasteners, rear hatch, stand rails, feet, and port wells are real mesh geometry. Display characters and short control legends are flat ink on their physical substrates; the displayed frequency is a designed illustrative status, not a claim of a working radio. Fine brushed grain, pigment drift, local polish, edge rub, shallow scores, and seam dirt are baked with the kit's single-material procedural surface treatment. Rounded housing and turned parts use dense silhouette geometry with smooth normals; planar labels are ink and do not fake thickness. No external texture or source geometry is used.",
+  "size": 253.2,
+  "autoSeat": true,
+  "critical": [
+    "SW7 Main Housing",
+    "SW7 Speaker Grille",
+    "SW7 Display Bezel",
+    "SW7 Antenna Mast"
+  ],
+  "detail": [
+    43,
+    -34,
+    106,
+    132
+  ]
+}

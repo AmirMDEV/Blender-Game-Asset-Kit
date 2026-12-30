@@ -1,0 +1,159 @@
+{
+  "number": 5,
+  "target": "Industrial handheld digital multimeter",
+  "artist": {
+    "models": [
+      "gpt-6.2-sol"
+    ],
+    "web": 5,
+    "views": 1,
+    "uncached": 28676,
+    "output": 6821,
+    "completed": true,
+    "efforts": [
+      "low"
+    ]
+  },
+  "judge": {
+    "models": [
+      "gpt-6.2-sol"
+    ],
+    "web": 0,
+    "views": 2,
+    "uncached": 18158,
+    "output": 789,
+    "completed": true,
+    "efforts": [
+      "low"
+    ]
+  },
+  "critic": {
+    "quality": "below",
+    "scores": {
+      "form": 3,
+      "assembly": 2,
+      "finish": 2,
+      "detail": 3,
+      "game": 3
+    },
+    "comparison": "The grounded silhouette, nested screen bezel and clear selector markings hold up beside Relay. Finish is weakest. Relay's fine grain and abrasion along the base give its surfaces weight. The meter's smooth shell and isolated smudges read as molded toy plastic at equal size.",
+    "reverse": "Side ribs bridge parallel shell grooves. The back has a pinned folding stand, paired probe clips and four pads. Both lower case screw heads disappear partly behind the battery cover corners, unlike Relay's cleanly spaced panel fasteners.",
+    "surface": "The close view shows a brown mark at the lower end of the dial grip and a pale scuff by the first button. Broad clean highlights run across the bumper and grip ribs with little visible grain or abrasion on their exposed crowns. The metal socket rims contrast clearly with the dark wells.",
+    "export": "Near matches the master closely down to the dial teeth and socket rims. Middle retains the screen, key row, selector and four ports with softer wear. Far facets the bezel and socket bores but keeps the protective outline, display contrast, dial and jack grouping distinct. The supplied views share a large framing, so the 320 and 150 pixel checks are estimates.",
+    "blockers": [
+      "Battery cover corners obscure the lower case fasteners.",
+      "Sparse blotches and uniformly smooth grip surfaces fall short of the reference finish."
+    ],
+    "lesson": "At matched display size, check that each screw head has a visible clearance gap around its full circumference."
+  },
+  "studio": {
+    "studio05": {
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "web": 0,
+      "views": 1,
+      "uncached": 29079,
+      "output": 4583,
+      "completed": true,
+      "efforts": [
+        "low"
+      ]
+    }
+  },
+  "drafts": 6,
+  "rule": "Trace every visible fastener and seam from two directions. A cover must seat inside its own outline, leave space for fastener tools and stop short of the next joint.",
+  "accepted": false,
+  "gates": [],
+  "previous": "ab15055d91a2122d31144c95f6229daf0beb761ebfd10d3e1ad0ea3052f3f623",
+  "geometry": "944952ca8823622680028b18b65bdf4f0156c20f76c8bd12ef07c6b898c854b8",
+  "levels": [
+    {
+      "sha256": "866fba5189e35d52ccc2ba2f1b9573a758f765c06cbc7ba4b70429183a792e7f",
+      "triangles": 43616,
+      "vertices": 61895,
+      "bytes": 8544672,
+      "validatorSHA256": "ff45c0c9cacdb0f5ebe43325e73ab4ae2ec075e75823e39ec5734c27ca3a75bf",
+      "uvSHA256": "08b27b5d29fa3419586ccb18d8e4dc76bcaf135a5ba8c3d435766068e9d5c6b8",
+      "groupsSHA256": "0266efc90e1c49720815adae99b1aa8b6a1caee0d121c1470c52eb83147377ba",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 2687.8776754,
+        "p05": 2767.6801285,
+        "p50": 2773.6501099,
+        "p95": 2773.656437,
+        "p99": 2773.688248,
+        "max": 2785.0385139,
+        "mean": 2771.5548367
+      },
+      "atlas": 2048,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    },
+    {
+      "sha256": "0c6f2def02e705f85980e1234338e6d8bccdd9b5243b1957b2df7f248e7d8493",
+      "triangles": 32560,
+      "vertices": 50189,
+      "bytes": 3941108,
+      "validatorSHA256": "c7c5b83c575557c77f10cb3c7e731a7ea2dd4fa69797a0914e20f3df7eab4f62",
+      "uvSHA256": "9141fae1880b9f0fb2258a07ff14048b2ee87cc22ed3aaa5f60f1ee6f6f4dc50",
+      "groupsSHA256": "94e98a369dff4cf6ef6824d45b7bd50d5ee883b2dba4744e1b780e4c82f4c12c",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 1170.2419312,
+        "p05": 1208.0981735,
+        "p50": 1208.1173404,
+        "p95": 1208.1227935,
+        "p99": 1208.136178,
+        "max": 1215.5650619,
+        "mean": 1207.328434
+      },
+      "atlas": 1024,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    },
+    {
+      "sha256": "db11847c919a206b7f0e17bbf8a79423c4b9b66dbfbcc364345302bf7c31c2f9",
+      "triangles": 28904,
+      "vertices": 46926,
+      "bytes": 2737936,
+      "validatorSHA256": "2067aad8df9cf495379aaf2679693c909b49e7764e2d485af582e220e9e787f6",
+      "uvSHA256": "65c44f3cd935d648e9fa49540f5d738623834dbeb7d68a25133314e39fcff2df",
+      "groupsSHA256": "99293b8c22cedb9ded97ea54e523adf877bac83ed6792339d85cb7f3fad58ddd",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 231.5388008,
+        "p05": 239.4768991,
+        "p50": 239.4826642,
+        "p95": 239.4847098,
+        "p99": 239.4896296,
+        "max": 241.9627214,
+        "mean": 239.3596484
+      },
+      "atlas": 512,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    }
+  ],
+  "submission": "ebfcaa12bcca6d9c9e2c6e187d8a581265de6e1bb644d84aa76c03042984bcaf",
+  "report": "d6f8a395064a99eeefe51de6feccc15446554478c14528968c65feef44e2bebc",
+  "detail": "cb43fa72ad64d8fea538719027b155ec82a21eece50379bc2d12f13f5c830642"
+}

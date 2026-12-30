@@ -1,0 +1,15 @@
+{
+"target":"Mechanical adding machine",
+"references":[
+{"url":"https://ice-museum-scotland.hw.ac.uk/item/2025-002/","observation":"The museum records a 172 x 108 x 8 mm currency adder and a pull-up cap for clearing the registers."},
+{"url":"https://www.johnwolff.au/calculators/addiators/addiators.htm","observation":"The operation photograph shows circular result apertures above hooked slots, red bars on the shifted slider and bare metal at the remaining positions. The operator moves into the adjacent column for a carry."},
+{"url":"https://alpoma.net/tecob/?p=12511","observation":"The photograph shows a thin warm metal case, a separate pointed stylus, broad title areas, and seven main decimal tracks."}
+],
+"estimates":"Original decimal layout. Estimated 18 mm column centres, 7.5 mm stroke per digit, 150 mm body width, 12 mm thickness, 184 mm body height.",
+"history":"A shop counter adder used for tallying stock by hand. The carry corners have been traced repeatedly and the pencil grip has been burnished. The rear instructions remain legible.",
+"treatment":"Real openings, register strips, stops, side rails, stylus and reset hardware provide silhouette and occlusion. Ink, fine directional scratches, grain and short rubbed patches use the baked colour, roughness and normal channels to retain small surface changes without dense triangles.",
+"size":194,
+"critical":["Reset bow","Register 4","Stylus grip"],
+"detail":[-20,-6,32,90],
+"autoSeat":true
+}

@@ -1,0 +1,854 @@
+{
+  "size": [
+    334.8999939626083,
+    164.78598973480985,
+    282.9994042403996
+  ],
+  "geometry": "39b0bc0535132f369b538cfcec2b6d53bcbd4ba472b3c1a9408b22920578edbb",
+  "warnings": [],
+  "missedContacts": {},
+  "groups": [
+    [
+      "DIN pin recess 0",
+      "DIN pin recess 1",
+      "DIN pin recess 2",
+      "DIN socket insulator",
+      "Deck captive screw",
+      "Deck captive screw.001",
+      "Deck captive screw.002",
+      "Deck captive screw.003",
+      "Erase head shoe",
+      "Erase polished pole",
+      "Foot retaining cup",
+      "Foot retaining cup.001",
+      "Front pressed control deck",
+      "Front shadow gasket",
+      "Head guard foot 0",
+      "Head guard foot 1",
+      "Head guard foot 2",
+      "Input gain accent line",
+      "Input gain cap",
+      "Input gain gasket",
+      "Input gain grip core",
+      "Input gain reeded grip",
+      "Input gain returned bezel",
+      "Lower cast rail",
+      "Luna ST-06 die-cast cabinet | drawn housing",
+      "Luna ST-06 die-cast cabinet | faced perimeter",
+      "Luna ST-06 die-cast cabinet | hinge 1",
+      "Luna ST-06 die-cast cabinet | hinge 2",
+      "Luna ST-06 die-cast cabinet | hinge screw 1",
+      "Luna ST-06 die-cast cabinet | hinge screw 2",
+      "Luna ST-06 die-cast cabinet | inset service door",
+      "Luna ST-06 die-cast cabinet | latch drive",
+      "Luna ST-06 die-cast cabinet | perimeter reveal",
+      "Luna ST-06 die-cast cabinet | relief rib 1",
+      "Luna ST-06 die-cast cabinet | relief rib 2",
+      "Luna ST-06 die-cast cabinet | relief rib 3",
+      "Luna ST-06 die-cast cabinet | seated fastener 1",
+      "Luna ST-06 die-cast cabinet | seated fastener 2",
+      "Luna ST-06 die-cast cabinet | seated fastener 3",
+      "Luna ST-06 die-cast cabinet | seated fastener 4",
+      "Luna ST-06 die-cast cabinet | seated latch",
+      "Microphone socket rim",
+      "Model identity inset bed",
+      "Model identity plate",
+      "Model identity screw",
+      "Model identity screw.001",
+      "Model identity screw.002",
+      "Model identity screw.003",
+      "Playback head shoe",
+      "Playback polished pole",
+      "Rear cooling rib 0",
+      "Rear cooling rib 1",
+      "Rear cooling rib 2",
+      "Rear cooling rib 3",
+      "Rear door captive screw",
+      "Rear door captive screw.001",
+      "Rear door captive screw.002",
+      "Rear door captive screw.003",
+      "Rear service plate",
+      "Record head shoe",
+      "Record lock key highlight",
+      "Record lock key housing",
+      "Record lock recess",
+      "Record polished pole",
+      "Rubber isolation foot",
+      "Rubber isolation foot.001",
+      "Side exhaust slot",
+      "Side exhaust slot.001",
+      "Side exhaust slot.002",
+      "Side exhaust slot.003",
+      "Side exhaust slot.004",
+      "Side exhaust slot.005",
+      "Side exhaust slot.006",
+      "Side exhaust slot.007",
+      "Side exhaust slot.008",
+      "Side exhaust slot.009",
+      "Side service screw",
+      "Side service screw.001",
+      "Speaker dark well",
+      "Speaker perforation",
+      "Speaker perforation.001",
+      "Speaker perforation.002",
+      "Speaker perforation.003",
+      "Speaker perforation.004",
+      "Speaker perforation.005",
+      "Speaker perforation.006",
+      "Speaker perforation.007",
+      "Speaker perforation.008",
+      "Speaker perforation.009",
+      "Speaker perforation.010",
+      "Speaker perforation.011",
+      "Speaker perforation.012",
+      "Speaker perforation.013",
+      "Speaker perforation.014",
+      "Speaker perforation.015",
+      "Speaker perforation.016",
+      "Speaker perforation.017",
+      "Speaker perforation.018",
+      "Speaker perforation.019",
+      "Speaker perforation.020",
+      "Speaker perforation.021",
+      "Speaker perforation.022",
+      "Speaker perforation.023",
+      "Speaker perforation.024",
+      "Speaker perforation.025",
+      "Speaker perforation.026",
+      "Speaker perforation.027",
+      "Speaker perforation.028",
+      "Speaker perforation.029",
+      "Speaker perforation.030",
+      "Speaker perforation.031",
+      "Speaker perforation.032",
+      "Speaker perforation.033",
+      "Speaker perforation.034",
+      "Speaker perforation.035",
+      "Speaker perforation.036",
+      "Speaker perforation.037",
+      "Speaker perforation.038",
+      "Speaker perforation.039",
+      "Speaker perforation.040",
+      "Speaker perforation.041",
+      "Speaker perforation.042",
+      "Speaker perforation.043",
+      "Speaker perforation.044",
+      "Speaker perforation.045",
+      "Speaker perforation.046",
+      "Speaker perforation.047",
+      "Speaker perforation.048",
+      "Speaker rolled bezel",
+      "Stowed carry handle",
+      "Supply hub collar",
+      "Supply reel inner web",
+      "Supply reel outer flange",
+      "Supply spindle",
+      "Supply spindle ferrule",
+      "Supply spoke pin 00",
+      "Supply spoke pin 01",
+      "Supply spoke pin 02",
+      "Supply spoke pin 03",
+      "Supply spoke pin 04",
+      "Supply spoke pin 05",
+      "Supply web spoke 00",
+      "Supply web spoke 01",
+      "Supply web spoke 02",
+      "Supply web spoke 03",
+      "Supply web spoke 04",
+      "Supply web spoke 05",
+      "Takeup hub collar",
+      "Takeup reel inner web",
+      "Takeup reel outer flange",
+      "Takeup spindle",
+      "Takeup spindle ferrule",
+      "Takeup spoke pin 00",
+      "Takeup spoke pin 01",
+      "Takeup spoke pin 02",
+      "Takeup spoke pin 03",
+      "Takeup spoke pin 04",
+      "Takeup spoke pin 05",
+      "Takeup web spoke 00",
+      "Takeup web spoke 01",
+      "Takeup web spoke 02",
+      "Takeup web spoke 03",
+      "Takeup web spoke 04",
+      "Takeup web spoke 05",
+      "Tape guide eyelet",
+      "Tape guide eyelet.001",
+      "Threaded oxide tape",
+      "Top handle saddle left",
+      "Top handle saddle right",
+      "Transport speed accent line",
+      "Transport speed cap",
+      "Transport speed gasket",
+      "Transport speed grip core",
+      "Transport speed reeded grip",
+      "Transport speed returned bezel",
+      "Upper bright lip",
+      "VU cast bezel",
+      "VU graduation 00",
+      "VU graduation 01",
+      "VU graduation 02",
+      "VU graduation 03",
+      "VU graduation 04",
+      "VU graduation 05",
+      "VU graduation 06",
+      "VU graduation 07",
+      "VU graduation 08",
+      "VU ivory scale",
+      "VU pivot cap",
+      "VU red needle"
+    ]
+  ],
+  "repaired": 11,
+  "seats": [
+    {
+      "part": "Speaker dark well",
+      "host": "Front shadow gasket",
+      "cluster": [
+        "Speaker dark well"
+      ],
+      "mm": [
+        1.2278556823730469e-05,
+        -0.14999431371688843,
+        2.086162567138672e-07
+      ],
+      "gap": 0.149993896484375
+    },
+    {
+      "part": "DIN socket insulator",
+      "host": "Microphone socket rim",
+      "cluster": [
+        "DIN socket insulator"
+      ],
+      "mm": [
+        -3.5762786865234375e-06,
+        0.2592434883117676,
+        0.2901155948638916
+      ],
+      "gap": 0.3890704810619354
+    },
+    {
+      "part": "Side exhaust slot",
+      "host": "Luna ST-06 die-cast cabinet | drawn housing",
+      "cluster": [
+        "Side exhaust slot",
+        "Side exhaust slot.001",
+        "Side exhaust slot.002",
+        "Side exhaust slot.003",
+        "Side exhaust slot.004"
+      ],
+      "mm": [
+        -0.45000123977661133,
+        2.2798776626586914e-06,
+        3.337860107421875e-06
+      ],
+      "gap": 0.4499969482421875
+    },
+    {
+      "part": "Side exhaust slot.005",
+      "host": "Luna ST-06 die-cast cabinet | drawn housing",
+      "cluster": [
+        "Side exhaust slot.005",
+        "Side exhaust slot.006",
+        "Side exhaust slot.007",
+        "Side exhaust slot.008",
+        "Side exhaust slot.009"
+      ],
+      "mm": [
+        0.45000123977661133,
+        -1.5050172805786133e-06,
+        1.9669532775878906e-06
+      ],
+      "gap": 0.4499969482421875
+    },
+    {
+      "part": "Head guard foot 0",
+      "host": "Front shadow gasket",
+      "cluster": [
+        "Erase head shoe",
+        "Erase polished pole",
+        "Head guard foot 0",
+        "Head guard foot 1",
+        "Head guard foot 2",
+        "Playback head shoe",
+        "Playback polished pole",
+        "Record head shoe",
+        "Record polished pole",
+        "Threaded oxide tape"
+      ],
+      "mm": [
+        -1.2524425983428955e-05,
+        0.45000195503234863,
+        -6.198883056640625e-06
+      ],
+      "gap": 0.45000457763671875
+    },
+    {
+      "part": "Record lock recess",
+      "host": "Front shadow gasket",
+      "cluster": [
+        "Record lock key highlight",
+        "Record lock key housing",
+        "Record lock recess"
+      ],
+      "mm": [
+        1.6927719116210938e-05,
+        0.5800071358680725,
+        4.172325134277344e-07
+      ],
+      "gap": 0.5800094604492188
+    },
+    {
+      "part": "Transport speed gasket",
+      "host": "Front shadow gasket",
+      "cluster": [
+        "Transport speed accent line",
+        "Transport speed cap",
+        "Transport speed gasket",
+        "Transport speed grip core",
+        "Transport speed reeded grip",
+        "Transport speed returned bezel"
+      ],
+      "mm": [
+        -9.238719940185547e-06,
+        0.5800071358680725,
+        -7.092952728271484e-06
+      ],
+      "gap": 0.5800094604492188
+    },
+    {
+      "part": "VU pivot cap",
+      "host": "VU ivory scale",
+      "cluster": [
+        "VU pivot cap"
+      ],
+      "mm": [
+        1.6964040696620941e-06,
+        0.700003981590271,
+        -3.5762786865234375e-07
+      ],
+      "gap": 0.7000045776367188
+    },
+    {
+      "part": "Rear door captive screw",
+      "host": "Luna ST-06 die-cast cabinet | drawn housing",
+      "cluster": [
+        "Rear door captive screw"
+      ],
+      "mm": [
+        -2.9802322387695312e-06,
+        -1.200000286102295,
+        2.4139881134033203e-06
+      ],
+      "gap": 1.1999969482421875
+    },
+    {
+      "part": "Rear door captive screw.001",
+      "host": "Luna ST-06 die-cast cabinet | drawn housing",
+      "cluster": [
+        "Rear door captive screw.001"
+      ],
+      "mm": [
+        -2.9802322387695312e-06,
+        -1.200000286102295,
+        2.384185791015625e-06
+      ],
+      "gap": 1.1999969482421875
+    },
+    {
+      "part": "Rear door captive screw.002",
+      "host": "Luna ST-06 die-cast cabinet | drawn housing",
+      "cluster": [
+        "Rear door captive screw.002"
+      ],
+      "mm": [
+        -2.384185791015625e-07,
+        -1.200000286102295,
+        -1.4007091522216797e-06
+      ],
+      "gap": 1.1999969482421875
+    },
+    {
+      "part": "Rear door captive screw.003",
+      "host": "Luna ST-06 die-cast cabinet | drawn housing",
+      "cluster": [
+        "Rear door captive screw.003"
+      ],
+      "mm": [
+        -2.384185791015625e-07,
+        -1.200000286102295,
+        2.384185791015625e-06
+      ],
+      "gap": 1.1999969482421875
+    },
+    {
+      "part": "DIN pin recess 2",
+      "host": "DIN socket insulator",
+      "cluster": [
+        "DIN pin recess 2"
+      ],
+      "mm": [
+        0.33182311058044434,
+        -7.748603820800781e-07,
+        -0.2546123266220093
+      ],
+      "gap": 0.41824889183044434
+    },
+    {
+      "part": "DIN pin recess 1",
+      "host": "DIN socket insulator",
+      "cluster": [
+        "DIN pin recess 1"
+      ],
+      "mm": [
+        -0.3318239450454712,
+        -7.748603820800781e-07,
+        -0.2546275854110718
+      ],
+      "gap": 0.418264240026474
+    },
+    {
+      "part": "Supply web spoke 00",
+      "host": "Front shadow gasket",
+      "cluster": [
+        "Supply hub collar",
+        "Supply spoke pin 00",
+        "Supply spoke pin 01",
+        "Supply spoke pin 02",
+        "Supply spoke pin 03",
+        "Supply spoke pin 04",
+        "Supply spoke pin 05",
+        "Supply web spoke 00",
+        "Supply web spoke 01",
+        "Supply web spoke 02",
+        "Supply web spoke 03",
+        "Supply web spoke 04",
+        "Supply web spoke 05"
+      ],
+      "mm": [
+        -1.6093254089355469e-06,
+        0.9500029683113098,
+        -1.430511474609375e-05
+      ],
+      "gap": 0.9500045776367188
+    },
+    {
+      "part": "Takeup web spoke 00",
+      "host": "Front shadow gasket",
+      "cluster": [
+        "Takeup hub collar",
+        "Takeup spoke pin 00",
+        "Takeup spoke pin 01",
+        "Takeup spoke pin 02",
+        "Takeup spoke pin 03",
+        "Takeup spoke pin 04",
+        "Takeup spoke pin 05",
+        "Takeup web spoke 00",
+        "Takeup web spoke 01",
+        "Takeup web spoke 02",
+        "Takeup web spoke 03",
+        "Takeup web spoke 04",
+        "Takeup web spoke 05"
+      ],
+      "mm": [
+        3.2782554626464844e-06,
+        0.9500029683113098,
+        9.5367431640625e-07
+      ],
+      "gap": 0.9500045776367188
+    },
+    {
+      "part": "Supply reel inner web",
+      "host": "Supply web spoke 04",
+      "cluster": [
+        "Supply reel inner web"
+      ],
+      "mm": [
+        0.2255386114120057,
+        1.5064142644405365e-06,
+        0.3762869834894218
+      ],
+      "gap": 0.438698410987854
+    },
+    {
+      "part": "Takeup reel inner web",
+      "host": "Takeup web spoke 02",
+      "cluster": [
+        "Takeup reel inner web"
+      ],
+      "mm": [
+        0.22554215788861853,
+        1.5064142644405365e-06,
+        -0.3763022422789959
+      ],
+      "gap": 0.4387134611606598
+    },
+    {
+      "part": "DIN pin recess 0",
+      "host": "DIN socket insulator",
+      "cluster": [
+        "DIN pin recess 0"
+      ],
+      "mm": [
+        0.11519980430603027,
+        -7.748603820800781e-07,
+        0.8749546408653259
+      ],
+      "gap": 0.8825049996376038
+    },
+    {
+      "part": "Supply spindle ferrule",
+      "host": "Supply hub collar",
+      "cluster": [
+        "Supply spindle",
+        "Supply spindle ferrule"
+      ],
+      "mm": [
+        -0.04413199424743652,
+        0.8100072145462036,
+        0.6730717420578003
+      ],
+      "gap": 1.0540742874145508
+    },
+    {
+      "part": "Takeup spindle ferrule",
+      "host": "Takeup hub collar",
+      "cluster": [
+        "Takeup spindle",
+        "Takeup spindle ferrule"
+      ],
+      "mm": [
+        0.04413199424743652,
+        0.8100072145462036,
+        0.6730870008468628
+      ],
+      "gap": 1.0540839433670044
+    }
+  ],
+  "labelReview": [],
+  "hidden": [
+    "Foot retaining cup",
+    "Foot retaining cup.001",
+    "Input gain grip core",
+    "Luna ST-06 die-cast cabinet | faced perimeter",
+    "Side exhaust slot.002",
+    "Side exhaust slot.004",
+    "Speaker dark well",
+    "Transport speed grip core"
+  ],
+  "gaps": [],
+  "inkSeats": [
+    {
+      "part": "Input gain tick 00",
+      "mm": [
+        0.0,
+        0.021001312494277953,
+        0.0
+      ]
+    },
+    {
+      "part": "Input gain tick 01",
+      "mm": [
+        0.0,
+        0.021001312494277953,
+        0.0
+      ]
+    },
+    {
+      "part": "Input gain tick 02",
+      "mm": [
+        0.0,
+        0.021001312494277953,
+        0.0
+      ]
+    },
+    {
+      "part": "Input gain tick 03",
+      "mm": [
+        0.0,
+        0.021001312494277953,
+        0.0
+      ]
+    },
+    {
+      "part": "Input gain tick 04",
+      "mm": [
+        0.0,
+        0.021001312494277953,
+        0.0
+      ]
+    },
+    {
+      "part": "Input gain tick 05",
+      "mm": [
+        0.0,
+        0.021001312494277953,
+        0.0
+      ]
+    },
+    {
+      "part": "Input gain tick 06",
+      "mm": [
+        0.0,
+        0.021001312494277953,
+        0.0
+      ]
+    },
+    {
+      "part": "Input gain tick 07",
+      "mm": [
+        0.0,
+        0.021001312494277953,
+        0.0
+      ]
+    },
+    {
+      "part": "Input gain tick 08",
+      "mm": [
+        0.0,
+        0.021001312494277953,
+        0.0
+      ]
+    },
+    {
+      "part": "Input gain tick 09",
+      "mm": [
+        0.0,
+        0.021001312494277953,
+        0.0
+      ]
+    },
+    {
+      "part": "Input gain unit",
+      "mm": [
+        0.0,
+        0.02800485825538635,
+        0.0
+      ]
+    },
+    {
+      "part": "Model identity specification",
+      "mm": [
+        0.0,
+        0.02099940514564514,
+        0.0
+      ]
+    },
+    {
+      "part": "Record lock legend",
+      "mm": [
+        0.0,
+        0.5910114381313324,
+        0.0
+      ]
+    },
+    {
+      "part": "Transport speed marking 1",
+      "mm": [
+        0.0,
+        0.6080109212398529,
+        0.0
+      ]
+    },
+    {
+      "part": "Transport speed marking 2",
+      "mm": [
+        0.0,
+        0.6080109212398529,
+        0.0
+      ]
+    },
+    {
+      "part": "Transport speed marking 3",
+      "mm": [
+        0.0,
+        0.6080109212398529,
+        0.0
+      ]
+    },
+    {
+      "part": "Transport speed marking 4",
+      "mm": [
+        0.0,
+        0.6080109212398529,
+        0.0
+      ]
+    },
+    {
+      "part": "Transport speed pointer",
+      "mm": [
+        0.0,
+        0.5890119407176971,
+        0.0
+      ]
+    },
+    {
+      "part": "Transport speed tick 00",
+      "mm": [
+        0.0,
+        0.6010073754787445,
+        0.0
+      ]
+    },
+    {
+      "part": "Transport speed tick 01",
+      "mm": [
+        0.0,
+        0.6010073754787445,
+        0.0
+      ]
+    },
+    {
+      "part": "Transport speed tick 02",
+      "mm": [
+        0.0,
+        0.6010073754787445,
+        0.0
+      ]
+    },
+    {
+      "part": "Transport speed tick 03",
+      "mm": [
+        0.0,
+        0.6010073754787445,
+        0.0
+      ]
+    },
+    {
+      "part": "Transport speed tick 04",
+      "mm": [
+        0.0,
+        0.6010073754787445,
+        0.0
+      ]
+    },
+    {
+      "part": "Transport speed tick 05",
+      "mm": [
+        0.0,
+        0.6010073754787445,
+        0.0
+      ]
+    },
+    {
+      "part": "Transport speed tick 06",
+      "mm": [
+        0.0,
+        0.6010073754787445,
+        0.0
+      ]
+    },
+    {
+      "part": "Transport speed tick 07",
+      "mm": [
+        0.0,
+        0.6010073754787445,
+        0.0
+      ]
+    },
+    {
+      "part": "Transport speed unit",
+      "mm": [
+        0.0,
+        0.6080109212398529,
+        0.0
+      ]
+    }
+  ],
+  "topology": {},
+  "vertices": 25468,
+  "faces": 24054,
+  "triangles": 50476,
+  "zeroArea": 0,
+  "belowQuality": 4464,
+  "area": 0.9548791645863542,
+  "printed": 36,
+  "materials": 33,
+  "retained": [
+    "Luna ST-06 die-cast cabinet | drawn housing",
+    "Luna ST-06 die-cast cabinet | perimeter reveal",
+    "Luna ST-06 die-cast cabinet | faced perimeter",
+    "Luna ST-06 die-cast cabinet | inset service door",
+    "Luna ST-06 die-cast cabinet | hinge 1",
+    "Luna ST-06 die-cast cabinet | hinge 2",
+    "Luna ST-06 die-cast cabinet | seated latch",
+    "Luna ST-06 die-cast cabinet | relief rib 1",
+    "Luna ST-06 die-cast cabinet | relief rib 2",
+    "Luna ST-06 die-cast cabinet | relief rib 3",
+    "Front pressed control deck",
+    "Front shadow gasket",
+    "Lower cast rail",
+    "Supply reel outer flange",
+    "Supply reel inner web",
+    "Supply hub collar",
+    "Supply spindle ferrule",
+    "Supply spindle",
+    "Takeup reel outer flange",
+    "Takeup reel inner web",
+    "Takeup hub collar",
+    "Takeup spindle ferrule",
+    "Takeup spindle",
+    "Threaded oxide tape",
+    "Erase head shoe",
+    "Erase polished pole",
+    "Head guard foot 0",
+    "Record head shoe",
+    "Record polished pole",
+    "Head guard foot 1",
+    "Playback head shoe",
+    "Playback polished pole",
+    "Head guard foot 2",
+    "Tape guide eyelet",
+    "Tape guide eyelet.001",
+    "Speaker rolled bezel",
+    "Speaker dark well",
+    "VU cast bezel",
+    "VU ivory scale",
+    "VU graduation 00",
+    "VU graduation 01",
+    "VU graduation 02",
+    "VU graduation 03",
+    "VU graduation 04",
+    "VU graduation 05",
+    "VU graduation 06",
+    "VU graduation 07",
+    "VU graduation 08",
+    "VU red needle",
+    "VU pivot cap",
+    "Transport speed gasket",
+    "Transport speed returned bezel",
+    "Transport speed grip core",
+    "Transport speed reeded grip",
+    "Transport speed cap",
+    "Transport speed accent line",
+    "Input gain gasket",
+    "Input gain returned bezel",
+    "Input gain grip core",
+    "Input gain reeded grip",
+    "Input gain cap",
+    "Input gain accent line",
+    "Record lock recess",
+    "Record lock key housing",
+    "Record lock key highlight",
+    "Microphone socket rim",
+    "DIN socket insulator",
+    "Model identity inset bed",
+    "Model identity plate",
+    "Deck captive screw",
+    "Deck captive screw.001",
+    "Deck captive screw.002",
+    "Deck captive screw.003",
+    "Top handle saddle left",
+    "Top handle saddle right",
+    "Stowed carry handle",
+    "Rubber isolation foot",
+    "Foot retaining cup",
+    "Rubber isolation foot.001",
+    "Foot retaining cup.001",
+    "Rear door captive screw",
+    "Rear door captive screw.001",
+    "Rear door captive screw.002",
+    "Rear door captive screw.003"
+  ]
+}

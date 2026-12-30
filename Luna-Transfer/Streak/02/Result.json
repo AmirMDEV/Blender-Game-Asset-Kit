@@ -1,0 +1,137 @@
+{
+  "number": 2,
+  "target": "Twin-lens reflex film camera",
+  "artist": {
+    "models": [
+      "gpt-6-luna"
+    ],
+    "web": 10,
+    "views": 8,
+    "uncached": 140520,
+    "output": 70455,
+    "completed": true
+  },
+  "judge": {
+    "models": [
+      "gpt-6-luna"
+    ],
+    "web": 0,
+    "views": 8,
+    "uncached": 20750,
+    "output": 2160,
+    "completed": true
+  },
+  "critic": {
+    "quality": "below",
+    "scores": {
+      "form": 3,
+      "assembly": 3,
+      "finish": 2,
+      "detail": 2,
+      "game": 3
+    },
+    "comparison": "At matched presentation size the camera has a readable, deliberate silhouette and a more restrained control layout than the reference, but Relay's seams, material transitions, and wear feel more convincingly manufactured. The camera's weakest area is finish: its metal surfaces read as irregular mottling rather than controlled machining and use wear.",
+    "reverse": "The rear has a framed film door with two visible hinge barrels, a small release/latch, a frame indicator, and a side crank on a raised hub. These parts make the back feel considered, though the door and side shell remain broad, plain panels without the reference's convincing layered construction and edge wear.",
+    "surface": "The body is mostly smooth dark coating with little visible handling wear. The close view shows bright, blotchy grain across the silver lens rings and trim; the finder hood has similarly cloudy, uneven metal. Small brass index dots and screws add material contrast, but the wear does not follow plausible contact edges as it does on the reference's rubbed lower bumper.",
+    "export": "LOD0 is a credible visual match to the master. LOD1 keeps the silhouette and paired-lens/control hierarchy, with side trim and small markings softened. LOD2 preserves the main shape and lens pair, while the side wheel loses its center detail and the lower side plate becomes much simpler. Across the 320- and 150-pixel views the primary hierarchy survives; fine legends appropriately disappear, though some small control detail is lost early.",
+    "blockers": [
+      "The two front lens assemblies meet in a crowded, pinched junction; their overlapping bright rings and index dots make the central construction look fused rather than cleanly mounted.",
+      "The prominent silver trim and finder hood have conspicuously cloudy, noisy surface variation that reads as a material artifact instead of intentional machining or localized wear."
+    ],
+    "lesson": "Keep wear tied to contact and machining direction: inspect a close crop and confirm that metal grain follows the part while abrasion concentrates on exposed edges."
+  },
+  "rule": "Keep separate rings separated at their widest outer diameters. Trace a ray through every open housing. Inspect a close view for machining direction and use the restrained stock metal finishes. Put abrasion at exposed contacts, away from sheltered trim.",
+  "accepted": false,
+  "gates": [],
+  "previous": "731a7c1a16f548f4e81607ba444c0f6bc9ebcb5baedc81e61ff6350959583634",
+  "geometry": "4ebb9768e03200b76c21adeafa3240a66b2f308555f33789d3329d14175dacfe",
+  "levels": [
+    {
+      "sha256": "1b68513a96fa86960a7b94c3b505cfa59a4aae163b547eca9a848298eff9f892",
+      "triangles": 40652,
+      "vertices": 57138,
+      "bytes": 6181924,
+      "validatorSHA256": "05dbf6a19abd1bf4626423a40f4ff94643a767a66e1b2ec30487f9dd8147eb5c",
+      "uvSHA256": "efd5bd4311337b9cd641629fcf08a612a530b6053615acb8a055e6e30f4e780a",
+      "groupsSHA256": "4cc00d9d52f855e4ec2c62946c7021cbfbc1e0eb7d71d91fe9095766ac660ef3",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 2252.194479,
+        "p05": 2310.564248,
+        "p50": 2323.916701,
+        "p95": 2323.9227028,
+        "p99": 2323.9565555,
+        "max": 2333.5436891,
+        "mean": 2322.1283994
+      },
+      "atlas": 2048,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    },
+    {
+      "sha256": "329ff1b8a96dbcf17d7cb1c48f4e2abec7c5bd8b0573abe7c5bd842d48ca786e",
+      "triangles": 29372,
+      "vertices": 42884,
+      "bytes": 3113192,
+      "validatorSHA256": "90f5b1829be63ec650e09067f5f9ec77e568a5dad67361725be584ae1609c5a0",
+      "uvSHA256": "fd6bd8bd8631633ea7d663611c323fa7366bd71c0e94c7011053b43d40f9a7f8",
+      "groupsSHA256": "53eb5094f9fddae09504968141e0f8d2db1250dc9064325bf4b0f4b71bed6791",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 967.4561819,
+        "p05": 995.5400606,
+        "p50": 999.0084437,
+        "p95": 999.0116487,
+        "p99": 999.0246741,
+        "max": 1002.7188336,
+        "mean": 998.3350841
+      },
+      "atlas": 1024,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    },
+    {
+      "sha256": "1d3e102db0d814d70bc5a49ba1a909badb850c90a20e13336290386dedb7e600",
+      "triangles": 23380,
+      "vertices": 34308,
+      "bytes": 2071772,
+      "validatorSHA256": "2eec67df1588f422a874bc6e9ba03fac1bdd64283abfb81f4dd74eb1636a70ce",
+      "uvSHA256": "071b29e96c7242a977d819f16a8a1da21581c23c2c9b24297a60c46458d456bb",
+      "groupsSHA256": "86dd052b04bfbe0539cb2c1d2e78513caf81b980e264bb5cfc600a42660e533e",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 251.7152985,
+        "p05": 259.7071039,
+        "p50": 260.1260812,
+        "p95": 260.1275808,
+        "p99": 260.1324779,
+        "max": 261.5829591,
+        "mean": 259.9406734
+      },
+      "atlas": 512,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    }
+  ],
+  "submission": "1d3fc22b4d78d206cdf3b4f15d28066de875eba349c63fd931a29234a6c297b7",
+  "report": "001b022661c6a90ed8239a8514309c590adc36d6e8e5fcbd57333ec1ef6ca132",
+  "detail": "fe2491feb438bff1008a931bb3c37e096297397fda069b94ecc407f2e3aa1e23"
+}

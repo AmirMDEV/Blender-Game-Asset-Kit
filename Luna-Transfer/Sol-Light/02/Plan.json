@@ -1,0 +1,29 @@
+{
+  "target": "Twin-lens reflex film camera",
+  "references": [
+    {
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co8407768/rolleicord-ia-camera",
+      "observation": "Science Museum Group lists 135 × 94 × 98 mm closed and a Compur shutter."
+    },
+    {
+      "url": "https://www.htf-store.com/products/rolleicord-vb-twin-lens-reflex-medium-format-camera",
+      "observation": "Frontal product photograph shows a stepped hood badge, leather grain, unequal silver lens mounts, paired levers and red indicator."
+    }
+  ],
+  "estimates": "All dimensions of this original 120 camera are estimates. 44 mm lens pitch, 76 mm chassis width, 75 mm taking lens.",
+  "history": "A market photographer carried this camera on a short strap. The left thumb rubs the focus side, the lower right corner strikes the counter and the hood lip catches fingernails.",
+  "treatment": "Real rolled rims, controls, shutters, hinges and nested glass profiles preserve silhouettes and occlusion. Fine grain, scratches and print transfer into the game atlas with surface normals for shallow texture.",
+  "size": 138.35,
+  "critical": [
+    "Viewing mount",
+    "Taking mount",
+    "Hood lid"
+  ],
+  "detail": [
+    0,
+    -48,
+    54,
+    81
+  ],
+  "autoSeat": true
+}

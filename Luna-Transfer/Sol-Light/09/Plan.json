@@ -1,0 +1,33 @@
+{
+  "target": "Portable two-way maritime radio",
+  "references": [
+    {
+      "url": "https://www.icomjapan.com/lineup/products/IC-M25/",
+      "observation": "Published 56.6 x 134.2 x 30.5 mm body, large channel digits and direct channel 16 access."
+    },
+    {
+      "url": "https://www.standardhorizon.com/product-detail.aspx?CatName=Handheld+VHF&Model=HX210",
+      "observation": "The maker describes a large display, programmable keys and charging cradle. Its photo index lists front and both front three-quarter views."
+    },
+    {
+      "url": "https://www.nauticexpo.es/prod/cobra/product-21792-465076.html",
+      "observation": "The MR HH350 FLT image search description and product listing identify a bright orange floating base for recovery. The V5 uses the same visibility principle on the transmit paddle and channel 16 key."
+    }
+  ],
+  "estimates": "Original 64 x 132 x 35 mm housing, estimated 114 mm antenna and 24 mm clip width.",
+  "history": "Deck watch radio kept on a belt. Thumb presses the transmit pad. Docking rubs the skids and lower shell.",
+  "treatment": "Real rolled bezel, keys, grille vanes, clip and shaft. Printed legends and LCD markings remain flat. Fine mould grain, contact polish and scores bake to colour, roughness and normal channels.",
+  "size": 248,
+  "critical": [
+    "Whip",
+    "Channel display",
+    "Spring clip"
+  ],
+  "detail": [
+    0,
+    -17,
+    92,
+    83
+  ],
+  "autoSeat": true
+}

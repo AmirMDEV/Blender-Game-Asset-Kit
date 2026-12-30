@@ -1,0 +1,28 @@
+{
+  "target": "Portable shortwave world receiver",
+  "references": [
+    {
+      "url": "https://www.tecsun-radios.com/product/pl660-radio-receiver/",
+      "observation": "Maker photograph shows a raised whip and lit readout. Specifications give 187 × 114 × 33 mm, four AA cells and SW coverage through 29999 kHz."
+    },
+    {
+      "url": "https://www.rigpix.com/tecsun/pl660.htm",
+      "observation": "Photograph of black and silver sets shows a large left grille, frequency above direct entry keys and three side wheels. Database specifies 16 ohm speaker."
+    }
+  ],
+  "estimates": "Original 192 × 116 × 36 mm case, 70 mm grille, 36 mm tuning dial and 165 mm collapsed whip estimated from handheld ergonomics.",
+  "history": "A travelling listener carried this set in a canvas satchel. The lower speaker corner rubbed against the buckle, while the tuning grip and battery catch polished with use.",
+  "treatment": "Profiles, grille openings, controls, aerial, sockets and catches use geometry for silhouette and shadow. Fine grain, paint loss and scores bake into colour, roughness and normals. Printed information uses flat ink.",
+  "size": 196.6,
+  "critical": [
+    "Tuner glass",
+    "Speaker surround",
+    "Receiver shell"
+  ],
+  "detail": [
+    40,
+    -21,
+    28,
+    111
+  ]
+}

@@ -1,0 +1,173 @@
+{
+  "number": 10,
+  "target": "Valve guitar amplifier head",
+  "artist": {
+    "models": [
+      "gpt-6.2-sol"
+    ],
+    "web": 6,
+    "views": 5,
+    "uncached": 31997,
+    "output": 7341,
+    "completed": true,
+    "efforts": [
+      "low"
+    ],
+    "viewEvidence": "Image-bearing tool results including reference or draft boards"
+  },
+  "judge": {
+    "models": [
+      "gpt-6.2-sol"
+    ],
+    "web": 0,
+    "views": 2,
+    "uncached": 18521,
+    "output": 935,
+    "completed": true,
+    "efforts": [
+      "low"
+    ]
+  },
+  "critic": {
+    "quality": "below",
+    "scores": {
+      "form": 3,
+      "assembly": 2,
+      "finish": 2,
+      "detail": 3,
+      "game": 3
+    },
+    "comparison": "The recessed face, clear dial hierarchy and grounded feet hold up beside Relay. Assembly is weakest. Relay's corner guards wrap tightly around the shell and its handle pivots have nested collars and recessed drives. Here the corner tabs stand proud with exposed gaps and the handle bends abruptly into flat clamps. The repeated smooth domes give the hardware a toy-like appearance at equal width.",
+    "reverse": "Five glass valves sit behind four horizontal bars between ribbed metal blocks. The lower panel has a recessed inlet, slotted fuse caps and grouped jack sockets. On the side, the raised frame rails stop short of one another, leaving open joints at the corners.",
+    "surface": "The close view shows fine streaks on the rail, a glossy red lens and a small rub above the first dial. The cabinet has uniform cloudy mottling and the bottom rail has a thin jagged strip of exposed colour. The grip and switch surrounds show little local change in sheen compared with Relay's rubbed grip and irregular bumper abrasion.",
+    "export": "Near matches the master closely down to the scale marks and rail reflections. At 320 pixels the grain softens and the small switch legends disappear, but the dial row and lamp remain distinct. At 150 pixels the simplified knobs retain their pointers and spacing. The handle arch, dark cabinet, bright trim and pale control strip remain separate.",
+    "blockers": [
+      "Open corner joints and projecting tabs interrupt the cabinet outline on both faces.",
+      "Uniform mottling and sparse contact wear leave the broad surfaces looking less convincingly finished than the reference."
+    ],
+    "lesson": "Check each corner from both oblique views and require a continuous guard contour with no daylight between adjoining pieces."
+  },
+  "studio": {
+    "studio10": {
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "web": 0,
+      "views": 1,
+      "uncached": 26239,
+      "output": 3845,
+      "completed": true,
+      "efforts": [
+        "low"
+      ]
+    },
+    "quality10": {
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "web": 0,
+      "views": 3,
+      "uncached": 36100,
+      "output": 4307,
+      "completed": true,
+      "efforts": [
+        "low"
+      ]
+    }
+  },
+  "drafts": 11,
+  "rule": "Trace each corner joint on both oblique views. Use one continuous folded guard with depth, return and mount detail. Eliminate daylight and abrupt stops at hardware interfaces.",
+  "accepted": false,
+  "gates": [],
+  "previous": "47e3b4026b7b16adf22cdcc81db5ff06262ee5a8bc5d6897c06108aee19e4e61",
+  "geometry": "faf8ab5e4fd9877e2bee382b4b6ed71f8e87463972245aa7821fc4b0d41fe79d",
+  "levels": [
+    {
+      "sha256": "1fff7fbf4cfb65464ed488c566f8773db641b36166853db895c3a82a28370420",
+      "triangles": 63688,
+      "vertices": 100523,
+      "bytes": 10409412,
+      "validatorSHA256": "5a9e23b789ab5352f876c145ba6b6377b2369aa981832d5876fc0fdd44770b8d",
+      "uvSHA256": "0e5372ec80427baaa48d97260bee55d4a34f89cc4abc9fca8c70064e14a2d89f",
+      "groupsSHA256": "85965a96d8c088417c8ea0581f18c7044e8b0979b9aa9a1289ec414fc3303a82",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 596.218261,
+        "p05": 618.3524591,
+        "p50": 618.4574002,
+        "p95": 618.4611709,
+        "p99": 618.4845493,
+        "max": 623.6416465,
+        "mean": 618.0093655
+      },
+      "atlas": 2048,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    },
+    {
+      "sha256": "a445b6f72e1ce895110b12801c3787d7f064990e1d661194dd5e896c6d140d96",
+      "triangles": 44080,
+      "vertices": 73213,
+      "bytes": 5280648,
+      "validatorSHA256": "edb5811ebd8bf5b70ccc9bcb3ae29928ea0654005b05cbc738ea45ed59cddf32",
+      "uvSHA256": "b3ffe5e571e85feefc86a1cb9d9d7b6992238711a68f1aa711e6593a9e26b711",
+      "groupsSHA256": "427ae127eb5a33064460eb84ce6715c56e6440d540072fcf95bb7c9078a0dc6a",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 221.4376361,
+        "p05": 229.7637901,
+        "p50": 229.7763324,
+        "p95": 229.7782589,
+        "p99": 229.7926208,
+        "max": 232.8037296,
+        "mean": 229.6576896
+      },
+      "atlas": 1024,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    },
+    {
+      "sha256": "5bc6a353f2c168cbd2190952acc40cbc7d0817fddcc6cb6be907f54c88533a2a",
+      "triangles": 27432,
+      "vertices": 43250,
+      "bytes": 3449060,
+      "validatorSHA256": "0d5ba88b0a6f9a6be7f45a41e6d6eaa3bac94df7455a93a0975c23446a517cf0",
+      "uvSHA256": "0d0bf0f2c27954a96ab22fb2ee59045e7f715160d07f61876d6b2bb8530a16e6",
+      "groupsSHA256": "c261b15563e765d2a08eef2ca94ab90c4be87502be6a8f374035177f432ac51c",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 225.7459166,
+        "p05": 233.7854284,
+        "p50": 233.7907564,
+        "p95": 233.7930304,
+        "p99": 233.8049576,
+        "max": 234.6843464,
+        "mean": 233.7025826
+      },
+      "atlas": 1024,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    }
+  ],
+  "submission": "5da9311fdfe2ae8be21fea3b3f49f2892cb0a5af47dd4c064e00fc5e93d8dfcc",
+  "report": "825abe8b5cbf664852d6e3340a6bf8d597ebbeecf52efb8942ede2ae28adb51f",
+  "detail": "a17f2364b841fd1dfb2a6eca49f2756b679101b16038b1d845e03cbf2f4d1c77"
+}

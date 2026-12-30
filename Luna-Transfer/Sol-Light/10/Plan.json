@@ -1,0 +1,29 @@
+{
+  "target": "Valve guitar amplifier head",
+  "references": [
+    {
+      "url": "https://www.tone3000.com/tones/orange-rockerverb-50-full-rig-28956",
+      "observation": "Front photograph shows a raised perimeter, two vertical chrome guards, separate channel bands and large black knobs alternating with smaller tone controls."
+    },
+    {
+      "url": "https://static.bax-shop.es/image/product/500454/1685196/1052cf04/1550487404Marshall_JTM45_2245_back.jpg",
+      "observation": "Rear photograph shows a flat carry strap, long upper mesh opening, central warning plate, and a lower gold strip with two speaker jacks, selector, fuse and mains inlet."
+    }
+  ],
+  "estimates": "All dimensions estimated. 620 mm cabinet width, 240 mm depth, 210 mm shell height, 32 mm knobs and 6.35 mm jack bores.",
+  "history": "A club backline head carried by the strap and frequently adjusted at gain and master. The case has rubbed corners from sliding into a flight case.",
+  "treatment": "Cabinet returns, valve envelopes, guards, jack bores, switches and control profiles are solid geometry for shadow and silhouette. Printed scales use flat ink. Fine grain, directional scratches and rub marks bake into normals, colour and roughness.",
+  "size": 632,
+  "critical": [
+    "Cabinet",
+    "Control plate",
+    "Carry strap",
+    "Valve 1"
+  ],
+  "detail": [
+    -150,
+    -105,
+    65,
+    235
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "number": 8,
+  "target": "Vintage aviation artificial horizon indicator",
+  "artist": {
+    "models": [
+      "gpt-6.2-sol"
+    ],
+    "web": 6,
+    "views": 1,
+    "uncached": 29623,
+    "output": 5861,
+    "completed": true,
+    "efforts": [
+      "low"
+    ]
+  },
+  "judge": {
+    "models": [
+      "gpt-6.2-sol"
+    ],
+    "web": 0,
+    "views": 2,
+    "uncached": 18249,
+    "output": 809,
+    "completed": true,
+    "efforts": [
+      "low"
+    ]
+  },
+  "critic": {
+    "quality": "below",
+    "scores": {
+      "form": 3,
+      "assembly": 3,
+      "finish": 2,
+      "detail": 3,
+      "game": 3
+    },
+    "comparison": "The stepped bezel and crisp dial hierarchy hold up alongside Relay's recessed display and control surrounds. Finish is weakest. Relay's fine casing grain and abrasion along the lower bumper make handling credible. Here the barrel has broad cloudy reflections and isolated brown spots that read as applied stains.",
+    "reverse": "Stepped collars capture the cylindrical shell between the mounting flange and screwed rear cap. Two hollow brass fittings have hex flats and dark seating rings above a framed serial plate.",
+    "surface": "The close view shows bright machined ridges on the knob and a mottled scrape on the left flange. The grip and rim beside it look pristine. Similar small patches interrupt otherwise smooth paint around the bezel and across the barrel.",
+    "export": "Near preserves the master's pitch numerals, knob ridges and layered rings. At 320 pixels the numerals disappear and the model stamp softens, but the ladder and orange wings remain distinct. At 150 pixels the stamp drops out and the hub becomes polygonal. The mounting ears, knob, dark rim and tilted horizon still read clearly.",
+    "blockers": [
+      "Repeated spot-like wear on the barrel and bezel lacks corresponding abrasion at exposed edges and the grip, making the finish less convincing than Relay's."
+    ],
+    "lesson": "Trace likely contact paths and check at presentation size that wear follows those edges and grip surfaces."
+  },
+  "studio": {
+    "studio08": {
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "web": 0,
+      "views": 2,
+      "uncached": 26758,
+      "output": 2888,
+      "completed": true,
+      "efforts": [
+        "low"
+      ]
+    },
+    "quality08": {
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "web": 0,
+      "views": 2,
+      "uncached": 21267,
+      "output": 1805,
+      "completed": true,
+      "efforts": [
+        "low"
+      ]
+    }
+  },
+  "drafts": 9,
+  "rule": "Avoid repeating spot-like stains across housings and bezels. Match wear to reach, material and edge direction. At presentation size the control ridges must show more use than the adjacent sheltered recess.",
+  "accepted": false,
+  "gates": [],
+  "previous": "911ff66b1d474861ee406714a3a43c37eef062583f484e43bf8745ffd1e0d908",
+  "geometry": "48dc7d10a27fae9cfd2969f9dccae49eb46efd688ece4a3e9411fb0179ac211c",
+  "levels": [
+    {
+      "sha256": "e6ce8eb9ad399807fbf1e85831d0849ca8718a56a3a56c089b1bdc632ca1d2c7",
+      "triangles": 30232,
+      "vertices": 41408,
+      "bytes": 5261320,
+      "validatorSHA256": "4049e342e9ba2c9a0a65423ef82578babdf7c0602fa61dbe8ccbf456e4c90455",
+      "uvSHA256": "73529bdfc25ca9d4f0258de8db508fde274a2f0a3e270964b446cdcab002771e",
+      "groupsSHA256": "8aa4bd618d3c92bfa7b4f0b211b187d16fbf2357b45c8f0bf91f9cde4b3e831e",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 2959.4649645,
+        "p05": 2987.7694074,
+        "p50": 3054.2466203,
+        "p95": 3054.263058,
+        "p99": 3054.2924447,
+        "max": 3070.348978,
+        "mean": 3041.4468668
+      },
+      "atlas": 2048,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    },
+    {
+      "sha256": "594c0ffb8e6fad417365b0f137770339f6d9a3c5c3eab6396d6f18adfa771193",
+      "triangles": 21764,
+      "vertices": 30476,
+      "bytes": 2494248,
+      "validatorSHA256": "c1050e9bab392b416360ab17e0c1c1425bf905d7dd09b9f7bbf1ff33b1acf378",
+      "uvSHA256": "1dd7fc0dd9f5f802a23a769b09009604e3263ad2d9f15de54daf9c8b4ae664b8",
+      "groupsSHA256": "03743dd3bf8e7bee0c3e61fd5852507247f346c31a5165d130495e585dc70c68",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 1328.3882856,
+        "p05": 1339.6873313,
+        "p50": 1369.494878,
+        "p95": 1369.5027751,
+        "p99": 1369.5179212,
+        "max": 1371.8313324,
+        "mean": 1364.1892701
+      },
+      "atlas": 1024,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    },
+    {
+      "sha256": "3648d989ad562fb026474fef85ab4e2e45e2fb08cdc6b1fe7fb8b2e4f4e9cab0",
+      "triangles": 18364,
+      "vertices": 26782,
+      "bytes": 1681396,
+      "validatorSHA256": "95e653a001aa41cad830b1e973a91c5a9cf9cc71f58bdc0eb1234e79cdd99734",
+      "uvSHA256": "5424903eea01fefeb046bdb8a28c8650a28e4e453a66c4c97252ee64726aac86",
+      "groupsSHA256": "5a01d8323bae32a97702ae72ffcbcf103eb161de0c7c3c277390de6db1bef2b0",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 418.1450939,
+        "p05": 426.9019702,
+        "p50": 431.0650326,
+        "p95": 431.0683724,
+        "p99": 431.0737211,
+        "max": 432.0963225,
+        "mean": 429.7302362
+      },
+      "atlas": 512,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    }
+  ],
+  "submission": "28b2b1df5f8f9468337193fb0ca774441885cf3838a80546bc846b34bc4bb1ee",
+  "report": "6fd708475d85d78bb53bcf2dea512a5e3dcd0a38541522085b2d7b6760648b13",
+  "detail": "38e87d0c9985ee915a257d31c546887dd6fe9b0529bd9c8fc31ac4fb70e10a9e"
+}

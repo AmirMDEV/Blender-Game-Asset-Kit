@@ -1,0 +1,149 @@
+{
+  "number": 4,
+  "target": "Vintage mechanical taxi meter",
+  "artist": {
+    "models": [
+      "gpt-6-luna"
+    ],
+    "web": 4,
+    "views": 3,
+    "uncached": 80611,
+    "output": 26497,
+    "completed": true
+  },
+  "judge": {
+    "models": [
+      "gpt-6-luna"
+    ],
+    "web": 0,
+    "views": 8,
+    "uncached": 20026,
+    "output": 1897,
+    "completed": true
+  },
+  "critic": {
+    "quality": "below",
+    "scores": {
+      "form": 3,
+      "assembly": 3,
+      "finish": 2,
+      "detail": 3,
+      "game": 3
+    },
+    "comparison": "At the same apparent size, the meter has a clear silhouette and a convincing array of controls, and its reverse has deliberate construction. Relay is more consistently resolved: its panel edges, casing transitions and wear feel tightly controlled. Finish is the weakest area; the meter's broad face has coarse, cloudy grain and its lower corrosion looks more like a repeated overlay than localized use.",
+    "reverse": "The reverse has a distinct dark service plate, three exposed hinges on the left, two brass fasteners on the right, a central sealed fitting, and a side-mounted crank with a brass sleeve and dark grip. These parts read as attached hardware; the red sign is blank from behind. The bottom plate and swivel support remain visible and grounded.",
+    "surface": "The close view shows legible counter numerals, a brushed-looking face plate, raised bezel, and small fasteners. The face grain is coarse and uneven at this distance, with cloudy mottling across the plate. Green casing wear is concentrated near the lower edge, but appears broad and soft; the metal bezel and sign frame have little distinct hand wear.",
+    "export": "LOD0 closely matches the master in silhouette, sign, counter grouping, side crank, and support. LOD1 keeps the same hierarchy, though small print and the cash-button label soften. LOD2 preserves the major shapes and control grouping at the far view; the small legends and button text disappear, which is acceptable at that scale. No major silhouette or support break is visible across the three levels.",
+    "blockers": [
+      "The broad face plate's coarse cloudy grain and the lower casing's soft, broad corrosion make the finish visibly less controlled and less convincing than the reference."
+    ],
+    "lesson": "Keep wear tied to edges and contact points; inspect a close crop and confirm the face grain stays fine while corrosion forms distinct localized patches."
+  },
+  "studio": {
+    "prescreen04": {
+      "models": [
+        "gpt-6-luna"
+      ],
+      "web": 0,
+      "views": 3,
+      "uncached": 31823,
+      "output": 6821,
+      "completed": true
+    }
+  },
+  "drafts": 6,
+  "rule": "Match metal grain to the manufacturing process in a close crop. Break lower wear into small high-contrast contact patches. Reject soft corrosion clouds across the full width.",
+  "accepted": false,
+  "gates": [],
+  "previous": "449b4a4ee665ebd03d714563d91eb58ac1e67a0e856ee91648f5d68993e2ad2c",
+  "geometry": "4bf905d7335534761f72ee86e60367bcb99da84c47e9ab0e82e3d06d5990fd6a",
+  "levels": [
+    {
+      "sha256": "43b5eeabd1d37654c3ae80b8af3c11efae7cb1bb8e78cdb474501ca2b8679d5d",
+      "triangles": 32444,
+      "vertices": 49135,
+      "bytes": 5609516,
+      "validatorSHA256": "2edd30e6dc10f802f33d0c9034d4219fba93a4e66760e91b318d47e1b68f30b5",
+      "uvSHA256": "56d9912834be669f1f07ee6c50f991424afbd7ae602ada20372162fa08d70cb3",
+      "groupsSHA256": "ca2bd1e67a794457f3d6d001df3bcb825fa25743e8acb24b64bf0f86b4f47796",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 1472.1741385,
+        "p05": 1509.3291641,
+        "p50": 1524.0272199,
+        "p95": 1524.0307248,
+        "p99": 1524.0556521,
+        "max": 1535.1914618,
+        "mean": 1522.6480287
+      },
+      "atlas": 2048,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    },
+    {
+      "sha256": "bb14dfc1673eb38ff68a3d495a36cb9ed33306cd2c1055fb95779f6d35db2bdd",
+      "triangles": 23956,
+      "vertices": 37828,
+      "bytes": 2830052,
+      "validatorSHA256": "66c1648d95a5bad668c43e4d9be5544cc164e69b0ebe8162987fe4f27b8cf7f4",
+      "uvSHA256": "f679a1153ffa9d59fcbf04faa049cb4763715bba47788b76c60a584301a3e574",
+      "groupsSHA256": "1988d5fb8566b54660279305a0ab9c1856c9099af86eafe60bb5ad8d40099226",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 650.9437852,
+        "p05": 668.8300804,
+        "p50": 673.4275562,
+        "p95": 673.429868,
+        "p99": 673.4372067,
+        "max": 677.6467451,
+        "mean": 672.9546036
+      },
+      "atlas": 1024,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    },
+    {
+      "sha256": "538113188fa6dbb34a63d6579fa83302b4c38afc980bafd8b31ccff782e84f6c",
+      "triangles": 22260,
+      "vertices": 36058,
+      "bytes": 2155296,
+      "validatorSHA256": "13a29fd65eba47132a59415a7486fd2dc957b403f594f2663ed63c928a97e64a",
+      "uvSHA256": "ad0f7ea15e279a979efc23677aa136859c7f18808baac0c7b97ecfe7d4d65c25",
+      "groupsSHA256": "d592677cef6539ab66912481f86865c0858f6fb9cf9ecef5946867d71840100e",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 178.5988725,
+        "p05": 183.664477,
+        "p50": 184.9265741,
+        "p95": 184.927373,
+        "p99": 184.9311215,
+        "max": 186.4443429,
+        "mean": 184.8198219
+      },
+      "atlas": 512,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    }
+  ],
+  "submission": "fd5a1c32bbc4db789ef44a049a2ff855f5c1717372075866a0fc70a344060e02",
+  "report": "9202d14500b45fb6429ab48fcb4e12fc5cac1c024bc9f4b9687ff8366e145462",
+  "detail": "273d2ae0a55a9f06af14c0a1bcf2d5df35ed4696511b5e8d5b7e850bc5454c21"
+}

@@ -1,0 +1,158 @@
+{
+  "number": 1,
+  "target": "Portable shortwave world receiver",
+  "artist": {
+    "models": [
+      "gpt-6.2-sol"
+    ],
+    "web": 9,
+    "views": 1,
+    "uncached": 42543,
+    "output": 6757,
+    "completed": true,
+    "efforts": [
+      "low"
+    ]
+  },
+  "judge": {
+    "models": [
+      "gpt-6.2-sol"
+    ],
+    "web": 0,
+    "views": 4,
+    "uncached": 18279,
+    "output": 869,
+    "completed": true,
+    "efforts": [
+      "low"
+    ]
+  },
+  "critic": {
+    "quality": "below",
+    "scores": {
+      "form": 3,
+      "assembly": 3,
+      "finish": 2,
+      "detail": 3,
+      "game": 3
+    },
+    "comparison": "The stepped antenna, deep grille and aligned keypad hold up beside Relay's handle and recessed controls. The feet cast convincing contact shadows. Finish is weakest. At comparable size Relay's brushed metal, textured mouldings and rubbed grip distinguish surfaces even in broad highlights. The receiver's case and keys look uniformly smooth and its bright hardware has little machining definition.",
+    "reverse": "A folded stand spans the hinged battery door, with a slotted catch and four alternating polarity marks. A screwed frequency chart sits above it. Three banks of side vents follow the shell seam. The opposite side has three ringed sockets and a ribbed wheel.",
+    "surface": "Broken scuffs follow the bottom lip and gather at the lower left corner. The close view shows faint grain on the dial and two isolated abrasion patches. The raised finger grip, key edges and antenna clip look pristine. The broad case highlights and smooth silver screw heads lack the fine variation visible on Relay.",
+    "export": "Near closely matches the master including the dial ticks, key legends and grille depth, with softer base scuffs. At 320 pixels the smaller legends and badge fasteners drop away and the dial becomes faceted. At 150 pixels the badge lettering blurs, but the antenna outline, bright grille surround, dark display, keypad and orange dial still separate clearly.",
+    "blockers": [
+      "The smooth shell and untouched handling surfaces against conspicuous dirt at the base give the receiver a cheaper, less convincing finish than Relay."
+    ],
+    "lesson": "Check a broad highlight at portfolio size for visible grain and a change in sheen where fingers repeatedly touch the surface."
+  },
+  "studio": {
+    "studio01": {
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "web": 0,
+      "views": 2,
+      "uncached": 25491,
+      "output": 4311,
+      "completed": true,
+      "efforts": [
+        "low"
+      ]
+    }
+  },
+  "drafts": 6,
+  "rule": "Check a broad highlight under the same light as the reference. Break up surface sheen on the grip and hand paths before adding dirt to the base. Look for subtle grain across the larger clean surfaces.",
+  "accepted": false,
+  "gates": [],
+  "previous": "bf521c347dbe71443eb5b4ecd429e32fdcd8e1bfab444973402046564feef244",
+  "geometry": "a196e5194c8a1bdd1bf183fec112d484e69528b6e4d4cf5776bb050006532447",
+  "levels": [
+    {
+      "sha256": "ee27d618ddd1ddc5fc8b3a12f9e31882b7a92eb35038edca119b5438547bc1ac",
+      "triangles": 65120,
+      "vertices": 98791,
+      "bytes": 9089636,
+      "validatorSHA256": "27d153cd4ce9a7de9df0ecbfc9cfa8b9c001cbf8d84f17dabcd48f211ae41878",
+      "uvSHA256": "7cf10ada238ff2794487389ae1c57aed7dcaaab2f15c283e40cd4d8a30f94af5",
+      "groupsSHA256": "cba02ba86c55623d9d229fd9d76e41ca274fa98f963a397e9e70a7aedb206d95",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 1690.7672101,
+        "p05": 1742.6923087,
+        "p50": 1747.0373013,
+        "p95": 1747.063177,
+        "p99": 1747.1481923,
+        "max": 1757.0970403,
+        "mean": 1745.8565522
+      },
+      "atlas": 2048,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    },
+    {
+      "sha256": "5c8379b64d380f11bc3d6301e435fbf201c7fe9b8ecbdd64373a5a0c3907f329",
+      "triangles": 46152,
+      "vertices": 72393,
+      "bytes": 5039392,
+      "validatorSHA256": "853aa39849af0f5f3ec96048f81e3a470e351a834194b44e6774ceb174caa976",
+      "uvSHA256": "93ad916dae3aaa5c3066048448c76ac0c77aef6d11bffb01fd74fd5ca23674c6",
+      "groupsSHA256": "e85ecf10ca8ffbd34490a5ef153ef4791e8c1a3702651d19ae4e2edcadfc5f92",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 601.0319731,
+        "p05": 619.3628503,
+        "p50": 619.4785517,
+        "p95": 619.4894674,
+        "p99": 619.5385501,
+        "max": 623.4846013,
+        "mean": 619.1719065
+      },
+      "atlas": 1024,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    },
+    {
+      "sha256": "909d1dd8670401cc7c79dbbb15527b31cd59001c9d9eec5da54f6815ffe519ee",
+      "triangles": 41372,
+      "vertices": 67036,
+      "bytes": 4718288,
+      "validatorSHA256": "a4f7d0aa016e89e23db003309daa89760489d5453d0701acbffe6a1195721d4a",
+      "uvSHA256": "ffe80ed5ad4bab889eece2191014c09de4b0c21a107756aa75e134070dfb1e1c",
+      "groupsSHA256": "90c40d8e216c970ac2b5baa7432b870b92c42d8576a2783d9832c35f7b0bf699",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 606.766761,
+        "p05": 626.7447931,
+        "p50": 626.8211901,
+        "p95": 626.8292104,
+        "p99": 626.8753045,
+        "max": 631.0721548,
+        "mean": 626.5298979
+      },
+      "atlas": 1024,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    }
+  ],
+  "submission": "d62959b0275a114639f5d4fbaa413f23ca5c95d5e222a358a09b9b533f73cf12",
+  "report": "1a9ee4d34e1a6296f389a851c99790caff1e65941c6b7c65edffcc0a8d32a77c",
+  "detail": "c738fe47ede81d6fba12f295e198af635ab7729c1d76993abea81a9663e0c2ff"
+}

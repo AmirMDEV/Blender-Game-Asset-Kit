@@ -1,0 +1,24 @@
+{
+  "target": "Vintage aviation artificial horizon indicator",
+  "references": [
+    {
+      "url": "https://airandspace.si.edu/collection-objects/artificial-horizon-sperry-possible-doolittle-guggenheim-artifact/nasm_A19711850000",
+      "observation": "Smithsonian photographs show a compact cylindrical black housing, bright metal bezel, blue and dark attitude field, central aircraft symbol, peripheral graduations, and a curved identification plate on the housing. The catalog gives a 4.5 inch face and cast aluminum, nickel-plated brass, glass, and wrinkle paint."
+    },
+    {
+      "url": "https://collection.powerhouse.com.au/object/8701",
+      "observation": "The Powerhouse Sperry Mk1 is a black tubular instrument with a four-screw mounting plate, protected glass disc, upper-half graduations, fixed white aircraft symbol, and moving transverse horizon lines. Its record describes 1934 use by Freda Thompson and later Lores Bonney."
+    }
+  ],
+  "estimates": "The exact target is not a named historical model. The 152 mm face and 164 mm flange width are plausible game-asset proportions estimated from the 4.5 inch Smithsonian face and the tubular, flanged Powerhouse form; 110 mm is the measured front-to-back envelope. Display internals are represented as a static, legible attitude state rather than a working gyro.",
+  "history": "Original fictional G-41 vacuum gyro horizon, assembled in a 1943 Midwestern instrument works for trainer and transport aircraft. It served through cold, dusty cockpit cycles: pilots polished the bezel at the lower hand edge, screwdriver work brightened flange screws, and recurring chassis vibration chipped paint at exposed flange corners. Sheltered rear paint remains cleaner. In postwar overhaul, the glass seal and rear service cover were renewed; a restrained cream inspection stencil and two small witness marks record the return-to-service check. The maker and serial are invented and do not claim a real contract or manufacturer.",
+  "treatment": "The painted cast-aluminum cylindrical shell, stepped open bezel, flange ring and four tab ears, mounting eyelets, rear service cover, bosses, and vacuum coupling are real closed geometry. The horizon's blue and earth fields, fixed aircraft silhouette, moving transverse horizon, pitch bars, bank graduations, fastener slots, and serial/service text are seated geometry so the operator readout survives distance changes and decal transfer failure. The optical window is represented by the open stepped bezel and a dark recessed optical backing: no transparent plane hides the instruments. Fine casting texture, restrained paint variation, bright edge rub, directional metal brushing, shallow scratches, and trapped seam dirt are baked through the kit's surface treatment and material normals; large silhouette changes, open bores, returns, shoulders, and attachment seats remain geometry. No external texture or imported design is used.",
+  "size": 164,
+  "critical": [
+    "Primary Attitude Dial",
+    "Four-Ear Instrument Flange",
+    "Rear Service Cover"
+  ],
+  "detail": [0, -51, 0, 112],
+  "autoSeat": true
+}

@@ -1,0 +1,159 @@
+{
+  "number": 6,
+  "target": "Vintage tabletop reel-to-reel tape recorder",
+  "artist": {
+    "models": [
+      "gpt-6.2-sol"
+    ],
+    "web": 2,
+    "views": 1,
+    "uncached": 25674,
+    "output": 5858,
+    "completed": true,
+    "efforts": [
+      "low"
+    ]
+  },
+  "judge": {
+    "models": [
+      "gpt-6.2-sol"
+    ],
+    "web": 0,
+    "views": 2,
+    "uncached": 18415,
+    "output": 924,
+    "completed": true,
+    "efforts": [
+      "low"
+    ]
+  },
+  "critic": {
+    "quality": "below",
+    "scores": {
+      "form": 3,
+      "assembly": 2,
+      "finish": 2,
+      "detail": 3,
+      "game": 3
+    },
+    "comparison": "The offset reel spokes, paired meters and grounded feet give the recorder the same clear silhouette and weight as Relay. The dial scales rival Relay’s display for clarity. Finish is weakest. Relay’s grip, brushed handle and abraded base each respond differently to light and use. The recorder’s smooth grip and case share a broad plastic sheen, and its bright domed fasteners lack the recessed drives visible on Relay.",
+    "reverse": "Two framed banks of louvers sit above a separate jack plate with recessed mains pins and paired RCA sockets. The back panel sits inside a rounded cabinet lip. The side is a continuous plain wrap meeting a narrow metal front trim.",
+    "surface": "The close view shows fine horizontal grain on the deck, cloudy metal on the hubs and small marks on the cream keys. Isolated soft grey spots on the deck and spoke look like stains. The grip and lower cabinet edges show little comparable handling wear.",
+    "export": "Near closely matches the master in shadows, tape path, lettering and needle positions. At 320 pixels the smaller captions drop out but the transport keys, dial ticks and meters remain distinct. At 150 pixels the hubs and guides become angular and the dial ticks disappear. The handle, twin reels, red key and separate dark control panel still read clearly.",
+    "blockers": [
+      "The close view shows the tape skimming the bottom edges of all three heads, leaving their central gaps exposed above the tape. The visible path misses the working faces.",
+      "The large uninterrupted case and grip look uniformly polished beside the scattered deck stains. The finish lacks Relay’s localized edge and contact wear."
+    ],
+    "lesson": "Trace the moving strip in a close view and verify that it overlaps every working gap."
+  },
+  "studio": {
+    "studio06": {
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "web": 0,
+      "views": 2,
+      "uncached": 27244,
+      "output": 2804,
+      "completed": true,
+      "efforts": [
+        "low"
+      ]
+    }
+  },
+  "drafts": 6,
+  "rule": "Trace each moving belt, tape, pointer or slider through its entire path. Verify in the close view that the active strip crosses the centre of every working gap, with free travel and contact on the correct side.",
+  "accepted": false,
+  "gates": [],
+  "previous": "19e27e6870ed18c1799b96c31bb2b45a9d15ecbc1288e3b88bf88c28888564c9",
+  "geometry": "c09af7c91d274499d6989692724cc09f802428ac7c31ef7fd8a0589b223bfba8",
+  "levels": [
+    {
+      "sha256": "6fc39799b052ac54588ac5dbc516c597fa3a342783712f089bf8ada4c6557511",
+      "triangles": 60816,
+      "vertices": 89607,
+      "bytes": 8611780,
+      "validatorSHA256": "85fbd01ef4dbcece35c1e4a50095919279b294122793eeecd4e8b129276626a6",
+      "uvSHA256": "5a1f0b15c31c1b90234abd4e2a20147761a29d2838c05644396b7e2b61bee315",
+      "groupsSHA256": "c070ec62ea2c9838d09678befa1ccfc56bf2573679030d46192f1a90fafae46e",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 741.6155803,
+        "p05": 769.2650925,
+        "p50": 769.3297925,
+        "p95": 769.3356711,
+        "p99": 769.370441,
+        "max": 775.2985436,
+        "mean": 768.8697353
+      },
+      "atlas": 2048,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    },
+    {
+      "sha256": "c79d52a3ae75ef2a732849f5481644889b1261f61a8af5d54c1d5381258f4b71",
+      "triangles": 42600,
+      "vertices": 65640,
+      "bytes": 4618660,
+      "validatorSHA256": "5db1664405f8fd89e3291814851c2e569d125f6f5b5d12af923bdef1d5e53138",
+      "uvSHA256": "fa0ee8bc98af27db4e076cf6fadb4f468462209f1dd53233cabb2743ae6940af",
+      "groupsSHA256": "5be14fa375f39f54fe3e0fd1ddbc4434e71066fbc39b30e146e9625ac389904f",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 289.5648786,
+        "p05": 300.3464424,
+        "p50": 300.3644802,
+        "p95": 300.3683805,
+        "p99": 300.381585,
+        "max": 303.0123468,
+        "mean": 300.2038289
+      },
+      "atlas": 1024,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    },
+    {
+      "sha256": "62ff8d28a897b0f50548c7d020c030898d8daaa73e08f0980c4cc025b25a2302",
+      "triangles": 34412,
+      "vertices": 53867,
+      "bytes": 3758380,
+      "validatorSHA256": "2719115846f3f53def7aae03a601fe5cfb8c6cc8189a50724dc88c3b695d4bca",
+      "uvSHA256": "fd92db072179f124f9661607b0e9eb1e4e49f678ec290991817abbd83812ef05",
+      "groupsSHA256": "031121755868df5434a5a1e94498c8469685fcc24e90d6348e65f70f327b2d98",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 292.6737107,
+        "p05": 303.1279097,
+        "p50": 303.1364352,
+        "p95": 303.1383987,
+        "p99": 303.1599571,
+        "max": 304.786055,
+        "mean": 303.0084878
+      },
+      "atlas": 1024,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    }
+  ],
+  "submission": "da81b96ce778ae3d3ddce3e045760045ceebb10895d998f961868eb422c4dd2d",
+  "report": "c9dc065f3bb52dc7f1719d85490834cfb90fb9e88725824696fa6f316280452c",
+  "detail": "e210299ef0cde4d8b6997a0e62f96c1cb7c932ffc2bdb320b08bf9b338f8effd"
+}

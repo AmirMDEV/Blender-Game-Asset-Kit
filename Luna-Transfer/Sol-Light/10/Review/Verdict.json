@@ -1,0 +1,10 @@
+{
+  "quality": "below",
+  "scores": {"form": 3, "assembly": 2, "finish": 2, "detail": 3, "game": 3},
+  "comparison": "The recessed face, clear dial hierarchy and grounded feet hold up beside Relay. Assembly is weakest. Relay's corner guards wrap tightly around the shell and its handle pivots have nested collars and recessed drives. Here the corner tabs stand proud with exposed gaps and the handle bends abruptly into flat clamps. The repeated smooth domes give the hardware a toy-like appearance at equal width.",
+  "reverse": "Five glass valves sit behind four horizontal bars between ribbed metal blocks. The lower panel has a recessed inlet, slotted fuse caps and grouped jack sockets. On the side, the raised frame rails stop short of one another, leaving open joints at the corners.",
+  "surface": "The close view shows fine streaks on the rail, a glossy red lens and a small rub above the first dial. The cabinet has uniform cloudy mottling and the bottom rail has a thin jagged strip of exposed colour. The grip and switch surrounds show little local change in sheen compared with Relay's rubbed grip and irregular bumper abrasion.",
+  "export": "Near matches the master closely down to the scale marks and rail reflections. At 320 pixels the grain softens and the small switch legends disappear, but the dial row and lamp remain distinct. At 150 pixels the simplified knobs retain their pointers and spacing. The handle arch, dark cabinet, bright trim and pale control strip remain separate.",
+  "blockers": ["Open corner joints and projecting tabs interrupt the cabinet outline on both faces.", "Uniform mottling and sparse contact wear leave the broad surfaces looking less convincingly finished than the reference."],
+  "lesson": "Check each corner from both oblique views and require a continuous guard contour with no daylight between adjoining pieces."
+}

@@ -1,0 +1,28 @@
+{
+  "target": "Portable light meter",
+  "references": [
+    {
+      "url": "https://www.gossen-photo.de/en/digisix-2/",
+      "observation": "Front photo shows a dark ribbed arc with two white scales, a grey LCD and red buttons."
+    },
+    {
+      "url": "https://sekonic.com/sekonic-l-308x-u-flashmate-light-meter/",
+      "observation": "Front photo shows an offset white diffuser on a sloped black head, blue button and green display with shutter and aperture values."
+    }
+  ],
+  "estimates": "Original 116 x 66 mm moulding, 25 mm case depth, 22 mm collector, 24 mm wheel. All dimensions estimated.",
+  "history": "A location photographer carries this in a jacket pocket. Thumb rubs the setting wheel and side key, while the lower corners brush the pocket seam.",
+  "treatment": "Real stepped housing, open bezels, sensor dome, knurl, switch seats and service fasteners preserve silhouette and contact shadows. Flat printing and LCD segments bake to colour. Fine scores and mould grain bake to normals with varying roughness and pigment for handling.",
+  "size": 116,
+  "critical": [
+    "Incident dome",
+    "LCD",
+    "Exposure wheel"
+  ],
+  "detail": [
+    0,
+    -15,
+    76,
+    68
+  ]
+}

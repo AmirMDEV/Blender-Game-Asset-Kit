@@ -1,0 +1,18 @@
+{
+  "quality": "below",
+  "scores": {
+    "form": 3,
+    "assembly": 3,
+    "finish": 2,
+    "detail": 3,
+    "game": 3
+  },
+  "comparison": "At the same apparent size, the meter has a clear silhouette and a convincing array of controls, and its reverse has deliberate construction. Relay is more consistently resolved: its panel edges, casing transitions and wear feel tightly controlled. Finish is the weakest area; the meter's broad face has coarse, cloudy grain and its lower corrosion looks more like a repeated overlay than localized use.",
+  "reverse": "The reverse has a distinct dark service plate, three exposed hinges on the left, two brass fasteners on the right, a central sealed fitting, and a side-mounted crank with a brass sleeve and dark grip. These parts read as attached hardware; the red sign is blank from behind. The bottom plate and swivel support remain visible and grounded.",
+  "surface": "The close view shows legible counter numerals, a brushed-looking face plate, raised bezel, and small fasteners. The face grain is coarse and uneven at this distance, with cloudy mottling across the plate. Green casing wear is concentrated near the lower edge, but appears broad and soft; the metal bezel and sign frame have little distinct hand wear.",
+  "export": "LOD0 closely matches the master in silhouette, sign, counter grouping, side crank, and support. LOD1 keeps the same hierarchy, though small print and the cash-button label soften. LOD2 preserves the major shapes and control grouping at the far view; the small legends and button text disappear, which is acceptable at that scale. No major silhouette or support break is visible across the three levels.",
+  "blockers": [
+    "The broad face plate's coarse cloudy grain and the lower casing's soft, broad corrosion make the finish visibly less controlled and less convincing than the reference."
+  ],
+  "lesson": "Keep wear tied to edges and contact points; inspect a close crop and confirm the face grain stays fine while corrosion forms distinct localized patches."
+}

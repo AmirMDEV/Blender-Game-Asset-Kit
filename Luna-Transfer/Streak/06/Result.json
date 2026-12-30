@@ -1,0 +1,151 @@
+{
+  "number": 6,
+  "target": "Vintage tabletop reel-to-reel tape recorder",
+  "artist": {
+    "models": [
+      "gpt-6-luna"
+    ],
+    "web": 6,
+    "views": 4,
+    "uncached": 85854,
+    "output": 31094,
+    "completed": true
+  },
+  "judge": {
+    "models": [
+      "gpt-6-luna"
+    ],
+    "web": 0,
+    "views": 8,
+    "uncached": 20131,
+    "output": 1947,
+    "completed": true
+  },
+  "critic": {
+    "quality": "below",
+    "scores": {
+      "form": 2,
+      "assembly": 2,
+      "finish": 2,
+      "detail": 2,
+      "game": 2
+    },
+    "comparison": "At the same apparent size, Relay has convincing mass, carefully layered housings, refined functional controls, and much stronger material variation. This recorder reads clearly as a tabletop reel machine, but its broad smooth casing, simple handle, and toy-like controls look substantially less crafted. Weakest area is assembly and tape-path integration.",
+    "reverse": "The back has a large shallow service plate, four visible fasteners, a few vents, and a label; the side is mostly an uninterrupted rounded shell with only a thin seam and sparse wear. It is present and recognizable, but lacks the layered paneling, substantial edge construction, and convincing depth visible on Relay's rear and side.",
+    "surface": "The casing is mostly uniformly smooth and clean, with faint grime at a few edges and small scuffs on the reverse. The close view shows metallic-looking heads and a textured dark faceplate, but the broad brown tape is a flat strip that visibly crosses in front of the head blocks; the buttons and panel edges also have soft, simplified forms. Wear and machining cues are much weaker than Relay's varied, controlled surface treatment.",
+    "export": "LOD0 closely matches the master. LOD1 keeps the same silhouette and controls with only modest detail loss. LOD2 removes reel spokes and speaker perforations and simplifies the knobs; at the intended far view the overall hierarchy remains, but the large blank speaker and faceted reels make it look noticeably cheaper. The near export is a credible match to its source, while the source itself falls short of Relay's craft standard.",
+    "blockers": [
+      "The tape visibly runs across the front of the head blocks as a flat strip, weakening the machine's mechanical credibility.",
+      "The casing, handle, and controls have broad soft forms and sparse material variation that make the asset look toy-like beside the benchmark.",
+      "At the far game level, reel spokes and speaker perforations disappear, leaving conspicuously blank simplified forms."
+    ],
+    "lesson": "Thread moving parts through visible guides and test the path in a close front view; reject it if the strip crosses the faces of the mechanisms instead of sitting in a coherent channel."
+  },
+  "studio": {
+    "prescreen06": {
+      "models": [
+        "gpt-6-luna"
+      ],
+      "web": 0,
+      "views": 6,
+      "uncached": 55510,
+      "output": 14071,
+      "completed": true
+    }
+  },
+  "drafts": 11,
+  "rule": "Trace moving parts through real contact points and inspect the front close-up. Reject paths across solid faces. Retain repeated functional patterns at distance where their loss would leave a blank surface.",
+  "accepted": false,
+  "gates": [],
+  "previous": "6ea77d5fdef24fc54e5aec29c9b3fe557bf67873bc560c11fd21c67376532a1a",
+  "geometry": "39b0bc0535132f369b538cfcec2b6d53bcbd4ba472b3c1a9408b22920578edbb",
+  "levels": [
+    {
+      "sha256": "2eb949619aa1a7c1adeca7bc7c29700af45b90881a519c4c433cc5e47e7de272",
+      "triangles": 57708,
+      "vertices": 82262,
+      "bytes": 8067128,
+      "validatorSHA256": "0de889e20c4887bd764927ed8f6232c000c72a7e9aa2d3e41c7d1770de1c8ce7",
+      "uvSHA256": "7581203b3e7cf3ca5cb4d6431aa5239aaa9bef34abb3c6faa7854007fd84fef5",
+      "groupsSHA256": "91fc1913a19c0fcffa2fb290bf9b438762be18a8131e7a24e9981b87a423128d",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 1053.7581625,
+        "p05": 1085.3931467,
+        "p50": 1089.1564479,
+        "p95": 1089.1597153,
+        "p99": 1089.1818786,
+        "max": 1095.4107386,
+        "mean": 1088.37843
+      },
+      "atlas": 2048,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    },
+    {
+      "sha256": "161b76ba5f974ca66ae8b71bfc3534ee3c2126e19f3e77452caba97d77539685",
+      "triangles": 37624,
+      "vertices": 57300,
+      "bytes": 3975696,
+      "validatorSHA256": "8ad9be772d56b9a66a4daaa46eab4d9a6b76ea84e0350e5b6b38450a560c9d13",
+      "uvSHA256": "ff8e2dc43aa6ca76b5b2deaf8660e4fb92e3e1d54366d0dc0a5a6e968777ae8e",
+      "groupsSHA256": "83d59addf0037e4527cbd5f7f62be9ed5c43491da192f464b36b331965b28b82",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 450.6481734,
+        "p05": 464.7229908,
+        "p50": 466.3328099,
+        "p95": 466.3342316,
+        "p99": 466.3465754,
+        "max": 471.1717131,
+        "mean": 466.0167696
+      },
+      "atlas": 1024,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    },
+    {
+      "sha256": "b842706e15f566116640d3bd789e4a0c186ff1308c12900ac066bcc85b53d6c0",
+      "triangles": 21616,
+      "vertices": 34291,
+      "bytes": 2047076,
+      "validatorSHA256": "2c36774bc039a21d92b4640755b774b9d6cab9c3dd73f0e8415f2921c30d4264",
+      "uvSHA256": "2b5b14835c44af18efc97351f606322e6a2f5ad1d4b06fd8479de321975cfdb4",
+      "groupsSHA256": "0cacfc47c05581687ef29820760a0eb59bb67adf814b8b2affb15ffa9e833870",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 30.2154078,
+        "p05": 31.725255,
+        "p50": 31.8125472,
+        "p95": 31.8130218,
+        "p99": 31.8155668,
+        "max": 34.6483908,
+        "mean": 31.7906825
+      },
+      "atlas": 512,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    }
+  ],
+  "submission": "6438d2153830cbb3a9fffb108f8c0ad1dc824b5f98ac9213b5f132dd4679ad68",
+  "report": "654764b39c1bb14a8d7dec0e1c33fa750173efb17d6b79bcc6e92d800514168d",
+  "detail": "e42d5b08f0e49098e4837e854329fb8b62667ac0e9c134abbfe0429dea8a28a5"
+}

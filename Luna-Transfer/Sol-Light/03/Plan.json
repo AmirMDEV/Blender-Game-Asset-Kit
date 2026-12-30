@@ -1,0 +1,33 @@
+{
+  "target": "Analogue bench oscilloscope",
+  "references": [
+    {
+      "url": "https://www.radiomuseum.org/r/tektronix_oscilloscope_465.html",
+      "observation": "The museum lists a 285 by 145 by 460 mm unit with a 100 MHz bandwidth."
+    },
+    {
+      "url": "https://w140.com/tekwiki/wiki/465",
+      "observation": "The 1972 portable scope uses a CRT with two traces and independent time bases."
+    },
+    {
+      "url": "https://commons.wikimedia.org/wiki/File:Tektronix_465_Oscilloscope.jpg",
+      "observation": "The front photograph shows a cyan grid with fine central ticks, a raised rectangular frame with corner fasteners, red concentric gain controls and coaxial sockets. The original S 80 uses an offset screen and a different control layout."
+    }
+  ],
+  "estimates": "All dimensions estimated for an 80 MHz lab model. Cabinet 320 by 172 by 386 mm, 10 mm divisions, estimated overall length 451 mm.",
+  "history": "A teaching lab scope carried by the left handle and slid into a crowded storage bay. The front left corner and low side contacts carry the deepest wear.",
+  "treatment": "Open rims, stepped knobs, coaxial sockets, handle mounts and ventilation ribs retain their silhouettes in geometry. Flat legends and fine graticule transfer to the atlas. Surface normals carry paint grain, scores and chipped edges.",
+  "size": 455,
+  "critical": [
+    "Phosphor window",
+    "CRT shade",
+    "Drawn cabinet"
+  ],
+  "detail": [
+    68,
+    -216,
+    16,
+    165
+  ],
+  "autoSeat": true
+}

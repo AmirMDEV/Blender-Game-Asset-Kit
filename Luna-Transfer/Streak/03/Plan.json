@@ -1,0 +1,15 @@
+{
+  "target":"Analogue bench oscilloscope",
+  "references":[
+    {"url":"https://www.tek.com/en/manual/465-instruction-manual","observation":"Manufacturer manual for portable dual-channel 465; CRT, calibrated controls, channel inputs and timebase."},
+    {"url":"https://vintagetek.org/oscilloscopes-moogseum/","observation":"Museum photo identifies a Tektronix 465 on a working bench; compact handled case and dense front controls."},
+    {"url":"https://www.radiomuseum.org/r/tektronix_oscilloscope_465.html","observation":"Metal case and approximate 285 x 145 x 460 mm dimensions; dimensions treated as estimates."}
+  ],
+  "estimates":"Scaled up to 300 x 225 x 150 mm for hero readability; dimensions and internal construction are artistic estimates.",
+  "history":"Well-used laboratory portable scope: rubbed lower corners, handled top, protected CRT and panel, repaired but cared-for.",
+  "treatment":"Housing, bezel, screen, controls, sockets, handle, feet and access panels are geometry. Graticule and legends are thin geometry/ink because they must remain legible; material variation and localized chips are baked patina. Layered glass, bezel and phosphor stand in for CRT optics.",
+  "size":300,
+  "critical":["Main formed cabinet","CRT steel bezel","Top carry handle"],
+  "detail":[-30,-120,25,150],
+  "autoSeat":true
+}

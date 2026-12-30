@@ -1,0 +1,30 @@
+{
+  "target": "Vintage mechanical taxi meter",
+  "references": [
+    {"url":"https://collection.sciencemuseumgroup.org.uk/objects/co25114","observation":"The 1922 instrument has a black round housing, two raised mounting feet and a red flag with worn white letters on a horizontal shaft."},
+    {
+      "url": "https://collection.sciencemuseumgroup.org.uk/objects/co25394/production-model-of-heron-rogers-taximeter-1910",
+      "observation": "The collection describes an availability flag and separate extras display for night and out-of-town charges."
+    },
+    {
+      "url": "https://www.lawsons.com.au/auction-lot/vintage-taxi-meter_DF1455D894",
+      "observation": "The photograph shows a rimmed red flag on a long arm, a pale face with separate counters and a threaded drive underneath."
+    }
+  ],
+  "estimates": "All dimensions estimated. Case 210 x 132 x 90 mm, flag 100 x 35 mm. Original Northway design with an illustrative tariff.",
+  "history": "A city cab meter between runs. The last fare remains on display. Repeated changes of driver wore the flag edge, while bracket removal scuffed the lower housing.",
+  "treatment": "Modeled stepped window openings, register faces, flag shaft, recessed screws and cable couplings. Baked pigment, roughness and fine normal relief carry grain, contact marks and shallow scores.",
+  "size": 231.35,
+  "critical": [
+    "Semaphore",
+    "Fare surround",
+    "Instrument mask"
+  ],
+  "detail": [
+    -27,
+    -52,
+    89,
+    130
+  ],
+  "autoSeat": true
+}

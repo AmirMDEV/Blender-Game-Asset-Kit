@@ -1,0 +1,26 @@
+{
+  "model": "gpt-6-luna",
+  "consecutive": 5,
+  "targets": [
+    "Portable shortwave world receiver",
+    "Twin-lens reflex film camera",
+    "Analogue bench oscilloscope",
+    "Vintage mechanical taxi meter",
+    "Industrial handheld digital multimeter",
+    "Vintage tabletop reel-to-reel tape recorder",
+    "Mechanical adding machine",
+    "Vintage aviation artificial horizon indicator",
+    "Portable two-way maritime radio",
+    "Valve guitar amplifier head",
+    "Portable light meter",
+    "Mechanical parking meter",
+    "Rugged field audio recorder",
+    "Bench soldering station",
+    "Mechanical panel chronometer"
+  ],
+  "benchmark": {
+    "Hero": "47aa468a2ec2834bae6c0a9c7d5a3698de19b3a848213a693629eaafa8c44bf8",
+    "Rear": "6e3a73ece6458075cde4d9bb3800557aef7f34e7f2c1b627b0c4c003398d6e91"
+  },
+  "rubric": "27cb66ef3b5b64bfed671c0e1c4320dfd667d99cc318b59cba0f964896d8527c"
+}

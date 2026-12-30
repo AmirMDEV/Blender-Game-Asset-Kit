@@ -1,0 +1,159 @@
+{
+  "number": 4,
+  "target": "Vintage mechanical taxi meter",
+  "artist": {
+    "models": [
+      "gpt-6.2-sol"
+    ],
+    "web": 8,
+    "views": 1,
+    "uncached": 40049,
+    "output": 7316,
+    "completed": true,
+    "efforts": [
+      "low"
+    ]
+  },
+  "judge": {
+    "models": [
+      "gpt-6.2-sol"
+    ],
+    "web": 0,
+    "views": 2,
+    "uncached": 18244,
+    "output": 850,
+    "completed": true,
+    "efforts": [
+      "low"
+    ]
+  },
+  "critic": {
+    "quality": "below",
+    "scores": {
+      "form": 3,
+      "assembly": 3,
+      "finish": 3,
+      "detail": 2,
+      "game": 3
+    },
+    "comparison": "The grounded feet, stepped pivot and recessed bezels match Relay’s convincing hardware. The weakest area is the primary readout. Relay’s display has crisp curves and precise spacing. Here the large zero, two and five have conspicuous straight facets, repeated in the sign lettering. The flat, square number faces read as separate keys rather than rolling counters.",
+    "reverse": "A screwed brass serial plate sits on a ribbed service cover. The drive and clock fittings have stepped collars and square centres. The lower right cover tab crowds the clock collar. A brass bush supports the fluted side knob.",
+    "surface": "The close view shows fine vertical brushing on the silver bezel and a dark inner lip around smooth ivory faces. Paint loss clusters along the bottom edge and at the sign corner. The knob and pivot show little local handling wear.",
+    "export": "Near retains the master’s pivot, decimal marker and chipped edges. At 320 pixels the wear softens but the four windows stay distinct. At 150 pixels the sign and front screws disappear while the flag silhouette, side knob, bright trim and dominant pale fare window survive.",
+    "blockers": [
+      "Coarse polygonal curves dominate the hero numerals and lettering at portfolio size.",
+      "The primary counter lacks visible curvature or other cues of a rotating mechanism."
+    ],
+    "lesson": "Check the main interface at presentation size and confirm that its moving parts read clearly with the labels hidden."
+  },
+  "studio": {
+    "studio04": {
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "web": 0,
+      "views": 1,
+      "uncached": 18528,
+      "output": 1743,
+      "completed": true,
+      "efforts": [
+        "low"
+      ]
+    }
+  },
+  "drafts": 6,
+  "rule": "Raise curve resolution for prominent text at the final camera. With labels hidden, a working mechanism should still show the shape of its moving elements, the path and physical supports.",
+  "accepted": false,
+  "gates": [],
+  "previous": "a934c37a43d20de69b97c820ac732ec03aceb4c80a635f1d45787db5b35b5624",
+  "geometry": "ef251182aaa27376b26175bc40002558c77c0102639487253eb4ec032538bfed",
+  "levels": [
+    {
+      "sha256": "62b97f87f9847840849f6e8dc19fd2965060c9e93e8c4261b9d386d206e82acd",
+      "triangles": 33356,
+      "vertices": 46033,
+      "bytes": 6356340,
+      "validatorSHA256": "79203c08578ffdfbe4c78d8b4d182f905817c93dd1fccbe1e12cbed37e4c952e",
+      "uvSHA256": "a699be5f5db6117f6db25348523b9b8dab244e441380dde6815035658634294a",
+      "groupsSHA256": "84a8ec2c1c3a75fd1fefdea06c769418e6519742e7e39d2f6d5fb08039a26b62",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 1976.1814553,
+        "p05": 2005.0421362,
+        "p50": 2040.0057481,
+        "p95": 2040.0177465,
+        "p99": 2040.0629581,
+        "max": 2046.4803506,
+        "mean": 2037.1515082
+      },
+      "atlas": 2048,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    },
+    {
+      "sha256": "96ce18a16adb387ef1342385f008c9bb40eb9fb811bec4743669e2ca6b1c2cd8",
+      "triangles": 28632,
+      "vertices": 41419,
+      "bytes": 3265796,
+      "validatorSHA256": "095bf6acd5ffd6cbfedb542e5ea2ed9d6af73444e89b605b06ba80ad4e808bb2",
+      "uvSHA256": "b3fd1623e86cebe00e6e00a6f929b6061e5e5ccfbf23f3cd43fd4a49fb683775",
+      "groupsSHA256": "f639adec48ca034168a2fe84406d5a20ad286e18f9d19fb034f944e63b4af00e",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 856.9040807,
+        "p05": 871.0610271,
+        "p50": 885.2167739,
+        "p95": 885.2221006,
+        "p99": 885.2401086,
+        "max": 887.561993,
+        "mean": 884.1268288
+      },
+      "atlas": 1024,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    },
+    {
+      "sha256": "b6b4736730c7a73b70fa2ab130270e8e337880083e9d3cd4721a8c1a26ce6ef7",
+      "triangles": 21700,
+      "vertices": 33794,
+      "bytes": 2057072,
+      "validatorSHA256": "60ad15109fae7888805d6dc1951a3ae318ec0647b2bc8802772226e244c20fb5",
+      "uvSHA256": "36200b086072b533c8f000055735796019c8192569459333549d17e6d731a1e6",
+      "groupsSHA256": "c271ba224955e05d715daab6b9d856617c0b9611aac88be173e79ca2e99b6ab0",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 212.3908168,
+        "p05": 217.8883771,
+        "p50": 219.6197877,
+        "p95": 219.6218212,
+        "p99": 219.6299456,
+        "max": 221.3299352,
+        "mean": 219.3850244
+      },
+      "atlas": 512,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    }
+  ],
+  "submission": "482523ad9997c21861c1261cf6fd845fd7cfc1903518be7ba93db633d1931338",
+  "report": "5d7319afdecc409c4c9bb39e73f6e9a79b877d799d825595246b8aa6047e7829",
+  "detail": "e63e73a7e359e51ef595eb03dcd8da227aebd99db82c4f0d98a7dd3fdf3bee01"
+}

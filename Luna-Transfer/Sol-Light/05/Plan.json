@@ -1,0 +1,29 @@
+{
+  "target": "Industrial handheld digital multimeter",
+  "references": [
+    {
+      "url": "https://media.fluke.com/20f0604b-a7ca-41a7-92f9-b1060066a29e_original%20file.pdf",
+      "observation": "Page one shows the yellow guard, horizontal jack row, large LCD and thumb bar. The table includes a 600 V AC range."
+    },
+    {
+      "url": "https://www.kleintools.com/catalog/multimeters/digital-multimeter-auto-ranging-1000v",
+      "observation": "MM600 kit photograph shows orange sculpted side steps, four keys under the display and staggered terminals. Product text describes battery and fuse access."
+    }
+  ],
+  "estimates": "Original 190 x 92 mm housing, 40 mm shell depth, 4 mm lead sockets and 32 mm rotary grip estimated by eye.",
+  "history": "Plant electrician checking a 230 V supply. Left grip rubbed by gloves, lower bumper scuffed on a cabinet shelf.",
+  "treatment": "Closed lofts, socket liners, bezel, folded stand and recessed screws hold silhouette and contact shadows. Printed legends and fine directional scores use baked colour, roughness and normal relief.",
+  "size": 190,
+  "critical": [
+    "Impact boot",
+    "LCD",
+    "Selector"
+  ],
+  "detail": [
+    0,
+    -25,
+    -12,
+    95
+  ],
+  "autoSeat": true
+}

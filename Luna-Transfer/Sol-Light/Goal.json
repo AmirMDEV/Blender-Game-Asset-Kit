@@ -1,0 +1,36 @@
+{
+  "model": "gpt-6.2-sol",
+  "consecutive": 5,
+  "targets": [
+    "Portable shortwave world receiver",
+    "Twin-lens reflex film camera",
+    "Analogue bench oscilloscope",
+    "Vintage mechanical taxi meter",
+    "Industrial handheld digital multimeter",
+    "Vintage tabletop reel-to-reel tape recorder",
+    "Mechanical adding machine",
+    "Vintage aviation artificial horizon indicator",
+    "Portable two-way maritime radio",
+    "Valve guitar amplifier head",
+    "Portable light meter",
+    "Mechanical parking meter",
+    "Rugged field audio recorder",
+    "Bench soldering station",
+    "Mechanical panel chronometer"
+  ],
+  "benchmark": {
+    "Hero": "47aa468a2ec2834bae6c0a9c7d5a3698de19b3a848213a693629eaafa8c44bf8",
+    "Rear": "6e3a73ece6458075cde4d9bb3800557aef7f34e7f2c1b627b0c4c003398d6e91"
+  },
+  "rubric": "27cb66ef3b5b64bfed671c0e1c4320dfd667d99cc318b59cba0f964896d8527c",
+  "effort": "low",
+  "baseline": "31d10eaf7898b04dbbc9e5735a91205a2a6c4c04c173d7e21221359214af4892",
+  "lessons": [
+    "Give the reverse a working closure, hinges or catches and a purpose for every opening. Verify contrasting wear and edge polish at hero scale. Keep essential dial marks, active display digits and pointers at lod=2 so they survive even when automatic decal transfer fails.",
+    "Keep separate rings separated at their widest outer diameters. Trace a ray through every open housing. Inspect a close view for machining direction and use the restrained stock metal finishes. Put abrasion at exposed contacts, away from sheltered trim.",
+    "Measure each control from the real face with stock.plane and check its full outline in the straight-on render. Reject controls crossing the panel edge, obstructing a display, floating below the chassis or overlapping lettering. Resolve the reverse with functional details. Use the calibrated finishes to avoid flat, mottled hardware.",
+    "Match metal grain to the manufacturing process in a close crop. Break lower wear into small high-contrast contact patches. Reject soft corrosion clouds across the full width.",
+    "Test the primary indication at 150 pixels. Give it a contrasting persistent surface, preserve semantic characters and verify button hierarchy through all three levels.",
+    "Trace moving parts through real contact points and inspect the front close-up. Reject paths across solid faces. Retain repeated functional patterns at distance where their loss would leave a blank surface."
+  ]
+}

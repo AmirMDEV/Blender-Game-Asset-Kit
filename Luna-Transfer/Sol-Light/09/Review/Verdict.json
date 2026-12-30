@@ -1,0 +1,10 @@
+{
+  "quality": "below",
+  "scores": {"form": 3, "assembly": 3, "finish": 2, "detail": 3, "game": 3},
+  "comparison": "The tapered aerial, stepped collar and nested display bezel hold up alongside Relay's handle mounts and instrument surrounds. The feet sit convincingly in the contact shadow. Finish is weakest. At equal height Relay still shows brushed metal, grained panels and abrasion along the lower bumper. The radio reads as smooth molded plastic across nearly every surface, especially the broad clip and keypad.",
+  "reverse": "Four bright fasteners frame a separate dark back panel. The clip pivots between two lugs on a visible pin and flares outward between paired rib banks. A small specification plate sits below it. The side seam runs past a raised microphone cover and a ribbed grip.",
+  "surface": "The close view shows faint mottling above the screen and a small scuff beside the orange key. The metal collar catches a sharper highlight than the rubber aerial. The key faces, grip ridges and shell corners remain uniformly clean, with little visible grain or localized hand polish. A small bright patch on the clip bend is the main wear cue on the back.",
+  "export": "Near closely matches the master including the screen layout, key legends and grille supports. At 320 pixels the secondary lettering softens and the plus and minus marks disappear, but the channel number and priority key still lead. At 150 pixels the display retains only the number and the keys lose their legends. The aerial, knob, contrasting side switch, two key rows and dark speaker block retain their hierarchy.",
+  "blockers": ["The smooth, nearly uniform finish across the grip, keys and clip leaves the handling surfaces visibly cheaper than Relay at portfolio scale."],
+  "lesson": "Check the hero view at delivery size and require visible changes in sheen between frequently touched ridges and sheltered recesses."
+}

@@ -1,0 +1,156 @@
+{
+  "number": 2,
+  "target": "Twin-lens reflex film camera",
+  "artist": {
+    "models": [
+      "gpt-6.2-sol"
+    ],
+    "web": 14,
+    "views": 1,
+    "uncached": 28854,
+    "output": 6791,
+    "completed": true,
+    "efforts": [
+      "low"
+    ]
+  },
+  "judge": {
+    "models": [
+      "gpt-6.2-sol"
+    ],
+    "web": 0,
+    "views": 2,
+    "uncached": 18258,
+    "output": 861,
+    "completed": true,
+    "efforts": [
+      "low"
+    ]
+  },
+  "critic": {
+    "quality": "par",
+    "scores": {
+      "form": 3,
+      "assembly": 3,
+      "finish": 3,
+      "detail": 3,
+      "game": 3
+    },
+    "comparison": "At equal height the stepped finder, nested lens rims and grounded base have the same convincing weight and joint definition as Relay's handle mounts and bumper. The aligned aperture pointer and readout rival Relay's clear controls. Finish is weakest. Relay's fine casing grain and rubbed grip give a stronger sense of touch than the broad smooth panels here.",
+    "reverse": "Three hinge barrels span the rear door above a four-fastener exposure chart. A bottom catch bridges the door seam. The side strap loop sits on a separate mount above the fluted winding knob and raised frame counter.",
+    "surface": "Speckled abrasion concentrates along the lower front and rear edges, with a pale rubbed patch beside the winding knob. The close view shows fine directional grain on the dial, bright worn metal around the readouts and distinct blue reflections in the glass. The surrounding dark panel looks unusually smooth.",
+    "export": "Near retains the master's lens highlights, scale markings, grip grooves and contact shadow with slightly softer base wear. At 320 pixels the aperture numerals and small legends drop out but the pointer, ticks and paired readouts still separate. At 150 pixels the rims become more angular and hinge fasteners disappear. The stepped top, projecting wheel, twin dark lenses, bright trim and red controls remain distinct.",
+    "blockers": [],
+    "lesson": "Check the closest view under grazing light and verify that handled edges show finer polish than sheltered recesses."
+  },
+  "studio": {
+    "studio02": {
+      "models": [
+        "gpt-6.2-sol"
+      ],
+      "web": 0,
+      "views": 1,
+      "uncached": 21140,
+      "output": 2296,
+      "completed": true,
+      "efforts": [
+        "low"
+      ]
+    }
+  },
+  "drafts": 5,
+  "rule": "Inspect the closest view in the grazing highlight. The operator's contact edges should read as polished while sheltered corners retain their original grain and slight deposits.",
+  "accepted": true,
+  "gates": [],
+  "previous": "feed4831bee0bbae834e5aec3b1f6847fd6934afe24095e6a7e8202649b2fec3",
+  "geometry": "1d1fa3cd2a9a355560d0ac58b8cf178c04e238a20092e42cf631a84eb083d833",
+  "levels": [
+    {
+      "sha256": "8cd919d168c85beb599d78d5085054208a67253ed3378fed0c50a22319f0cb2f",
+      "triangles": 71080,
+      "vertices": 102144,
+      "bytes": 9458588,
+      "validatorSHA256": "c3b117f7ce041d7c9e48df00d6856be950be9c3e05d1fe0ad97a6dd88bc5c9f3",
+      "uvSHA256": "5ea9aed4473f2a73b6cc2423f0958016c7be70a77354d691369c6ab6ab14e3a0",
+      "groupsSHA256": "0ac926d8b2cff5da74b22572776da73aeaf379335d26b8a1c12593c308b62736",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 1901.6201461,
+        "p05": 1961.2769524,
+        "p50": 1965.4803261,
+        "p95": 1965.4897898,
+        "p99": 1965.543621,
+        "max": 1972.7423331,
+        "mean": 1964.2703465
+      },
+      "atlas": 2048,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    },
+    {
+      "sha256": "4779a169718dc535897e735e0605aa3eaad3de4fea784190c0aaee1f6c49a595",
+      "triangles": 60336,
+      "vertices": 88354,
+      "bytes": 6024564,
+      "validatorSHA256": "529e027c0d9d60ca4c17a144dc45b94d518be26c2e2e88950a3268574ad65834",
+      "uvSHA256": "6823788c3d39f28ffc42581bbfe0a0eaefe39aed680ad628ca045da491ad413b",
+      "groupsSHA256": "0e0b55e0764cfbeb677ec28600f66993e0cdf739125cb3a408ae364c559185c3",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 713.8814114,
+        "p05": 737.3497288,
+        "p50": 737.3863701,
+        "p95": 737.3909603,
+        "p99": 737.4188568,
+        "max": 740.8020937,
+        "mean": 736.9676825
+      },
+      "atlas": 1024,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    },
+    {
+      "sha256": "e298dd38860002ee5f13a2d07f613c98ed83b937f022eebb0f53c8e2ee760d82",
+      "triangles": 50428,
+      "vertices": 76453,
+      "bytes": 5312836,
+      "validatorSHA256": "5a1791f4735d182357c037e0ac2e900298ac4137b703978d461f24918bc5942a",
+      "uvSHA256": "dd1035c48264d52955066d4a7f33eee265bed660cd5feeef8f89008a0e7ad0cf",
+      "groupsSHA256": "39c59e7511dca912cc72beaa0c81d94ee128ce3dde087179d879b7f2d651e555",
+      "validationWarnings": 0,
+      "surfaceWarnings": 3,
+      "density": {
+        "min": 721.0248767,
+        "p05": 744.3930592,
+        "p50": 744.405833,
+        "p95": 744.4099853,
+        "p99": 744.4409655,
+        "max": 747.5879914,
+        "mean": 744.0927124
+      },
+      "atlas": 1024,
+      "review": [
+        "coplanarIndexSplit",
+        "noTexelCentre",
+        "poorTriangles"
+      ],
+      "hardWithoutUVSplit": 0,
+      "overlaps": 0
+    }
+  ],
+  "submission": "f1099d72f9e834b7f8a660f44fdae415fdb44d4335bb3e12673de8d94bf7e128",
+  "report": "1edbd544994ea95bafad4190b760ff2bbbde60c6a43a7475e73995dc926a3a41",
+  "detail": "25726d2e996a7c0fb8ecbadf570a2609fbcb9c71b3923a3b75bbea82a6b60671"
+}

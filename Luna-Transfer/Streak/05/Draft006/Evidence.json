@@ -1,0 +1,265 @@
+{
+  "size": [
+    93.99999678134918,
+    81.69400133192539,
+    187.99999356269836
+  ],
+  "geometry": "b1c94b3c1b13eb0a9262d86c2d121a2b4e49c7aab87ad9d00c920568ad52705e",
+  "warnings": [],
+  "groups": [
+    [
+      "Battery door solid panel",
+      "Continuous impact bumper",
+      "Drawn instrument shell",
+      "Function selector wheel accent line",
+      "Function selector wheel cap",
+      "Function selector wheel gasket",
+      "Function selector wheel grip core",
+      "Function selector wheel reeded grip",
+      "Function selector wheel returned bezel",
+      "Hold key key highlight",
+      "Hold key key housing",
+      "Hold key recess",
+      "Kickstand heel",
+      "Kickstand leg",
+      "Kickstand leg.001",
+      "LCD bezel and recessed window",
+      "LCD smoked glass insert",
+      "LCD well backing seat",
+      "Left grip flute 01",
+      "Left grip flute 13",
+      "Left grip flute 25",
+      "Left grip flute 37",
+      "Left grip flute 49",
+      "Left grip flute 61",
+      "Left grip flute 73",
+      "Left grip flute 85",
+      "Left grip flute 97",
+      "Raised face perimeter",
+      "Range key key highlight",
+      "Range key key housing",
+      "Range key recess",
+      "Rear battery door reveal",
+      "Rear captive service screw",
+      "Rear captive service screw.001",
+      "Rear captive service screw.002",
+      "Rear captive service screw.003",
+      "Rear impact bumper",
+      "Replaceable battery cover",
+      "Right grip flute 01",
+      "Right grip flute 13",
+      "Right grip flute 25",
+      "Right grip flute 37",
+      "Right grip flute 49",
+      "Right grip flute 61",
+      "Right grip flute 73",
+      "Right grip flute 85",
+      "Right grip flute 97",
+      "Terminal 1 deep bore floor",
+      "Terminal 1 elastomer seal",
+      "Terminal 1 recessed contact",
+      "Terminal 1 returned socket rim",
+      "Terminal 2 deep bore floor",
+      "Terminal 2 elastomer seal",
+      "Terminal 2 recessed contact",
+      "Terminal 2 returned socket rim",
+      "Terminal 3 deep bore floor",
+      "Terminal 3 elastomer seal",
+      "Terminal 3 recessed contact",
+      "Terminal 3 returned socket rim",
+      "Terminal 4 deep bore floor",
+      "Terminal 4 elastomer seal",
+      "Terminal 4 recessed contact",
+      "Terminal 4 returned socket rim",
+      "Tilt stand hinge barrel"
+    ]
+  ],
+  "repaired": 0,
+  "seats": [
+    {
+      "part": "LCD smoked glass insert",
+      "host": "Drawn instrument shell",
+      "cluster": [
+        "LCD bezel and recessed window",
+        "LCD smoked glass insert",
+        "LCD well backing seat"
+      ],
+      "mm": [
+        -7.599592208862305e-07,
+        0.32000012695789337,
+        4.589557647705078e-06
+      ],
+      "gap": 0.31999969482421875
+    },
+    {
+      "part": "Terminal 2 elastomer seal",
+      "host": "Terminal 2 returned socket rim",
+      "cluster": [
+        "Terminal 2 elastomer seal"
+      ],
+      "mm": [
+        -0.1234639510512352,
+        0.32162798941135406,
+        -0.2980663478374481
+      ],
+      "gap": 0.4555557668209076
+    },
+    {
+      "part": "Terminal 3 elastomer seal",
+      "host": "Terminal 3 returned socket rim",
+      "cluster": [
+        "Terminal 3 elastomer seal"
+      ],
+      "mm": [
+        -0.12346350401639938,
+        0.32162798941135406,
+        -0.2980663478374481
+      ],
+      "gap": 0.4555557668209076
+    },
+    {
+      "part": "Terminal 4 elastomer seal",
+      "host": "Terminal 4 returned socket rim",
+      "cluster": [
+        "Terminal 4 elastomer seal"
+      ],
+      "mm": [
+        -0.12346494197845459,
+        0.32162798941135406,
+        -0.2980663478374481
+      ],
+      "gap": 0.4555560350418091
+    },
+    {
+      "part": "Terminal 1 elastomer seal",
+      "host": "Terminal 1 returned socket rim",
+      "cluster": [
+        "Terminal 1 elastomer seal"
+      ],
+      "mm": [
+        0.2980676144361496,
+        0.32162798941135406,
+        -0.1234637200832367
+      ],
+      "gap": 0.4555567800998688
+    },
+    {
+      "part": "Terminal 1 deep bore floor",
+      "host": "Drawn instrument shell",
+      "cluster": [
+        "Terminal 1 deep bore floor",
+        "Terminal 1 recessed contact"
+      ],
+      "mm": [
+        1.5497207641601562e-06,
+        0.9499988704919815,
+        3.844499588012695e-06
+      ],
+      "gap": 0.9499988555908203
+    },
+    {
+      "part": "Terminal 2 deep bore floor",
+      "host": "Drawn instrument shell",
+      "cluster": [
+        "Terminal 2 deep bore floor",
+        "Terminal 2 recessed contact"
+      ],
+      "mm": [
+        2.9616057872772217e-06,
+        0.9499988704919815,
+        2.9802322387695312e-08
+      ],
+      "gap": 0.9499988555908203
+    },
+    {
+      "part": "Terminal 3 deep bore floor",
+      "host": "Drawn instrument shell",
+      "cluster": [
+        "Terminal 3 deep bore floor",
+        "Terminal 3 recessed contact"
+      ],
+      "mm": [
+        -5.163252353668213e-06,
+        0.9499988704919815,
+        2.9802322387695312e-08
+      ],
+      "gap": 0.9499988555908203
+    },
+    {
+      "part": "Terminal 4 deep bore floor",
+      "host": "Drawn instrument shell",
+      "cluster": [
+        "Terminal 4 deep bore floor",
+        "Terminal 4 recessed contact"
+      ],
+      "mm": [
+        -6.22868537902832e-06,
+        0.9499988704919815,
+        1.1026859283447266e-06
+      ],
+      "gap": 0.9499988555908203
+    }
+  ],
+  "labelReview": [],
+  "hidden": [
+    "Function selector wheel gasket",
+    "Function selector wheel grip core"
+  ],
+  "topology": {},
+  "vertices": 6872,
+  "faces": 5742,
+  "triangles": 13548,
+  "zeroArea": 0,
+  "belowQuality": 1052,
+  "area": 0.12701213397616068,
+  "printed": 33,
+  "materials": 15,
+  "retained": [
+    "Continuous impact bumper",
+    "Rear impact bumper",
+    "Drawn instrument shell",
+    "Raised face perimeter",
+    "LCD well backing seat",
+    "LCD bezel and recessed window",
+    "LCD smoked glass insert",
+    "Range key recess",
+    "Range key key housing",
+    "Range key key highlight",
+    "Hold key recess",
+    "Hold key key housing",
+    "Hold key key highlight",
+    "Function selector wheel gasket",
+    "Function selector wheel returned bezel",
+    "Function selector wheel grip core",
+    "Function selector wheel reeded grip",
+    "Function selector wheel cap",
+    "Function selector wheel accent line",
+    "Terminal 1 returned socket rim",
+    "Terminal 1 elastomer seal",
+    "Terminal 1 deep bore floor",
+    "Terminal 1 recessed contact",
+    "Terminal 2 returned socket rim",
+    "Terminal 2 elastomer seal",
+    "Terminal 2 deep bore floor",
+    "Terminal 2 recessed contact",
+    "Terminal 3 returned socket rim",
+    "Terminal 3 elastomer seal",
+    "Terminal 3 deep bore floor",
+    "Terminal 3 recessed contact",
+    "Terminal 4 returned socket rim",
+    "Terminal 4 elastomer seal",
+    "Terminal 4 deep bore floor",
+    "Terminal 4 recessed contact",
+    "Rear battery door reveal",
+    "Replaceable battery cover",
+    "Battery door solid panel",
+    "Rear captive service screw",
+    "Rear captive service screw.001",
+    "Rear captive service screw.002",
+    "Rear captive service screw.003",
+    "Tilt stand hinge barrel",
+    "Kickstand leg",
+    "Kickstand leg.001",
+    "Kickstand heel"
+  ]
+}
