@@ -4,6 +4,8 @@ Read this file first if someone points you at this kit. The person using it only
 
 ## 1. Check the tools
 
+For the extracted agent ZIP or a fresh checkout, run `python install.py` once. Use `.venv/Scripts/python.exe` on Windows or `.venv/bin/python` elsewhere for the commands below. The four skills are in `.agents/skills`.
+
 Use a local checkout of `main` and start in its root. Use [the setup guide](GUIDE.md#install) to check Blender, Python, Node.js and the browser. Run `python kit.py doctor`. Use the project environment. Blender runs in the background. Blender MCP is optional.
 
 You need web access for real references, a way to run local commands and a way to inspect rendered images. If the host cannot do one of those things, tell the user which check is missing. Never claim a photo was inspected if only its description loaded.

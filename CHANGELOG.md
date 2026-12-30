@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Added a [live 3D gallery](https://amirmdev.github.io/Blender-Game-Asset-Kit/), a compact agent download and a project-local installer.
+
 - Added a [26-second demo](docs/media/demo.mp4) of the prop workflow and a [social preview](docs/media/social.jpg).
 
 - Licensed the kit under MIT and reserved rights to the included artwork. Public credit is optional. All seven exercises verify both `LICENSE` and `NOTICE.md`.

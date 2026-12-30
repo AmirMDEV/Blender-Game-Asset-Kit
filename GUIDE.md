@@ -47,6 +47,12 @@ Build a detailed Blender prop, inspect it in a fixed studio, then measure what s
 
 ## Install
 
+**Quick install** · [Download the agent ZIP](https://amirmdev.github.io/Blender-Game-Asset-Kit/Blender-Game-Asset-Kit.zip), extract it and open the folder containing `START.md`. Install Blender, Python and Node.js first. Put Blender on PATH or set `BLENDER_EXE` to its executable.
+
+Double-click **Install.cmd** on Windows or run `python install.py`. The installer creates a local Python environment, installs the locked Node packages and downloads Chromium if needed. It checks the four project skills and runs the tool diagnostic. When it says **Ready**, open this folder in your agent and ask it to read [START.md](START.md). For subsequent commands use the virtual environment below.
+
+The compact ZIP includes the production tools and references. Use the [online gallery](https://amirmdev.github.io/Blender-Game-Asset-Kit/) for the visual benchmarks. Use a full checkout for gallery tests or offline browsing.
+
 The tested host is Windows x64. Start in the extracted repository root. Allow several GB for tools, temporary bakes and revisions. The build runs without a personal skills directory, hosted AI service, API key, Blender MCP or an open Blender window. An agent that can run local commands and inspect PNGs is sufficient. Blender MCP is optional for live inspection.
 
 | Dependency | Tested setup |
