@@ -1,0 +1,112 @@
+{
+  "asset": "Relay04",
+  "units": "metres",
+  "authoring": {
+    "up": "+Z",
+    "front": "-Y",
+    "pivot": "floor centre"
+  },
+  "glTF": {
+    "up": "+Y",
+    "front": "+Z",
+    "pivot": "floor centre",
+    "alphaMode": "OPAQUE",
+    "normalMap": "tangent space, +Y, use supplied tangent and handedness",
+    "textures": {
+      "Base": "sRGB",
+      "Normal": "linear",
+      "ORM": "linear, R occlusion G roughness B metallic",
+      "Emission": "sRGB"
+    }
+  },
+  "levels": [
+    {
+      "file": "Game/Relay04_LOD0.glb",
+      "KTX2": "Compressed/LOD0/Relay04_LOD0.ktx2.glb",
+      "detail": "close inspection",
+      "triangles": 7408,
+      "baseTexelsPerMetre": 2418
+    },
+    {
+      "file": "Game/Relay04_LOD1.glb",
+      "KTX2": "Compressed/LOD1/Relay04_LOD1.ktx2.glb",
+      "detail": "general and phone",
+      "triangles": 3436,
+      "baseTexelsPerMetre": 636
+    },
+    {
+      "file": "Game/Relay04_LOD2.glb",
+      "KTX2": "Compressed/LOD2/Relay04_LOD2.ktx2.glb",
+      "detail": "distant instances",
+      "triangles": 1864,
+      "baseTexelsPerMetre": 324.75
+    }
+  ],
+  "suggestedSwitches": {
+    "basis": "projected height in physical pixels, starting values inferred from image regression. Tune in target scenes.",
+    "nearAbove": 340,
+    "farBelow": 150,
+    "hysteresis": 0.12,
+    "instances": "Group instances by level. Draw one LOD only."
+  },
+  "collision": {
+    "type": "compound boxes",
+    "coordinates": "Blender XYZ metres",
+    "role": "Static approximation retaining hand opening, not calibrated for physics",
+    "boxes": [
+      {
+        "centre": [
+          0,
+          0,
+          0.1124
+        ],
+        "size": [
+          0.357,
+          0.213,
+          0.2248
+        ]
+      },
+      {
+        "centre": [
+          -0.121,
+          0,
+          0.259
+        ],
+        "size": [
+          0.034,
+          0.044,
+          0.077
+        ]
+      },
+      {
+        "centre": [
+          0.121,
+          0,
+          0.259
+        ],
+        "size": [
+          0.034,
+          0.044,
+          0.077
+        ]
+      },
+      {
+        "centre": [
+          0,
+          0,
+          0.307
+        ],
+        "size": [
+          0.223,
+          0.043,
+          0.037
+        ]
+      }
+    ]
+  },
+  "notes": [
+    "Use a separate collision layer. GLBs contain render meshes only.",
+    "Use already compressed variants when supported and verify native payload on each target.",
+    "Keep a separate close-up binding for a dynamic display. This asset has a fixed screen state."
+  ]
+}

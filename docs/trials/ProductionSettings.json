@@ -1,0 +1,15 @@
+{
+  "pressure": "frequent",
+  "wipe": "left",
+  "transfer": "outboard",
+  "preset": "3670e53e6e7195481dc09c03dc3b9e4f1f6c6aa80e3e62e51368bfa386dec87f",
+  "driver": "0d35cc6b616d4a780af7300d2b8e945014c6c4eb3fa74004e52a348a65556c81",
+  "evaluator": "33e7805b58285934351a43bb88e4ada9830f1c50de69884fa79ce81a1c2d2570",
+  "targets": {
+    "Hero": "47aa468a2ec2834bae6c0a9c7d5a3698de19b3a848213a693629eaafa8c44bf8",
+    "Controls": "af026e7e87db4f59bcf6883054dc320cf11cd1f72771cc6361eab33fc4ce15dd",
+    "Handle": "90dfa0f9fd046522fc965fcc057d642e1ce9f3508757bcd70869034af07d7a7e",
+    "Grazing": "1e9d20e8055ad2f709903922624e04ec6c16ba8a5f59ff95ed3c2e63b38602b4",
+    "Side": "19b0abd665db83c9e663c1821d3c7038878af920a4c522433e66c2d477367a9e"
+  }
+}

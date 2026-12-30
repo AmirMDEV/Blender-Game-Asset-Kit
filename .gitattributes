@@ -1,0 +1,7 @@
+* text=auto eol=lf
+# Stage receipts cover the exact bytes of the generator and recipe.
+*.py -text diff=python whitespace=cr-at-eol
+*.png binary
+*.jpg binary
+*.glb binary
+*.blend binary

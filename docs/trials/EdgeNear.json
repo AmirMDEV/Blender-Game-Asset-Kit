@@ -1,0 +1,34 @@
+{
+  "count": 40,
+  "minActiveProps": 40,
+  "sha256": "2af4a9eda8fb133052232eebed63b1fd651dc60b3ae53c99da4bdf633982efde",
+  "profile": "desktop",
+  "measuredSeconds": 30.016300000000005,
+  "resolution": [
+    1280,
+    720
+  ],
+  "summary": {
+    "p50_ms": 17.5,
+    "p95_ms": 18.1,
+    "p99_ms": 18.4,
+    "mean_fps": 57.04,
+    "worst_ms": 18.8,
+    "over_1_5_periods": 0,
+    "samples": 1712
+  },
+  "gpu_ms_stats": {
+    "p50_ms": 3.224,
+    "p95_ms": 7.941,
+    "p99_ms": 8.615,
+    "worst_ms": 13.036,
+    "samples": 1712
+  },
+  "browser": "msedge.exe",
+  "version": "159.0.4402.78",
+  "gpu": {
+    "vendor": "Google Inc. (NVIDIA)",
+    "renderer": "ANGLE (NVIDIA, NVIDIA GeForce RTX 3070 Laptop GPU (0x000024DD) Direct3D11 vs_5_0 ps_5_0, D3D11)",
+    "version": "WebGL 2.0 (OpenGL ES 3.0 Chromium)"
+  }
+}

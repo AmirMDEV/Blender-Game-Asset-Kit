@@ -1,0 +1,453 @@
+{
+  "schema_version": 1,
+  "comparison_size": [
+    960,
+    768
+  ],
+  "thresholds": {
+    "mean": 95,
+    "view": 93,
+    "region": 87
+  },
+  "mean_score": 97.5663,
+  "min_view_score": 95.8209,
+  "min_region_score": 65.5565,
+  "similarity_pass": false,
+  "identical_views": [],
+  "allow_identical": false,
+  "passed": false,
+  "views": {
+    "Hero": {
+      "crop": [
+        132,
+        67,
+        826,
+        732
+      ],
+      "ssim": 0.987167,
+      "rgb_mae": 1.279275,
+      "score": 98.0381,
+      "passed": true,
+      "reference": {
+        "size": [
+          1700,
+          1360
+        ],
+        "sha256": "eb7509ac8892acca74c1fdbf63c08a50c46013729d3bba068fc36a01a6673367"
+      },
+      "candidate": {
+        "size": [
+          1700,
+          1360
+        ],
+        "sha256": "9e4a13114223c46f118adbb964693248d445845f9517dadf2f306292b11d8975"
+      },
+      "regions": {
+        "Handle": {
+          "crop": [
+            249,
+            68,
+            732,
+            269
+          ],
+          "ssim": 0.964365,
+          "rgb_mae": 2.530457,
+          "score": 95.3505,
+          "passed": true
+        },
+        "Lid and seam": {
+          "crop": [
+            141,
+            245,
+            807,
+            403
+          ],
+          "ssim": 0.992088,
+          "rgb_mae": 1.371118,
+          "score": 98.3354,
+          "passed": true
+        },
+        "Front panel": {
+          "crop": [
+            161,
+            345,
+            652,
+            653
+          ],
+          "ssim": 0.991531,
+          "rgb_mae": 1.212844,
+          "score": 98.4173,
+          "passed": true
+        },
+        "Right side": {
+          "crop": [
+            657,
+            353,
+            814,
+            637
+          ],
+          "ssim": 0.992268,
+          "rgb_mae": 0.919687,
+          "score": 98.7016,
+          "passed": true
+        },
+        "Lower guard": {
+          "crop": [
+            468,
+            657,
+            675,
+            712
+          ],
+          "ssim": 0.992013,
+          "rgb_mae": 1.121095,
+          "score": 98.5251,
+          "passed": true
+        }
+      },
+      "byte_identical": false,
+      "pixel_identical": false
+    },
+    "Handle": {
+      "crop": [
+        146,
+        137,
+        874,
+        706
+      ],
+      "ssim": 0.96837,
+      "rgb_mae": 2.312809,
+      "score": 95.8209,
+      "passed": false,
+      "reference": {
+        "size": [
+          1700,
+          1360
+        ],
+        "sha256": "f9199325c96307585d1eec6bad1349bb2fb72420cecb85ae56009250fc531eb6"
+      },
+      "candidate": {
+        "size": [
+          1700,
+          1360
+        ],
+        "sha256": "a446b9469dc13041314161c559b207b5e7443f54a9f960b5bf7c52379c8e84b5"
+      },
+      "regions": {
+        "Grip ribs": {
+          "crop": [
+            359,
+            223,
+            551,
+            304
+          ],
+          "ssim": 0.988848,
+          "rgb_mae": 1.682399,
+          "score": 97.8492,
+          "passed": true
+        },
+        "Left hinge": {
+          "crop": [
+            202,
+            226,
+            348,
+            349
+          ],
+          "ssim": 0.961873,
+          "rgb_mae": 3.682556,
+          "score": 94.2635,
+          "passed": true
+        },
+        "Brushed yoke": {
+          "crop": [
+            682,
+            354,
+            778,
+            497
+          ],
+          "ssim": 0.689886,
+          "rgb_mae": 14.316701,
+          "score": 65.5565,
+          "passed": false
+        },
+        "Right mounting": {
+          "crop": [
+            622,
+            501,
+            831,
+            640
+          ],
+          "ssim": 0.954929,
+          "rgb_mae": 4.249102,
+          "score": 93.3001,
+          "passed": true
+        },
+        "Charge pad": {
+          "crop": [
+            410,
+            430,
+            547,
+            507
+          ],
+          "ssim": 0.996405,
+          "rgb_mae": 0.551363,
+          "score": 99.2996,
+          "passed": true
+        },
+        "Deck wear": {
+          "crop": [
+            226,
+            427,
+            344,
+            494
+          ],
+          "ssim": 0.983741,
+          "rgb_mae": 1.330382,
+          "score": 97.7412,
+          "passed": true
+        }
+      },
+      "byte_identical": false,
+      "pixel_identical": false
+    },
+    "Controls": {
+      "crop": [
+        34,
+        51,
+        960,
+        693
+      ],
+      "ssim": 0.989162,
+      "rgb_mae": 1.173531,
+      "score": 98.2703,
+      "passed": true,
+      "reference": {
+        "size": [
+          1700,
+          1360
+        ],
+        "sha256": "9d2704f4a221820edb4548ae7db8584aa45e0c047b7d1185b3d96624644c576d"
+      },
+      "candidate": {
+        "size": [
+          1700,
+          1360
+        ],
+        "sha256": "b8af640dfc82c6644d7ba85f60a3e4262e0be31ad4bea2042dc8fd7c66e1ca65"
+      },
+      "regions": {
+        "Nameplate": {
+          "crop": [
+            319,
+            68,
+            658,
+            127
+          ],
+          "ssim": 0.984472,
+          "rgb_mae": 1.510241,
+          "score": 97.6555,
+          "passed": true
+        },
+        "Power key": {
+          "crop": [
+            130,
+            205,
+            221,
+            314
+          ],
+          "ssim": 0.994459,
+          "rgb_mae": 1.483281,
+          "score": 98.4256,
+          "passed": true
+        },
+        "Display": {
+          "crop": [
+            242,
+            190,
+            656,
+            335
+          ],
+          "ssim": 0.988854,
+          "rgb_mae": 1.315387,
+          "score": 98.1364,
+          "passed": true
+        },
+        "Lamp": {
+          "crop": [
+            683,
+            215,
+            865,
+            303
+          ],
+          "ssim": 0.990716,
+          "rgb_mae": 1.471216,
+          "score": 98.1543,
+          "passed": true
+        },
+        "DC socket": {
+          "crop": [
+            131,
+            388,
+            239,
+            511
+          ],
+          "ssim": 0.991969,
+          "rgb_mae": 0.991142,
+          "score": 98.6233,
+          "passed": true
+        },
+        "USB ports": {
+          "crop": [
+            262,
+            386,
+            456,
+            534
+          ],
+          "ssim": 0.992809,
+          "rgb_mae": 1.162383,
+          "score": 98.5526,
+          "passed": true
+        },
+        "C1 scratches": {
+          "crop": [
+            278,
+            406,
+            335,
+            437
+          ],
+          "ssim": 0.988469,
+          "rgb_mae": 1.963592,
+          "score": 97.6011,
+          "passed": true
+        },
+        "AC outlets": {
+          "crop": [
+            484,
+            391,
+            873,
+            567
+          ],
+          "ssim": 0.985349,
+          "rgb_mae": 1.245569,
+          "score": 97.9281,
+          "passed": true
+        },
+        "Foot wear": {
+          "crop": [
+            707,
+            642,
+            856,
+            672
+          ],
+          "ssim": 0.990491,
+          "rgb_mae": 1.337882,
+          "score": 98.2416,
+          "passed": true
+        }
+      },
+      "byte_identical": false,
+      "pixel_identical": false
+    },
+    "Grazing": {
+      "crop": [
+        170,
+        71,
+        817,
+        737
+      ],
+      "ssim": 0.987679,
+      "rgb_mae": 1.203205,
+      "score": 98.1359,
+      "passed": true,
+      "reference": {
+        "size": [
+          1700,
+          1360
+        ],
+        "sha256": "1eb77139cf7094e374a5c2fa67bf6aec106df43cdcb86681697d410c3dfb975e"
+      },
+      "candidate": {
+        "size": [
+          1700,
+          1360
+        ],
+        "sha256": "81f7ed7d44022d43897e2dc346746c46270ab8ab4d86c208bcbafa028713326f"
+      },
+      "regions": {
+        "Yoke highlight": {
+          "crop": [
+            549,
+            108,
+            682,
+            275
+          ],
+          "ssim": 0.907593,
+          "rgb_mae": 5.476296,
+          "score": 88.7911,
+          "passed": true
+        },
+        "Deck grooves": {
+          "crop": [
+            324,
+            231,
+            572,
+            309
+          ],
+          "ssim": 0.988778,
+          "rgb_mae": 1.916443,
+          "score": 97.6611,
+          "passed": true
+        },
+        "Corner cap": {
+          "crop": [
+            513,
+            355,
+            628,
+            431
+          ],
+          "ssim": 0.992314,
+          "rgb_mae": 1.059268,
+          "score": 98.596,
+          "passed": true
+        },
+        "Vent slots": {
+          "crop": [
+            620,
+            400,
+            785,
+            536
+          ],
+          "ssim": 0.991435,
+          "rgb_mae": 1.280229,
+          "score": 98.3574,
+          "passed": true
+        },
+        "Side inputs": {
+          "crop": [
+            619,
+            552,
+            778,
+            644
+          ],
+          "ssim": 0.991598,
+          "rgb_mae": 1.110678,
+          "score": 98.5021,
+          "passed": true
+        },
+        "Foot ribs": {
+          "crop": [
+            513,
+            660,
+            624,
+            714
+          ],
+          "ssim": 0.986786,
+          "rgb_mae": 1.441163,
+          "score": 97.883,
+          "passed": true
+        }
+      },
+      "byte_identical": false,
+      "pixel_identical": false
+    }
+  }
+}

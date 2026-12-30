@@ -1,0 +1,68 @@
+{
+  "blend": "Relay04_Game.blend",
+  "coplanarToleranceM": 0.00005,
+  "limits": {
+    "materials": 1,
+    "primitives": 1,
+    "edge": 4096,
+    "mipBytesRGBA8": 157000000,
+    "sizeBytes": 18000000
+  },
+  "lods": [
+    {
+      "name": "Relay04_LOD0",
+      "triangles": 14000,
+      "vertices": 18000,
+      "sizeXYZm": [
+        0.36247,
+        0.22095947,
+        0.3265
+      ],
+      "boundsCentreXYZm": [
+        0.000035,
+        -0.00133027,
+        0.16325
+      ]
+    },
+    {
+      "name": "Relay04_LOD1",
+      "triangles": 5000,
+      "vertices": 7800,
+      "sizeXYZm": [
+        0.36247,
+        0.22076412,
+        0.3266
+      ],
+      "boundsCentreXYZm": [
+        0.000035,
+        -0.00142794,
+        0.1633
+      ],
+      "limits": {
+        "edge": 1024,
+        "mipBytesRGBA8": 23000000,
+        "sizeBytes": 3200000
+      }
+    },
+    {
+      "name": "Relay04_LOD2",
+      "triangles": 2500,
+      "vertices": 3900,
+      "sizeXYZm": [
+        0.3624,
+        0.21871994,
+        0.3266
+      ],
+      "boundsCentreXYZm": [
+        0,
+        -0.00065004,
+        0.1633
+      ],
+      "limits": {
+        "edge": 512,
+        "mipBytesRGBA8": 5600000,
+        "sizeBytes": 1200000
+      }
+    }
+  ]
+}

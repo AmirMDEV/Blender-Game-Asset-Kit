@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Relay 04.2 · Build review</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#121619;color:#f4f3ed;font:16px/1.5 system-ui,sans-serif}
+main{width:min(1600px,94%);margin:2.4rem auto}header,nav,footer{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+h1{font-size:clamp(24px,3vw,40px);font-weight:560;line-height:1.15;letter-spacing:-.035em;margin:.3rem 0 .6rem}
+small,figcaption{font:600 12px/1.55 ui-monospace,monospace;letter-spacing:.09em;text-transform:uppercase}
+small{color:#ff9967}small:before{content:"///";padding-right:.7em;letter-spacing:-.2em}
+p{margin:0;color:#c0c8ca;max-width:72ch}nav{gap:.3rem;background:#23292d;padding:.32rem;border-radius:.55rem}
+button{font:inherit;font-size:14px;color:#dae2e4;cursor:pointer;background:none;border:0;border-radius:.35rem;padding:.58rem .9rem}
+button[aria-pressed=true]{background:#fa9a61;color:#1d1a17;font-weight:600}button:hover{box-shadow:inset 0 0 0 1px #fbab82}
+section{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1rem;margin:2rem 0 1.4rem}
+figure{margin:0;min-width:0}figcaption{display:flex;align-items:center;justify-content:space-between;padding:.65rem 0;color:#d4dcdd;border-top:1px solid #465053}
+span{color:#ff9b65}article{overflow:hidden;background:#191e22;border-radius:.35rem}img{width:100%;display:block;aspect-ratio:5/4;object-fit:contain;transform-origin:var(--x,50%) var(--y,50%);transform:scale(var(--s,1))}
+label{display:flex;gap:.75rem;align-items:center}input{accent-color:#ff9557}output{font:14px monospace;min-width:4ch}
+@media(max-width:800px){main{margin:1.2rem auto}section{grid-template-columns:1fr;margin:1.2rem 0;gap:.8rem}nav{width:100%;gap:.1rem}button{padding:.7rem .4rem;flex:1}}
+</style></head>
+<body><main>
+<header><div><small>Relay 04.2 &nbsp; / &nbsp; Field</small><h1>Production review</h1></div>
+<nav aria-label="Comparison"><button aria-pressed="true">Side</button><button>Hero</button><button>Grip</button><button>First build</button><button>Metal</button><button>Corner</button><button>Game vents</button></nav></header>
+<section>
+<figure><figcaption><b>Original</b><span>A</span></figcaption><article><img src="trials/OriginalSide.png" alt="Original Relay side"></article></figure>
+<figure><figcaption><b>Sol · Compact</b><span>B</span></figcaption><article><img src="trials/FinalSide.png" alt="Revised Relay side"></article></figure>
+</section>
+<footer><p aria-live="polite"></p><label>Zoom <input type="range" min="1" max="4" value="1" step=".25"><output>1×</output></label></footer>
+</main>
+<script>
+const modes=[
+ ['Original','trials/OriginalSide.png','trials/FinalSide.png','Two fan openings now follow the rotors. Trace the gap around the plate and count the four accessible screws.'],
+ ['Original','trials/OriginalHero.png','trials/ProductionHero.png','Check the corner returns, orange joint and grip mounts. The narrower guards expose more of the case. The front controls retain their layout.'],
+ ['Sol · First fit trial','trials/FitGrip.png','trials/FinalGrip.png','The earlier sleeve stayed too full near its ends. The calibrated profile restores the taper and puts the finger grooves back in phase.'],
+ ['Sol · Independent','trials/Independent.png','trials/ProductionHero.png','Compare the brushed bridge, screw seats, print alignment and the lower edge. The independent build had a brighter shell and a wider dirt band.'],
+ ['Earlier metal','trials/FinalGrip.png','trials/ProductionGrip.png','Follow the brushed lines around the right bend. The new finish combines fine tool lines with a broader satin reflection.'],
+ ['First near mesh','trials/OldGameHero.png','trials/NewGameHero.png','Look just below the mains inlet at the transition between the bumper and the foot. Both images are actual GLB reimports.'],
+ ['Baked slots','trials/OldGameSide.png','trials/NewGameSide.png','The old near mesh painted the slots onto a flat face. The revised cover has 36 cutouts across the two ends.']
+];
+const section=document.querySelector('section'),images=[...document.images],buttons=[...document.querySelectorAll('button')],zoom=document.querySelector('input');
+function scale(){section.style.setProperty('--s',zoom.value);document.querySelector('output').textContent=zoom.value+'×'}
+function select(i){
+ const [label,a,b,note]=modes[i];
+ buttons.forEach((btn,j)=>btn.setAttribute('aria-pressed',i===j));
+ document.querySelector('b').textContent=label;
+ document.querySelectorAll('b')[1].textContent=i>=5?'Revised near mesh':i===4?'Revised metal':'Sol · Compact';
+ document.querySelector('p').textContent=note;
+ images.forEach((im,j)=>{im.src=[a,b][j];im.alt=(j?'Sol compact':label)+' · '+buttons[i].textContent});
+ section.removeAttribute('style');zoom.value=1;
+ if(i===5){zoom.value=2.5;section.style.setProperty('--x','88%');section.style.setProperty('--y','95%')}
+ if(i===6){zoom.value=2.25;section.style.setProperty('--x','50%');section.style.setProperty('--y','56%')}
+ scale();
+}
+buttons.forEach((btn,i)=>btn.onclick=()=>select(i));
+zoom.oninput=scale;
+for(const frame of document.querySelectorAll('article')){
+ function focus(e){const r=frame.getBoundingClientRect();section.style.setProperty('--x',100*(e.clientX-r.left)/r.width+'%');section.style.setProperty('--y',100*(e.clientY-r.top)/r.height+'%')}
+ frame.onpointermove=focus;frame.onpointerdown=focus;
+}
+select(location.hash==='#corner'?5:location.hash==='#metal'?4:location.hash==='#vents'?6:0);
+</script>
+</body></html>

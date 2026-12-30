@@ -1,0 +1,111 @@
+{
+  "passed": false,
+  "banks": [
+    {
+      "side": "L",
+      "bankMM": -27.5,
+      "count": 0,
+      "minMM": -0.0,
+      "maxMM": 0.0,
+      "lands": 8
+    },
+    {
+      "side": "L",
+      "bankMM": 27.5,
+      "count": 0,
+      "minMM": -0.0,
+      "maxMM": 0.0,
+      "lands": 8
+    },
+    {
+      "side": "R",
+      "bankMM": -27.5,
+      "count": 0,
+      "minMM": -0.0,
+      "maxMM": 0.0,
+      "lands": 8
+    },
+    {
+      "side": "R",
+      "bankMM": 27.5,
+      "count": 0,
+      "minMM": -0.0,
+      "maxMM": 0.0,
+      "lands": 8
+    }
+  ],
+  "levels": [
+    {
+      "level": 0,
+      "triangles": 7408,
+      "vertices": 7816,
+      "primitives": 1,
+      "materials": 1,
+      "sizeBytes": 12197488,
+      "edge": 4096,
+      "mipBytesRGBA8": 156587344,
+      "sha256": "952813e2b918036f62af56000f5673a68551da408c952bd73d8609ace3358f8e",
+      "densityPxPerMetre": [
+        2525.661964,
+        2526.2900057
+      ],
+      "overlaps": 0,
+      "hardWithoutSeam": 0,
+      "thin": 364,
+      "noSample": 8,
+      "tangentErrors": 0,
+      "review": [
+        "noTexelCentre",
+        "poorTriangles"
+      ]
+    },
+    {
+      "level": 1,
+      "triangles": 3436,
+      "vertices": 3822,
+      "primitives": 1,
+      "materials": 1,
+      "sizeBytes": 2338648,
+      "edge": 1024,
+      "mipBytesRGBA8": 22369616,
+      "sha256": "67992fd8c2251525509abfd01f1f629b761519fa52a05807a613e44b0f291c7f",
+      "densityPxPerMetre": [
+        665.475105,
+        665.5280116
+      ],
+      "overlaps": 0,
+      "hardWithoutSeam": 0,
+      "thin": 168,
+      "noSample": 15,
+      "tangentErrors": 0,
+      "review": [
+        "noTexelCentre",
+        "poorTriangles"
+      ]
+    },
+    {
+      "level": 2,
+      "triangles": 1864,
+      "vertices": 2256,
+      "primitives": 1,
+      "materials": 1,
+      "sizeBytes": 727280,
+      "edge": 512,
+      "mipBytesRGBA8": 5592400,
+      "sha256": "d3800d010c4eb7696e9e1bdf5660bc9525ff75d93244e608bfbc029d14f69e50",
+      "densityPxPerMetre": [
+        343.4912825,
+        343.5121107
+      ],
+      "overlaps": 0,
+      "hardWithoutSeam": 0,
+      "thin": 152,
+      "noSample": 46,
+      "tangentErrors": 0,
+      "review": [
+        "noTexelCentre",
+        "poorTriangles"
+      ]
+    }
+  ]
+}

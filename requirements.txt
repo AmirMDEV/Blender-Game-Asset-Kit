@@ -1,0 +1,14 @@
+# Reference environment. Use a dedicated virtual environment with Python 3.14.
+numpy==2.5.5
+scipy==1.18.1
+numba==0.68.1
+pillow==13.0.0
+opencv-python==4.13.0.92
+shapely==2.1.2
+rectpack==0.2.2
+embreex==4.4.0.post1
+playwright==1.66.0
+greenlet==3.5.6
+llvmlite==0.50.0
+pyee==13.0.1
+typing_extensions==4.16.0

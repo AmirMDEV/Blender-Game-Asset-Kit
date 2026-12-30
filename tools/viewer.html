@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Relay 04.2 · Field finish</title>
+<style>
+* {box-sizing:border-box}
+body{margin:0;display:grid;grid-template-rows:auto 1fr auto;height:100vh;height:100dvh;color:#f2f2f2;background:#161616;font:15px/1.4 system-ui,sans-serif}
+header,footer{display:flex;align-items:center;justify-content:space-between;gap:12px 22px;padding:16px clamp(16px,3vw,48px);flex-wrap:wrap}
+h1{font-size:20px;letter-spacing:-.6px;margin:0;font-weight:590}
+strong{font-weight:560}
+small,output,span{color:#c2c2c2;font-size:13px;font-variant-numeric:tabular-nums}
+nav{display:flex;gap:6px;flex-wrap:wrap}
+button{display:inline-flex;align-items:center;justify-content:center;font:inherit;cursor:pointer;padding:0 15px;min-height:44px;background:#242424;color:#eee;border:1px solid #505050;border-radius:7px}
+button[aria-pressed=true]{background:#eee;color:#181818}
+button:hover{border-color:#fff}
+button:focus-visible,canvas:focus-visible{outline:2px solid #eee;outline-offset:-3px}
+main{position:relative;min-height:0;overflow:hidden;background:#373737}
+canvas{display:block;width:100%;height:100%;touch-action:none;outline:none}
+p{position:absolute;inset:0;display:grid;place-items:center;pointer-events:none}
+p:empty{display:none}
+@media(max-width:640px){header,footer{padding:12px 14px;gap:8px}nav{gap:4px}button{padding:0 11px;font-size:14px}small{display:none}footer nav{width:100%}footer button{flex:1}h1{font-size:18px}output{font-size:12px}}
+@media(max-height:500px){header,footer{padding:5px 14px}header small{display:none}h1{font-size:17px}}
+</style>
+<header><div><h1>Relay 04.2 · Field</h1><small>Drag to orbit · Scroll or pinch to zoom</small></div>
+<nav aria-label="Camera"><button id="spin" aria-pressed="false">Rotate</button><button id="reset">Reset view</button></nav></header>
+<main><canvas tabindex="0" aria-label="3D battery. Drag to rotate or use the arrow keys."></canvas><p role="status">Preparing model…</p></main>
+<footer><nav aria-label="Level of detail"><button data-level="0" aria-pressed="true">Near</button><button data-level="1" aria-pressed="false">Medium</button><button data-level="2" aria-pressed="false">Far</button></nav><output aria-live="off">Loading</output></footer>
+<script>/*ENGINE*/</script>
+<script>/*LOADER*/</script>
+<script>
+"use strict";
+const encoded=/*DATA*/null;
+const B=BABYLON, canvas=document.querySelector('canvas'), note=document.querySelector('p'),
+ statusLine=document.querySelector('output'), spin=document.querySelector('#spin');
+const buttons=Array.from(document.querySelectorAll('[data-level]'));
+const bytes=data=>Uint8Array.from(atob(data),ch=>ch.charCodeAt(0));
+const blob=(key,type)=>URL.createObjectURL(new Blob([bytes(encoded[key])],{type}));
+async function start(){
+ const engine=new B.Engine(canvas,true,{stencil:true});
+ const scene=new B.Scene(engine);
+ scene.useRightHandedSystem=true;
+ const V=B.Vector3;
+ const camera=new B.ArcRotateCamera("Camera",1.06,1.245,1,new V(0,.154,0),scene);
+ camera.minZ=.008;camera.maxZ=55;
+ camera.lowerBetaLimit=.04;camera.upperBetaLimit=1.565;camera.lowerRadiusLimit=.32;camera.upperRadiusLimit=3.3;
+ camera.wheelDeltaPercentage=.012;camera.pinchDeltaPercentage=.006;camera.panningSensibility=0;
+ camera.attachControl(canvas,true);
+ const pose=()=>{camera.alpha=1.06;camera.beta=1.245;
+  camera.radius=.44*.36+Math.max(.44,.52*canvas.clientHeight/canvas.clientWidth)*.5/Math.tan(.545/2);
+  camera.target=new V(0,.154,0)};
+ camera.fov=.545;
+ function size(){engine.setHardwareScalingLevel(1/Math.min(devicePixelRatio,1.5));engine.resize();pose()}
+ new ResizeObserver(size).observe(canvas.parentElement);size();
+ const hdr=blob('env','application/octet-stream');
+ await new Promise((ok,fail)=>{scene.environmentTexture=new B.HDRCubeTexture(hdr,scene,64,false,true,false,true,ok,fail)});
+ URL.revokeObjectURL(hdr);
+ scene.environmentIntensity=.52;
+ scene.clearColor=new B.Color4(.155,.16,.17,1);
+ const sun=new B.DirectionalLight('Softbox',new V(.7,-1,-.94),scene);sun.intensity=1.62;
+ const rim=new B.DirectionalLight('Rim',new V(-.7,-.46,.5),scene);rim.intensity=.65;
+ const ground=B.MeshBuilder.CreateGround('Surface',{width:80,height:80},scene);
+ ground.material=new B.PBRMaterial('Graphite',scene);
+ ground.material.albedoColor=new B.Color3(.048,.05,.053);ground.material.roughness=.78;ground.material.metallic=0;
+ ground.receiveShadows=true;
+ const shadow=new B.ShadowGenerator(1024,sun);
+ shadow.useBlurExponentialShadowMap=true;shadow.useKernelBlur=true;shadow.blurKernel=28;shadow.bias=.0004;
+ let active=null,loading=false,turn=false,summary='';
+ async function load(level){
+  if(loading)return;
+  loading=true;const url=blob(level,'model/gltf-binary');
+  buttons.forEach(b=>b.disabled=true);
+  try{
+   const item=await B.SceneLoader.ImportMeshAsync("","",url,scene,null,".glb");
+   const m=item.meshes.find(o=>o.getTotalVertices()>0);
+   if(!m)throw Error("Empty import");
+   if(active){shadow.removeShadowCaster(active);active.parent.dispose(false,true)}
+   active=m;shadow.addShadowCaster(m);
+   // The light and object are fixed. Only the camera moves during inspection.
+   shadow.getShadowMap().refreshRate=1;
+   summary=(m.getTotalIndices()/3).toLocaleString('en-GB')+' triangles  ·  '+Math.round(encoded[level].length*.75/1000)+' KB';
+   buttons.forEach((b,i)=>b.setAttribute('aria-pressed',String(i===level)));
+   await scene.whenReadyAsync();
+   shadow.getShadowMap().refreshRate=0;
+   note.textContent='';statusLine.textContent=summary;
+  }finally{URL.revokeObjectURL(url);loading=false;buttons.forEach(b=>b.disabled=false)}
+ }
+ function rotate(on){turn=on;spin.setAttribute('aria-pressed',String(on));spin.textContent=on?'Pause':'Rotate'}
+ buttons.forEach((b,i)=>b.onclick=()=>load(i).catch(showError));
+ spin.onclick=()=>rotate(!turn);
+ document.querySelector('#reset').onclick=()=>{rotate(false);pose()};
+ canvas.addEventListener('pointerdown',()=>rotate(false));
+ let last=0;
+ engine.runRenderLoop(()=>{
+  if(turn)camera.alpha+=Math.min(.05,engine.getDeltaTime()/1000)*.35;
+  scene.render();
+  if(active&&performance.now()-last>750){last=performance.now();statusLine.textContent=summary+'  ·  '+Math.round(engine.getFps())+' FPS'}
+ });
+ await load(matchMedia('(max-width: 640px), (pointer: coarse)').matches?1:0)
+}
+function showError(e){note.textContent="Unable to load the model. Check WebGL 2 support.";console.error(e)}
+start().catch(showError)
+</script></html>

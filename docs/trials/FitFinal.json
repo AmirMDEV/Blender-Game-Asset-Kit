@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "measured": {
+    "clearBore-27.5": 1.0,
+    "openThroughAssembly-27.5": 0.05717,
+    "clearBore27.5": 1.0,
+    "openThroughAssembly27.5": 0.05717,
+    "visiblePlateHeads-1": 4.0,
+    "visiblePlateHeads1": 4.0,
+    "guardToPlateMM": 3.32011,
+    "guardToConsoleMM": 1.15399,
+    "runningGapMM": 1.34999,
+    "vaneToPanelMM": 3.82001,
+    "motorToVaneMM": 0.65001,
+    "bridgeBaseGapMM": 0.0,
+    "displaySupportCount": 1.0,
+    "shutterLandMM22": 0.2,
+    "shutterLandMM44": 0.2,
+    "shutterLandMM90": 0.2,
+    "shutterLandMM112": 0.2,
+    "switchRelief": 3.0,
+    "visibleShoeHeads": 4.0
+  },
+  "errors": [],
+  "scope": "Selected mechanical interfaces. Buried assembly joins are allowed. No thermal certification."
+}

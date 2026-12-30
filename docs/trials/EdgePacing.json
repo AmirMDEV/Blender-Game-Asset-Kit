@@ -1,0 +1,15 @@
+{
+  "scope": "Desktop requestAnimationFrame on an empty page, no WebGL scene",
+  "browser": "msedge.exe",
+  "version": "159.0.4402.78",
+  "measuredSeconds": 30.0083,
+  "summary": {
+    "p50_ms": 17.5,
+    "p95_ms": 18.1,
+    "p99_ms": 18.5,
+    "mean_fps": 56.95,
+    "worst_ms": 18.7,
+    "over_1_5_periods": 0,
+    "samples": 1709
+  }
+}

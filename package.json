@@ -1,0 +1,9 @@
+{
+  "name": "blender-game-assets",
+  "private": true,
+  "dependencies": {
+    "babylonjs": "9.40.0",
+    "babylonjs-loaders": "9.40.0",
+    "gltf-validator": "2.0.0-dev.3.10"
+  }
+}
