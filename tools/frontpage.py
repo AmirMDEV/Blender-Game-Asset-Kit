@@ -58,7 +58,7 @@ def page():
     stats=read('docs/inspect/index.js')
     optimized=read('docs/inspect/optimized.js')
     by_id={r['id']:r for r in rows}
-    hero=[by_id[k] for k in ('relay-field','sol-02','morrow')]
+    hero=[by_id[k] for k in ('relay-original','sol-02','morrow')]
     lines=['# Blender Game Asset Kit','',
            '[![Code license MIT](https://img.shields.io/badge/Code-MIT-555555)](LICENSE) [![Artwork rights reserved](https://img.shields.io/badge/Artwork-Rights_reserved-555555)](NOTICE.md) [![Blender 5.3](https://img.shields.io/badge/Blender-5.3-555555)](GUIDE.md#install) [![4 agent skills](https://img.shields.io/badge/Agent_skills-4-555555)](.agents/skills)','',
            f'**[Open the 3D gallery]({SITE})** · [Watch the 26s demo](docs/media/demo.mp4) · [Download the kit]({SITE}Blender-Game-Asset-Kit.zip)','',
@@ -70,7 +70,8 @@ def page():
            '## Examples','',
            '| '+' | '.join('**'+credit(r['roles']['Artist'])+'**' for r in hero)+' |',
            '|:---:|:---:|:---:|',
-           '| '+' | '.join(f"[![{r['title']} turnaround](docs/inspect/{r['id']}/spin.webp)](docs/inspect/{r['id']}/orbit.stl)" for r in hero)+' |','',
+           '| '+f'[![Astra · Relay 04.2 power station · Original finish](docs/gallery/relay-original/final.webp)]({SITE}#relay-original) | '+
+           ' | '.join(f"[![{r['title']} turnaround](docs/inspect/{r['id']}/spin.webp)](docs/inspect/{r['id']}/orbit.stl)" for r in hero[1:])+' |','',
            f'**[Models]({REPO}/releases/tag/models-1)** · **[Lighter meshes + maps]({REPO}/releases/tag/models-2)** · **[Kit + gallery]({REPO}/releases/tag/v1.10.0)** · [Releases]({REPO}/releases)','',
            '[**90% fewer QA input tokens**](docs/relief/README.md#token-check) · 66,345 → 6,606 across 63 reports. [Sol repeat build](docs/MEASUREMENTS.md) · 27,769 → 629 generated tokens.','',
            '[Agent guide](START.md) · [Checks](docs/INSPECTION.md) · [Benchmarks](docs/BENCHMARKS.md) · [Bake tests](docs/relief/README.md) · [Curved surfaces](docs/relief/curved.md)','',

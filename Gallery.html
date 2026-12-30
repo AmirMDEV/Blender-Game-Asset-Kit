@@ -239,6 +239,7 @@ for(const id of ['search','group','working'])by(id).addEventListener('input',dra
 selected=window.galleryData.find(a=>a.id===location.hash.slice(1));
 if(selected&&!selected.primary)by('working').checked=true;
 draw();
+if(selected?.id==='relay-original')displayMode('final');
 </script>
 </body>
 </html>

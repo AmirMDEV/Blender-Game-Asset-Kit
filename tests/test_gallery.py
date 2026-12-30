@@ -42,6 +42,8 @@ class Gallery(unittest.TestCase):
         families=re.findall(r'^## (Astra|Sol|Luna)$',md,re.M)
         self.assertEqual(families,['Astra','Sol','Luna'])
         self.assertIn('Read START.md',md)
+        self.assertEqual(records()[0]['id'], 'relay-original')
+        self.assertIn('docs/gallery/relay-original/final.webp', md.split('## Examples')[1].split('## Astra')[0])
         rows=records()
         for path in re.findall(r'\]\(([^)]+)\)',md):
             if not path.startswith(('https://','#')):

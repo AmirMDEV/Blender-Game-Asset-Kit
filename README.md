@@ -18,7 +18,7 @@ Read START.md. Find references, build, review and export a portable radio.
 
 | **GPT-6.3 Astra · xhigh** | **GPT-6.2 Sol · low** | **GPT-6 Luna · medium** |
 |:---:|:---:|:---:|
-| [![Relay 04.2 · Field finish turnaround](docs/inspect/relay-field/spin.webp)](docs/inspect/relay-field/orbit.stl) | [![Twin-lens reflex film camera turnaround](docs/inspect/sol-02/spin.webp)](docs/inspect/sol-02/orbit.stl) | [![Morrow No. 7 · Micrometer turnaround](docs/inspect/morrow/spin.webp)](docs/inspect/morrow/orbit.stl) |
+| [![Astra · Relay 04.2 power station · Original finish](docs/gallery/relay-original/final.webp)](https://amirmdev.github.io/Blender-Game-Asset-Kit/#relay-original) | [![Twin-lens reflex film camera turnaround](docs/inspect/sol-02/spin.webp)](docs/inspect/sol-02/orbit.stl) | [![Morrow No. 7 · Micrometer turnaround](docs/inspect/morrow/spin.webp)](docs/inspect/morrow/orbit.stl) |
 
 **[Models](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/releases/tag/models-1)** · **[Lighter meshes + maps](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/releases/tag/models-2)** · **[Kit + gallery](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/releases/tag/v1.10.0)** · [Releases](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/releases)
 
@@ -43,18 +43,6 @@ Wire pairs show the same triangles with the normal map off and on. Compare origi
 
 ## Astra
 
-### **GPT-6.3 Astra · xhigh** — Relay 04.2 · Field finish
-
-Critic · GPT-6.3 Astra · xhigh | Quality reference | [3D](docs/inspect/relay-field/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Relay-04%20Field/Master/Relay04_Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Relay-04%20Field) · [Blender wire](docs/gallery/relay-field/wire.webp)
-
-| Final | Grey | Wire · normal off | Wire · normal on |
-|:---:|:---:|:---:|:---:|
-| ![Final](docs/gallery/relay-field/final.webp) | ![Grey](docs/gallery/relay-field/grey.webp) | ![Game wireframe, normal map off](docs/inspect/relay-field/0-wire-off.webp) | ![Game wireframe, normal map on](docs/inspect/relay-field/0-wire-on.webp) |
-
-| UV | Normal | Metallic | Roughness |
-|:---:|:---:|:---:|:---:|
-| ![UV](docs/inspect/relay-field/0-uv.webp) | ![Normal](docs/inspect/relay-field/0-normal.webp) | ![Metallic](docs/inspect/relay-field/0-metallic.webp) | ![Roughness](docs/inspect/relay-field/0-roughness.webp) |
-
 ### **GPT-6.3 Astra · xhigh** — Relay 04.2 · Original finish
 
 Critic · Unverified | Earlier finish | [3D](docs/inspect/relay-original/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Relay-04/Master/Relay04_Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Relay-04) · [Blender wire](docs/gallery/relay-original/wire.webp)
@@ -66,6 +54,18 @@ Critic · Unverified | Earlier finish | [3D](docs/inspect/relay-original/orbit.s
 | UV | Normal | Metallic | Roughness |
 |:---:|:---:|:---:|:---:|
 | ![UV](docs/inspect/relay-original/0-uv.webp) | ![Normal](docs/inspect/relay-original/0-normal.webp) | ![Metallic](docs/inspect/relay-original/0-metallic.webp) | ![Roughness](docs/inspect/relay-original/0-roughness.webp) |
+
+### **GPT-6.3 Astra · xhigh** — Relay 04.2 · Field finish
+
+Critic · GPT-6.3 Astra · xhigh | Quality reference | [3D](docs/inspect/relay-field/orbit.stl) · [Blender model](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/blob/benchmarks/Relay-04%20Field/Master/Relay04_Master.blend) · [Files](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/tree/benchmarks/Relay-04%20Field) · [Blender wire](docs/gallery/relay-field/wire.webp)
+
+| Final | Grey | Wire · normal off | Wire · normal on |
+|:---:|:---:|:---:|:---:|
+| ![Final](docs/gallery/relay-field/final.webp) | ![Grey](docs/gallery/relay-field/grey.webp) | ![Game wireframe, normal map off](docs/inspect/relay-field/0-wire-off.webp) | ![Game wireframe, normal map on](docs/inspect/relay-field/0-wire-on.webp) |
+
+| UV | Normal | Metallic | Roughness |
+|:---:|:---:|:---:|:---:|
+| ![UV](docs/inspect/relay-field/0-uv.webp) | ![Normal](docs/inspect/relay-field/0-normal.webp) | ![Metallic](docs/inspect/relay-field/0-metallic.webp) | ![Roughness](docs/inspect/relay-field/0-roughness.webp) |
 
 ### **GPT-6.3 Astra · xhigh** — Relay 04.1
 
