@@ -7,6 +7,19 @@ import playbook
 
 
 class PlaybookTest(unittest.TestCase):
+    def test_exercise_rights(self):
+        with TemporaryDirectory() as d:
+            for mode in exercise.MODES:
+                with self.subTest(mode=mode):
+                    dest = Path(d) / mode
+                    record = exercise.prepare(mode, dest)
+                    for name in ("NOTICE.md", "LICENSE"):
+                        source = exercise.HOME / name
+                        if name == "LICENSE" and not source.exists():
+                            continue
+                        self.assertEqual((dest / name).read_bytes(), source.read_bytes())
+                        self.assertEqual(record["sha256"][name], kit.sha(source))
+
     def test_morrow_drawing_only(self):
         with TemporaryDirectory() as d:
             dest=Path(d)/'morrow'

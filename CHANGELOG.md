@@ -1,5 +1,9 @@
 # Changes
 
+## Unreleased
+
+- All seven standalone exercises now include the project notice and any root `LICENSE` file in their verified inputs.
+
 ## 1.10.0 · Automatic curved retopology
 
 - Added automatic Blender receivers for selected solids and adaptive fitting for curved GLB patches. Protected parts and normal-map opt-out preserve geometry.
