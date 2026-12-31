@@ -29,11 +29,14 @@ class Gallery(unittest.TestCase):
                 self.assertNotIn('..',row['key'].split('/'))
                 self.assertTrue(row['roles']['Artist'] and row['roles']['Critic'])
                 sizes=set()
-                for key in ['final','grey','wire']:
+                report=json.loads((GALLERY/row['id']/'header.json').read_bytes())
+                self.assertLess(report['triangles'],report['near'])
+                self.assertGreaterEqual(report['silhouette'],.96)
+                for key in ['final','grey','wire','normal','reduced','cover']:
                     with Image.open(GALLERY/row['id']/(key+'.webp')) as image:
                         sizes.add(image.size)
                         self.assertGreater(min(image.size),300)
-                        if key=='wire':
+                        if key in ('wire','normal','reduced','cover'):
                             self.assertGreater(max(b-a for a,b in image.getextrema()),20)
                 self.assertEqual(len(sizes),1)
 
@@ -43,11 +46,15 @@ class Gallery(unittest.TestCase):
         self.assertEqual(families,['Astra','Sol','Luna'])
         self.assertIn('Read START.md',md)
         self.assertEqual(records()[0]['id'], 'relay-original')
-        self.assertIn('docs/gallery/relay-original/cover.png', md.split('## Examples')[1].split('## Astra')[0])
-        for name in ('normal.webp','cover.png'):
-            with Image.open(GALLERY/'relay-original'/name) as image:
-                self.assertEqual(image.size, (800,708))
+        examples=md.split('## Examples')[1].split('## Astra')[0]
+        self.assertNotIn('/cover.',examples)
+        for key in ('relay-original','sol-02','morrow'):
+            self.assertIn('docs/inspect/'+key+'/spin.webp',examples)
+            with Image.open(ROOT/'docs/inspect'/key/'spin.webp') as spin:
+                self.assertGreater(spin.n_frames,1)
         rows=records()
+        self.assertEqual(re.findall(r'src="docs/gallery/([^/]+)/cover.webp"',md),
+                         [row['id'] for row in rows if row['primary']])
         for path in re.findall(r'\]\(([^)]+)\)',md):
             if not path.startswith(('https://','#')):
                 item=ROOT/unquote(path.split('#')[0])

@@ -50,7 +50,7 @@ def check(browser, width, height, audit=None):
         activate('[data-mode="wire"]:is(button)')
         page.wait_for_function("""[...document.querySelectorAll('#wireGrid img')].filter(
              i=>i.complete&&i.naturalWidth>0).length===4""")
-        assert page.evaluate("""k=>[inspections[k][0],optimized[k]].every((row,i)=>
+        assert page.evaluate("""k=>[optimized[k],inspections[k][0]].every((row,i)=>
                document.querySelectorAll('#wireGrid p')[i].textContent.includes(
                    row.triangles.toLocaleString('en-GB')+' triangles'))""", model)
         inspect(model + '-grid')
@@ -93,6 +93,7 @@ def check(browser, width, height, audit=None):
         assert '→' in loc('#info').inner_text()
         activate('#wireSplit')
         activate('[data-id="relay-01"]')
+        activate('[data-mode="orbit"]:is(button)')
         frame('relay-01', 0, 'no-map')
         for selector in ('#wireViews', '#wireGrid', '#split'):
             assert loc(selector).is_hidden(), selector

@@ -431,7 +431,7 @@ function showWireGrid(allowed){
     grid.dataset.job=job.id;
     const pair=!!record(3)?.hasNormal;
     grid.classList.toggle('pair',pair);
-    for(const level of pair?[0,3]:[0]){
+    for(const level of pair?[3,0]:[0]){
       const mesh=level===3?'Optimised':pair?'Original':'LOD 0';
       const group=document.createElement('div'),title=document.createElement('p');
       title.id='wireTitle'+level;

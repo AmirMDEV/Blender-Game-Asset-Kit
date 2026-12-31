@@ -1,5 +1,13 @@
 # Inspect a prop
 
+## Model headers
+
+The three diagonal dividers separate reduced wireframe, clay mesh, camera-space surface normals and the final material. Drag a line or focus it and use the arrow keys. Double-click to reset a line. Use Fullscreen for a larger comparison. The UV tab shows the actual tangent-space texture where available.
+
+The first wireframe uses the optimised export when one exists, otherwise LOD 1. If a draft loses too much of its silhouette, the kit tries a vertex-clustered preview for the header only. The gallery labels these separately. Each model’s `header.json` records triangles and projected silhouette overlap against the near mesh. A single view does not qualify an export.
+
+To rebuild, run `python tools/cover_mesh.py`, then `python tools/cover.py` and `python tools/frontpage.py`. Run `python tests/check_headers.py` to check desktop and touch controls.
+
 [Models](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/releases/tag/models-1) · [Kit and gallery](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/releases/tag/v1.9.0) · [Bake tests](relief/README.md) · [Benchmark records](BENCHMARKS.md)
 
 On GitHub, click a spinning example or **3D**. Drag the unpainted mesh and scroll to zoom.

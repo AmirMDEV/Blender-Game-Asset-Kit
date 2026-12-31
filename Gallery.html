@@ -22,10 +22,43 @@ p{line-height:1.5;color:var(--muted);margin:0;font-size:14px}
 #stage{position:relative;margin:16px auto 0;width:min(100%,68vh);aspect-ratio:1.13;overflow:hidden;isolation:isolate;user-select:none;--a:35%;--b:67%;background:#252525}
 #stage img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:fill;pointer-events:none}
 #stage:not([data-mode="cover"]) :is(#viewNormal,#cuts){display:none}
-#stage[data-mode="cover"] #wire{clip-path:polygon(0 0,37% 0,14% 100%,0 100%)}
-#stage[data-mode="cover"] #grey{clip-path:polygon(0 0,55% 0,32% 100%,0 100%)}
-#stage[data-mode="cover"] #viewNormal{clip-path:polygon(0 0,73% 0,50% 100%,0 100%)}
-#cuts{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;stroke:white;stroke-width:.23}
+#stage[data-mode="cover"] :is(#wire,#grey,#viewNormal){
+  clip-path:polygon(0 0,calc(var(--cut) + 11.5%) 0,calc(var(--cut) - 11.5%) 100%,0 100%)
+}
+#wire{--cut:var(--cut0)}
+#grey{--cut:var(--cut1)}
+#viewNormal{--cut:var(--cut2)}
+#cuts{position:absolute;inset:0;pointer-events:none;touch-action:none}
+#cuts button{
+  position:absolute;top:0;bottom:0;left:var(--cut);width:44px;
+  transform:translateX(-50%) skewX(-14.57deg);padding:0;
+  border:0;cursor:ew-resize;touch-action:none;pointer-events:auto
+}
+#cuts button::before{content:"";position:absolute;inset:0 auto 0 50%;width:1.5px;background:white;box-shadow:0 0 3px #0008}
+#cuts span{position:absolute;left:50%;top:50%;transform:skewX(14.57deg) translate(-50%,-50%);
+  width:30px;height:30px;border-radius:50%;background:#191919;color:white;border:1px solid;
+  font-size:18px;display:grid;place-items:center}
+#cuts button:focus-visible{outline:none}
+#cuts button:nth-child(1) span{top:70%}
+#cuts button:nth-child(3) span{top:30%}
+#cuts button:focus-visible span{outline:3px solid white;outline-offset:3px}
+#cuts button:is(:hover,:active) span{background:white;color:black}
+#stage:not([data-mode="cover"]) #cuts{display:none}
+#expand{display:flex;gap:7px;align-items:center;justify-content:center;min-height:44px;margin:auto}
+#expand svg{width:17px;height:17px;fill:none;stroke:currentColor;stroke-width:1.7}
+#viewer:fullscreen,#viewer.expanded{background:#161616;overflow:auto;padding:12px;display:flex;flex-direction:column;align-items:center}
+#viewer.expanded{position:fixed;inset:0;z-index:100}
+body:has(#viewer.expanded){overflow:hidden}
+section:has(.expanded){container-type:normal}
+#viewer:is(:fullscreen,.expanded) #stage{margin:0 auto;flex:none;width:min(100%,max(240px,calc(113dvh - 240px)))}
+#viewer:is(:fullscreen,.expanded) #expand{order:-1;margin:0 0 4px auto;flex:none}
+#viewer:is(:fullscreen,.expanded) nav{flex:none}
+#viewer:is(:fullscreen,.expanded) #caption{text-align:center}
+@media(prefers-reduced-motion:no-preference){
+  #stage[data-mode="cover"] :is(#wire,#grey,#viewNormal){transition:clip-path 210ms ease}
+  #stage[data-mode="cover"] #cuts button{transition:left 210ms ease}
+  #stage.dragging[data-mode="cover"] :is(#wire,#grey,#viewNormal,#cuts button){transition:none}
+}
 #stage[data-mode="layers"] #grey{clip-path:inset(0 0 0 var(--a))}
 #stage[data-mode="layers"] #wire{clip-path:inset(0 0 0 var(--b))}
 #stage[data-mode="final"] :is(#grey,#wire),#stage[data-mode="grey"] #wire,#stage:not([data-mode="layers"]) .drag{display:none}
@@ -117,12 +150,13 @@ summary{cursor:pointer;padding:12px 0;font-weight:600}
 <section aria-labelledby="title">
 <h1 id="title" tabindex="-1"></h1>
 <p id="summary"></p>
-<div id="stage" data-mode="layers">
+<div id="viewer">
+<div id="stage" data-mode="cover">
 <img id="final" data-ui-meaning="media" alt="Finished model">
 <img id="viewNormal" data-ui-meaning="media" alt="Camera-space surface normals">
 <img id="grey" data-ui-meaning="media" alt="Unpainted shape">
 <img id="wire" data-ui-meaning="media" alt="Wireframe of rendered triangles">
-<svg id="cuts" aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M37 0L14 100M55 0L32 100M73 0L50 100"/></svg>
+<div id="cuts"></div>
 <canvas id="orbit" data-ui-meaning="media" tabindex="0" aria-label="Drag or use arrow keys to rotate. Plus and minus zoom. Home resets."></canvas>
 <img id="uv" tabindex="0" data-ui-meaning="media" draggable="false" alt="UV layout. Scroll or use plus and minus to zoom, then drag to pan.">
 <div id="sides" hidden><span id="before"></span><span id="after"></span></div>
@@ -150,6 +184,8 @@ summary{cursor:pointer;padding:12px 0;font-weight:600}
 </div>
 <p id="caption"></p>
 <p id="info" aria-live="polite"></p>
+<button type="button" id="expand" aria-pressed="false"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 8V2H8M12 2H18V8M18 12V18H12M8 18H2V12"/></svg><span>Fullscreen</span></button>
+</div>
 <div id="wireGrid" role="group" aria-label="Near wireframes with and without normal maps" hidden></div>
 <div id="maps" role="group" aria-label="Texture maps for selected level" hidden>
   <button data-map="uv"><img alt="" data-ui-meaning="media">UV layout</button>
@@ -170,6 +206,7 @@ summary{cursor:pointer;padding:12px 0;font-weight:600}
 </aside>
 </main>
 <script src="docs/gallery/data.js"></script>
+<script src="docs/gallery/cuts.js"></script>
 <script src="docs/inspect/index.js"></script>
 <script src="docs/inspect/optimized.js"></script>
 <script src="docs/orbit.js"></script>
@@ -204,25 +241,123 @@ const coverButton=document.createElement('button');
 coverButton.textContent='Cover';
 coverButton.dataset.mode='cover';
 document.querySelector('nav[aria-label="Display"]').prepend(coverButton);
-modes.cover='Wireframe / Mesh / View normals / Final';
+coverButton.setAttribute('aria-pressed','true');
+document.querySelector('button[data-mode="layers"]').setAttribute('aria-pressed','false');
+const coverCuts=[25.5,43.5,61.5];
+const passNames=['Optimised wireframe','Mesh','View normals','Final'];
+const cutsPanel=by('cuts');
+function changeCut(i,value){
+  const min=j=>j===0?12:coverCuts[j-1]+7;
+  const max=j=>j===2?88:coverCuts[j+1]-7;
+  coverCuts[i]=Math.max(min(i),Math.min(max(i),value));
+  stage.style.setProperty('--cut'+i,coverCuts[i]+'%');
+  [...cutsPanel.children].forEach((slider,j)=>{
+    slider.setAttribute('aria-valuemin',min(j));
+    slider.setAttribute('aria-valuemax',max(j));
+    slider.setAttribute('aria-valuenow',coverCuts[j]);
+  });
+}
+coverCuts.forEach((initial,i)=>{
+  const slider=document.createElement('button');
+  slider.type='button';
+  slider.setAttribute('role','slider');
+  slider.setAttribute('aria-label',passNames[i]+' and '+passNames[i+1]);
+  slider.setAttribute('aria-orientation','horizontal');
+  slider.innerHTML='<span aria-hidden="true">↔</span>';
+  slider.style.setProperty('--cut','var(--cut'+i+')');
+  cutsPanel.append(slider);
+  changeCut(i,initial);
+  let start;
+  slider.onpointerdown=e=>{
+    if(!e.isPrimary)return;
+    e.preventDefault();
+    slider.setPointerCapture(e.pointerId);
+    stage.classList.add('dragging');
+    start={x:e.clientX,y:e.clientY,cut:coverCuts[i]};
+  };
+  slider.onpointermove=e=>{
+    if(!slider.hasPointerCapture(e.pointerId))return;
+    const v=start.cut+100*(e.clientX-start.x)/stage.clientWidth+23*(e.clientY-start.y)/stage.clientHeight;
+    changeCut(i,Math.round(v*2)/2);
+  };
+  slider.onlostpointercapture=()=>stage.classList.remove('dragging');
+  slider.ondblclick=()=>changeCut(i,window.headerCuts[selected.id][i]);
+  slider.onkeydown=e=>{
+    const step=e.shiftKey?5:1;
+    const v={ArrowLeft:-step,ArrowRight:step,Home:-100,End:100}[e.key];
+    if(v!==undefined){e.preventDefault();changeCut(i,coverCuts[i]+v)}
+  };
+});
+const viewer=by('viewer'),expand=by('expand');
+function updateScreen(){
+  const active=document.fullscreenElement===viewer||viewer.classList.contains('expanded');
+  expand.querySelector('span').textContent=active?'Exit fullscreen':'Fullscreen';
+  expand.setAttribute('aria-pressed',String(active));
+  window.dispatchEvent(new Event('resize'));
+}
+expand.onclick=async()=>{
+  if(document.fullscreenElement===viewer)await document.exitFullscreen();
+  else if(!viewer.classList.contains('expanded')&&viewer.requestFullscreen){
+    try{await viewer.requestFullscreen()}catch{viewer.classList.add('expanded')}
+  }else viewer.classList.toggle('expanded');
+  updateScreen();
+};
+document.addEventListener('fullscreenchange',updateScreen);
+document.addEventListener('keydown',e=>{
+  if(e.key==='Escape'&&viewer.classList.contains('expanded')){
+    viewer.classList.remove('expanded');updateScreen();expand.focus();
+  }
+});
+function coverLabel(){
+  const preview=window.headerPreviews?.[selected.id];
+  if(preview)return 'Reduced header preview · '+preview.toLocaleString('en-US')+' triangles / Mesh / View normals / Final';
+  const baked=window.optimized?.[selected.id];
+  const level=baked||window.inspections[selected.id][1];
+  const source=baked?'Optimised LOD 0':level.file?'LOD 1':'Preview LOD 1';
+  return source+' wire · '+level.triangles.toLocaleString('en-US')+' triangles / Mesh / View normals / Final';
+}
 function displayMode(mode,map){
   stage.dataset.mode=mode;
-  by('caption').textContent=modes[mode]||'';
+  by('caption').textContent=mode==='cover'?coverLabel():modes[mode]||'';
   inspectModel(selected,false,map);
   for(const b of document.querySelectorAll('nav button'))b.setAttribute('aria-pressed',String(b.dataset.mode===mode));
 }
-for(const button of document.querySelectorAll('nav button'))button.onclick=()=>displayMode(button.dataset.mode,'uv');
+for(const button of document.querySelectorAll('nav button'))button.onclick=()=>{
+  const next=button.dataset.mode,old=stage.dataset.mode;
+  if(next!==old&&!matchMedia('(prefers-reduced-motion: reduce)').matches){
+    // Fade the outgoing pass above the new pass. IDs stay unique.
+    const snapshot=document.createElement('div');
+    snapshot.style.cssText='position:absolute;inset:0;pointer-events:none;z-index:5';
+    if(!['orbit','uv'].includes(old)){
+      for(const img of stage.querySelectorAll(':scope > img')){
+        const style=getComputedStyle(img);
+        if(style.display==='none')continue;
+        const copy=img.cloneNode();copy.removeAttribute('id');copy.alt='';
+        copy.style.clipPath=style.clipPath;snapshot.append(copy);
+      }
+      stage.append(snapshot);
+      const fade=snapshot.animate([{opacity:1},{opacity:0}],{duration:230,easing:'ease-out'});
+      fade.onfinish=fade.oncancel=()=>snapshot.remove();
+    }else stage.animate([{opacity:.45},{opacity:1}],{duration:200});
+  }
+  displayMode(next,'uv');
+};
 let selected;
 const directory='docs/gallery/';
 const address=(type,p)=>'https://github.com/AmirMDEV/Blender-Game-Asset-Kit/'+type+'/benchmarks/'+p.split('/').map(encodeURIComponent).join('/');
 function choose(item,focus){
-  coverButton.hidden=item.id!=='relay-original';
-  if(!coverButton.hidden)by('viewNormal').src=directory+item.id+'/normal.webp';
-  const changeCover=stage.dataset.mode==='cover'&&coverButton.hidden;
+  by('viewNormal').src=directory+item.id+'/normal.webp';
+  if(selected!==item){
+    coverCuts.splice(0,3,...window.headerCuts[item.id]);
+    coverCuts.forEach((v,i)=>changeCut(i,v));
+  }
   selected=item;
   by('title').textContent=item.title;
   by('summary').textContent=item.roles.Artist+' · '+item.status;
-  for(const key of ['final','grey','wire'])by(key).src=directory+item.id+'/'+key+'.webp';
+  for(const key of ['final','grey'])by(key).src=directory+item.id+'/'+key+'.webp';
+  by('wire').src=directory+item.id+'/reduced.webp';
+  by('wire').alt=coverLabel().split(' / ')[0];
+  modes.wire=by('wire').alt;
   by('roles').replaceChildren();
   for(const [role,value] of Object.entries(item.roles)){
     const dt=document.createElement('dt'),dd=document.createElement('dd');
@@ -230,7 +365,11 @@ function choose(item,focus){
   }
   by('master').href=address('blob',item.key);
   by('folder').href=address('tree',item.dir);
-  if(changeCover)displayMode('layers');
+  if(focus||stage.dataset.mode==='cover'){
+    stage.dataset.mode='cover';
+    by('caption').textContent=coverLabel();
+    for(const b of document.querySelectorAll('nav button'))b.setAttribute('aria-pressed',String(b===coverButton));
+  }
   inspectModel(item,true);
   for(const el of by('items').children)el.setAttribute('aria-current',String(el.dataset.id===item.id));
   history.replaceState(null,'','#'+item.id);
@@ -255,7 +394,6 @@ for(const id of ['search','group','working'])by(id).addEventListener('input',dra
 selected=window.galleryData.find(a=>a.id===location.hash.slice(1));
 if(selected&&!selected.primary)by('working').checked=true;
 draw();
-if(selected?.id==='relay-original')displayMode('cover');
 </script>
 </body>
 </html>

@@ -32,7 +32,7 @@ def views(key,base,baked):
         return [f'![{label} wireframe, normal map {state}]({folder}/{i}-wire-{state}.webp)'
                 for state in ('off','on')]
     images=[f'![Final]({gallery}/final.webp)',f'![Grey]({gallery}/grey.webp)']
-    source_wire=f'![Wireframe]({gallery}/wire.webp)'
+    source_wire=f'![Reduced wireframe]({gallery}/reduced.webp)'
     if not base.get('file'):
         return table(['Final','Grey','Wireframe','UV'],[[*images,source_wire,f'![UV]({folder}/0-uv.webp)']])
     headers=['Wire · normal off','Wire · normal on']
@@ -42,8 +42,8 @@ def views(key,base,baked):
         lines=table(['Final','Grey','Wireframe'],[[*images,source_wire]])
     if baked:
         lines+=table(['Game mesh',*headers],[
-            [f"Original · {base['triangles']:,} triangles",*wire(0,'Original')],
-            [f"Baked · {baked['triangles']:,} triangles",*wire(3,'Baked')]])
+            [f"Optimised · {baked['triangles']:,} triangles",*wire(3,'Optimised')],
+            [f"Original · {base['triangles']:,} triangles",*wire(0,'Original')]])
     maps=['UV','Normal','Metallic','Roughness']
     def channels(i):
         return [f'![{name}]({folder}/{i}-{name.lower()}.webp)'
@@ -70,8 +70,7 @@ def page():
            '## Examples','',
            '| '+' | '.join('**'+credit(r['roles']['Artist'])+'**' for r in hero)+' |',
            '|:---:|:---:|:---:|',
-           '| '+f'[![Astra · Relay 04.2 · Wireframe, mesh, normals and final](docs/gallery/relay-original/cover.png)]({SITE}#relay-original) | '+
-           ' | '.join(f"[![{r['title']} turnaround](docs/inspect/{r['id']}/spin.webp)](docs/inspect/{r['id']}/orbit.stl)" for r in hero[1:])+' |','',
+           '| '+' | '.join(f"[![{r['title']} turnaround](docs/inspect/{r['id']}/spin.webp)]({SITE}#{r['id']})" for r in hero)+' |','',
            f'**[Models]({REPO}/releases/tag/models-1)** · **[Lighter meshes + maps]({REPO}/releases/tag/models-2)** · **[Kit + gallery]({REPO}/releases/tag/v1.10.0)** · [Releases]({REPO}/releases)','',
            '[**90% fewer QA input tokens**](docs/relief/README.md#token-check) · 66,345 → 6,606 across 63 reports. [Sol repeat build](docs/MEASUREMENTS.md) · 27,769 → 629 generated tokens.','',
            '[Agent guide](START.md) · [Checks](docs/INSPECTION.md) · [Benchmarks](docs/BENCHMARKS.md) · [Bake tests](docs/relief/README.md) · [Curved surfaces](docs/relief/curved.md)','',
@@ -80,7 +79,7 @@ def page():
            '**I’m Amir Mansaray.** I build tools for artists. [followamir.com](https://followamir.com/)<br>',
            '[Follow me on Twitter for updates · @Increment_amir](https://x.com/Increment_amir) · Attribution is appreciated.','',
            '<br clear="left">','','---','',
-           'Wire pairs show the same triangles with the normal map off and on. Compare original and baked rows to see geometry savings.','',
+           'Drag each divider in the [gallery]('+SITE+') to compare reduced wireframe, mesh, view normals and final.','',
            '[Astra](#astra) · [Sol](#sol) · [Luna](#luna)','']
     previous=None
     for row in rows:
@@ -104,8 +103,11 @@ def page():
         elif base.get('hasNormal'):
             results_link=f' · [Blender wire]({path}/wire.webp)'
         lines.extend([f"### **{artist}** — {row['title']}",'',
+                      f'<a href="{SITE}#{k}"><img src="{path}/cover.webp" width="420" alt="{row["title"]} · Reduced wireframe, mesh, view normals and final"></a>','',
                       f"Critic · {critic} | {status} | [3D]({orbit}) · [Blender model]({REPO}/blob/benchmarks/{quote(row['key'])}) · [Files]({REPO}/tree/benchmarks/{quote(row['dir'])}){results_link}",''])
+        lines+=['<details><summary>Compare meshes and maps</summary>','']
         lines.extend(views(k,base,baked))
+        lines+=['</details>','']
     return '\n'.join(lines)
 
 

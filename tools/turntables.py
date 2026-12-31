@@ -43,6 +43,6 @@ def spin(browser, model):
 if __name__=='__main__':
     with sync_playwright() as pw:
         browser=pw.chromium.launch(executable_path=os.environ['RELAY_BROWSER'],headless=True)
-        for name in ('relay-field','sol-02','morrow'):
+        for name in ('relay-original','sol-02','morrow'):
             spin(browser,name)
         browser.close()

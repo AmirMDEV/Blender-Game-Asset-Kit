@@ -20,7 +20,7 @@ def build(dest):
                 target = dest / ('index.html' if name == 'Gallery.html' else name)
                 target.parent.mkdir(exist_ok=True, parents=True)
                 shutil.copyfile(src, target)
-            if name.startswith(('.github/', 'docs/')) and not name.endswith(('.md', '.json')):
+            if name.startswith('docs/gallery/') or (name.startswith(('.github/', 'docs/')) and not name.endswith(('.md', '.json'))):
                 continue
             if name in ('Gallery.html', 'README.md', 'tools/site.py'):
                 continue
