@@ -2,7 +2,7 @@
 
 ## Unreleased
 
-- Featured Astra’s original Relay 04.2 power station first in the README and live gallery. The Field finish follows it.
+- Featured Astra’s original Relay 04.2 power station with a diagonal wireframe, mesh, view-normal and final comparison. The Field finish follows it.
 
 - Added a [live 3D gallery](https://amirmdev.github.io/Blender-Game-Asset-Kit/), a compact agent download and a project-local installer.
 

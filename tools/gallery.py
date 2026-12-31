@@ -34,11 +34,34 @@ def treatment(wires):
     return mat
 
 
+def view_normals():
+    """Encode the shaded camera-space normal as RGB, with +Z toward the viewer."""
+    mat=bpy.data.materials.new('View normals')
+    mat.use_nodes=True
+    tree=mat.node_tree
+    geom=tree.nodes.new('ShaderNodeNewGeometry')
+    transform=tree.nodes.new('ShaderNodeVectorTransform')
+    transform.vector_type='NORMAL'
+    transform.convert_from='WORLD'
+    transform.convert_to='CAMERA'
+    tree.links.new(geom.outputs['Normal'],transform.inputs[0])
+    rgb=tree.nodes.new('ShaderNodeVectorMath')
+    rgb.operation='MULTIPLY_ADD'
+    # Cycles camera coordinates use positive depth into the scene.
+    rgb.inputs[1].default_value=(.5,.5,-.5)
+    rgb.inputs[2].default_value=(.5,.5,.5)
+    tree.links.new(transform.outputs[0],rgb.inputs[0])
+    emit=tree.nodes.new('ShaderNodeEmission')
+    tree.links.new(rgb.outputs[0],emit.inputs[0])
+    tree.links.new(emit.outputs[0],tree.nodes.get('Material Output').inputs['Surface'])
+    return mat
+
+
 def render(row):
     path=Path(row['file'])
     dest=Path(row['output'])
     dest.mkdir(exist_ok=True,parents=True)
-    names=['final','grey','wire']
+    names=['normal'] if row.get('normalOnly') else ['final','grey','wire']
     if not row.get('rerender') and all((dest/(key+'.webp')).exists() for key in names) and (dest/'view.json').exists():
         return
     scene,points=load(path)
@@ -79,17 +102,22 @@ def render(row):
     bpy.context.view_layer.material_override=None
     for key in names:
         if key!='final':
-            override=treatment(key=='wire')
+            override=view_normals() if key=='normal' else treatment(key=='wire')
             for obj in objs:
                 if not obj.material_slots:obj.data.materials.append(override)
                 for slot in obj.material_slots:slot.material=override
-        if key=='wire':
+        if key in ('wire','normal'):
             scene.world=bpy.data.worlds.new('Graphite')
             scene.world.color=(.012,.016,.022)
             ground.hide_render=True
             scene.cycles.max_bounces=0
-        scene.cycles.samples={'final':10,'grey':6,'wire':14}[key]
-        scene.cycles.use_denoising=key!='wire'
+        if key=='normal':
+            scene.view_settings.view_transform='Raw'
+            scene.view_settings.look='None'
+            scene.view_settings.exposure=0
+            scene.world.color=(.38,.38,.38)
+        scene.cycles.samples={'final':10,'grey':6,'wire':14,'normal':6}[key]
+        scene.cycles.use_denoising=key in ('final','grey')
         scene.render.filepath=str(dest/(key+'.webp'))
         bpy.ops.render.render(write_still=True)
     (dest/'view.json').write_text(json.dumps(dict(camera=list(camera.location),target=list(target),vertices=len(points),objects=len(objs),lens=100)))

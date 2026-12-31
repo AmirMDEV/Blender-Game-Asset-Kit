@@ -21,6 +21,11 @@ h2{font-size:18px;margin:18px 0 12px}
 p{line-height:1.5;color:var(--muted);margin:0;font-size:14px}
 #stage{position:relative;margin:16px auto 0;width:min(100%,68vh);aspect-ratio:1.13;overflow:hidden;isolation:isolate;user-select:none;--a:35%;--b:67%;background:#252525}
 #stage img{position:absolute;inset:0;display:block;width:100%;height:100%;object-fit:fill;pointer-events:none}
+#stage:not([data-mode="cover"]) :is(#viewNormal,#cuts){display:none}
+#stage[data-mode="cover"] #wire{clip-path:polygon(0 0,37% 0,14% 100%,0 100%)}
+#stage[data-mode="cover"] #grey{clip-path:polygon(0 0,55% 0,32% 100%,0 100%)}
+#stage[data-mode="cover"] #viewNormal{clip-path:polygon(0 0,73% 0,50% 100%,0 100%)}
+#cuts{position:absolute;inset:0;width:100%;height:100%;pointer-events:none;stroke:white;stroke-width:.23}
 #stage[data-mode="layers"] #grey{clip-path:inset(0 0 0 var(--a))}
 #stage[data-mode="layers"] #wire{clip-path:inset(0 0 0 var(--b))}
 #stage[data-mode="final"] :is(#grey,#wire),#stage[data-mode="grey"] #wire,#stage:not([data-mode="layers"]) .drag{display:none}
@@ -114,8 +119,10 @@ summary{cursor:pointer;padding:12px 0;font-weight:600}
 <p id="summary"></p>
 <div id="stage" data-mode="layers">
 <img id="final" data-ui-meaning="media" alt="Finished model">
+<img id="viewNormal" data-ui-meaning="media" alt="Camera-space surface normals">
 <img id="grey" data-ui-meaning="media" alt="Unpainted shape">
 <img id="wire" data-ui-meaning="media" alt="Wireframe of rendered triangles">
+<svg id="cuts" aria-hidden="true" viewBox="0 0 100 100" preserveAspectRatio="none"><path d="M37 0L14 100M55 0L32 100M73 0L50 100"/></svg>
 <canvas id="orbit" data-ui-meaning="media" tabindex="0" aria-label="Drag or use arrow keys to rotate. Plus and minus zoom. Home resets."></canvas>
 <img id="uv" tabindex="0" data-ui-meaning="media" draggable="false" alt="UV layout. Scroll or use plus and minus to zoom, then drag to pan.">
 <div id="sides" hidden><span id="before"></span><span id="after"></span></div>
@@ -193,6 +200,11 @@ handles.forEach((handle,i)=>{
   };
 });
 by('caption').textContent=modes.layers;
+const coverButton=document.createElement('button');
+coverButton.textContent='Cover';
+coverButton.dataset.mode='cover';
+document.querySelector('nav[aria-label="Display"]').prepend(coverButton);
+modes.cover='Wireframe / Mesh / View normals / Final';
 function displayMode(mode,map){
   stage.dataset.mode=mode;
   by('caption').textContent=modes[mode]||'';
@@ -204,6 +216,9 @@ let selected;
 const directory='docs/gallery/';
 const address=(type,p)=>'https://github.com/AmirMDEV/Blender-Game-Asset-Kit/'+type+'/benchmarks/'+p.split('/').map(encodeURIComponent).join('/');
 function choose(item,focus){
+  coverButton.hidden=item.id!=='relay-original';
+  if(!coverButton.hidden)by('viewNormal').src=directory+item.id+'/normal.webp';
+  const changeCover=stage.dataset.mode==='cover'&&coverButton.hidden;
   selected=item;
   by('title').textContent=item.title;
   by('summary').textContent=item.roles.Artist+' · '+item.status;
@@ -215,6 +230,7 @@ function choose(item,focus){
   }
   by('master').href=address('blob',item.key);
   by('folder').href=address('tree',item.dir);
+  if(changeCover)displayMode('layers');
   inspectModel(item,true);
   for(const el of by('items').children)el.setAttribute('aria-current',String(el.dataset.id===item.id));
   history.replaceState(null,'','#'+item.id);
@@ -239,7 +255,7 @@ for(const id of ['search','group','working'])by(id).addEventListener('input',dra
 selected=window.galleryData.find(a=>a.id===location.hash.slice(1));
 if(selected&&!selected.primary)by('working').checked=true;
 draw();
-if(selected?.id==='relay-original')displayMode('final');
+if(selected?.id==='relay-original')displayMode('cover');
 </script>
 </body>
 </html>

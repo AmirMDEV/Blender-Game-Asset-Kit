@@ -70,7 +70,7 @@ def page():
            '## Examples','',
            '| '+' | '.join('**'+credit(r['roles']['Artist'])+'**' for r in hero)+' |',
            '|:---:|:---:|:---:|',
-           '| '+f'[![Astra · Relay 04.2 power station · Original finish](docs/gallery/relay-original/final.webp)]({SITE}#relay-original) | '+
+           '| '+f'[![Astra · Relay 04.2 · Wireframe, mesh, normals and final](docs/gallery/relay-original/cover.png)]({SITE}#relay-original) | '+
            ' | '.join(f"[![{r['title']} turnaround](docs/inspect/{r['id']}/spin.webp)](docs/inspect/{r['id']}/orbit.stl)" for r in hero[1:])+' |','',
            f'**[Models]({REPO}/releases/tag/models-1)** · **[Lighter meshes + maps]({REPO}/releases/tag/models-2)** · **[Kit + gallery]({REPO}/releases/tag/v1.10.0)** · [Releases]({REPO}/releases)','',
            '[**90% fewer QA input tokens**](docs/relief/README.md#token-check) · 66,345 → 6,606 across 63 reports. [Sol repeat build](docs/MEASUREMENTS.md) · 27,769 → 629 generated tokens.','',

@@ -18,7 +18,7 @@ Read START.md. Find references, build, review and export a portable radio.
 
 | **GPT-6.3 Astra · xhigh** | **GPT-6.2 Sol · low** | **GPT-6 Luna · medium** |
 |:---:|:---:|:---:|
-| [![Astra · Relay 04.2 power station · Original finish](docs/gallery/relay-original/final.webp)](https://amirmdev.github.io/Blender-Game-Asset-Kit/#relay-original) | [![Twin-lens reflex film camera turnaround](docs/inspect/sol-02/spin.webp)](docs/inspect/sol-02/orbit.stl) | [![Morrow No. 7 · Micrometer turnaround](docs/inspect/morrow/spin.webp)](docs/inspect/morrow/orbit.stl) |
+| [![Astra · Relay 04.2 · Wireframe, mesh, normals and final](docs/gallery/relay-original/cover.png)](https://amirmdev.github.io/Blender-Game-Asset-Kit/#relay-original) | [![Twin-lens reflex film camera turnaround](docs/inspect/sol-02/spin.webp)](docs/inspect/sol-02/orbit.stl) | [![Morrow No. 7 · Micrometer turnaround](docs/inspect/morrow/spin.webp)](docs/inspect/morrow/orbit.stl) |
 
 **[Models](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/releases/tag/models-1)** · **[Lighter meshes + maps](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/releases/tag/models-2)** · **[Kit + gallery](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/releases/tag/v1.10.0)** · [Releases](https://github.com/AmirMDEV/Blender-Game-Asset-Kit/releases)
 

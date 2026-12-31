@@ -43,7 +43,10 @@ class Gallery(unittest.TestCase):
         self.assertEqual(families,['Astra','Sol','Luna'])
         self.assertIn('Read START.md',md)
         self.assertEqual(records()[0]['id'], 'relay-original')
-        self.assertIn('docs/gallery/relay-original/final.webp', md.split('## Examples')[1].split('## Astra')[0])
+        self.assertIn('docs/gallery/relay-original/cover.png', md.split('## Examples')[1].split('## Astra')[0])
+        for name in ('normal.webp','cover.png'):
+            with Image.open(GALLERY/'relay-original'/name) as image:
+                self.assertEqual(image.size, (800,708))
         rows=records()
         for path in re.findall(r'\]\(([^)]+)\)',md):
             if not path.startswith(('https://','#')):
